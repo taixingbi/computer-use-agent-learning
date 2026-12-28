@@ -56,6 +56,15 @@
   {
    "fault": "handoff_missing",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 0,
+   "n": 418,
+   "rerun": 1140,
+   "unnecessary": 507
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 418,
    "n": 418,
@@ -115,6 +124,15 @@
    "n": 160,
    "rerun": 507,
    "unnecessary": 111
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 160,
+   "n": 160,
+   "rerun": 442,
+   "unnecessary": 0
   },
   {
    "fault": "handoff_missing",
@@ -182,6 +200,15 @@
   {
    "fault": "handoff_missing",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 136,
+   "n": 297,
+   "rerun": 1040,
+   "unnecessary": 625
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 297,
    "n": 297,
@@ -241,6 +268,15 @@
    "n": 125,
    "rerun": 488,
    "unnecessary": 311
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 125,
+   "n": 125,
+   "rerun": 721,
+   "unnecessary": 444
   },
   {
    "fault": "handoff_missing",
@@ -308,6 +344,15 @@
   {
    "fault": "handoff_wrong",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 0,
+   "n": 401,
+   "rerun": 1090,
+   "unnecessary": 495
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 401,
    "n": 401,
@@ -367,6 +412,15 @@
    "n": 159,
    "rerun": 488,
    "unnecessary": 110
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 159,
+   "n": 159,
+   "rerun": 433,
+   "unnecessary": 3
   },
   {
    "fault": "handoff_wrong",
@@ -434,6 +488,15 @@
   {
    "fault": "handoff_wrong",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 142,
+   "n": 307,
+   "rerun": 1069,
+   "unnecessary": 641
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 307,
    "n": 307,
@@ -493,6 +556,15 @@
    "n": 127,
    "rerun": 494,
    "unnecessary": 317
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 127,
+   "n": 127,
+   "rerun": 735,
+   "unnecessary": 459
   },
   {
    "fault": "handoff_wrong",
@@ -560,6 +632,15 @@
   {
    "fault": "incomplete",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 0,
+   "n": 94,
+   "rerun": 217,
+   "unnecessary": 141
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 94,
    "n": 94,
@@ -619,6 +700,15 @@
    "n": 160,
    "rerun": 222,
    "unnecessary": 57
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 160,
+   "n": 160,
+   "rerun": 226,
+   "unnecessary": 0
   },
   {
    "fault": "incomplete",
@@ -686,6 +776,15 @@
   {
    "fault": "incomplete",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 195,
+   "n": 417,
+   "rerun": 1214,
+   "unnecessary": 917
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 417,
    "n": 417,
@@ -745,6 +844,15 @@
    "n": 329,
    "rerun": 1132,
    "unnecessary": 871
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 329,
+   "n": 329,
+   "rerun": 1733,
+   "unnecessary": 1318
   },
   {
    "fault": "incomplete",
@@ -812,6 +920,15 @@
   {
    "fault": "stale_state",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 0,
+   "n": 186,
+   "rerun": 444,
+   "unnecessary": 244
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 186,
    "n": 186,
@@ -871,6 +988,15 @@
    "n": 160,
    "rerun": 246,
    "unnecessary": 66
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 160,
+   "n": 160,
+   "rerun": 340,
+   "unnecessary": 0
   },
   {
    "fault": "stale_state",
@@ -938,6 +1064,15 @@
   {
    "fault": "stale_state",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 121,
+   "n": 450,
+   "rerun": 1301,
+   "unnecessary": 900
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 450,
    "n": 450,
@@ -997,6 +1132,15 @@
    "n": 204,
    "rerun": 876,
    "unnecessary": 632
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 204,
+   "n": 204,
+   "rerun": 1220,
+   "unnecessary": 796
   },
   {
    "fault": "stale_state",
@@ -1064,6 +1208,15 @@
   {
    "fault": "tool_silent_noop",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 0,
+   "n": 92,
+   "rerun": 199,
+   "unnecessary": 126
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 92,
    "n": 92,
@@ -1123,6 +1276,15 @@
    "n": 160,
    "rerun": 208,
    "unnecessary": 43
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 160,
+   "n": 160,
+   "rerun": 220,
+   "unnecessary": 0
   },
   {
    "fault": "tool_silent_noop",
@@ -1190,6 +1352,15 @@
   {
    "fault": "tool_silent_noop",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 205,
+   "n": 415,
+   "rerun": 1212,
+   "unnecessary": 937
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 415,
    "n": 415,
@@ -1249,6 +1420,15 @@
    "n": 333,
    "rerun": 1158,
    "unnecessary": 879
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 333,
+   "n": 333,
+   "rerun": 1767,
+   "unnecessary": 1344
   },
   {
    "fault": "tool_silent_noop",
@@ -1316,6 +1496,15 @@
   {
    "fault": "tool_wrong_read",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 78,
+   "n": 78,
+   "rerun": 254,
+   "unnecessary": 14
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 78,
    "n": 78,
@@ -1375,6 +1564,15 @@
    "n": 48,
    "rerun": 124,
    "unnecessary": 10
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 48,
+   "n": 48,
+   "rerun": 118,
+   "unnecessary": 2
   },
   {
    "fault": "tool_wrong_read",
@@ -1442,6 +1640,15 @@
   {
    "fault": "tool_wrong_read",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 110,
+   "n": 110,
+   "rerun": 332,
+   "unnecessary": 114
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 110,
    "n": 110,
@@ -1501,6 +1708,15 @@
    "n": 63,
    "rerun": 276,
    "unnecessary": 157
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 63,
+   "n": 63,
+   "rerun": 211,
+   "unnecessary": 65
   },
   {
    "fault": "tool_wrong_read",
@@ -1568,6 +1784,15 @@
   {
    "fault": "wrong_value",
    "relation": "downstream",
+   "strategy": "fallback",
+   "ok": 0,
+   "n": 444,
+   "rerun": 1231,
+   "unnecessary": 538
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
    "strategy": "full",
    "ok": 444,
    "n": 444,
@@ -1627,6 +1852,15 @@
    "n": 158,
    "rerun": 530,
    "unnecessary": 123
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "fallback",
+   "ok": 158,
+   "n": 158,
+   "rerun": 459,
+   "unnecessary": 0
   },
   {
    "fault": "wrong_value",
@@ -1694,6 +1928,15 @@
   {
    "fault": "wrong_value",
    "relation": "unrelated",
+   "strategy": "fallback",
+   "ok": 111,
+   "n": 266,
+   "rerun": 929,
+   "unnecessary": 564
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
    "strategy": "full",
    "ok": 266,
    "n": 266,
@@ -1753,6 +1996,15 @@
    "n": 120,
    "rerun": 436,
    "unnecessary": 278
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "fallback",
+   "ok": 120,
+   "n": 120,
+   "rerun": 681,
+   "unnecessary": 416
   },
   {
    "fault": "wrong_value",

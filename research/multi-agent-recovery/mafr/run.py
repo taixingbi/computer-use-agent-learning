@@ -57,7 +57,8 @@ def recovery_block(llm, task, gold, recs, d, true_root, seed):
     res["matrix"]["full"] = outcome(task, gold, *full)
     for r in ids:                                          # every possible diagnosis, right or wrong
         res["matrix"][r] = {s: outcome(task, gold, *run(r, s)) for s in E.STRATEGIES if s != "full"}
-        res["matrix"][r]["probe"] = outcome(task, gold, *E.probe(llm, task, recs, r, RETRY_T, seed))
+        for a, f in E.ADAPTIVE.items():
+            res["matrix"][r][a] = outcome(task, gold, *f(llm, task, recs, r, RETRY_T, seed))
     if true_root:
         res["oracle_repair"] = outcome(task, gold, *run(true_root, "verified", oracle_repair=True))
         res["in_place"] = outcome(task, gold, *run(true_root, "verified", in_place=True))
@@ -71,7 +72,8 @@ def recovery_block(llm, task, gold, recs, d, true_root, seed):
         fb = {first: D.reason(d, m, first)}
         new, w, c = run(first, "verified", feedback=fb)
         res["policy"][f"{m}/verified+fb"] = outcome(task, gold, new, w, c)
-        res["policy"][f"{m}/probe+fb"] = outcome(task, gold, *E.probe(llm, task, recs, first, RETRY_T, seed, feedback=fb))
+        for a, f in E.ADAPTIVE.items():
+            res["policy"][f"{m}/{a}+fb"] = outcome(task, gold, *f(llm, task, recs, first, RETRY_T, seed, feedback=fb))
         if m != "trace":
             res["policy"][f"{m}/set"] = outcome(task, gold, *run(flagged[m], "verified", feedback={i: D.reason(d, m, i) for i in flagged[m]}))
         if m == "both":                                    # verify the repair; escalate to a restart if it is still rejected

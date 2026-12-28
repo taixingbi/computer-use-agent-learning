@@ -200,3 +200,65 @@ G1 is the best small-budget target. It is falsifiable, needs no VM, and a negati
 - Citation graphs were not followed for REVISE, Agent-Kernel or Conformal Attribution. Do this before committing to G1 or G2.
 - READMEs may change; student projects may become papers.
 - Read in full before writing any novelty claim: REVISE, EDGAR, Conformal Attribution, SymTrace, DART.
+
+## Follow-up: misdiagnosis and early cutoff
+
+Added 2026-12-28. Finding under test (from the coordinator's CPU simulation, not checked here): memoized replay with early cutoff nearly always fails when an *ancestor* of the true root is blamed (5%, vs 100% suffix and 96% full closure), and a proposed "probe" policy treats an unchanged re-execution as evidence against the diagnosis and moves to the next suspect.
+
+Reading depth: method and relevant result sections of the six named papers, plus REFLECT, were read or keyword-searched in full text; long appendices were not read line by line. For the two named repositories, the liule66 LaTeX report's design section was read and the krishnasharma7 README was searched; the latter's PDF report was not opened. Ten searches were run.
+
+### Answers
+
+| Claim | Verdict | Confidence |
+|---|---|---|
+| (a) Recovery success as a function of localization error | **Partly published** | High that partial results exist; moderate (~65%) that a DAG curve by error direction and recovery policy is new |
+| (b) Early cutoff / memoization fails under misdiagnosis | **Not found** | Moderate (~75%) that it is unreported; but it follows almost directly from the definition of early cutoff |
+| (c) Unchanged re-execution refutes a diagnosis; move to next suspect | **Partly published; the general loop is published** | High (~90%) for the loop; moderate (~60%) that the specific "output unchanged" trigger inside selective recovery is new |
+
+### (a) Evidence
+
+- **REFLECT**, Lin et al., https://arxiv.org/abs/2606.09071 [FT]. Closest. "Intervening at a deliberately wrong step (mean distance 2.6) drops accuracy to 46.2% while adherence stays high (60.3%), confirming that the localization target, not the act of intervention itself, drives correction." The correct hint scores 78.7% (119 WTQ examples). This is one wrong-step condition on a linear trace, not a curve, and does not compare recovery scopes. It also reports 88% correction when the plan is within 3 steps and followed.
+- **Conformal Agent Error Attribution**, https://arxiv.org/abs/2605.06788 [FT]. Reports success, *coverage* ("the fraction of tasks where the state is rolled back at least to the decisive error") and cost per method. It does not stratify success by error size, and is linear.
+- **CUADebug**, Zhang et al., https://arxiv.org/abs/2608.02643 [FT]. Predicted vs human-oracle root cause in continual re-rollout: 21.53% (machine) and 25.69% (their method) vs 29.17% (oracle) task success. Two or three points, not a curve.
+- **ReplayRCA**, Canale & Soulis, https://arxiv.org/abs/2610.41025 [FT, searched]. "Forcing a strong model to intervene at the last step costs it 17.1 points"; a random-step baseline scores -0.6 causal repair.
+- **REVISE** varies *provenance* quality, not diagnosis: recomputation ratios "of 50.0%, 81.7%, and 100% under complete, half, and unknown provenance".
+- **DART** audits whether the failed instance is correctly identified and abstains if it is not unique; I found no success-vs-error result. **EDGAR**, **SymTrace**: none found. SymTrace's replay-fidelity audit uses the human-annotated target.
+- **liule66** and **krishnasharma7**: every recovery method receives the true fault. The former: "Every recovery method is told the faulty unit".
+
+### (b) Evidence
+
+No source found states this. The nearest passages:
+
+- **liule66** report (https://github.com/liule66/selective-recovery-mas): "During redo a unit is re-executed if it is the faulty one or if a recorded hash differs ... This is memoization with early cutoff, as in build systems, and it is sound in the sense that a reused result was computed from inputs equal to its current ones." That soundness is relative to inputs; the consequence of naming the wrong unit is not discussed.
+- Same report, on source faults: "re-running the researcher repeats it, and its output agrees with the inputs a verifier checks it against." This is the same mechanism (re-execution reproduces the bad value) from a different cause.
+- **krishnasharma7** shows a different under-invalidation failure: a silently dropped note, fixed by a replay check. The blamed item is still correct.
+
+A reviewer may call (b) obvious: if nothing changes at the blamed node, a minimal rebuild does nothing. Its value is as a measured warning about a strong baseline, not as a theorem.
+
+### (c) Evidence
+
+- **DoVer**, https://arxiv.org/abs/2512.06749 [FT]: "If the failure resolves, the hypothesis is supported; if it persists despite faithful intervention, the hypothesis is refuted. This process enables an iterative cycle of hypothesis generation and validation." REFLECT's authors say DoVer does not feed this back: "if an intervention fails, the hypothesis is labeled Refuted, but no re-localization occurs."
+- **REFLECT** [FT] closes that loop: "on failure, it relocalizes on the best candidate trace and continues to the next round." It also tries *earlier* steps around the suspect "Because localization may be off by one or two steps". This is the main threat to the probe claim.
+- **CausalFlow**, Bonagiri, Borkar et al., https://arxiv.org/abs/2605.25338 [FT, searched]: intervenes on candidate steps, re-executes what follows, and gives no responsibility to a step that no intervention can rescue.
+- **Causal Agent Replay**, https://arxiv.org/abs/2606.08275 [FT]: `do_resample` re-draws a step "from the unchanged policy" to measure its causal sensitivity. It warns that "an early irrelevant step shows an effect too, because it re-rolls the genuinely pivotal step downstream".
+- **HahhaNa/multiagent-failure-prop-recov**, https://github.com/HahhaNa/multiagent-failure-prop-recov (design document and code opened): "a flagged write is localized by binary search over the fork index and repaired by rolling back to its source". This is causal bisection by re-execution in a multi-agent pipeline. Its separate "sequential probing" tests which *downstream* artifacts depend on a *known* fault.
+- **GCJR**, https://arxiv.org/abs/2608.29228 [FT, searched]: replays graph-constrained candidate repairs, memoizes requests, keeps those that succeed.
+- **AgentDebugX** bisects by re-reading the trace, not by re-execution.
+- **FAMAS** (spectrum analysis over repeated replays), https://arxiv.org/abs/2509.13782 [SEARCH], and **Thought-ICS** (localize, backtrack, resample, repeat), https://arxiv.org/abs/2602.02416 [SEARCH; described inside REFLECT].
+- **Classical:** decision-theoretic troubleshooting (Heckerman, Breese, Rommelse), https://www.microsoft.com/en-us/research/publication/decision-theoretic-troubleshooting/ [SEARCH]: repair a component, observe, update beliefs, move to the next by probability/cost ratio. The Breese and Heckerman follow-up, https://arxiv.org/pdf/1302.3563 [opened, first pages], says: "we can repair a component and then observe the behavior of the device to infer likely faults". The probe order (descendants, ancestors, rest) should be compared with this ordering.
+
+**What remains distinct.** The published loops judge a suspect by the *task outcome* after replaying the whole suffix, usually with a verifier or known answer. The probe uses a *local* signal, whether the suspect's own output changed, which is available before any downstream work and needs no verifier. I did not find that used to trigger re-diagnosis within dependency-scoped recovery.
+
+### Validity threats to test before claiming the finding
+
+1. **Determinism.** The ancestor failure needs the innocent step to reproduce its output exactly. liule66 reports the opposite in practice: a fresh plan "states even its unaffected steps in new words", so hash cutoff does not fire. The 5% figure may shrink with sampling, or with free-text outputs.
+2. **False refutation.** A truly faulty step with a systematic error (bad source, model misconception) repeats the same wrong output. The probe would then clear the guilty step. SymTrace reproduces 80.78% of failures per execution under controlled replay, so this is not rare. Report the probe's false-refutation rate against fault persistence.
+3. **False confirmation.** With stochastic outputs, an innocent step can change and stop the probe early. "Some outcome changes" is weaker than "the outcome becomes correct".
+4. **Trivial fix as a baseline.** Forcing re-execution of the blamed root's full closure already gives 96% in the simulation. The probe must win on cost at equal success, including against "cutoff fired at the root, so fall back to closure or suffix".
+5. **Side effects.** Each probe of an effectful step can duplicate an effect.
+
+### Revised estimates (these supersede section 10 for G1)
+
+- G1 (localization-error curve on DAGs): P(open) **50%**, down from 55%, because REFLECT already has a wrong-step condition.
+- "Early cutoff is brittle to ancestor blame" as an empirical warning: P(open) **75%**, modest significance alone.
+- "Probe" as a method: P(open) **30%** as stated broadly; **55-60%** if narrowed to a verifier-free, local-output refutation signal for dependency-scoped recovery. REFLECT, DoVer and an unchanged-root fallback must be baselines.

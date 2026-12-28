@@ -500,6 +500,18 @@ def probe(llm, task, recs, blamed, temperature=0.7, seed=1, feedback=None):
     return new, world, {"rerun": rerun, **tot, "probes": order.index(x) + 1}
 
 
+def fallback(llm, task, recs, blamed, temperature=0.7, seed=1, feedback=None):
+    """Simple baseline for probe: verified replay, but if the blamed step reproduces its outcome, replay the suffix.
+    The suffix starts with the blamed step, whose re-execution is already paid for, so the cost is one or the other."""
+    r = recover(llm, task, recs, blamed, "verified", temperature, seed, feedback=feedback)
+    if any(changed(task, y, recs[y], r[0][y]) for y in r[2]["rerun"]):
+        return r
+    return recover(llm, task, recs, blamed, "suffix", temperature, seed, feedback=feedback)
+
+
+ADAPTIVE = {"probe": probe, "fallback": fallback}
+
+
 def oracle_rec(task, n, world, hand):
     inputs = node_inputs(n, hand)
     h, es = n.spec(inputs, world.s)

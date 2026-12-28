@@ -42,8 +42,8 @@ def main(path, seeds=range(1000, 1020)):
                 bad = set(E.wrong_nodes(t, recs, gh, ge))
                 for x in t.nodes:
                     rel = relation(t, recs, f["node"], x.id)
-                    for st in (*E.STRATEGIES, "probe"):
-                        _, w2, c = E.probe(None, t, recs, x.id) if st == "probe" else E.recover(None, t, recs, x.id, st)
+                    for st in (*E.STRATEGIES, *E.ADAPTIVE):
+                        _, w2, c = E.ADAPTIVE[st](None, t, recs, x.id) if st in E.ADAPTIVE else E.recover(None, t, recs, x.id, st)
                         a = agg[(k, rel, st)]
                         a[0] += E.score(t, w2, ge)["ok"]
                         a[1] += 1
@@ -53,7 +53,7 @@ def main(path, seeds=range(1000, 1020)):
     json.dump({"runs": n, "masked": masked, "det_first_flag": {k: {"detected": v[0], "exact": v[1]} for k, v in det.items()}, "rows": rows}, open(path, "w"), indent=1)
     print("runs", dict(n), "masked", dict(masked), "\ndet", {k: v[:2] for k, v in det.items()})
     for rel in ("exact", "upstream", "downstream", "unrelated"):
-        for st in (*E.STRATEGIES, "probe"):
+        for st in (*E.STRATEGIES, *E.ADAPTIVE):
             v = [r for r in rows if r["relation"] == rel and r["strategy"] == st]
             N = sum(r["n"] for r in v)
             print(f"{rel:11s}{st:11s} ok {sum(r['ok'] for r in v)}/{N} = {sum(r['ok'] for r in v) / N:.3f}  rerun {sum(r['rerun'] for r in v) / N:.2f}  unnecessary {sum(r['unnecessary'] for r in v) / N:.2f}")

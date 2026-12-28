@@ -82,7 +82,7 @@ def recovery(rows):
     each = [(r, b) for r in rows for b in r["recovery"].values()]
     bads = [r["wrong"] for r, _ in each]
     out = {"runs": len(rows), "draws": len(each)}
-    out["true_root"] = {s: arm([b["matrix"]["full"] if s == "full" else b["matrix"][r["root"]][s] for r, b in each], bads) for s in (*E.STRATEGIES, "probe")}
+    out["true_root"] = {s: arm([b["matrix"]["full"] if s == "full" else b["matrix"][r["root"]][s] for r, b in each], bads) for s in (*E.STRATEGIES, *E.ADAPTIVE)}
     for k in ("oracle_repair", "in_place", "oracle_feedback"):
         out["true_root"][k] = arm([b[k] for _, b in each], bads)
     rel = defaultdict(lambda: defaultdict(list))
@@ -96,9 +96,9 @@ def recovery(rows):
     none = lambda: {"ok": False, "rerun": [], "calls": 0, "pt": 0, "ct": 0, "s": 0.0, "deduped": 0, "residue": 0}
     for m in ("det", "sem", "both", "trace"):
         first = lambda r: r["detect"]["trace"]["step"] if m == "trace" else r["detect"]["first"][m]
-        for s in (*E.STRATEGIES, "probe"):
+        for s in (*E.STRATEGIES, *E.ADAPTIVE):
             pol[f"{m}/{s}"] = [none() if not first(r) and not (m == "trace" and s == "full" and r["detect"]["trace"]["ok"] is False) else b["matrix"]["full"] if s == "full" else b["matrix"][first(r)][s] for r, b in each]
-        for s in ("verified+fb", "probe+fb", "set", "verified+escalate"):
+        for s in ("verified+fb", "probe+fb", "fallback+fb", "set", "verified+escalate"):
             if any(f"{m}/{s}" in b["policy"] for _, b in each):
                 pol[f"{m}/{s}"] = [b["policy"].get(f"{m}/{s}", none()) for _, b in each]
         cost = [r["detect"]["cost"][m] for r, _ in each]

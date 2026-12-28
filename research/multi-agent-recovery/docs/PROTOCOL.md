@@ -7,6 +7,8 @@ Re-running the root step and its dependents is published prior art (`LITERATURE_
 - **Q2.** What do practical detectors and localizers achieve on *natural* failures, compared with injected ones?
 - **Q3.** End to end, does selective recovery with a real diagnosis beat (a) a guarded full restart and (b) checking each handoff at once and retrying?
 
+`probe` is not claimed as a new idea: DoVer and REFLECT already refute a diagnosis by re-execution and move on (`LITERATURE_AUDIT.md`, follow-up). It is an arm because the structural study showed that `verified` breaks when a correct ancestor is blamed. Three threats are tested directly: a faulty step may repeat its error, a correct step may change when resampled, and probing may repeat side effects.
+
 ## 2. Setup
 - **Tasks.** 12 workflow templates over simulated mail, calendar, contacts, files, ledger, shop, travel, to-do, board and chat. 4 are development templates, 8 are held-out templates. Seeds create new worlds.
 - **Agents.** One role agent per step, with its own tools and a typed handoff. Fixed decomposition, sequential execution. Model `qwen/qwen3-vl-8b` in LM Studio, native tool calls, temperature 0; every re-execution uses temperature 0.7.
@@ -33,6 +35,7 @@ Natural and injected results are never pooled.
 | `provenance` | the same, plus observed reads of written records |
 | `verified` | the blamed step, then only steps whose inputs or repeated reads changed (memoized replay, early cutoff) |
 | `probe` | as `verified`, but an unchanged outcome refutes the diagnosis and the next suspect is tried |
+| `fallback` | as `verified`, but an unchanged outcome of the blamed step falls back to `suffix` (simple baseline for `probe`) |
 | online `det` / `both` | checks each step at once and retries it once, before anything downstream runs |
 | oracle | `verified` from the true root, with the root's output replaced by the gold |
 
