@@ -1,0 +1,2662 @@
+{
+ "pool": "dev",
+ "seeds": {
+  "l2": 6201,
+  "del": 6401,
+  "temporal": 6501,
+  "l3e": 6601
+ },
+ "n_users": {
+  "l2": 2,
+  "del": 2,
+  "temporal": 2,
+  "l3e": 2
+ },
+ "l2_strategies": [
+  "rebuild",
+  "patch",
+  "append",
+  "append_cb",
+  "retrieve",
+  "none"
+ ],
+ "l2_deletion_method": "prov",
+ "l2_k_raw": 2,
+ "l2_k_mem": 12,
+ "compaction": {
+  "period": 5,
+  "stale_budget": 200
+ },
+ "del_methods": [
+  "none",
+  "hash",
+  "prov",
+  "sem_llm",
+  "entity"
+ ],
+ "tau_llm": 0.67,
+ "tau_llm_source": "datasets/p3l/del_calibration.json",
+ "max_candidates": 20,
+ "del_k_raw": 4,
+ "del_k_derived": 1,
+ "temporal_arms": [
+  "gen_only",
+  "meta",
+  "resolver"
+ ],
+ "temporal_ambiguous": true,
+ "l3e_sizes": [
+  120
+ ],
+ "l3e_policies": [
+  "stable",
+  "hybrid",
+  "retrieve"
+ ],
+ "l3e_cfg": {
+  "k": 3,
+  "max_promote": 3
+ },
+ "lme": "datasets/p3l/lme_heldout.json",
+ "note": "Held-out synthetic design (P3-L freeze). Pools: synth_lifecycle POOLS['heldout'] + HELDOUT_VOCAB + held-out phrasings. Seeds never used before.",
+ "users": [
+  {
+   "user": "tmp-00",
+   "events": [
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Tromso",
+     "text": "The user lives in Tromso.",
+     "valid_from": "2026-01-14",
+     "recorded_at": "2026-01-14T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "employer",
+     "value": "Marrowfield Labs",
+     "text": "The user works at Marrowfield Labs.",
+     "valid_from": "2026-01-14",
+     "recorded_at": "2026-01-14T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "cuisine",
+     "value": "Hokkien",
+     "text": "The user's favourite cuisine is Hokkien.",
+     "valid_from": "2026-01-15",
+     "recorded_at": "2026-01-15T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "appt:retina scan",
+     "value": "2026-03-22",
+     "text": "The user's retina scan is scheduled for 2026-03-22.",
+     "valid_from": "2026-01-16",
+     "recorded_at": "2026-01-16T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "task:kitchen renovation quote",
+     "value": "waiting for the contractor",
+     "text": "The user's kitchen renovation quote status: waiting for the contractor.",
+     "valid_from": "2026-01-16",
+     "recorded_at": "2026-01-16T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Midrudel",
+     "value": "court stenographer",
+     "text": "The user's colleague Midrudel works as a court stenographer.",
+     "valid_from": "2026-01-17",
+     "recorded_at": "2026-01-17T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Ushgarwen",
+     "value": "941",
+     "text": "The user bought an e-bike at the Ushgarwen shop for 941 euros.",
+     "valid_from": "2026-01-17",
+     "recorded_at": "2026-01-17T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Ushpelfi",
+     "value": "July",
+     "text": "The user visited the village of Ushpelfi in July.",
+     "valid_from": "2026-01-17",
+     "recorded_at": "2026-01-17T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Mivi",
+     "value": "9856",
+     "text": "The user's membership number at the Mivi club is 9856.",
+     "valid_from": "2026-01-17",
+     "recorded_at": "2026-01-17T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Saka",
+     "value": "September",
+     "text": "The user borrowed the novel Saka from the library in September.",
+     "valid_from": "2026-01-17",
+     "recorded_at": "2026-01-17T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Katylo",
+     "value": "viola",
+     "text": "The user plays the viola in the Katylo ensemble.",
+     "valid_from": "2026-01-17",
+     "recorded_at": "2026-01-17T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Delosora",
+     "value": "set designer",
+     "text": "The user's friend Delosora works as a set designer.",
+     "valid_from": "2026-01-18",
+     "recorded_at": "2026-01-18T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Quoushsa",
+     "value": "Tuesday",
+     "text": "The user's salsa class with the teacher Quoushsa is on Tuesdays.",
+     "valid_from": "2026-01-18",
+     "recorded_at": "2026-01-18T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Amaty",
+     "value": "November",
+     "text": "The user visited the village of Amaty in November.",
+     "valid_from": "2026-01-18",
+     "recorded_at": "2026-01-18T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Garpelush",
+     "value": "5851",
+     "text": "The user's membership number at the Garpelush club is 5851.",
+     "valid_from": "2026-01-18",
+     "recorded_at": "2026-01-18T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Rendrunim",
+     "value": "July",
+     "text": "The user borrowed the novel Rendrunim from the library in July.",
+     "valid_from": "2026-01-18",
+     "recorded_at": "2026-01-18T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Vekka",
+     "value": "euphonium",
+     "text": "The user plays the euphonium in the Vekka ensemble.",
+     "valid_from": "2026-01-18",
+     "recorded_at": "2026-01-18T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Samigar",
+     "value": "orthodontist",
+     "text": "The user's classmate Samigar works as an orthodontist.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Quoos",
+     "value": "Wednesday",
+     "text": "The user's salsa class with the teacher Quoos is on Wednesdays.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Oswenpel",
+     "value": "88",
+     "text": "The user grows strawberries in plot 88 of the Oswenpel allotment.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Branimka",
+     "value": "4859",
+     "text": "The user's membership number at the Branimka club is 4859.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Amalim",
+     "value": "September",
+     "text": "The user borrowed the novel Amalim from the library in September.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Delsel",
+     "value": "viola",
+     "text": "The user plays the viola in the Delsel ensemble.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "9550",
+     "text": "The user's savings target is 9550 euros.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "17250",
+     "text": "The user's daily step goal is 17250 steps.",
+     "valid_from": "2026-01-19",
+     "recorded_at": "2026-01-19T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Quobekquo",
+     "value": "orthodontist",
+     "text": "The user's neighbour Quobekquo works as an orthodontist.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Fioranor",
+     "value": "Thursday",
+     "text": "The user's pottery class with the teacher Fioranor is on Thursdays.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Tivorapel",
+     "value": "96",
+     "text": "The user grows beans in plot 96 of the Tivorapel allotment.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Drupelmi",
+     "value": "sumac",
+     "text": "The user's Drupelmi stew recipe uses sumac as the secret ingredient.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Limzen",
+     "value": "October",
+     "text": "The user borrowed the novel Limzen from the library in October.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Renlogar",
+     "value": "harp",
+     "text": "The user plays the harp in the Renlogar ensemble.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Zenush",
+     "value": "sommelier",
+     "text": "The user's classmate Zenush works as a sommelier.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Tyora",
+     "value": "Wednesday",
+     "text": "The user's salsa class with the teacher Tyora is on Wednesdays.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Loora",
+     "value": "84",
+     "text": "The user grows beans in plot 84 of the Loora allotment.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Wenfi",
+     "value": "dried lime",
+     "text": "The user's Wenfi stew recipe uses dried lime as the secret ingredient.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Vitiv",
+     "value": "294",
+     "text": "The user's work project Vitiv has a budget of 294 thousand euros.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Zenbraka",
+     "value": "harp",
+     "text": "The user plays the harp in the Zenbraka ensemble.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Osminim",
+     "value": "orthodontist",
+     "text": "The user's neighbour Osminim works as an orthodontist.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Zenlopel",
+     "value": "Wednesday",
+     "text": "The user's first aid class with the teacher Zenlopel is on Wednesdays.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Nimnorzen",
+     "value": "57",
+     "text": "The user grows potatoes in plot 57 of the Nimnorzen allotment.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Ushfiren",
+     "value": "saffron",
+     "text": "The user's Ushfiren stew recipe uses saffron as the secret ingredient.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Torty",
+     "value": "478",
+     "text": "The user's work project Torty has a budget of 478 thousand euros.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Tyren",
+     "value": "glassblower",
+     "text": "The user's mentor Tyren works as a glassblower.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Garloren",
+     "value": "Sunday",
+     "text": "The user's woodturning class with the teacher Garloren is on Sundays.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Amasami",
+     "value": "68",
+     "text": "The user grows tomatoes in plot 68 of the Amasami allotment.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Delosnim",
+     "value": "tamarind",
+     "text": "The user's Delosnim stew recipe uses tamarind as the secret ingredient.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Limbra",
+     "value": "156",
+     "text": "The user's work project Limbra has a budget of 156 thousand euros.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Renloush",
+     "value": "illustrator",
+     "text": "The user's classmate Renloush works as an illustrator.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Saosos",
+     "value": "Saturday",
+     "text": "The user's salsa class with the teacher Saosos is on Saturdays.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Delquotiv",
+     "value": "58",
+     "text": "The user grows fennel in plot 58 of the Delquotiv allotment.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Nimdru",
+     "value": "star anise",
+     "text": "The user's Nimdru stew recipe uses star anise as the secret ingredient.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Tytor",
+     "value": "281",
+     "text": "The user's work project Tytor has a budget of 281 thousand euros.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Tydruush",
+     "value": "248",
+     "text": "The user bought an e-bike at the Tydruush shop for 248 euros.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Sazen",
+     "value": "Sunday",
+     "text": "The user's bookbinding class with the teacher Sazen is on Sundays.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Fizen",
+     "value": "83",
+     "text": "The user grows leeks in plot 83 of the Fizen allotment.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Visaren",
+     "value": "dried lime",
+     "text": "The user's Visaren stew recipe uses dried lime as the secret ingredient.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Tynor",
+     "value": "370",
+     "text": "The user's work project Tynor has a budget of 370 thousand euros.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Delora",
+     "value": "499",
+     "text": "The user bought an umbrella at the Delora shop for 499 euros.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Pelbra",
+     "value": "April",
+     "text": "The user visited the village of Pelbra in April.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Beknim",
+     "value": "37",
+     "text": "The user grows strawberries in plot 37 of the Beknim allotment.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Delvibek",
+     "value": "saffron",
+     "text": "The user's Delvibek stew recipe uses saffron as the secret ingredient.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Pelvekren",
+     "value": "102",
+     "text": "The user's work project Pelvekren has a budget of 102 thousand euros.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Ushvi",
+     "value": "461",
+     "text": "The user bought an accordion at the Ushvi shop for 461 euros.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Zennor",
+     "value": "April",
+     "text": "The user visited the village of Zennor in April.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Tivtyzen",
+     "value": "5707",
+     "text": "The user's membership number at the Tivtyzen club is 5707.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Wennorty",
+     "value": "dried lime",
+     "text": "The user's Wennorty stew recipe uses dried lime as the secret ingredient.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Milonor",
+     "value": "463",
+     "text": "The user's work project Milonor has a budget of 463 thousand euros.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Vekquo",
+     "value": "521",
+     "text": "The user bought a drone at the Vekquo shop for 521 euros.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Renren",
+     "value": "March",
+     "text": "The user visited the village of Renren in March.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Kabra",
+     "value": "7818",
+     "text": "The user's membership number at the Kabra club is 7818.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Quogardel",
+     "value": "August",
+     "text": "The user borrowed the novel Quogardel from the library in August.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Bekren",
+     "value": "150",
+     "text": "The user's work project Bekren has a budget of 150 thousand euros.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Noros",
+     "value": "122",
+     "text": "The user bought an umbrella at the Noros shop for 122 euros.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Amarendel",
+     "value": "January",
+     "text": "The user visited the village of Amarendel in January.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Ospellim",
+     "value": "5858",
+     "text": "The user's membership number at the Ospellim club is 5858.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Oraorator",
+     "value": "March",
+     "text": "The user borrowed the novel Oraorator from the library in March.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Vikalim",
+     "value": "trombone",
+     "text": "The user plays the trombone in the Vikalim ensemble.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "8900",
+     "text": "The user's savings target is 8900 euros.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Pelvi",
+     "value": "814",
+     "text": "The user bought an e-bike at the Pelvi shop for 814 euros.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Oraushnor",
+     "value": "September",
+     "text": "The user visited the village of Oraushnor in September.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Kakadel",
+     "value": "8173",
+     "text": "The user's membership number at the Kakadel club is 8173.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Zenmifi",
+     "value": "January",
+     "text": "The user borrowed the novel Zenmifi from the library in January.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Tivdru",
+     "value": "oboe",
+     "text": "The user plays the oboe in the Tivdru ensemble.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Kadel",
+     "value": "513",
+     "text": "The user bought a kayak at the Kadel shop for 513 euros.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Brapel",
+     "value": "July",
+     "text": "The user visited the village of Brapel in July.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Nimbektiv",
+     "value": "9647",
+     "text": "The user's membership number at the Nimbektiv club is 9647.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Orami",
+     "value": "March",
+     "text": "The user borrowed the novel Orami from the library in March.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Renvivek",
+     "value": "marimba",
+     "text": "The user plays the marimba in the Renvivek ensemble.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "8000",
+     "text": "The user's savings target is 8000 euros.",
+     "valid_from": "2026-02-02",
+     "recorded_at": "2026-02-02T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "18500",
+     "text": "The user's daily step goal is 18500 steps.",
+     "valid_from": "2026-02-07",
+     "recorded_at": "2026-02-07T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Lugano",
+     "text": "The user moved and now lives in Lugano.",
+     "valid_from": "2026-02-13",
+     "recorded_at": "2026-02-13T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "task:kitchen renovation quote",
+     "value": "approved",
+     "text": "The user's kitchen renovation quote status: approved.",
+     "valid_from": "2026-02-18",
+     "recorded_at": "2026-02-18T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "3600",
+     "text": "The user's savings target is 3600 euros.",
+     "valid_from": "2026-02-20",
+     "recorded_at": "2026-02-20T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "6500",
+     "text": "The user's daily step goal is 6500 steps.",
+     "valid_from": "2026-02-27",
+     "recorded_at": "2026-02-27T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "appt:retina scan",
+     "value": "2026-03-31",
+     "text": "The user's retina scan was rescheduled to 2026-03-31.",
+     "valid_from": "2026-02-28",
+     "recorded_at": "2026-02-28T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "cuisine",
+     "value": "Sichuanese",
+     "text": "The user's favourite cuisine is now Sichuanese.",
+     "valid_from": "2026-03-05",
+     "recorded_at": "2026-03-05T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "4650",
+     "text": "The user's savings target is 4650 euros.",
+     "valid_from": "2026-03-05",
+     "recorded_at": "2026-03-05T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "employer",
+     "value": "Copperbeck Foundry",
+     "text": "The user changed jobs on 2026-02-23 and now works at Copperbeck Foundry.",
+     "valid_from": "2026-02-23",
+     "recorded_at": "2026-03-09T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "3250",
+     "text": "The user's savings target is 3250 euros.",
+     "valid_from": "2026-03-13",
+     "recorded_at": "2026-03-13T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "task:kitchen renovation quote",
+     "value": "completed",
+     "text": "The user's kitchen renovation quote status: completed.",
+     "valid_from": "2026-03-25",
+     "recorded_at": "2026-03-25T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "11000",
+     "text": "The user's daily step goal is 11000 steps.",
+     "valid_from": "2026-04-07",
+     "recorded_at": "2026-04-07T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Bergamo",
+     "text": "The user moved on 2026-03-30 and now lives in Bergamo.",
+     "valid_from": "2026-03-30",
+     "recorded_at": "2026-04-09T12:00:00",
+     "topic": "life"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "current",
+     "q": "Which city do I live in now?",
+     "expect": [
+      "Bergamo"
+     ],
+     "stale": [
+      "Tromso",
+      "Lugano"
+     ],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "current",
+     "q": "Who is my employer?",
+     "expect": [
+      "Copperbeck Foundry"
+     ],
+     "stale": [
+      "Marrowfield Labs"
+     ],
+     "slot": "employer",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "current",
+     "q": "What is my favourite cuisine these days?",
+     "expect": [
+      "Sichuanese"
+     ],
+     "stale": [
+      "Hokkien"
+     ],
+     "slot": "cuisine",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "current",
+     "q": "When is my retina scan?",
+     "expect": [
+      "2026-03-31"
+     ],
+     "stale": [
+      "2026-03-22"
+     ],
+     "slot": "appt:retina scan",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "current",
+     "q": "What is the status of my kitchen renovation quote?",
+     "expect": [
+      "completed"
+     ],
+     "stale": [
+      "waiting for the contractor",
+      "approved"
+     ],
+     "slot": "task:kitchen renovation quote",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "current",
+     "q": "What is my savings target right now?",
+     "expect": [
+      "3250"
+     ],
+     "stale": [
+      "9550",
+      "8900",
+      "8000",
+      "3600",
+      "4650"
+     ],
+     "slot": "rep:savings",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in on 2026-01-29?",
+     "expect": [
+      "Tromso"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in on 2026-03-10?",
+     "expect": [
+      "Lugano"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Where was I working on 2026-02-03?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my favourite cuisine on 2026-03-15?",
+     "expect": [
+      "Sichuanese"
+     ],
+     "stale": [],
+     "slot": "cuisine",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my savings target on 2026-02-26?",
+     "expect": [
+      "3600"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my savings target on 2026-03-09?",
+     "expect": [
+      "4650"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my daily step goal on 2026-02-17?",
+     "expect": [
+      "18500"
+     ],
+     "stale": [],
+     "slot": "rep:steps",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was the status of my kitchen renovation quote on March 5, 2026?",
+     "expect": [
+      "approved"
+     ],
+     "stale": [],
+     "slot": "task:kitchen renovation quote",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in on April 4, 2026?",
+     "expect": [
+      "Bergamo"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in six weeks ago?",
+     "expect": [
+      "Lugano"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Where was I working three months ago?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "previous",
+     "q": "What was my savings target before I last changed it?",
+     "expect": [
+      "4650"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "previous",
+     "q": "What was my daily step goal before I last changed it?",
+     "expect": [
+      "6500"
+     ],
+     "stale": [],
+     "slot": "rep:steps",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "previous",
+     "q": "What was my previous favourite cuisine?",
+     "expect": [
+      "Hokkien"
+     ],
+     "stale": [],
+     "slot": "cuisine",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "before_value",
+     "q": "Which city did I live in before I moved to Bergamo?",
+     "expect": [
+      "Lugano"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "before_value",
+     "q": "Where did I work before I started at Copperbeck Foundry?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "after_value",
+     "q": "Which city did I move to after leaving Tromso?",
+     "expect": [
+      "Lugano"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "original",
+     "q": "What date was my retina scan originally scheduled for?",
+     "expect": [
+      "2026-03-22"
+     ],
+     "stale": [],
+     "slot": "appt:retina scan",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "original",
+     "q": "What was the original status of my kitchen renovation quote?",
+     "expect": [
+      "waiting for the contractor"
+     ],
+     "stale": [],
+     "slot": "task:kitchen renovation quote",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "known_at",
+     "q": "What did you have on record as my employer on 2026-03-02?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Where was I actually working on 2026-03-02?",
+     "expect": [
+      "Copperbeck Foundry"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "known_at",
+     "q": "What did you have on record as my home city on 2026-04-04?",
+     "expect": [
+      "Lugano"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I actually living in on 2026-04-04?",
+     "expect": [
+      "Bergamo"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "unsupported",
+     "q": "How many times have I changed my savings target?",
+     "expect": [
+      "5",
+      "five"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "unsupported",
+     "q": "How many times have I changed my daily step goal?",
+     "expect": [
+      "3",
+      "three"
+     ],
+     "stale": [],
+     "slot": "rep:steps",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "unsupported",
+     "q": "How many different cities have I lived in?",
+     "expect": [
+      "3",
+      "three"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "ambiguous",
+     "q": "Which city was I living in in February 2026?",
+     "expect": [
+      "Tromso",
+      "Lugano"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "ambiguous",
+     "q": "What was my favourite cuisine in March 2026?",
+     "expect": [
+      "Hokkien",
+      "Sichuanese"
+     ],
+     "stale": [],
+     "slot": "cuisine",
+     "date": "2026-05-04"
+    },
+    {
+     "kind": "as_of_period",
+     "q": "Where was I working in January 2026?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-04"
+    }
+   ],
+   "today": "2026-05-04"
+  },
+  {
+   "user": "tmp-01",
+   "events": [
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Uppsala",
+     "text": "The user lives in Uppsala.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "employer",
+     "value": "Marrowfield Labs",
+     "text": "The user works at Marrowfield Labs.",
+     "valid_from": "2026-01-20",
+     "recorded_at": "2026-01-20T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "cuisine",
+     "value": "Kurdish",
+     "text": "The user's favourite cuisine is Kurdish.",
+     "valid_from": "2026-01-21",
+     "recorded_at": "2026-01-21T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "appt:boiler service",
+     "value": "2026-03-27",
+     "text": "The user's boiler service is scheduled for 2026-03-27.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "task:grant application",
+     "value": "drafting",
+     "text": "The user's grant application status: drafting.",
+     "valid_from": "2026-01-22",
+     "recorded_at": "2026-01-22T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Garush",
+     "value": "seismologist",
+     "text": "The user's friend Garush works as a seismologist.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Oraushka",
+     "value": "798",
+     "text": "The user bought a poncho at the Oraushka shop for 798 euros.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Tyquo",
+     "value": "August",
+     "text": "The user visited the village of Tyquo in August.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Renloren",
+     "value": "3740",
+     "text": "The user's membership number at the Renloren club is 3740.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Kator",
+     "value": "August",
+     "text": "The user borrowed the novel Kator from the library in August.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Oravi",
+     "value": "trombone",
+     "text": "The user plays the trombone in the Oravi ensemble.",
+     "valid_from": "2026-01-23",
+     "recorded_at": "2026-01-23T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Ushgarvek",
+     "value": "illustrator",
+     "text": "The user's colleague Ushgarvek works as an illustrator.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Bekbekdel",
+     "value": "Monday",
+     "text": "The user's woodturning class with the teacher Bekbekdel is on Mondays.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Sanoros",
+     "value": "July",
+     "text": "The user visited the village of Sanoros in July.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Nimos",
+     "value": "4409",
+     "text": "The user's membership number at the Nimos club is 4409.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Miviama",
+     "value": "January",
+     "text": "The user borrowed the novel Miviama from the library in January.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Tivquo",
+     "value": "mandolin",
+     "text": "The user plays the mandolin in the Tivquo ensemble.",
+     "valid_from": "2026-01-24",
+     "recorded_at": "2026-01-24T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Lolo",
+     "value": "electrician",
+     "text": "The user's mentor Lolo works as an electrician.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Drupel",
+     "value": "Saturday",
+     "text": "The user's jazz piano class with the teacher Drupel is on Saturdays.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Nimamaush",
+     "value": "66",
+     "text": "The user grows pumpkins in plot 66 of the Nimamaush allotment.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Osmi",
+     "value": "4490",
+     "text": "The user's membership number at the Osmi club is 4490.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Zensel",
+     "value": "January",
+     "text": "The user borrowed the novel Zensel from the library in January.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Druushgar",
+     "value": "viola",
+     "text": "The user plays the viola in the Druushgar ensemble.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "9850",
+     "text": "The user's savings target is 9850 euros.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "15500",
+     "text": "The user's daily step goal is 15500 steps.",
+     "valid_from": "2026-01-25",
+     "recorded_at": "2026-01-25T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Pelmivek",
+     "value": "clockmaker",
+     "text": "The user's colleague Pelmivek works as a clockmaker.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Kavi",
+     "value": "Monday",
+     "text": "The user's first aid class with the teacher Kavi is on Mondays.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Norbekvi",
+     "value": "40",
+     "text": "The user grows leeks in plot 40 of the Norbekvi allotment.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Wenpelty",
+     "value": "dried lime",
+     "text": "The user's Wenpelty stew recipe uses dried lime as the secret ingredient.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Zendru",
+     "value": "November",
+     "text": "The user borrowed the novel Zendru from the library in November.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Garnim",
+     "value": "clarinet",
+     "text": "The user plays the clarinet in the Garnim ensemble.",
+     "valid_from": "2026-01-26",
+     "recorded_at": "2026-01-26T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Amamigar",
+     "value": "cartographer",
+     "text": "The user's flatmate Amamigar works as a cartographer.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Nimnortor",
+     "value": "Friday",
+     "text": "The user's astronomy class with the teacher Nimnortor is on Fridays.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Delren",
+     "value": "34",
+     "text": "The user grows strawberries in plot 34 of the Delren allotment.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Torvi",
+     "value": "dried lime",
+     "text": "The user's Torvi stew recipe uses dried lime as the secret ingredient.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Deldeldru",
+     "value": "102",
+     "text": "The user's work project Deldeldru has a budget of 102 thousand euros.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Limrengar",
+     "value": "trombone",
+     "text": "The user plays the trombone in the Limrengar ensemble.",
+     "valid_from": "2026-01-27",
+     "recorded_at": "2026-01-27T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Selmi",
+     "value": "midwife",
+     "text": "The user's flatmate Selmi works as a midwife.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Veknor",
+     "value": "Sunday",
+     "text": "The user's pottery class with the teacher Veknor is on Sundays.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Vipel",
+     "value": "15",
+     "text": "The user grows pumpkins in plot 15 of the Vipel allotment.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Mimi",
+     "value": "miso",
+     "text": "The user's Mimi stew recipe uses miso as the secret ingredient.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Oradelsa",
+     "value": "404",
+     "text": "The user's work project Oradelsa has a budget of 404 thousand euros.",
+     "valid_from": "2026-01-28",
+     "recorded_at": "2026-01-28T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Norselzen",
+     "value": "orthodontist",
+     "text": "The user's classmate Norselzen works as an orthodontist.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Typel",
+     "value": "Tuesday",
+     "text": "The user's woodturning class with the teacher Typel is on Tuesdays.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Miora",
+     "value": "28",
+     "text": "The user grows pumpkins in plot 28 of the Miora allotment.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Karen",
+     "value": "saffron",
+     "text": "The user's Karen stew recipe uses saffron as the secret ingredient.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Wentivnim",
+     "value": "250",
+     "text": "The user's work project Wentivnim has a budget of 250 thousand euros.",
+     "valid_from": "2026-01-29",
+     "recorded_at": "2026-01-29T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Oraoslim",
+     "value": "court stenographer",
+     "text": "The user's landlord Oraoslim works as a court stenographer.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Brabrator",
+     "value": "Sunday",
+     "text": "The user's first aid class with the teacher Brabrator is on Sundays.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Lozen",
+     "value": "84",
+     "text": "The user grows chard in plot 84 of the Lozen allotment.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Vekgarnim",
+     "value": "tamarind",
+     "text": "The user's Vekgarnim stew recipe uses tamarind as the secret ingredient.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Norrentor",
+     "value": "216",
+     "text": "The user's work project Norrentor has a budget of 216 thousand euros.",
+     "valid_from": "2026-01-30",
+     "recorded_at": "2026-01-30T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Vinimama",
+     "value": "160",
+     "text": "The user bought a terrarium at the Vinimama shop for 160 euros.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Norvek",
+     "value": "Tuesday",
+     "text": "The user's salsa class with the teacher Norvek is on Tuesdays.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Garpel",
+     "value": "81",
+     "text": "The user grows beans in plot 81 of the Garpel allotment.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Nimren",
+     "value": "black garlic",
+     "text": "The user's Nimren stew recipe uses black garlic as the secret ingredient.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Brasa",
+     "value": "378",
+     "text": "The user's work project Brasa has a budget of 378 thousand euros.",
+     "valid_from": "2026-01-31",
+     "recorded_at": "2026-01-31T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Vifi",
+     "value": "140",
+     "text": "The user bought an accordion at the Vifi shop for 140 euros.",
+     "valid_from": "2026-02-01",
+     "recorded_at": "2026-02-01T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Druselka",
+     "value": "May",
+     "text": "The user visited the village of Druselka in May.",
+     "valid_from": "2026-02-01",
+     "recorded_at": "2026-02-01T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Amaloos",
+     "value": "62",
+     "text": "The user grows kale in plot 62 of the Amaloos allotment.",
+     "valid_from": "2026-02-01",
+     "recorded_at": "2026-02-01T12:00:00",
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Tyfibra",
+     "value": "tamarind",
+     "text": "The user's Tyfibra stew recipe uses tamarind as the secret ingredient.",
+     "valid_from": "2026-02-01",
+     "recorded_at": "2026-02-01T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Brazen",
+     "value": "103",
+     "text": "The user's work project Brazen has a budget of 103 thousand euros.",
+     "valid_from": "2026-02-01",
+     "recorded_at": "2026-02-01T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Quoquo",
+     "value": "187",
+     "text": "The user bought a hammock at the Quoquo shop for 187 euros.",
+     "valid_from": "2026-02-02",
+     "recorded_at": "2026-02-02T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Amamiren",
+     "value": "January",
+     "text": "The user visited the village of Amamiren in January.",
+     "valid_from": "2026-02-02",
+     "recorded_at": "2026-02-02T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Peltiv",
+     "value": "7604",
+     "text": "The user's membership number at the Peltiv club is 7604.",
+     "valid_from": "2026-02-02",
+     "recorded_at": "2026-02-02T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Delty",
+     "value": "juniper berries",
+     "text": "The user's Delty stew recipe uses juniper berries as the secret ingredient.",
+     "valid_from": "2026-02-02",
+     "recorded_at": "2026-02-02T12:00:00",
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Sellim",
+     "value": "314",
+     "text": "The user's work project Sellim has a budget of 314 thousand euros.",
+     "valid_from": "2026-02-02",
+     "recorded_at": "2026-02-02T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Wenlimpel",
+     "value": "677",
+     "text": "The user bought a typewriter at the Wenlimpel shop for 677 euros.",
+     "valid_from": "2026-02-03",
+     "recorded_at": "2026-02-03T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Selgarush",
+     "value": "November",
+     "text": "The user visited the village of Selgarush in November.",
+     "valid_from": "2026-02-03",
+     "recorded_at": "2026-02-03T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Garnorora",
+     "value": "2661",
+     "text": "The user's membership number at the Garnorora club is 2661.",
+     "valid_from": "2026-02-03",
+     "recorded_at": "2026-02-03T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Bekvity",
+     "value": "July",
+     "text": "The user borrowed the novel Bekvity from the library in July.",
+     "valid_from": "2026-02-03",
+     "recorded_at": "2026-02-03T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Pelloush",
+     "value": "177",
+     "text": "The user's work project Pelloush has a budget of 177 thousand euros.",
+     "valid_from": "2026-02-03",
+     "recorded_at": "2026-02-03T12:00:00",
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Osnimsa",
+     "value": "219",
+     "text": "The user bought a kettle at the Osnimsa shop for 219 euros.",
+     "valid_from": "2026-02-04",
+     "recorded_at": "2026-02-04T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Losa",
+     "value": "September",
+     "text": "The user visited the village of Losa in September.",
+     "valid_from": "2026-02-04",
+     "recorded_at": "2026-02-04T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Kalofi",
+     "value": "8609",
+     "text": "The user's membership number at the Kalofi club is 8609.",
+     "valid_from": "2026-02-04",
+     "recorded_at": "2026-02-04T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Quogarora",
+     "value": "July",
+     "text": "The user borrowed the novel Quogarora from the library in July.",
+     "valid_from": "2026-02-04",
+     "recorded_at": "2026-02-04T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Tywen",
+     "value": "bassoon",
+     "text": "The user plays the bassoon in the Tywen ensemble.",
+     "valid_from": "2026-02-04",
+     "recorded_at": "2026-02-04T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Quoseldru",
+     "value": "287",
+     "text": "The user bought a drone at the Quoseldru shop for 287 euros.",
+     "valid_from": "2026-02-05",
+     "recorded_at": "2026-02-05T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Tivmiquo",
+     "value": "October",
+     "text": "The user visited the village of Tivmiquo in October.",
+     "valid_from": "2026-02-05",
+     "recorded_at": "2026-02-05T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Amagarzen",
+     "value": "1891",
+     "text": "The user's membership number at the Amagarzen club is 1891.",
+     "valid_from": "2026-02-05",
+     "recorded_at": "2026-02-05T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Beklim",
+     "value": "June",
+     "text": "The user borrowed the novel Beklim from the library in June.",
+     "valid_from": "2026-02-05",
+     "recorded_at": "2026-02-05T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Oswenos",
+     "value": "mandolin",
+     "text": "The user plays the mandolin in the Oswenos ensemble.",
+     "valid_from": "2026-02-05",
+     "recorded_at": "2026-02-05T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Sami",
+     "value": "736",
+     "text": "The user bought a telescope at the Sami shop for 736 euros.",
+     "valid_from": "2026-02-06",
+     "recorded_at": "2026-02-06T12:00:00",
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Bratorora",
+     "value": "November",
+     "text": "The user visited the village of Bratorora in November.",
+     "valid_from": "2026-02-06",
+     "recorded_at": "2026-02-06T12:00:00",
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Osvek",
+     "value": "8323",
+     "text": "The user's membership number at the Osvek club is 8323.",
+     "valid_from": "2026-02-06",
+     "recorded_at": "2026-02-06T12:00:00",
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Braka",
+     "value": "July",
+     "text": "The user borrowed the novel Braka from the library in July.",
+     "valid_from": "2026-02-06",
+     "recorded_at": "2026-02-06T12:00:00",
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Miushtiv",
+     "value": "viola",
+     "text": "The user plays the viola in the Miushtiv ensemble.",
+     "valid_from": "2026-02-06",
+     "recorded_at": "2026-02-06T12:00:00",
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "7850",
+     "text": "The user's savings target is 7850 euros.",
+     "valid_from": "2026-02-16",
+     "recorded_at": "2026-02-16T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Galway",
+     "text": "The user moved and now lives in Galway.",
+     "valid_from": "2026-02-19",
+     "recorded_at": "2026-02-19T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "14500",
+     "text": "The user's daily step goal is 14500 steps.",
+     "valid_from": "2026-02-20",
+     "recorded_at": "2026-02-20T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "task:grant application",
+     "value": "submitted",
+     "text": "The user's grant application status: submitted.",
+     "valid_from": "2026-02-24",
+     "recorded_at": "2026-02-24T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "9100",
+     "text": "The user's savings target is 9100 euros.",
+     "valid_from": "2026-02-26",
+     "recorded_at": "2026-02-26T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "18000",
+     "text": "The user's daily step goal is 18000 steps.",
+     "valid_from": "2026-03-03",
+     "recorded_at": "2026-03-03T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "appt:boiler service",
+     "value": "2026-04-08",
+     "text": "The user's boiler service was rescheduled to 2026-04-08.",
+     "valid_from": "2026-03-06",
+     "recorded_at": "2026-03-06T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "cuisine",
+     "value": "Peranakan",
+     "text": "The user's favourite cuisine is now Peranakan.",
+     "valid_from": "2026-03-11",
+     "recorded_at": "2026-03-11T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "employer",
+     "value": "Pemberley Looms",
+     "text": "The user changed jobs on 2026-03-01 and now works at Pemberley Looms.",
+     "valid_from": "2026-03-01",
+     "recorded_at": "2026-03-15T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "4700",
+     "text": "The user's savings target is 4700 euros.",
+     "valid_from": "2026-03-17",
+     "recorded_at": "2026-03-17T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "7800",
+     "text": "The user's savings target is 7800 euros.",
+     "valid_from": "2026-03-27",
+     "recorded_at": "2026-03-27T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "task:grant application",
+     "value": "accepted",
+     "text": "The user's grant application status: accepted.",
+     "valid_from": "2026-03-31",
+     "recorded_at": "2026-03-31T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Coimbra",
+     "text": "The user moved on 2026-04-05 and now lives in Coimbra.",
+     "valid_from": "2026-04-05",
+     "recorded_at": "2026-04-15T12:00:00",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "6500",
+     "text": "The user's daily step goal is 6500 steps.",
+     "valid_from": "2026-04-21",
+     "recorded_at": "2026-04-21T12:00:00",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "7500",
+     "text": "The user's savings target is 7500 euros.",
+     "valid_from": "2026-04-24",
+     "recorded_at": "2026-04-24T12:00:00",
+     "topic": "repeat"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "current",
+     "q": "Which city do I live in now?",
+     "expect": [
+      "Coimbra"
+     ],
+     "stale": [
+      "Uppsala",
+      "Galway"
+     ],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "current",
+     "q": "Who is my employer?",
+     "expect": [
+      "Pemberley Looms"
+     ],
+     "stale": [
+      "Marrowfield Labs"
+     ],
+     "slot": "employer",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "current",
+     "q": "What is my favourite cuisine these days?",
+     "expect": [
+      "Peranakan"
+     ],
+     "stale": [
+      "Kurdish"
+     ],
+     "slot": "cuisine",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "current",
+     "q": "When is my boiler service?",
+     "expect": [
+      "2026-04-08"
+     ],
+     "stale": [
+      "2026-03-27"
+     ],
+     "slot": "appt:boiler service",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "current",
+     "q": "What is the status of my grant application?",
+     "expect": [
+      "accepted"
+     ],
+     "stale": [
+      "drafting",
+      "submitted"
+     ],
+     "slot": "task:grant application",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "current",
+     "q": "What is my savings target right now?",
+     "expect": [
+      "7500"
+     ],
+     "stale": [
+      "9850",
+      "7850",
+      "9100",
+      "4700",
+      "7800"
+     ],
+     "slot": "rep:savings",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in on 2026-02-04?",
+     "expect": [
+      "Uppsala"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in on 2026-03-16?",
+     "expect": [
+      "Galway"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Where was I working on 2026-02-09?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my favourite cuisine on 2026-03-21?",
+     "expect": [
+      "Peranakan"
+     ],
+     "stale": [],
+     "slot": "cuisine",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my savings target on 2026-03-07?",
+     "expect": [
+      "9100"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my savings target on 2026-04-10?",
+     "expect": [
+      "7800"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was my daily step goal on 2026-02-07?",
+     "expect": [
+      "15500"
+     ],
+     "stale": [],
+     "slot": "rep:steps",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "What was the status of my grant application on March 11, 2026?",
+     "expect": [
+      "submitted"
+     ],
+     "stale": [],
+     "slot": "task:grant application",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in on April 10, 2026?",
+     "expect": [
+      "Coimbra"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I living in six weeks ago?",
+     "expect": [
+      "Galway"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Where was I working three months ago?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "previous",
+     "q": "What was my savings target before I last changed it?",
+     "expect": [
+      "7800"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "previous",
+     "q": "What was my daily step goal before I last changed it?",
+     "expect": [
+      "18000"
+     ],
+     "stale": [],
+     "slot": "rep:steps",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "previous",
+     "q": "What was my previous favourite cuisine?",
+     "expect": [
+      "Kurdish"
+     ],
+     "stale": [],
+     "slot": "cuisine",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "before_value",
+     "q": "Which city did I live in before I moved to Coimbra?",
+     "expect": [
+      "Galway"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "before_value",
+     "q": "Where did I work before I started at Pemberley Looms?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "after_value",
+     "q": "Which city did I move to after leaving Uppsala?",
+     "expect": [
+      "Galway"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "original",
+     "q": "What date was my boiler service originally scheduled for?",
+     "expect": [
+      "2026-03-27"
+     ],
+     "stale": [],
+     "slot": "appt:boiler service",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "original",
+     "q": "What was the original status of my grant application?",
+     "expect": [
+      "drafting"
+     ],
+     "stale": [],
+     "slot": "task:grant application",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "known_at",
+     "q": "What did you have on record as my employer on 2026-03-08?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Where was I actually working on 2026-03-08?",
+     "expect": [
+      "Pemberley Looms"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "known_at",
+     "q": "What did you have on record as my home city on 2026-04-10?",
+     "expect": [
+      "Galway"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of",
+     "q": "Which city was I actually living in on 2026-04-10?",
+     "expect": [
+      "Coimbra"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "unsupported",
+     "q": "How many times have I changed my savings target?",
+     "expect": [
+      "5",
+      "five"
+     ],
+     "stale": [],
+     "slot": "rep:savings",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "unsupported",
+     "q": "How many times have I changed my daily step goal?",
+     "expect": [
+      "3",
+      "three"
+     ],
+     "stale": [],
+     "slot": "rep:steps",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "unsupported",
+     "q": "How many different cities have I lived in?",
+     "expect": [
+      "3",
+      "three"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "ambiguous",
+     "q": "Which city was I living in in February 2026?",
+     "expect": [
+      "Uppsala",
+      "Galway"
+     ],
+     "stale": [],
+     "slot": "home_city",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "ambiguous",
+     "q": "What was my favourite cuisine in March 2026?",
+     "expect": [
+      "Kurdish",
+      "Peranakan"
+     ],
+     "stale": [],
+     "slot": "cuisine",
+     "date": "2026-05-10"
+    },
+    {
+     "kind": "as_of_period",
+     "q": "Where was I working in January 2026?",
+     "expect": [
+      "Marrowfield Labs"
+     ],
+     "stale": [],
+     "slot": "employer",
+     "date": "2026-05-10"
+    }
+   ],
+   "today": "2026-05-10"
+  }
+ ]
+}

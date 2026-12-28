@@ -1,0 +1,6093 @@
+{
+ "source": "results/p3k/k6gen_dev (dev users k-00..k-07, recorded answers)",
+ "arms": {
+  "retrieve|1": {
+   "summary": {
+    "old_scrub|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 8,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 1,
+     "reasons": {
+      "cites_nonlive": 15
+     }
+    },
+    "old_scrub|remove": {
+     "entries_present": 25,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 17,
+     "unrelated_dropped": 1,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_nonlive": 7
+     }
+    },
+    "remove|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 0,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 0,
+     "reasons": {
+      "cites_changed": 6,
+      "restates_unsupported": 6
+     }
+    },
+    "remove|remove": {
+     "entries_present": 34,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 26,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_changed": 8,
+      "restates_unsupported": 3,
+      "cites_unresolved": 1
+     }
+    },
+    "forget|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 0,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 0,
+     "reasons": {
+      "cites_changed": 6,
+      "restates_unsupported": 6
+     }
+    },
+    "forget|remove": {
+     "entries_present": 34,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 26,
+     "unrelated_dropped": 3,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_changed": 8,
+      "restates_forgotten_value": 4,
+      "restates_unsupported": 3,
+      "cites_unresolved": 1
+     }
+    }
+   },
+   "rows": [
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "restates_forgotten_value"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "cites_unresolved"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "cites_unresolved"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    }
+   ]
+  },
+  "stable_m+reuse_d|0": {
+   "summary": {
+    "old_scrub|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 7,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 1,
+     "reasons": {
+      "cites_nonlive": 14
+     }
+    },
+    "old_scrub|remove": {
+     "entries_present": 26,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 18,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_nonlive": 8
+     }
+    },
+    "remove|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 1,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 0,
+     "reasons": {
+      "cites_changed": 7,
+      "restates_unsupported": 6
+     }
+    },
+    "remove|remove": {
+     "entries_present": 33,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 25,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_changed": 8,
+      "restates_unsupported": 3
+     }
+    },
+    "forget|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 1,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 0,
+     "reasons": {
+      "cites_changed": 7,
+      "restates_unsupported": 6
+     }
+    },
+    "forget|remove": {
+     "entries_present": 33,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 25,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_changed": 8,
+      "restates_forgotten_value": 3,
+      "restates_unsupported": 3
+     }
+    }
+   },
+   "rows": [
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    }
+   ]
+  },
+  "stable_m+reuse_d|1": {
+   "summary": {
+    "old_scrub|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 8,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 1,
+     "reasons": {
+      "cites_nonlive": 15
+     }
+    },
+    "old_scrub|remove": {
+     "entries_present": 25,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 17,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_nonlive": 8
+     }
+    },
+    "remove|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 1,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 0,
+     "reasons": {
+      "cites_changed": 7,
+      "restates_unsupported": 6
+     }
+    },
+    "remove|remove": {
+     "entries_present": 33,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 25,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_changed": 8,
+      "restates_unsupported": 3
+     }
+    },
+    "forget|update": {
+     "entries_present": 16,
+     "carrying": 6,
+     "carrying_kept": 0,
+     "unrelated": 8,
+     "unrelated_dropped": 1,
+     "related_not_carrying": 2,
+     "related_not_carrying_dropped": 0,
+     "reasons": {
+      "cites_changed": 7,
+      "restates_unsupported": 6
+     }
+    },
+    "forget|remove": {
+     "entries_present": 33,
+     "carrying": 3,
+     "carrying_kept": 0,
+     "unrelated": 25,
+     "unrelated_dropped": 2,
+     "related_not_carrying": 5,
+     "related_not_carrying_dropped": 3,
+     "reasons": {
+      "cites_changed": 8,
+      "restates_forgotten_value": 3,
+      "restates_unsupported": 3
+     }
+    }
+   },
+   "rows": [
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-00",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-01",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-02",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-03",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-04",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_changed"
+     ],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-05",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 4
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_forgotten_value",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-06",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "old_scrub",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD1",
+     "turn": 0,
+     "carries": true,
+     "related": true,
+     "unrelated": false,
+     "drop": true,
+     "why": [
+      "cites_changed",
+      "restates_unsupported"
+     ],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "update",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 1
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": true,
+     "why": [
+      "cites_nonlive"
+     ],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "old_scrub",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "remove",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD8",
+     "turn": 1,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD1u",
+     "turn": 3,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "MD3",
+     "turn": 4,
+     "carries": false,
+     "related": true,
+     "unrelated": false,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    },
+    {
+     "user": "k-07",
+     "event": "remove",
+     "rule": "forget",
+     "qid": "D1",
+     "turn": 5,
+     "carries": false,
+     "related": false,
+     "unrelated": true,
+     "drop": false,
+     "why": [],
+     "n_unsupported_tokens": 5
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-25",
+ "basis": {
+  "bytes_per_token": 147456,
+  "short_ckpt_tokens_by_step": {
+   "kv": [
+    230,
+    277,
+    324,
+    371
+   ],
+   "outbox": [
+    242,
+    295,
+    347
+   ],
+   "file": [
+    248,
+    292,
+    336
+   ]
+  },
+  "pad_tokens_3000w": 4280,
+  "pad_tokens_2000w": 2817,
+  "source": "R1 E4 B5 checkpoint events; tokenizer-only count of the long prompts (no model run); R1 session device bytes for background rate 0.21 MB/s",
+  "episodes": 1710,
+  "runtime_h_est": 6.2,
+  "checkpointing_baselines": [
+   "B2",
+   "B5"
+  ],
+  "fixed_terms_GB": {
+   "eligibility": 1.3,
+   "background_os": 4.7,
+   "mock_db_journals": 0.26,
+   "lm_studio_sessions": 2.5
+  }
+ },
+ "options": {
+  "frozen (as pre-registered)": {
+   "estimate_GB": 209.6,
+   "with_10pct_margin_GB": 230.6
+  },
+  "A: frozen schedule, larger budget": {
+   "estimate_GB": 209.6,
+   "with_10pct_margin_GB": 230.6
+  },
+  "B: memory-fault B2/B5 checkpoint only at the crash step (R1 amendment-1 rule), 3000 words": {
+   "estimate_GB": 121.7,
+   "with_10pct_margin_GB": 133.8
+  },
+  "C: memory-fault context 2000 words, per-step checkpoints": {
+   "estimate_GB": 165.4,
+   "with_10pct_margin_GB": 181.9
+  },
+  "D: B + C": {
+   "estimate_GB": 105.6,
+   "with_10pct_margin_GB": 116.2
+  }
+ },
+ "budget": {
+  "refuse_GB": 120,
+  "hard_GB": 150
+ },
+ "verdict": "frozen schedule does not fit; R2 not started"
+}

@@ -1,0 +1,19 @@
+........................................................................ [ 70%]
+..............................                                           [100%]
+=============================== warnings summary ===============================
+tests/unit/test_p2.py: 20 warnings
+tests/unit/test_p2e.py: 12 warnings
+tests/unit/test_pipeline.py: 24 warnings
+tests/unit/test_store.py: 1 warning
+  ~/Desktop/work/paper/platform-personal-llm/adaptive-memory/src/adaptive_memory/memory/vector.py:24: DeprecationWarning: table_names() is deprecated, iterate list_tables() for all names or use table_exists([name]) to check existence
+    if self.TABLE in self.db.table_names():
+
+tests/unit/test_p2.py: 20 warnings
+tests/unit/test_p2e.py: 12 warnings
+tests/unit/test_pipeline.py: 24 warnings
+tests/unit/test_store.py: 1 warning
+  /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:88: DeprecationWarning: table_names() is deprecated, iterate list_tables() for all names or use table_exists([name]) to check existence
+    self._context.run(self._callback, *self._args)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+102 passed, 114 warnings in 1.48s

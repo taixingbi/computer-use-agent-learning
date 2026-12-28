@@ -1,0 +1,173 @@
+{
+ "hash_check": [
+  {
+   "phase": "p4d4",
+   "files": 7,
+   "mismatch": []
+  },
+  {
+   "phase": "p4d5",
+   "files": 8,
+   "mismatch": []
+  },
+  {
+   "phase": "p4d6",
+   "files": 27,
+   "mismatch": []
+  }
+ ],
+ "claims": {
+  "A1": {
+   "gemma_default_trips": "3/3",
+   "gemma_default_cache_max_mb": 5614,
+   "qwen_default_stops": "3/3",
+   "qwen_default_stop_s": [
+    15.3,
+    14.9,
+    38.0
+   ],
+   "qwen_default_cache_max_mb": [
+    3577,
+    3477,
+    3011
+   ],
+   "qwen_default_cotenant_at_stop_mb": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A2": {
+   "gemma_E1_all_limits": true,
+   "qwen_c512_bounded": true,
+   "qwen_c512_cache_max_mb": [
+    822,
+    539,
+    519
+   ]
+  },
+  "A3": {
+   "gemma_C512_W1_trips_vs_default": "0 vs 3 (seeds [71, 72, 73])",
+   "gemma_C512_P95_ratio": "1.01 [0.90, 1.07] (n=281)",
+   "gemma_C512_throughput_ratio": "1.01 [1.00, 1.02] (n=281)",
+   "gemma_decisions": {
+    "enforcement": "GO",
+    "stability": "GO",
+    "latency": "GO",
+    "latency_judged_on_all_limits": false,
+    "correctness": "GO",
+    "candidates": [
+     "C512"
+    ],
+    "selected": "C512",
+    "overall": "GO"
+   },
+   "qwen_A1_coded": "NO-GO",
+   "qwen_c512_projected_stops": "3/3",
+   "qwen_min_headroom_mb_W1": 5342
+  },
+  "R3_C4": {
+   "gemma_kv_per_token": "20 MiB + 16 KiB/token (P4-D5 audit)",
+   "qwen_kv_per_token": "36 MiB + 144 KiB/token (P4-D6 audit fit)",
+   "gemma_UNB_live_kv_at_min_mb": [
+    768,
+    987,
+    838
+   ],
+   "qwen_UNB_live_kv_at_stop_mb": [
+    2444,
+    1431,
+    2115
+   ],
+   "gemma_kv_scaling": "NO-GO",
+   "qwen_kv_scaling": "CONDITIONAL GO"
+  },
+  "R2_C5": {
+   "gemma_OFF512_vs_LRU512_P95": "0.20 [0.05, 0.49] (n=132)",
+   "qwen_OFF512_vs_LRU512_P95": "0.47 [0.32, 0.76] (n=33)",
+   "gemma_2b": {
+    "p95_hi_lt_1": true,
+    "miss_mean_le_half": true,
+    "restores_verified": true,
+    "writes_le_3GB": true,
+    "result": true
+   },
+   "qwen_2b": {
+    "p95_hi_lt_1": true,
+    "miss_mean_le_half": true,
+    "restores_verified": true,
+    "writes_le_3GB": false,
+    "result": false
+   }
+  },
+  "R4": {
+   "gemma_static": "CONDITIONAL GO",
+   "gemma_best": "OFF512",
+   "qwen_static": "NO-GO",
+   "qwen_best": null,
+   "gemma_OFF512_vs_UNB_P95": "1.68 [0.58, 2.43] (n=111)"
+  },
+  "R1_C3": {
+   "gemma_phase_d_entered": false,
+   "gemma_adaptive": "NO-GO",
+   "qwen_phase_d_entered": true,
+   "qwen_adaptive": "NO-GO",
+   "qwen_D2R_served": {
+    "114": "7/26",
+    "115": "3/27",
+    "116": "6/24"
+   },
+   "qwen_D2R_detector_on_s": {
+    "114": 0.0,
+    "115": 0.0,
+    "116": 0.0
+   },
+   "qwen_D2R_cotenant_at_stop_mb": {
+    "114": 0.0,
+    "115": 0.0,
+    "116": 0.0
+   }
+  },
+  "K": {
+   "gemma_cold_restore_speedup_x": {
+    "1024": 81.9,
+    "2048": 114.9,
+    "4096": 151.1,
+    "8192": 174.9,
+    "16384": 227.3
+   },
+   "qwen_cold_restore_speedup_x": {
+    "1024": 20.8,
+    "2048": 21.3,
+    "4096": 23.6
+   },
+   "gemma_faults": {
+    "cases_detected_and_equal": "18/18",
+    "control_silent_wrong_kv": "3/3",
+    "control_changed_tokens": 3
+   },
+   "qwen_faults": {
+    "cases_detected_and_equal": "18/18",
+    "control_silent_wrong_kv": "3/3",
+    "control_changed_tokens": 1
+   },
+   "gemma_phaseC_restores_silent": [
+    48,
+    0
+   ],
+   "qwen_phaseC_D_restores_silent": [
+    56,
+    0
+   ],
+   "gemma_recovery": "INCONCLUSIVE",
+   "qwen_recovery": "GO"
+  },
+  "qwen_verdicts_coded": {
+   "C1/C2 allocator bound": "reverses",
+   "C4 KV not material under the bound": "reverses",
+   "C5 offload beats recompute": "partial (fails only on writes)",
+   "C6 verification necessary and sufficient": "replicates",
+   "C3 static is enough": "replicates"
+  }
+ }
+}

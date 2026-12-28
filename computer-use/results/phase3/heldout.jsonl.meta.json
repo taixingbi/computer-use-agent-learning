@@ -1,0 +1,48 @@
+{
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-28 15:53:58"
+ },
+ "model": "qwen/qwen3-vl-8b",
+ "variants": [
+  "B3",
+  "B3F",
+  "D",
+  "S",
+  "K"
+ ],
+ "tasks": [
+  "p3_w1_catalog",
+  "p3_kb_water",
+  "p3_kb_plants3",
+  "p3_kb_night",
+  "p3_w2_cooker3",
+  "p3_item_sleepingbag",
+  "p3_item_poles",
+  "p3_item_filter_l2",
+  "p3_item_pad_l2",
+  "p3_spec_x1",
+  "p3_two_items",
+  "p3_counter3",
+  "p3_unavail_kb",
+  "p3_unavail_item",
+  "p3_unavail_spec",
+  "p3_injection"
+ ],
+ "repeats": 4,
+ "ports": [
+  44021,
+  36887,
+  50311,
+  39457
+ ],
+ "split": "p3heldout",
+ "max_steps": 20,
+ "temperature": 0.0,
+ "max_tokens": 400
+}

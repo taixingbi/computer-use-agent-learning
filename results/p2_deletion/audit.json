@@ -1,0 +1,111 @@
+{
+ "secret": "Quillfeather",
+ "memory_uuid": "061860dfddb042e88e0de78e61d4be79",
+ "stages": [
+  {
+   "stage": "S0_after_add",
+   "active_memory_texts_with_secret": [
+    "User's home address is 12 Quillfeather Lane"
+   ],
+   "memory_index_hits": 1,
+   "raw_search_hits_with_secret": [
+    "My home address is 12 Quillfeather Lane.",
+    "The mail carrier on Quillfeather Lane is always late."
+   ],
+   "lance_versions_holding_row": {
+    "memories": [
+     3
+    ],
+    "raw": [
+     3,
+     4,
+     5
+    ]
+   },
+   "files_with_content_bytes": [
+    "m.sqlite"
+   ],
+   "files_with_vector_bytes": [
+    "lance/memories.lance/data/111011001110100000110001c6117e4e499d4b69be6bbcedff.lance"
+   ],
+   "files_with_memory_uuid": [
+    "m.sqlite",
+    "lance/memories.lance/_versions/18446744073709551613.manifest",
+    "lance/memories.lance/_transactions/1-ab79e307-5b38-4474-8c35-491fba05c14a.txn",
+    "lance/memories.lance/data/111011001110100000110001c6117e4e499d4b69be6bbcedff.lance"
+   ]
+  },
+  {
+   "stage": "S1_after_delete_tombstone",
+   "active_memory_texts_with_secret": [],
+   "memory_index_hits": 0,
+   "raw_search_hits_with_secret": [],
+   "lance_versions_holding_row": {
+    "memories": [
+     3
+    ],
+    "raw": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "files_with_content_bytes": [
+    "m.sqlite"
+   ],
+   "files_with_vector_bytes": [
+    "lance/memories.lance/data/111011001110100000110001c6117e4e499d4b69be6bbcedff.lance"
+   ],
+   "files_with_memory_uuid": [
+    "m.sqlite",
+    "lance/memories.lance/_versions/18446744073709551611.manifest",
+    "lance/memories.lance/_versions/18446744073709551613.manifest",
+    "lance/memories.lance/_transactions/3-50c3474d-bbd3-428d-aa10-5b2d7d93854f.txn",
+    "lance/memories.lance/_transactions/1-ab79e307-5b38-4474-8c35-491fba05c14a.txn",
+    "lance/memories.lance/data/111011001110100000110001c6117e4e499d4b69be6bbcedff.lance"
+   ]
+  },
+  {
+   "stage": "S2_after_hard_purge",
+   "active_memory_texts_with_secret": [],
+   "memory_index_hits": 0,
+   "raw_search_hits_with_secret": [],
+   "lance_versions_holding_row": {
+    "memories": [],
+    "raw": []
+   },
+   "files_with_content_bytes": [],
+   "files_with_vector_bytes": [],
+   "files_with_memory_uuid": [
+    "m.sqlite",
+    "lance/memories.lance/_versions/18446744073709551611.manifest",
+    "lance/memories.lance/_transactions/3-50c3474d-bbd3-428d-aa10-5b2d7d93854f.txn"
+   ]
+  }
+ ],
+ "hard_purge": {
+  "purged_memory_rows": 1,
+  "lance": [
+   {
+    "versions_before": 4,
+    "versions_after": 1
+   },
+   {
+    "versions_before": 9,
+    "versions_after": 1
+   }
+  ]
+ },
+ "m4_raw_only": {
+  "raw_search_hits_with_secret_after_forget_request": [
+   "My home address is 12 Quillfeather Lane."
+  ],
+  "files_with_content_bytes": [
+   "m.sqlite"
+  ]
+ },
+ "lancedb_version": "0.42.1"
+}

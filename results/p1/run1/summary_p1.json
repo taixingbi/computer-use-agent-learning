@@ -1,0 +1,69 @@
+{
+  "n_scenarios": 20,
+  "n_annotated_turns": 37,
+  "n_questions": 22,
+  "wall_s": 151.52249354200467,
+  "operation_accuracy_turn": 0.972972972972973,
+  "state_accuracy_scenario": 0.95,
+  "answer_accuracy": 0.9090909090909091,
+  "abstention_accuracy": 1.0,
+  "non_abstention_answer_accuracy": 0.8823529411764706,
+  "e2e_scenario_pass_rate": 0.8,
+  "fallback_ops": 0,
+  "ops_with_retry": 0,
+  "llm_calls": 93,
+  "llm_call_latency_s_median": 1.5039298750052694,
+  "mean_context_tokens": 37.31818181818182,
+  "by_category": {
+    "conflicting_fact": {
+      "op_acc": 0.75,
+      "answer_acc": 1.0,
+      "state_acc": 0.5
+    },
+    "cross_session": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    },
+    "duplicate": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    },
+    "explicit_deletion": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    },
+    "fact_extraction": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    },
+    "irrelevant": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    },
+    "missing_evidence": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    },
+    "new_facts": {
+      "op_acc": 1.0,
+      "answer_acc": 0.6666666666666666,
+      "state_acc": 1.0
+    },
+    "temporal": {
+      "op_acc": 1.0,
+      "answer_acc": 0.5,
+      "state_acc": 1.0
+    },
+    "updated_fact": {
+      "op_acc": 1.0,
+      "answer_acc": 1.0,
+      "state_acc": 1.0
+    }
+  }
+}

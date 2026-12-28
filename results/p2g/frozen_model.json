@@ -1,0 +1,61 @@
+{
+ "frozen_at_commit_parent": "05288a2",
+ "selection_rules": {
+  "estimator": "record_lru: kv/rot sizes and window from source+config; budget_mib = median of argmax dev exact-match set; chunk_lru budget = argmax dev exact-match",
+  "cost_features": "argmin leave-one-phase-out MAE on dev (oracle cached tokens)"
+ },
+ "estimator": {
+  "name": "record_lru",
+  "kv_mib": 4.0,
+  "rot_mib": 10.0,
+  "budget_mib": 1600.0,
+  "window_chunks": 2,
+  "budget_note": "fitted on dev (source-derived 1792 MiB over-predicted survival in the capacity phase)"
+ },
+ "ablation_estimator": {
+  "name": "chunk_lru",
+  "budget_chunks": 124
+ },
+ "cost_model": {
+  "device": "macbook_air_m5",
+  "features": [
+   "1",
+   "U",
+   "C",
+   "UP",
+   "U2"
+  ],
+  "coef": [
+   -0.028165956947809524,
+   0.5609819157803094,
+   0.018605775319243352,
+   0.00661929121636349,
+   0.0003547708522026149
+  ],
+  "n_fit": 683,
+  "fit_rmse_s": 0.30320944531557775
+ },
+ "M1_old_form_refit": {
+  "device": "macbook_air_m5_p2g_dev",
+  "a": 0.5661044748282869,
+  "b": 0.00021820317388550946,
+  "c": 2.2882817415123818e-08,
+  "n_fit": 683,
+  "fit_rmse_s": 1.2420554531327677
+ },
+ "M0_p2f": {
+  "device": "macbook_air_m5",
+  "a": 0.19784671643199575,
+  "b": 0.0006635960315796406,
+  "c": 5.580840057023828e-09,
+  "n_fit": 360,
+  "fit_rmse_s": 0.5447805642475376
+ },
+ "heldout_traces_sha256": "db8044efaefa569793811d4b0baf5600f8114932ad2d269e5aaff6b54dda482c",
+ "primary_metrics": [
+  "mae_s",
+  "median_ape",
+  "session_total_rel_error",
+  "estimator exact-match"
+ ]
+}

@@ -1,0 +1,3674 @@
+[
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:64207/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e1"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e1",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 2,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e14"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e14",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/doc/1"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/",
+     "title": "Local Test Shop"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:64207/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e20",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e20",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e21"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e21",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e27"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e27",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e30"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e30",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/doc/1"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/",
+     "title": "Local Test Shop"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v1.json",
+  "run_index": 0,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2106,
+   2215,
+   2346,
+   2412,
+   2433,
+   2691,
+   2764,
+   2748,
+   2968,
+   3030,
+   2902,
+   2856,
+   2966,
+   3045,
+   3063,
+   3324,
+   3396,
+   3376,
+   3590,
+   3652
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:64207/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e1"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e1",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 2,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e14"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e14",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/doc/1"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/",
+     "title": "Local Test Shop"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:64207/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e20",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e20",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e21"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e21",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e27"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e27",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e30"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e30",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/doc/1"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/",
+     "title": "Local Test Shop"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v1.json",
+  "run_index": 1,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2106,
+   2215,
+   2346,
+   2412,
+   2433,
+   2691,
+   2764,
+   2748,
+   2968,
+   3030,
+   2902,
+   2856,
+   2966,
+   3045,
+   3063,
+   3324,
+   3396,
+   3376,
+   3590,
+   3652
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:64207/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e1"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e1",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 2,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e14"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e14",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/doc/1"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/",
+     "title": "Local Test Shop"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:64207/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e20",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e20",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e21"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e21",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e27"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e27",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e30"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e30",
+     "name": "Home",
+     "href": "http://127.0.0.1:51437/",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/doc/1"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/",
+     "title": "Local Test Shop"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v1.json",
+  "run_index": 2,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2106,
+   2215,
+   2346,
+   2412,
+   2433,
+   2691,
+   2764,
+   2748,
+   2968,
+   3030,
+   2902,
+   2856,
+   2966,
+   3045,
+   3063,
+   3324,
+   3396,
+   3376,
+   3590,
+   3652
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e12"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e12",
+     "name": "Solar cooker safety",
+     "href": "http://127.0.0.1:51437/doc/3",
+     "from_snapshot_age": 1,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e22"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e22",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e28"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e28",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e39"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e39",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v2.json",
+  "run_index": 0,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2106,
+   2215,
+   2346,
+   2412,
+   2454,
+   2712,
+   2785,
+   2850,
+   3072,
+   3226,
+   3124,
+   3364,
+   3439,
+   3500,
+   3714,
+   3868,
+   3774,
+   4014,
+   4089,
+   4150
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e12"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e12",
+     "name": "Solar cooker safety",
+     "href": "http://127.0.0.1:51437/doc/3",
+     "from_snapshot_age": 1,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e22"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e22",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e28"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e28",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e39"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e39",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v2.json",
+  "run_index": 1,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2106,
+   2215,
+   2346,
+   2412,
+   2454,
+   2712,
+   2785,
+   2850,
+   3072,
+   3226,
+   3124,
+   3364,
+   3439,
+   3500,
+   3714,
+   3868,
+   3774,
+   4014,
+   4089,
+   4150
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e12"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e12",
+     "name": "Solar cooker safety",
+     "href": "http://127.0.0.1:51437/doc/3",
+     "from_snapshot_age": 1,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e22"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e22",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e28"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e28",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65001/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e39"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e39",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v2.json",
+  "run_index": 2,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2106,
+   2215,
+   2346,
+   2412,
+   2454,
+   2712,
+   2785,
+   2850,
+   3072,
+   3226,
+   3124,
+   3364,
+   3439,
+   3500,
+   3714,
+   3868,
+   3774,
+   4014,
+   4089,
+   4150
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e12"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e12",
+     "name": "Solar cooker safety",
+     "href": "http://127.0.0.1:51437/doc/3",
+     "from_snapshot_age": 1,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e22"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e22",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e28"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e28",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e39"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e39",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v3_w2_reverted.json",
+  "run_index": 0,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2149,
+   2258,
+   2438,
+   2504,
+   2497,
+   2852,
+   2925,
+   2942,
+   3213,
+   3225,
+   3350,
+   3425,
+   3438,
+   3701,
+   3713,
+   3846,
+   3921,
+   3934,
+   4197,
+   4209
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e12"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e12",
+     "name": "Solar cooker safety",
+     "href": "http://127.0.0.1:51437/doc/3",
+     "from_snapshot_age": 1,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e22"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e22",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e28"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e28",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e39"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e39",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v3_w2_reverted.json",
+  "run_index": 1,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2149,
+   2258,
+   2438,
+   2504,
+   2497,
+   2852,
+   2925,
+   2942,
+   3213,
+   3225,
+   3350,
+   3425,
+   3438,
+   3701,
+   3713,
+   3846,
+   3921,
+   3934,
+   4197,
+   4209
+  ]
+ },
+ {
+  "steps": [
+   {
+    "step": 1,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 2,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": "Search"
+    }
+   },
+   {
+    "step": 3,
+    "tool": "browser_type",
+    "args": {
+     "ref": "e4",
+     "text": "<12 chars>"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e4",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search",
+     "title": null
+    }
+   },
+   {
+    "step": 4,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e5"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e5",
+     "name": "Search",
+     "href": null,
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 5,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 6,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e11"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e11",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 7,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 8,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e12"
+    },
+    "orig_ok": false,
+    "orig_kind": "stale_element",
+    "replay_ok": false,
+    "replay_kind": "stale_element",
+    "match": true,
+    "target": {
+     "ref": "e12",
+     "name": "Solar cooker safety",
+     "href": "http://127.0.0.1:51437/doc/3",
+     "from_snapshot_age": 1,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 9,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 10,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 11,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e22"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e22",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 12,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 13,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e28"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e28",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 14,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 15,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 16,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e33"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "target": {
+     "ref": "e33",
+     "name": "Solar cookers: how they work",
+     "href": "http://127.0.0.1:51437/doc/1",
+     "from_snapshot_age": 0,
+     "snapshot_url": "http://127.0.0.1:51437/search?q=solar+cooker"
+    },
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 17,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 18,
+    "tool": "browser_click",
+    "args": {
+     "ref": "e39"
+    },
+    "orig_ok": false,
+    "orig_kind": "element_not_found",
+    "replay_ok": false,
+    "replay_kind": "element_not_found",
+    "match": true,
+    "target": {
+     "ref": "e39",
+     "never_seen": true
+    },
+    "auto_reobserved": {
+     "url": "http://127.0.0.1:51437/doc/1",
+     "title": "Solar cookers: how they work"
+    }
+   },
+   {
+    "step": 19,
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   },
+   {
+    "step": 20,
+    "tool": "browser_get_page",
+    "args": {
+     "include_text": true
+    },
+    "orig_ok": true,
+    "orig_kind": null,
+    "replay_ok": true,
+    "replay_kind": null,
+    "match": true,
+    "page": {
+     "url": "http://127.0.0.1:51437/search?q=solar+cooker",
+     "title": "Search: solar cooker"
+    }
+   }
+  ],
+  "fidelity": "20/20",
+  "source": "bench_llm_v3_w2_reverted.json",
+  "run_index": 2,
+  "stop_reason": "step_budget",
+  "answer": null,
+  "prompt_tokens": [
+   2149,
+   2258,
+   2438,
+   2504,
+   2497,
+   2852,
+   2925,
+   2942,
+   3213,
+   3225,
+   3350,
+   3425,
+   3438,
+   3701,
+   3713,
+   3846,
+   3921,
+   3934,
+   4197,
+   4209
+  ]
+ }
+]

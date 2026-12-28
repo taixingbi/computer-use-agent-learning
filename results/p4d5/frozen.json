@@ -1,0 +1,66 @@
+{
+ "frozen_at": "2026-12-24 19:36 EST",
+ "gap": 6.0,
+ "gap_rule": "smallest of GAPS with every policy's predicted utilisation <= 0.75 on dev seed 80 (WA); else the largest",
+ "calibration_table": {
+  "2.0": {
+   "UNB": 1.35,
+   "CAP6": 2.584,
+   "LRU512": 3.924,
+   "OFF512": 1.386
+  },
+  "2.5": {
+   "UNB": 1.068,
+   "CAP6": 1.859,
+   "LRU512": 3.044,
+   "OFF512": 1.097
+  },
+  "3.0": {
+   "UNB": 0.91,
+   "CAP6": 1.566,
+   "LRU512": 2.44,
+   "OFF512": 0.934
+  },
+  "3.5": {
+   "UNB": 0.788,
+   "CAP6": 1.353,
+   "LRU512": 2.071,
+   "OFF512": 0.809
+  },
+  "4.0": {
+   "UNB": 0.7,
+   "CAP6": 1.285,
+   "LRU512": 1.941,
+   "OFF512": 0.72
+  },
+  "5.0": {
+   "UNB": 0.592,
+   "CAP6": 1.012,
+   "LRU512": 1.472,
+   "OFF512": 0.607
+  },
+  "6.0": {
+   "UNB": 0.577,
+   "CAP6": 1.01,
+   "LRU512": 1.393,
+   "OFF512": 0.591
+  }
+ },
+ "seeds_primary": [
+  81,
+  82,
+  83
+ ],
+ "workload": "WA",
+ "limit_mib": 512,
+ "sha256": {
+  "experiments/p4d5/wl5.py": "6bb9798efb127b811b4b3eff253656635b358471b14c68b85e7e5ebc4518a744",
+  "experiments/p4d5/pol5.py": "0ee2e65c500c14c70f0b73e08600420abcbc4a0421f6089c2fb6a3e8b812ec65",
+  "experiments/p4d5/sim5.py": "01296b6f6e96687fd95ae1c503b0a6befc8083028ac2fed377ef04e6de8ea36c",
+  "experiments/p4d5/analyze5.py": "75ac0f9ea746861ac32ad5b6a9b39a68d6136ac37669daf6720dfe4610bce763",
+  "experiments/p4d5/common5.py": "3eb31ab14e1cf1b010d72785634c8adba8ef58e459e3342cb483a86930e9793a",
+  "experiments/p4d5/fault5.py": "bf10c9870d0c23afb5581381c67779131b386d0205853713c6f943b0171b2644",
+  "experiments/p4d3/analyze_alloc.py": "a7a54490e951475d8f818841cbce108196dbcdec109f49530d360f7c7ee54984",
+  "experiments/p4d4/wl4.py": "c6c194b165ccd279323c873574a11cf061042a7f6565430d3b8ba708cc4f85a2"
+ }
+}

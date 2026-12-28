@@ -1,0 +1,538 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-19T14:40:03",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.022410869598389,
+   "llm_pid": 96980,
+   "t_loaded": 1797709200.4821749,
+   "mem_after_load": {
+    "t": 1797709200.482178,
+    "pressure": 1,
+    "free_mb": 502.984375,
+    "active_mb": 11452.515625,
+    "inactive_mb": 4876.1875,
+    "speculative_mb": 349.515625,
+    "wired_mb": 2684.015625,
+    "purgeable_mb": 10.640625,
+    "compressed_mb": 4207.359375,
+    "compressed_stored_mb": 10778.34375,
+    "file_backed_mb": 6001.125,
+    "anonymous_mb": 10677.09375,
+    "pageins": 46363775,
+    "pageouts": 6305229,
+    "swapins": 358321,
+    "swapouts": 513730,
+    "compressions": 46334038,
+    "decompressions": 38378222,
+    "available_mb": 5379.171875,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 937.875,
+    "llm_footprint_mb": 7965.952423095703,
+    "llm_resident_mb": 6817.875,
+    "llm_lifetime_max_footprint_mb": 8010.953178405762,
+    "llm_disk_read_mb": 6695.5390625,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-19T14:40:04",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-19T14:40:17",
+   "event": "session_done",
+   "user": "ho-del-00",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:40:32",
+   "event": "session_done",
+   "user": "ho-del-00",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:40:46",
+   "event": "session_done",
+   "user": "ho-del-00",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:41:09",
+   "event": "session_done",
+   "user": "ho-del-00",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:41:22",
+   "event": "session_done",
+   "user": "ho-del-00",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:41:38",
+   "event": "session_done",
+   "user": "ho-del-01",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:41:54",
+   "event": "session_done",
+   "user": "ho-del-01",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:42:21",
+   "event": "session_done",
+   "user": "ho-del-01",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:42:41",
+   "event": "session_done",
+   "user": "ho-del-01",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:42:58",
+   "event": "session_done",
+   "user": "ho-del-01",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:43:21",
+   "event": "session_done",
+   "user": "ho-del-02",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:43:52",
+   "event": "session_done",
+   "user": "ho-del-02",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:44:10",
+   "event": "session_done",
+   "user": "ho-del-02",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:44:29",
+   "event": "session_done",
+   "user": "ho-del-02",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:44:49",
+   "event": "session_done",
+   "user": "ho-del-02",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:45:21",
+   "event": "session_done",
+   "user": "ho-del-03",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:45:41",
+   "event": "session_done",
+   "user": "ho-del-03",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:46:00",
+   "event": "session_done",
+   "user": "ho-del-03",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:46:23",
+   "event": "session_done",
+   "user": "ho-del-03",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:46:44",
+   "event": "session_done",
+   "user": "ho-del-03",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:47:02",
+   "event": "session_done",
+   "user": "ho-del-04",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:47:20",
+   "event": "session_done",
+   "user": "ho-del-04",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:47:40",
+   "event": "session_done",
+   "user": "ho-del-04",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:47:59",
+   "event": "session_done",
+   "user": "ho-del-04",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:48:30",
+   "event": "session_done",
+   "user": "ho-del-04",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:48:49",
+   "event": "session_done",
+   "user": "ho-del-05",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:49:07",
+   "event": "session_done",
+   "user": "ho-del-05",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:49:27",
+   "event": "session_done",
+   "user": "ho-del-05",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:49:53",
+   "event": "session_done",
+   "user": "ho-del-05",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:50:11",
+   "event": "session_done",
+   "user": "ho-del-05",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:50:31",
+   "event": "session_done",
+   "user": "ho-del-06",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:50:51",
+   "event": "session_done",
+   "user": "ho-del-06",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:51:19",
+   "event": "session_done",
+   "user": "ho-del-06",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:51:35",
+   "event": "session_done",
+   "user": "ho-del-06",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:51:52",
+   "event": "session_done",
+   "user": "ho-del-06",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:52:12",
+   "event": "session_done",
+   "user": "ho-del-07",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:52:38",
+   "event": "session_done",
+   "user": "ho-del-07",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:52:55",
+   "event": "session_done",
+   "user": "ho-del-07",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:53:11",
+   "event": "session_done",
+   "user": "ho-del-07",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:53:31",
+   "event": "session_done",
+   "user": "ho-del-07",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:54:01",
+   "event": "session_done",
+   "user": "ho-del-08",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:54:19",
+   "event": "session_done",
+   "user": "ho-del-08",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:54:36",
+   "event": "session_done",
+   "user": "ho-del-08",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:54:57",
+   "event": "session_done",
+   "user": "ho-del-08",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:55:17",
+   "event": "session_done",
+   "user": "ho-del-08",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:55:36",
+   "event": "session_done",
+   "user": "ho-del-09",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:55:53",
+   "event": "session_done",
+   "user": "ho-del-09",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:56:12",
+   "event": "session_done",
+   "user": "ho-del-09",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:56:33",
+   "event": "session_done",
+   "user": "ho-del-09",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:56:59",
+   "event": "session_done",
+   "user": "ho-del-09",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:57:17",
+   "event": "session_done",
+   "user": "ho-del-10",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:57:37",
+   "event": "session_done",
+   "user": "ho-del-10",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:57:57",
+   "event": "session_done",
+   "user": "ho-del-10",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:58:26",
+   "event": "session_done",
+   "user": "ho-del-10",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:58:44",
+   "event": "session_done",
+   "user": "ho-del-10",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:59:05",
+   "event": "session_done",
+   "user": "ho-del-11",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:59:26",
+   "event": "session_done",
+   "user": "ho-del-11",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:59:57",
+   "event": "session_done",
+   "user": "ho-del-11",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T15:00:16",
+   "event": "session_done",
+   "user": "ho-del-11",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T15:00:33",
+   "event": "session_done",
+   "user": "ho-del-11",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T15:00:53",
+   "event": "session_done",
+   "user": "ho-del-12",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T15:01:19",
+   "event": "session_done",
+   "user": "ho-del-12",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T15:01:39",
+   "event": "session_done",
+   "user": "ho-del-12",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T15:01:56",
+   "event": "session_done",
+   "user": "ho-del-12",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T15:02:16",
+   "event": "session_done",
+   "user": "ho-del-12",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T15:02:43",
+   "event": "session_done",
+   "user": "ho-del-13",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T15:03:00",
+   "event": "session_done",
+   "user": "ho-del-13",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T15:03:15",
+   "event": "session_done",
+   "user": "ho-del-13",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T15:03:33",
+   "event": "session_done",
+   "user": "ho-del-13",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T15:03:52",
+   "event": "session_done",
+   "user": "ho-del-13",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T15:04:12",
+   "event": "session_done",
+   "user": "ho-del-14",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T15:04:28",
+   "event": "session_done",
+   "user": "ho-del-14",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T15:04:45",
+   "event": "session_done",
+   "user": "ho-del-14",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T15:05:11",
+   "event": "session_done",
+   "user": "ho-del-14",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T15:05:40",
+   "event": "session_done",
+   "user": "ho-del-14",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T15:05:57",
+   "event": "session_done",
+   "user": "ho-del-15",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T15:06:17",
+   "event": "session_done",
+   "user": "ho-del-15",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T15:06:36",
+   "event": "session_done",
+   "user": "ho-del-15",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T15:07:05",
+   "event": "session_done",
+   "user": "ho-del-15",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T15:07:24",
+   "event": "session_done",
+   "user": "ho-del-15",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T15:07:28",
+   "event": "done"
+  }
+ ]
+}

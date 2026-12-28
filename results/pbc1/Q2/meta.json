@@ -1,0 +1,50 @@
+{
+ "tag": "Q2",
+ "llm": true,
+ "cap_mb": 4096.0,
+ "band": [
+  4864.0,
+  5632.0
+ ],
+ "soft_floor": 4608.0,
+ "guard": 4096.0,
+ "stressor_cfg": {
+  "tick_s": 0.1,
+  "touch_period_s": 1.0,
+  "grow_floor_mb": 4608.0,
+  "release_floor_mb": 4352.0,
+  "max_swap_growth_mb": 128.0,
+  "max_life_s": 560.0,
+  "max_blocks_per_tick": 4
+ },
+ "watchdog": {
+  "period_s": 0.25,
+  "kill_headroom_mb": 4096.0,
+  "kill_swap_growth_mb": 256.0,
+  "kill_after_s": 580.0,
+  "sleep_jump_s": 10.0
+ },
+ "time_scale": 1.0,
+ "dev_out": false,
+ "ac_power": true,
+ "thermal_start": 0,
+ "llm_found": true,
+ "start": 1798318858.341846,
+ "baseline_headroom_mb": 7414.3046875,
+ "ramp_end": "band",
+ "ramp_s": 20.554507082910277,
+ "band_entry_held_mb": 1280.0,
+ "band_entry_headroom_mb": 5283.03125,
+ "maint_corrections": {
+  "up": 6,
+  "down": 2
+ },
+ "held_end_mb": 1792.0,
+ "release_t": 1798319089.49415,
+ "end": 1798319150.9584188,
+ "thermal_end": 2,
+ "ac_power_end": true,
+ "stressor_rc": 0,
+ "n_requests": 48,
+ "l1_drops": 0
+}

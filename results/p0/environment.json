@@ -1,0 +1,198 @@
+{
+  "host": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu": "Apple M5",
+    "mem_bytes": 25769803776,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t26.7.3\nBuildVersion:\t\t25G342",
+    "python": "3.12.16"
+  },
+  "lmstudio": {
+    "lms_version": "r your models, server, and inference runtime.\nCLI commit: f2451dc\n\nDocs: https://lmstudio.ai/docs/developer\nJoin our Discord: https://discord.gg/lmstudio\nContribute: https://github.com/lmstudio-ai/lms",
+    "lms_ps": "\nIDENTIFIER                              MODEL                                   STATUS    SIZE        CONTEXT    PARALLEL    LOAD CONFIG    DEVICE    TTL     \ngoogle/gemma-4-e4b                      google/gemma-4-e4b                      IDLE      6.86 GB     32768      1           LM Studio      Local             \nqwen/qwen3-vl-8b                        qwen/qwen3-vl-8b                        IDLE      5.78 GB     8192       4           LM Studio      Local             \ntext-embedding-nomic-embed-text-v1.5    text-embedding-nomic-embed-text-v1.5    IDLE      84.11 MB    2048       -           LM Studio      Local     60m / 1h\n\n",
+    "lms_runtime_ls": "LLM ENGINE                                          SELECTED    MODEL FORMAT\nllama.cpp-mac-arm64-apple-metal-advsimd@2.87.0         \u2713            GGUF    \nllama.cpp-mac-arm64-apple-metal-advsimd@2.86.1                      GGUF    \nmlx-llm-mac-arm64-apple-metal-advsimd@1.16.0                        MLX     \nmlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0       \u2713            MLX     \n"
+  },
+  "openai_models": [
+    {
+      "id": "text-embedding-nomic-embed-text-v1.5",
+      "object": "model",
+      "owned_by": "organization_owner"
+    },
+    {
+      "id": "qwen/qwen3-vl-8b",
+      "object": "model",
+      "owned_by": "organization_owner"
+    },
+    {
+      "id": "google/gemma-4-e4b",
+      "object": "model",
+      "owned_by": "organization_owner"
+    }
+  ],
+  "rest_model_details": [
+    {
+      "id": "text-embedding-nomic-embed-text-v1.5",
+      "object": "model",
+      "type": "embeddings",
+      "publisher": "nomic-ai",
+      "arch": "nomic-bert",
+      "compatibility_type": "gguf",
+      "quantization": "Q4_K_M",
+      "state": "loaded",
+      "max_context_length": 2048,
+      "loaded_context_length": 2048
+    },
+    {
+      "id": "qwen/qwen3-vl-8b",
+      "object": "model",
+      "type": "vlm",
+      "publisher": "qwen",
+      "arch": "qwen3_vl",
+      "compatibility_type": "mlx",
+      "quantization": "4bit",
+      "state": "loaded",
+      "max_context_length": 262144,
+      "loaded_context_length": 8192,
+      "capabilities": [
+        "tool_use"
+      ]
+    },
+    {
+      "id": "google/gemma-4-e4b",
+      "object": "model",
+      "type": "vlm",
+      "publisher": "google",
+      "arch": "gemma4",
+      "compatibility_type": "mlx",
+      "quantization": "4bit",
+      "state": "loaded",
+      "max_context_length": 131072,
+      "loaded_context_length": 32768,
+      "capabilities": [
+        "tool_use"
+      ]
+    }
+  ],
+  "artifacts": {
+    "primary": {
+      "path": "/Users/hunter/.lmstudio/models/lmstudio-community/gemma-4-E4B-it-MLX-4bit",
+      "exists": true,
+      "files_bytes": {
+        "chat_template.jinja": 16317,
+        "config.json": 36493,
+        "generation_config.json": 208,
+        "model-00001-of-00002.safetensors": 4280494809,
+        "model-00002-of-00002.safetensors": 2548805689,
+        "model.safetensors.index.json": 295363,
+        "processor_config.json": 902,
+        "tokenizer.json": 32169626,
+        "tokenizer_config.json": 21700
+      },
+      "weights_total_bytes": 6829300498,
+      "sha256": {
+        "config.json": "8b2b956fab049146585c693a08d1cd625cef8c84d8eb7ea556cf826d0565b92a",
+        "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+        "chat_template.jinja": "781d10940fbc44be40064b5d43a056fc486c84ceaa55538226368b57314132bf"
+      },
+      "config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "model_type": "gemma4",
+        "quantization_default": {
+          "group_size": 64,
+          "bits": 4,
+          "mode": "affine"
+        },
+        "quantization_n_layer_overrides": 126,
+        "quantization_override_bits": [
+          8
+        ],
+        "quantization_override_example_keys": [
+          "language_model.model.layers.0.mlp.gate_proj",
+          "language_model.model.layers.0.mlp.down_proj",
+          "language_model.model.layers.0.mlp.up_proj"
+        ],
+        "num_hidden_layers": 42,
+        "hidden_size": 2560,
+        "num_attention_heads": 8,
+        "num_key_value_heads": 2,
+        "head_dim": 256,
+        "sliding_window": 512,
+        "max_position_embeddings": 131072,
+        "vocab_size": 262144
+      }
+    },
+    "secondary": {
+      "path": "/Users/hunter/.lmstudio/models/lmstudio-community/Qwen3-VL-8B-Instruct-MLX-4bit",
+      "exists": true,
+      "files_bytes": {
+        "added_tokens.json": 707,
+        "chat_template.jinja": 5292,
+        "chat_template.json": 5499,
+        "config.json": 7140,
+        "generation_config.json": 269,
+        "merges.txt": 1671853,
+        "model-00001-of-00002.safetensors": 5353972197,
+        "model-00002-of-00002.safetensors": 406693049,
+        "model.safetensors.index.json": 67759,
+        "preprocessor_config.json": 782,
+        "special_tokens_map.json": 613,
+        "tokenizer.json": 11422654,
+        "tokenizer_config.json": 10939,
+        "video_preprocessor_config.json": 817,
+        "vocab.json": 2776833
+      },
+      "weights_total_bytes": 5760665246,
+      "sha256": {
+        "config.json": "e21ca745043d451cc8d520530f1dede24eab748b3ebd498af7918444f6c74ebb",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "chat_template.jinja": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4"
+      },
+      "config": {
+        "architectures": [
+          "Qwen3VLForConditionalGeneration"
+        ],
+        "model_type": "qwen3_vl",
+        "quantization_default": {
+          "group_size": 64,
+          "bits": 4,
+          "mode": "affine"
+        },
+        "quantization_n_layer_overrides": 0,
+        "quantization_override_bits": [],
+        "quantization_override_example_keys": [],
+        "num_hidden_layers": 36,
+        "hidden_size": 4096,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "max_position_embeddings": 262144,
+        "vocab_size": 151936
+      }
+    },
+    "embedding": {
+      "path": "/Users/hunter/.lmstudio/.internal/bundled-models/nomic-ai/nomic-embed-text-v1.5-GGUF",
+      "exists": true,
+      "files_bytes": {
+        "nomic-embed-text-v1.5.Q4_K_M.gguf": 84106624
+      },
+      "weights_total_bytes": 84106624,
+      "sha256": {}
+    }
+  },
+  "power": {
+    "power_source": "Battery Power",
+    "battery_pct": 85,
+    "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+  },
+  "unavailable_metrics": {
+    "gpu_utilization": "unavailable: requires root (powermetrics)",
+    "power_energy": "unavailable: requires root (powermetrics)",
+    "kv_cache_bytes": "unavailable: not exposed by LM Studio API",
+    "prefix_cache_hits": "unavailable: LM Studio usage has no cached_tokens field; inferred from TTFT only",
+    "per_process_gpu_memory": "unavailable: Metal allocations are not attributed per process without root"
+  }
+}

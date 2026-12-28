@@ -1,0 +1,32 @@
+{
+ "gates": {
+  "K1_aligned_verified": false,
+  "K2_arrivals": true,
+  "K3_decision_log": true,
+  "K4_streamed_multitoken": true,
+  "K5_modelB_streamed": true,
+  "K6_gate_behaviour": false,
+  "K7_guards_sentinel_restore": false
+ },
+ "pass": false,
+ "invariant_violations": {},
+ "timing": {
+  "HS-3-HG": {
+   "obs_makespan": 45.65816807746887,
+   "sim_makespan": 42.905634000000006
+  }
+ },
+ "agree": 1.0,
+ "n_agree": 6,
+ "hg_gate_share_HS": 0.0,
+ "hg_gate_share_LS": null,
+ "check": {
+  "n_requests": 13,
+  "n_aligned": 13,
+  "policy_runs": 1,
+  "n_runs_verified": 0,
+  "swap_growth_mb": 0.0,
+  "pressure_max": 1,
+  "thermal_max": 0
+ }
+}

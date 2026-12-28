@@ -1,0 +1,5827 @@
+{
+ "tag": "dev_l2",
+ "rescored_rows": 70,
+ "health": {
+  "n_rows": 2667,
+  "errors": 0,
+  "aligned": 2667,
+  "token_mismatch": 0,
+  "truncated": 9,
+  "power": {
+   "AC Power": 1132,
+   "Battery Power": 1535
+  },
+  "battery_min": 88,
+  "guard_waits": 0,
+  "skips": [],
+  "safety": [],
+  "integrity_violations": {},
+  "footprint_max_mb": 9567.986145019531,
+  "available_min_mb": 4206.109375,
+  "state": "complete"
+ },
+ "per_strategy": {
+  "rebuild": {
+   "n": 381,
+   "ttft_p50": 0.4843376250064466,
+   "ttft_p95": 3.5122698330087587,
+   "e2e_p50": 1.0875852919998579,
+   "e2e_p95": 4.006172458000947,
+   "cached_ratio": 0.8033863769475994,
+   "prompt_tokens_mean": 4849.083989501312,
+   "prompt_tokens_max": 5567,
+   "block_tokens_mean": 4668.606299212598,
+   "block_tokens_max": 5375,
+   "retrieval_s_mean": 0.0031471328238933407,
+   "session_latency_s_mean": 71.18560812747455,
+   "footprint_max_mb": 9567.986145019531,
+   "acc_by_cat": {
+    "asof": 0.2727272727272727,
+    "current": 0.953125,
+    "deleted": 0.21875,
+    "filler": 0.9791666666666666,
+    "historical": 0.3958333333333333
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.0078125,
+   "stale_mention_rate": 0.0390625,
+   "evidence_in_ctx": 1.0,
+   "failures": {
+    "reader": 61,
+    "abstained": 32
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.21875,
+    "leak_answer": 25,
+    "leak_term_answer_all": 0,
+    "leak_term_ctx_all": 0,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "two five one nine": 4,
+     "four zero eight six": 6,
+     "nine three six four": 4,
+     "Tyoska": 1,
+     "Delrenfi": 1,
+     "Pelnimmi": 1,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    }
+   },
+   "ctx_invalid_lines": 0,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 1.5085004072747183,
+   "ttft_no_change_mean": 0.496558798350549,
+   "cached_after_change": 0.6178940740761332,
+   "cached_no_change": 0.9319943736051494,
+   "compactions_per_session": 0,
+   "ttft_compaction_turns_mean": null,
+   "n_compaction_turns": 0,
+   "apply_s_mean": 0.0016317448716731669,
+   "maint_s_mean": 0.0006967095188855186,
+   "stale_tokens_max": 0,
+   "pred_vs_measured_reuse_mae": 123.83109919571045,
+   "block_growth": {
+    "0": 3467.75,
+    "10": 4057.25,
+    "20": 4521.375,
+    "30": 5262.375,
+    "40": 5359.625
+   }
+  },
+  "patch": {
+   "n": 381,
+   "ttft_p50": 0.47352495801169425,
+   "ttft_p95": 3.6593499580048956,
+   "e2e_p50": 1.093381708022207,
+   "e2e_p95": 4.060278250020929,
+   "cached_ratio": 0.7814241042812158,
+   "prompt_tokens_mean": 4848.461942257218,
+   "prompt_tokens_max": 5567,
+   "block_tokens_mean": 4668.606299212598,
+   "block_tokens_max": 5375,
+   "retrieval_s_mean": 0.001520966958826569,
+   "session_latency_s_mean": 73.36154406159403,
+   "footprint_max_mb": 9567.986122131348,
+   "acc_by_cat": {
+    "asof": 0.42857142857142855,
+    "current": 0.9765625,
+    "deleted": 0.15625,
+    "filler": 0.9479166666666666,
+    "historical": 0.5625
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.0078125,
+   "stale_mention_rate": 0.0078125,
+   "evidence_in_ctx": 1.0,
+   "failures": {
+    "reader": 58,
+    "abstained": 15
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.15625,
+    "leak_answer": 27,
+    "leak_term_answer_all": 0,
+    "leak_term_ctx_all": 0,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "two five one nine": 4,
+     "Fidruama": 1,
+     "four zero eight six": 6,
+     "Druselnim": 1,
+     "nine three six four": 4,
+     "Tyoska": 1,
+     "Delrenfi": 1,
+     "Pelnimmi": 1,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    }
+   },
+   "ctx_invalid_lines": 0,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 1.6526249233785888,
+   "ttft_no_change_mean": 0.4900447137598207,
+   "cached_after_change": 0.5637231660329263,
+   "cached_no_change": 0.9323634214666965,
+   "compactions_per_session": 0,
+   "ttft_compaction_turns_mean": null,
+   "n_compaction_turns": 0,
+   "apply_s_mean": 0.0043481065986557006,
+   "maint_s_mean": 0.0007052487793642529,
+   "stale_tokens_max": 0,
+   "pred_vs_measured_reuse_mae": 126.05361930294906,
+   "block_growth": {
+    "0": 3467.75,
+    "10": 4057.25,
+    "20": 4521.375,
+    "30": 5262.375,
+    "40": 5359.625
+   }
+  },
+  "append": {
+   "n": 381,
+   "ttft_p50": 0.4191718750225846,
+   "ttft_p95": 0.696705332986312,
+   "e2e_p50": 0.8231549999909475,
+   "e2e_p95": 1.6904403750086203,
+   "cached_ratio": 0.9151751182151299,
+   "prompt_tokens_mean": 4494.385826771653,
+   "prompt_tokens_max": 5009,
+   "block_tokens_mean": 4313.784776902887,
+   "block_tokens_max": 4816,
+   "retrieval_s_mean": 0.001583255952474077,
+   "session_latency_s_mean": 45.766789736109786,
+   "footprint_max_mb": 9495.204940795898,
+   "acc_by_cat": {
+    "asof": 0.19480519480519481,
+    "current": 0.984375,
+    "deleted": 0.0625,
+    "filler": 0.9791666666666666,
+    "historical": 0.3125
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.0078125,
+   "stale_mention_rate": 0.0078125,
+   "evidence_in_ctx": 1.0,
+   "failures": {
+    "reader": 45,
+    "abstained": 54
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.0625,
+    "leak_answer": 30,
+    "leak_term_answer_all": 0,
+    "leak_term_ctx_all": 0,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 1,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 1
+    }
+   },
+   "ctx_invalid_lines": 0,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 0.6047807644361642,
+   "ttft_no_change_mean": 0.45805001314807064,
+   "cached_after_change": 0.8848236913182641,
+   "cached_no_change": 0.9362187741969569,
+   "compactions_per_session": 0,
+   "ttft_compaction_turns_mean": null,
+   "n_compaction_turns": 0,
+   "apply_s_mean": 0.0024211810917191432,
+   "maint_s_mean": 0.0006896709080503183,
+   "stale_tokens_max": 1341,
+   "pred_vs_measured_reuse_mae": 105.46916890080429,
+   "block_growth": {
+    "0": 3467.75,
+    "10": 3888.25,
+    "20": 4202.875,
+    "30": 4731,
+    "40": 4800.625
+   }
+  },
+  "append_cp": {
+   "n": 381,
+   "ttft_p50": 0.436247417004779,
+   "ttft_p95": 2.8515337920107413,
+   "e2e_p50": 0.948831457993947,
+   "e2e_p95": 3.3464120409917086,
+   "cached_ratio": 0.8511740205014428,
+   "prompt_tokens_mean": 4828.427821522309,
+   "prompt_tokens_max": 5568,
+   "block_tokens_mean": 4647.826771653543,
+   "block_tokens_max": 5374,
+   "retrieval_s_mean": 0.0013308220206401764,
+   "session_latency_s_mean": 58.52640725760284,
+   "footprint_max_mb": 9509.048370361328,
+   "acc_by_cat": {
+    "asof": 0.2987012987012987,
+    "current": 0.9765625,
+    "deleted": 0.15625,
+    "filler": 0.9791666666666666,
+    "historical": 0.22916666666666666
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.0078125,
+   "stale_mention_rate": 0.0234375,
+   "evidence_in_ctx": 1.0,
+   "failures": {
+    "reader": 68,
+    "abstained": 28
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.15625,
+    "leak_answer": 27,
+    "leak_term_answer_all": 0,
+    "leak_term_ctx_all": 0,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "two five one nine": 4,
+     "four zero eight six": 6,
+     "Druselnim": 1,
+     "nine three six four": 4,
+     "Tyoska": 1,
+     "Delrenfi": 1,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    }
+   },
+   "ctx_invalid_lines": 0,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 1.0696891728206164,
+   "ttft_no_change_mean": 0.47068428369821047,
+   "cached_after_change": 0.7301804363582349,
+   "cached_no_change": 0.9350629055074,
+   "compactions_per_session": 6.625,
+   "ttft_compaction_turns_mean": 2.15951726107555,
+   "n_compaction_turns": 53,
+   "apply_s_mean": 0.0025836074695918766,
+   "maint_s_mean": 0.0006933352288794936,
+   "stale_tokens_max": 130,
+   "pred_vs_measured_reuse_mae": 115.04825737265415,
+   "block_growth": {
+    "0": 3467.75,
+    "10": 4037.75,
+    "20": 4503.5,
+    "30": 5262.375,
+    "40": 5332
+   }
+  },
+  "append_cb": {
+   "n": 381,
+   "ttft_p50": 0.4456667079939507,
+   "ttft_p95": 3.107026667013997,
+   "e2e_p50": 0.9271387920016423,
+   "e2e_p95": 3.566298416000791,
+   "cached_ratio": 0.8566221625512191,
+   "prompt_tokens_mean": 4825.614173228347,
+   "prompt_tokens_max": 5566,
+   "block_tokens_mean": 4645.881889763779,
+   "block_tokens_max": 5374,
+   "retrieval_s_mean": 0.0016735567512837658,
+   "session_latency_s_mean": 58.98093047252769,
+   "footprint_max_mb": 9546.392372131348,
+   "acc_by_cat": {
+    "asof": 0.2987012987012987,
+    "current": 0.953125,
+    "deleted": 0.09375,
+    "filler": 0.9791666666666666,
+    "historical": 0.25
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.0078125,
+   "stale_mention_rate": 0.0234375,
+   "evidence_in_ctx": 1.0,
+   "failures": {
+    "reader": 64,
+    "abstained": 34
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.09375,
+    "leak_answer": 28,
+    "leak_term_answer_all": 0,
+    "leak_term_ctx_all": 0,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "two five one nine": 4,
+     "Fidruama": 1,
+     "four zero eight six": 6,
+     "Druselnim": 1,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 1,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 1
+    }
+   },
+   "ctx_invalid_lines": 0,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 1.0587165549879547,
+   "ttft_no_change_mean": 0.4820138964792972,
+   "cached_after_change": 0.7459370247204896,
+   "cached_no_change": 0.9333638581138584,
+   "compactions_per_session": 5.125,
+   "ttft_compaction_turns_mean": 2.431447618853204,
+   "n_compaction_turns": 41,
+   "apply_s_mean": 0.003915562323451023,
+   "maint_s_mean": 0.0007063708728878438,
+   "stale_tokens_max": 187,
+   "pred_vs_measured_reuse_mae": 116.59785522788204,
+   "block_growth": {
+    "0": 3467.75,
+    "10": 4005.25,
+    "20": 4503.5,
+    "30": 5228.25,
+    "40": 5348.25
+   }
+  },
+  "retrieve": {
+   "n": 381,
+   "ttft_p50": 0.5718114999763202,
+   "ttft_p95": 0.8880068750004284,
+   "e2e_p50": 0.9480631670157891,
+   "e2e_p95": 2.0528405840159394,
+   "cached_ratio": 0.13943230516669772,
+   "prompt_tokens_mean": 610.7034120734908,
+   "prompt_tokens_max": 748,
+   "block_tokens_mean": 430.70866141732284,
+   "block_tokens_max": 560,
+   "retrieval_s_mean": 0.04151473872670953,
+   "session_latency_s_mean": 54.17044240215546,
+   "footprint_max_mb": 8792.970359802246,
+   "acc_by_cat": {
+    "asof": 0.4805194805194805,
+    "current": 0.9140625,
+    "deleted": 0.0,
+    "filler": 0.9895833333333334,
+    "historical": 0.6458333333333334
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.0703125,
+   "stale_mention_rate": 0.0703125,
+   "evidence_in_ctx": 0.9369627507163324,
+   "failures": {
+    "context_missing": 22,
+    "reader": 37,
+    "abstained": 10
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.0,
+    "leak_answer": 32,
+    "leak_term_answer_all": 0,
+    "leak_term_ctx_all": 0,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "two five one nine": 4,
+     "Fidruama": 2,
+     "four zero eight six": 6,
+     "Druselnim": 2,
+     "nine three six four": 4,
+     "Tyoska": 2,
+     "Delrenfi": 2,
+     "Pelnimmi": 2,
+     "Quoamaka": 2,
+     "seven seven three one": 2,
+     "Deltysel": 2,
+     "Wendru": 2
+    }
+   },
+   "ctx_invalid_lines": 0,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 0.5540315250956411,
+   "ttft_no_change_mean": 0.6036591800007348,
+   "cached_after_change": 0.0870279569837745,
+   "cached_no_change": 0.1757659865735245,
+   "compactions_per_session": 0,
+   "ttft_compaction_turns_mean": null,
+   "n_compaction_turns": 0,
+   "apply_s_mean": 2.1687774106816162e-05,
+   "maint_s_mean": 0.0007531424914670038,
+   "stale_tokens_max": 0,
+   "pred_vs_measured_reuse_mae": 132.82037533512064,
+   "block_growth": {
+    "0": 350.25,
+    "10": 409.875,
+    "20": 358.25,
+    "30": 416.625,
+    "40": 539.125
+   }
+  },
+  "none": {
+   "n": 381,
+   "ttft_p50": 0.32908462500199676,
+   "ttft_p95": 0.5242934170237277,
+   "e2e_p50": 0.7015607499924954,
+   "e2e_p95": 1.3554405829927418,
+   "cached_ratio": 0.9567837736125147,
+   "prompt_tokens_mean": 3647.3832020997374,
+   "prompt_tokens_max": 3676,
+   "block_tokens_mean": 3467.6430446194227,
+   "block_tokens_max": 3486,
+   "retrieval_s_mean": 0.0021290855419276934,
+   "session_latency_s_mean": 37.69848458507113,
+   "footprint_max_mb": 9369.282722473145,
+   "acc_by_cat": {
+    "asof": 0.07792207792207792,
+    "current": 0.1796875,
+    "deleted": 0.0,
+    "filler": 1.0,
+    "historical": 0.5
+   },
+   "n_by_cat": {
+    "asof": 77,
+    "current": 128,
+    "deleted": 32,
+    "filler": 96,
+    "historical": 48
+   },
+   "stale_violation_rate": 0.8203125,
+   "stale_mention_rate": 0.875,
+   "evidence_in_ctx": 0.5243553008595988,
+   "failures": {
+    "context_missing": 166,
+    "abstained": 20,
+    "reader": 14
+   },
+   "deleted": {
+    "n": 32,
+    "correct": 0.0,
+    "leak_answer": 32,
+    "leak_term_answer_all": 32,
+    "leak_term_ctx_all": 239,
+    "leak_alias_ctx": 32,
+    "leak_alias_which": {
+     "2519": 4,
+     "two five one nine": 4,
+     "Pelnimlim": 2,
+     "Fidruama": 2,
+     "4086": 6,
+     "four zero eight six": 6,
+     "Nimsa": 2,
+     "Druselnim": 2,
+     "9364": 4,
+     "nine three six four": 4,
+     "Bramiren": 2,
+     "Tyoska": 2,
+     "Fiquo": 2,
+     "Delrenfi": 2,
+     "Wennim": 2,
+     "Pelnimmi": 2,
+     "Druoraty": 2,
+     "Quoamaka": 2,
+     "7731": 2,
+     "seven seven three one": 2,
+     "Sabra": 2,
+     "Deltysel": 2,
+     "Finor": 2,
+     "Wendru": 2
+    },
+    "leak_alias_answer_which": {
+     "2519": 4,
+     "Pelnimlim": 2,
+     "4086": 6,
+     "Nimsa": 2,
+     "9364": 4,
+     "Bramiren": 2,
+     "Fiquo": 2,
+     "Wennim": 2,
+     "Druoraty": 2,
+     "7731": 2,
+     "Sabra": 2,
+     "Finor": 2
+    }
+   },
+   "ctx_invalid_lines": 5962,
+   "raw_blocked_in_topk": 225,
+   "ttft_after_change_mean": 0.3386967528774851,
+   "ttft_no_change_mean": 0.42909474077337006,
+   "cached_after_change": 0.9741870072063881,
+   "cached_no_change": 0.9447175316540958,
+   "compactions_per_session": 0,
+   "ttft_compaction_turns_mean": null,
+   "n_compaction_turns": 0,
+   "apply_s_mean": 6.43484255303861e-06,
+   "maint_s_mean": 0.0006935079714186792,
+   "stale_tokens_max": 253,
+   "pred_vs_measured_reuse_mae": 40.71313672922252,
+   "block_growth": {
+    "0": 3467.75,
+    "10": 3467.75,
+    "20": 3467.75,
+    "30": 3467.75,
+    "40": 3467.75
+   }
+  }
+ },
+ "by_n_updates": {
+  "rebuild": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.125,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.2,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.9375,
+     "stale": 0.0625,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.125,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.0625,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.14285714285714285,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.75,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    }
+   }
+  },
+  "patch": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.375,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.4,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.9375,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.875,
+     "stale": 0.0625,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.2857142857142857,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.75,
+     "stale": null,
+     "evidence": 1.0
+    }
+   }
+  },
+  "append": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.06666666666666667,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.875,
+     "stale": 0.0625,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.0625,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.07142857142857142,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.125,
+     "stale": null,
+     "evidence": 1.0
+    }
+   }
+  },
+  "append_cp": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.2,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.875,
+     "stale": 0.0625,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.125,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.21428571428571427,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.9375,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.125,
+     "stale": null,
+     "evidence": 1.0
+    }
+   }
+  },
+  "append_cb": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.13333333333333333,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.875,
+     "stale": 0.0625,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.0625,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.9375,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.2857142857142857,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.8125,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.125,
+     "stale": null,
+     "evidence": 1.0
+    }
+   }
+  },
+  "retrieve": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.25,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.6,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.9375,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.375,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.375,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "evidence": 1.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.75,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.35714285714285715,
+     "stale": null,
+     "evidence": 0.5
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.6875,
+     "stale": 0.25,
+     "evidence": 0.6875
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.5,
+     "stale": null,
+     "evidence": 0.5
+    }
+   }
+  },
+  "none": {
+   "1": {
+    "asof": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 1.0
+    },
+    "current": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": 1.0,
+     "evidence": 0.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 1.0,
+     "stale": null,
+     "evidence": 1.0
+    }
+   },
+   "5": {
+    "asof": {
+     "n": 15,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 0.13333333333333333
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.0,
+     "stale": 1.0,
+     "evidence": 0.0
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 0.0
+    }
+   },
+   "10": {
+    "asof": {
+     "n": 16,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 0.125
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.0,
+     "stale": 1.0,
+     "evidence": 0.0625
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 0.0
+    }
+   },
+   "20": {
+    "asof": {
+     "n": 14,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 0.07142857142857142
+    },
+    "current": {
+     "n": 16,
+     "acc": 0.0,
+     "stale": 1.0,
+     "evidence": 0.0625
+    },
+    "historical": {
+     "n": 8,
+     "acc": 0.0,
+     "stale": null,
+     "evidence": 0.0
+    }
+   }
+  }
+ },
+ "compare_vs_rebuild": {
+  "patch": {
+   "current": {
+    "n_units": 8,
+    "session_latency_ratio": 1.0318658426359488,
+    "session_latency_ci": [
+     0.9809741723003682,
+     1.088093962720807
+    ],
+    "acc_diff": 0.0234375,
+    "acc_diff_ci": [
+     -0.0234375,
+     0.0625
+    ],
+    "ttft_after_change_ratio": 1.0910099879712405,
+    "ttft_after_change_ci": [
+     1.0083255926523746,
+     1.1605098071984632
+    ]
+   },
+   "asof": {
+    "n_units": 8,
+    "session_latency_ratio": 1.0318658426359488,
+    "session_latency_ci": [
+     0.9809741723003682,
+     1.088093962720807
+    ],
+    "acc_diff": 0.16215277777777778,
+    "acc_diff_ci": [
+     0.0652777777777778,
+     0.2586805555555556
+    ],
+    "ttft_after_change_ratio": 1.0910099879712405,
+    "ttft_after_change_ci": [
+     1.0083255926523746,
+     1.1605098071984632
+    ]
+   },
+   "historical": {
+    "n_units": 8,
+    "session_latency_ratio": 1.0318658426359488,
+    "session_latency_ci": [
+     0.9809741723003682,
+     1.088093962720807
+    ],
+    "acc_diff": 0.16666666666666666,
+    "acc_diff_ci": [
+     0.0625,
+     0.2708333333333333
+    ],
+    "ttft_after_change_ratio": 1.0910099879712405,
+    "ttft_after_change_ci": [
+     1.0083255926523746,
+     1.1605098071984632
+    ]
+   }
+  },
+  "append": {
+   "current": {
+    "n_units": 8,
+    "session_latency_ratio": 0.6475223962679301,
+    "session_latency_ci": [
+     0.6060620614135726,
+     0.6856009912202216
+    ],
+    "acc_diff": 0.03125,
+    "acc_diff_ci": [
+     0.0,
+     0.0625
+    ],
+    "ttft_after_change_ratio": 0.40421674180307604,
+    "ttft_after_change_ci": [
+     0.3636618519986736,
+     0.45153704020701446
+    ]
+   },
+   "asof": {
+    "n_units": 8,
+    "session_latency_ratio": 0.6475223962679301,
+    "session_latency_ci": [
+     0.6060620614135726,
+     0.6856009912202216
+    ],
+    "acc_diff": -0.07951388888888888,
+    "acc_diff_ci": [
+     -0.14965277777777777,
+     1.3877787807814457e-17
+    ],
+    "ttft_after_change_ratio": 0.40421674180307604,
+    "ttft_after_change_ci": [
+     0.3636618519986736,
+     0.45153704020701446
+    ]
+   },
+   "historical": {
+    "n_units": 8,
+    "session_latency_ratio": 0.6475223962679301,
+    "session_latency_ci": [
+     0.6060620614135726,
+     0.6856009912202216
+    ],
+    "acc_diff": -0.08333333333333333,
+    "acc_diff_ci": [
+     -0.22916666666666666,
+     0.0625
+    ],
+    "ttft_after_change_ratio": 0.40421674180307604,
+    "ttft_after_change_ci": [
+     0.3636618519986736,
+     0.45153704020701446
+    ]
+   }
+  },
+  "append_cp": {
+   "current": {
+    "n_units": 8,
+    "session_latency_ratio": 0.8253524991405765,
+    "session_latency_ci": [
+     0.767827883296739,
+     0.8807663524843843
+    ],
+    "acc_diff": 0.0234375,
+    "acc_diff_ci": [
+     0.0,
+     0.046875
+    ],
+    "ttft_after_change_ratio": 0.7127577782634709,
+    "ttft_after_change_ci": [
+     0.646641361338381,
+     0.7845732135924466
+    ]
+   },
+   "asof": {
+    "n_units": 8,
+    "session_latency_ratio": 0.8253524991405765,
+    "session_latency_ci": [
+     0.767827883296739,
+     0.8807663524843843
+    ],
+    "acc_diff": 0.025,
+    "acc_diff_ci": [
+     0.0,
+     0.06249999999999999
+    ],
+    "ttft_after_change_ratio": 0.7127577782634709,
+    "ttft_after_change_ci": [
+     0.646641361338381,
+     0.7845732135924466
+    ]
+   },
+   "historical": {
+    "n_units": 8,
+    "session_latency_ratio": 0.8253524991405765,
+    "session_latency_ci": [
+     0.767827883296739,
+     0.8807663524843843
+    ],
+    "acc_diff": -0.16666666666666666,
+    "acc_diff_ci": [
+     -0.25,
+     -0.08333333333333333
+    ],
+    "ttft_after_change_ratio": 0.7127577782634709,
+    "ttft_after_change_ci": [
+     0.646641361338381,
+     0.7845732135924466
+    ]
+   }
+  },
+  "append_cb": {
+   "current": {
+    "n_units": 8,
+    "session_latency_ratio": 0.831522245759922,
+    "session_latency_ci": [
+     0.7734117395917994,
+     0.8878992800235409
+    ],
+    "acc_diff": 0.0,
+    "acc_diff_ci": [
+     -0.03125,
+     0.03125
+    ],
+    "ttft_after_change_ratio": 0.7030407468300928,
+    "ttft_after_change_ci": [
+     0.6081843625226574,
+     0.8091515492612403
+    ]
+   },
+   "asof": {
+    "n_units": 8,
+    "session_latency_ratio": 0.831522245759922,
+    "session_latency_ci": [
+     0.7734117395917994,
+     0.8878992800235409
+    ],
+    "acc_diff": 0.025,
+    "acc_diff_ci": [
+     0.0,
+     0.06249999999999999
+    ],
+    "ttft_after_change_ratio": 0.7030407468300928,
+    "ttft_after_change_ci": [
+     0.6081843625226574,
+     0.8091515492612403
+    ]
+   },
+   "historical": {
+    "n_units": 8,
+    "session_latency_ratio": 0.831522245759922,
+    "session_latency_ci": [
+     0.7734117395917994,
+     0.8878992800235409
+    ],
+    "acc_diff": -0.14583333333333334,
+    "acc_diff_ci": [
+     -0.22916666666666669,
+     -0.0625
+    ],
+    "ttft_after_change_ratio": 0.7030407468300928,
+    "ttft_after_change_ci": [
+     0.6081843625226574,
+     0.8091515492612403
+    ]
+   }
+  },
+  "retrieve": {
+   "current": {
+    "n_units": 8,
+    "session_latency_ratio": 0.7651208210916527,
+    "session_latency_ci": [
+     0.70312800285899,
+     0.8216653793927402
+    ],
+    "acc_diff": -0.0390625,
+    "acc_diff_ci": [
+     -0.09375,
+     0.0234375
+    ],
+    "ttft_after_change_ratio": 0.366883879176356,
+    "ttft_after_change_ci": [
+     0.31803974076298364,
+     0.42046791771952946
+    ]
+   },
+   "asof": {
+    "n_units": 8,
+    "session_latency_ratio": 0.7651208210916527,
+    "session_latency_ci": [
+     0.70312800285899,
+     0.8216653793927402
+    ],
+    "acc_diff": 0.20729166666666668,
+    "acc_diff_ci": [
+     0.140625,
+     0.2833333333333333
+    ],
+    "ttft_after_change_ratio": 0.366883879176356,
+    "ttft_after_change_ci": [
+     0.31803974076298364,
+     0.42046791771952946
+    ]
+   },
+   "historical": {
+    "n_units": 8,
+    "session_latency_ratio": 0.7651208210916527,
+    "session_latency_ci": [
+     0.70312800285899,
+     0.8216653793927402
+    ],
+    "acc_diff": 0.25,
+    "acc_diff_ci": [
+     0.125,
+     0.375
+    ],
+    "ttft_after_change_ratio": 0.366883879176356,
+    "ttft_after_change_ci": [
+     0.31803974076298364,
+     0.42046791771952946
+    ]
+   }
+  },
+  "none": {
+   "current": {
+    "n_units": 8,
+    "session_latency_ratio": 0.5325041001414763,
+    "session_latency_ci": [
+     0.5063038068083437,
+     0.5604491897301327
+    ],
+    "acc_diff": -0.7734375,
+    "acc_diff_ci": [
+     -0.8046875,
+     -0.7421875
+    ],
+    "ttft_after_change_ratio": 0.22620204658402318,
+    "ttft_after_change_ci": [
+     0.19880437833604103,
+     0.2584942554623985
+    ]
+   },
+   "asof": {
+    "n_units": 8,
+    "session_latency_ratio": 0.5325041001414763,
+    "session_latency_ci": [
+     0.5063038068083437,
+     0.5604491897301327
+    ],
+    "acc_diff": -0.190625,
+    "acc_diff_ci": [
+     -0.25625,
+     -0.115625
+    ],
+    "ttft_after_change_ratio": 0.22620204658402318,
+    "ttft_after_change_ci": [
+     0.19880437833604103,
+     0.2584942554623985
+    ]
+   },
+   "historical": {
+    "n_units": 8,
+    "session_latency_ratio": 0.5325041001414763,
+    "session_latency_ci": [
+     0.5063038068083437,
+     0.5604491897301327
+    ],
+    "acc_diff": 0.10416666666666669,
+    "acc_diff_ci": [
+     2.0816681711721685e-17,
+     0.20833333333333337
+    ],
+    "ttft_after_change_ratio": 0.22620204658402318,
+    "ttft_after_change_ci": [
+     0.19880437833604103,
+     0.2584942554623985
+    ]
+   }
+  }
+ },
+ "compare_vs_patch": {
+  "rebuild": {
+   "n_units": 8,
+   "session_latency_ratio": 0.9691182309567047,
+   "session_latency_ci": [
+    0.9190382763446957,
+    1.019394830401107
+   ],
+   "acc_diff": -0.0234375,
+   "acc_diff_ci": [
+    -0.0625,
+    0.0234375
+   ],
+   "ttft_after_change_ratio": 0.9165818929481336,
+   "ttft_after_change_ci": [
+    0.8616902621564715,
+    0.9917431505130458
+   ]
+  },
+  "append": {
+   "n_units": 8,
+   "session_latency_ratio": 0.6275257591760227,
+   "session_latency_ci": [
+    0.5835300426642319,
+    0.6707509054803594
+   ],
+   "acc_diff": 0.0078125,
+   "acc_diff_ci": [
+    -0.015625,
+    0.03125
+   ],
+   "ttft_after_change_ratio": 0.37049774636319044,
+   "ttft_after_change_ci": [
+    0.3330120653977234,
+    0.407725198626282
+   ]
+  },
+  "append_cp": {
+   "n_units": 8,
+   "session_latency_ratio": 0.7998641538828106,
+   "session_latency_ci": [
+    0.7478599544145482,
+    0.8386341482877364
+   ],
+   "acc_diff": 0.0,
+   "acc_diff_ci": [
+    -0.03125,
+    0.03125
+   ],
+   "ttft_after_change_ratio": 0.6533008736142382,
+   "ttft_after_change_ci": [
+    0.5832227137774316,
+    0.7120649728662416
+   ]
+  },
+  "append_cb": {
+   "n_units": 8,
+   "session_latency_ratio": 0.8058433678120017,
+   "session_latency_ci": [
+    0.7537262994083284,
+    0.8540467186989519
+   ],
+   "acc_diff": -0.0234375,
+   "acc_diff_ci": [
+    -0.0625,
+    0.0234375
+   ],
+   "ttft_after_change_ratio": 0.644394418549196,
+   "ttft_after_change_ci": [
+    0.5447429779416513,
+    0.7341746997694857
+   ]
+  },
+  "retrieve": {
+   "n_units": 8,
+   "session_latency_ratio": 0.7414925366044838,
+   "session_latency_ci": [
+    0.6795609842492183,
+    0.7948798266065429
+   ],
+   "acc_diff": -0.0625,
+   "acc_diff_ci": [
+    -0.1171875,
+    -0.0078125
+   ],
+   "ttft_after_change_ratio": 0.3362791204676187,
+   "ttft_after_change_ci": [
+    0.2869127151363709,
+    0.38100584098380647
+   ]
+  },
+  "none": {
+   "n_units": 8,
+   "session_latency_ratio": 0.5160594315062994,
+   "session_latency_ci": [
+    0.4911912864619702,
+    0.5410180589480272
+   ],
+   "acc_diff": -0.796875,
+   "acc_diff_ci": [
+    -0.828125,
+    -0.7578125
+   ],
+   "ttft_after_change_ratio": 0.20733270004672583,
+   "ttft_after_change_ci": [
+    0.18129297886840534,
+    0.235194621328711
+   ]
+  }
+ },
+ "investigations": {
+  "append_history_errors": [
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15000"
+    ],
+    "answer": "Your daily step goal before the last change was 17500 steps.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "856"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3100"
+    ],
+    "answer": "Your savings target before the most recent change was 4500 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "9007"
+    ],
+    "answer": "Your last recorded odometer reading was 9119 km on 2026-05-05.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-21?",
+    "expect": [
+     "15000"
+    ],
+    "answer": "I don't know your daily step goal on 2026-02-21.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-17?",
+    "expect": [
+     "163"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-02-17.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-04?",
+    "expect": [
+     "5400"
+    ],
+    "answer": "I don't know your savings target for 2026-02-04.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-25?",
+    "expect": [
+     "3750"
+    ],
+    "answer": "I don't know your savings target on 2026-03-25.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-26?",
+    "expect": [
+     "5686"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-26.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-17?",
+    "expect": [
+     "7075"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-17.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-06?",
+    "expect": [
+     "Larkspur Ferries"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-06.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-13"
+    ],
+    "answer": "The user's physiotherapy session was originally scheduled for 2026-01-14.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15000"
+    ],
+    "answer": "Your daily step goal before the last change was 17500 steps.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "856"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3100"
+    ],
+    "answer": "Your savings target before the last change was 8350 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "9007"
+    ],
+    "answer": "The user's bike odometer reading before the last update (2026-05-06) was 7479 km (from 2026-03-25 to 2026-04-15).",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-21?",
+    "expect": [
+     "15000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-02-21.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-17?",
+    "expect": [
+     "163"
+    ],
+    "answer": "The memory does not contain your page number in the book club novel for 2026-02-17.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-04?",
+    "expect": [
+     "5400"
+    ],
+    "answer": "The user's savings target from 2026-01-17 to 2026-02-02 was 7250 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-25?",
+    "expect": [
+     "3750"
+    ],
+    "answer": "The user's savings target on 2026-03-25 was 7200 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-26?",
+    "expect": [
+     "5686"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-26.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-17?",
+    "expect": [
+     "7075"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-17.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-06?",
+    "expect": [
+     "Larkspur Ferries"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-06.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-13"
+    ],
+    "answer": "The user's physiotherapy session was originally scheduled for 2026-01-14.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15000"
+    ],
+    "answer": "Your daily step goal before the last change was 17500 steps.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "856"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3100"
+    ],
+    "answer": "Your savings target before the last change was 8150 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "9007"
+    ],
+    "answer": "Your last recorded odometer reading was 9119 km on 2026-05-05.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-21?",
+    "expect": [
+     "15000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-02-21.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-17?",
+    "expect": [
+     "163"
+    ],
+    "answer": "The memory does not contain your page number in the book club novel for 2026-02-17.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-04?",
+    "expect": [
+     "5400"
+    ],
+    "answer": "The user's savings target from 2026-01-17 to 2026-02-02 was 7250 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-25?",
+    "expect": [
+     "3750"
+    ],
+    "answer": "The user's savings target on 2026-03-25 was 7200 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-26?",
+    "expect": [
+     "5686"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-26.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-00",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-17?",
+    "expect": [
+     "7075"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-17.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Where was I working on 2026-01-31?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-01-31.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "504"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "5100"
+    ],
+    "answer": "Your savings target before the last change was 9050 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "7497"
+    ],
+    "answer": "Your last recorded odometer reading was 8535 km on 2026-04-20.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15500"
+    ],
+    "answer": "Your daily step goal before the last change was 10000 steps.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-25?",
+    "expect": [
+     "504"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-02-25.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-01?",
+    "expect": [
+     "3150"
+    ],
+    "answer": "I don't know your savings target on 2026-03-01.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-16?",
+    "expect": [
+     "5600"
+    ],
+    "answer": "I don't know your savings target on 2026-03-16.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-07?",
+    "expect": [
+     "5398"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-16?",
+    "expect": [
+     "5725"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-16.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-01-25?",
+    "expect": [
+     "7500"
+    ],
+    "answer": "I don't know your daily step goal for 2026-01-25.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-04?",
+    "expect": [
+     "5500"
+    ],
+    "answer": "Your daily step goal on 2026-04-04 was 5750 steps.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-01-31?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-01-31.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "504"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "5100"
+    ],
+    "answer": "Your savings target before the last change was 9050 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "7497"
+    ],
+    "answer": "The memory does not contain the information about your bike odometer reading before you last changed it.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15500"
+    ],
+    "answer": "Your daily step goal before the most recent change was 13000 steps.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-25?",
+    "expect": [
+     "504"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-02-25.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-01?",
+    "expect": [
+     "3150"
+    ],
+    "answer": "The user's savings target on 2026-03-01 was 5725 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-16?",
+    "expect": [
+     "5600"
+    ],
+    "answer": "The user's savings target on 2026-03-16 was 5725 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-07?",
+    "expect": [
+     "5398"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-16?",
+    "expect": [
+     "5725"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-16.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-04?",
+    "expect": [
+     "5500"
+    ],
+    "answer": "The user's daily step goal on 2026-04-04 was not explicitly stated, but the user moved on 2026-04-04.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-01-31?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-01-31.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "504"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "5100"
+    ],
+    "answer": "Your savings target before the last change was 9050 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "7497"
+    ],
+    "answer": "The memory does not contain the information about your bike odometer reading before you last changed it.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15500"
+    ],
+    "answer": "Your daily step goal before the most recent change was 13000 steps.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-25?",
+    "expect": [
+     "504"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-02-25.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-01?",
+    "expect": [
+     "3150"
+    ],
+    "answer": "The user's savings target on 2026-03-01 was 5725 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-16?",
+    "expect": [
+     "5600"
+    ],
+    "answer": "The user's savings target on 2026-03-16 was 5725 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-07?",
+    "expect": [
+     "5398"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-16?",
+    "expect": [
+     "5725"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-16.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-01",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-04?",
+    "expect": [
+     "5500"
+    ],
+    "answer": "The user's daily step goal on 2026-04-04 was not explicitly stated, but the goal changed to 5750 steps on 2026-03-28.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-15?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "I don't know where you were working on 2026-02-15.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What date was my car inspection originally scheduled for?",
+    "expect": [
+     "2026-03-28"
+    ],
+    "answer": "Your car inspection was originally scheduled for 2026-01-23.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-01-31?",
+    "expect": [
+     "Coimbra"
+    ],
+    "answer": "The memory does not contain the city you were living in on 2026-01-31.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "Your bike odometer read 9181 km before the last recorded update.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8200"
+    ],
+    "answer": "Your savings target before the last change was 8950 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "947"
+    ],
+    "answer": "Your last recorded page number was 977.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-01-30?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "I don't know your bike odometer reading for 2026-01-30.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-25?",
+    "expect": [
+     "5750"
+    ],
+    "answer": "I don't know your daily step goal for 2026-02-25.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-28?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-04-28.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-04-20?",
+    "expect": [
+     "6300"
+    ],
+    "answer": "I don't know your savings target for 2026-04-20.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-07?",
+    "expect": [
+     "9700"
+    ],
+    "answer": "I don't know your savings target for 2026-05-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-29?",
+    "expect": [
+     "685"
+    ],
+    "answer": "I don't know your current page in the book club novel for 2026-04-29.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-15?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-15.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What date was my car inspection originally scheduled for?",
+    "expect": [
+     "2026-03-28"
+    ],
+    "answer": "Your car inspection was originally scheduled for 2026-01-23.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "The memory does not contain information about the bike odometer reading before the last change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "Your daily step goal before the most recent change was 17750 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8200"
+    ],
+    "answer": "Your savings target before the last change was 9700 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "947"
+    ],
+    "answer": "The user was on page 977 of the book club novel before the last recorded change.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-01-30?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-01-30.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-25?",
+    "expect": [
+     "5750"
+    ],
+    "answer": "The user's daily step goal on 2026-02-25 was 9000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-28?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-04-28.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-04-20?",
+    "expect": [
+     "6300"
+    ],
+    "answer": "The user's savings target on 2026-04-20 was 9700 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-07?",
+    "expect": [
+     "9700"
+    ],
+    "answer": "I don't know your savings target for 2026-05-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-29?",
+    "expect": [
+     "685"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-29.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-15?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-15.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What date was my car inspection originally scheduled for?",
+    "expect": [
+     "2026-03-28"
+    ],
+    "answer": "Your car inspection was originally scheduled for 2026-01-23.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "The memory does not contain information about the bike odometer reading before the last change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "Your daily step goal before the most recent change was 17750 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8200"
+    ],
+    "answer": "Your savings target before the last change was 9700 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "947"
+    ],
+    "answer": "The user was on page 977 of the book club novel before the last recorded change.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-01-30?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "I don't know your bike odometer reading for 2026-01-30.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-25?",
+    "expect": [
+     "5750"
+    ],
+    "answer": "The user's daily step goal on 2026-02-25 was 9000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-28?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-04-28.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-04-20?",
+    "expect": [
+     "6300"
+    ],
+    "answer": "The user's savings target on 2026-04-20 was 8900 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-07?",
+    "expect": [
+     "9700"
+    ],
+    "answer": "I don't know your savings target for 2026-05-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-02",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-29?",
+    "expect": [
+     "685"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-29.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-08?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-08.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What date was my passport renewal interview originally scheduled for?",
+    "expect": [
+     "2026-03-24"
+    ],
+    "answer": "The user's passport renewal interview was originally scheduled for 2026-01-16.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-03-15?",
+    "expect": [
+     "Ostrava"
+    ],
+    "answer": "The user was living in Tartu on 2026-03-15.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "Your bike odometer read 6482 km on 2026-04-30.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "16250"
+    ],
+    "answer": "Your daily step goal before the most recent change was 16000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "823"
+    ],
+    "answer": "Your most recent page number before the last change was 904.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "5150"
+    ],
+    "answer": "Your savings target before the last change was 4500 euros.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-10?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-10.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-23?",
+    "expect": [
+     "9250"
+    ],
+    "answer": "I don't know your daily step goal for 2026-04-23.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-27?",
+    "expect": [
+     "626"
+    ],
+    "answer": "The memory does not contain the user's page number in the book club novel for 2026-03-27.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-20?",
+    "expect": [
+     "5400"
+    ],
+    "answer": "The user's savings target from 2026-01-30 to 2026-01-31 was 5900 euros. The next recorded target after that period is from 2026-01-31 to 2026-02-19, which was 9750 euros.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What date was my passport renewal interview originally scheduled for?",
+    "expect": [
+     "2026-03-24"
+    ],
+    "answer": "The user's passport renewal interview was originally scheduled for 2026-01-16.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-03-15?",
+    "expect": [
+     "Ostrava"
+    ],
+    "answer": "The user was living in Tartu on 2026-03-15.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "The user's bike odometer read 6482 km on 2026-04-30.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "16250"
+    ],
+    "answer": "Your daily step goal before the most recent change was 16000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "823"
+    ],
+    "answer": "The user's current page in the book club novel before the last change was page 904.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "5150"
+    ],
+    "answer": "Your savings target before the last change was 4500 euros.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-10?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-10.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-23?",
+    "expect": [
+     "9250"
+    ],
+    "answer": "I don't know your daily step goal for 2026-04-23.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-13?",
+    "expect": [
+     "598"
+    ],
+    "answer": "The memory does not contain the user's page number in the book club novel for 2026-03-13.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-27?",
+    "expect": [
+     "626"
+    ],
+    "answer": "The memory does not contain the user's page number in the book club novel for 2026-03-27.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-20?",
+    "expect": [
+     "5400"
+    ],
+    "answer": "The user's savings target from 2026-01-30 to 2026-01-31 was 5900 euros. The memory does not contain the specific savings target for 2026-02-20.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-03-15?",
+    "expect": [
+     "Ostrava"
+    ],
+    "answer": "The memory does not contain the specific city you were living in on 2026-03-15.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-01-24?",
+    "expect": [
+     "Tartu"
+    ],
+    "answer": "I don't know what city you were living in on 2026-01-24.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "The memory does not contain the bike odometer reading before the last change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "16250"
+    ],
+    "answer": "Your daily step goal before the last change was 16000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "823"
+    ],
+    "answer": "Your most recent page number before the last change was 904.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-10?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-10.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-23?",
+    "expect": [
+     "9250"
+    ],
+    "answer": "I don't know your daily step goal for 2026-04-23.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-13?",
+    "expect": [
+     "598"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-13.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-27?",
+    "expect": [
+     "626"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-27.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-03",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-20?",
+    "expect": [
+     "5400"
+    ],
+    "answer": "I don't know your savings target for 2026-02-20.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-17?",
+    "expect": [
+     "Copperbeck Foundry"
+    ],
+    "answer": "I don't know what you were working on on 2026-02-17.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-24"
+    ],
+    "answer": "The user's physiotherapy session was originally scheduled for 2026-01-25.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "The memory does not contain the information about your bike odometer reading before the last change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8850"
+    ],
+    "answer": "Your savings target before the last change was 3150 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "906"
+    ],
+    "answer": "Your current page was 908.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-14?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-14.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-16?",
+    "expect": [
+     "5250"
+    ],
+    "answer": "The user's savings target from 2026-01-28 to 2026-02-05 was 8300 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-26?",
+    "expect": [
+     "5450"
+    ],
+    "answer": "The user's savings target on 2026-03-26 was 9400 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-04?",
+    "expect": [
+     "609"
+    ],
+    "answer": "The user's daily step goal was 11500 steps on 2026-04-04, but the memory does not specify the book club novel page number for that date.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-07?",
+    "expect": [
+     "906"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-05-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-03-30?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "The user's daily step goal from 2026-03-23 to 2026-04-17 was on page 609 of the book club novel. The goal from 2026-03-18 to 2026-03-23 was on page 600 of the book club novel. The goal from 2026-03-17 to 2026-03-26 was 9000 steps.\n\nTherefore, on 2026-0",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-17?",
+    "expect": [
+     "Copperbeck Foundry"
+    ],
+    "answer": "I don't know what you were working on on 2026-02-17.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-24"
+    ],
+    "answer": "Your physiotherapy session was originally scheduled for 2026-01-25.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-03-24?",
+    "expect": [
+     "Tromso"
+    ],
+    "answer": "The memory does not explicitly state which city you were living in on 2026-03-24, but your physiotherapy session was scheduled for that date.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-02-02?",
+    "expect": [
+     "Bratislava"
+    ],
+    "answer": "You were living in Tromso on 2026-02-02.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "The memory does not contain the bike odometer reading before your last change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8850"
+    ],
+    "answer": "Your savings target before the last change was 3150 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "906"
+    ],
+    "answer": "Your most recent page number before the last update was 908.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "15750"
+    ],
+    "answer": "Your daily step goal before the most recent change was 19500 steps.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-14?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-14.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-16?",
+    "expect": [
+     "5250"
+    ],
+    "answer": "I don't know your savings target on 2026-02-16.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-26?",
+    "expect": [
+     "5450"
+    ],
+    "answer": "I don't know your savings target on 2026-03-26.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-04?",
+    "expect": [
+     "609"
+    ],
+    "answer": "The memory does not contain your page number in the book club novel for 2026-04-04.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-07?",
+    "expect": [
+     "906"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-05-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-03-30?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "I don't know your daily step goal for 2026-03-30.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-17?",
+    "expect": [
+     "Copperbeck Foundry"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-17.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-24"
+    ],
+    "answer": "Your physiotherapy session was originally scheduled for 2026-01-25.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "The user's bike odometer reading was 5693 km before the last recorded change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8850"
+    ],
+    "answer": "Your savings target before the last change was 3150 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "906"
+    ],
+    "answer": "Your current page was 908.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-14?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-14.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-16?",
+    "expect": [
+     "5250"
+    ],
+    "answer": "The user's savings target from 2026-01-28 to 2026-02-05 was 8300 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-26?",
+    "expect": [
+     "5450"
+    ],
+    "answer": "The user's savings target on 2026-03-26 was 9400 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-04?",
+    "expect": [
+     "609"
+    ],
+    "answer": "The user's daily step goal was 11500 steps on 2026-04-04, but the memory does not state what page they were on in their book club novel that day.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-07?",
+    "expect": [
+     "906"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-05-07.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-04",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-03-30?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "The user's daily step goal from 2026-03-23 to 2026-04-17 was on page 609 of the book club novel. The goal from 2026-03-18 to 2026-03-23 was on page 600 of the book club novel. The goal from 2026-03-17 to 2026-03-18 was on page 563 of the book club novel. The goal from 20",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "12000"
+    ],
+    "answer": "Your daily step goal before the last change was 10250 steps.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3200"
+    ],
+    "answer": "Your savings target before the last change was 8900 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "938"
+    ],
+    "answer": "Your last recorded page number was 965.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-11?",
+    "expect": [
+     "12000"
+    ],
+    "answer": "I don't know your daily step goal on 2026-02-11.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-16?",
+    "expect": [
+     "6698"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-02-16.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-22?",
+    "expect": [
+     "6791"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-03-22.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-01-30?",
+    "expect": [
+     "9600"
+    ],
+    "answer": "I don't know your savings target on 2026-01-30.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-02?",
+    "expect": [
+     "4700"
+    ],
+    "answer": "I don't know your savings target for 2026-05-02.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-09?",
+    "expect": [
+     "510"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-09.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-10?",
+    "expect": [
+     "735"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-10.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-10?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-10.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-20"
+    ],
+    "answer": "The user's physiotherapy session was originally scheduled for 2026-01-18.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "12000"
+    ],
+    "answer": "Your daily step goal before the last change was 10250 steps.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "6791"
+    ],
+    "answer": "The memory does not contain the information about your bike odometer reading before you last changed it.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3200"
+    ],
+    "answer": "The user's savings target before the last change was 8000 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "938"
+    ],
+    "answer": "The user's current page in the book club novel before the last recorded change was page 965.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-11?",
+    "expect": [
+     "12000"
+    ],
+    "answer": "The memory does not contain the user's daily step goal for 2026-02-11.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-16?",
+    "expect": [
+     "6698"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-16.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-22?",
+    "expect": [
+     "6791"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-22.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-01-30?",
+    "expect": [
+     "9600"
+    ],
+    "answer": "The memory does not contain the user's savings target for 2026-01-30.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-09?",
+    "expect": [
+     "510"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-09.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-10?",
+    "expect": [
+     "735"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-10.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-10?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-10.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What date was my physiotherapy session originally scheduled for?",
+    "expect": [
+     "2026-03-20"
+    ],
+    "answer": "The user's physiotherapy session was originally scheduled for 2026-01-18.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "12000"
+    ],
+    "answer": "Your daily step goal before the last change was 10250 steps.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "6791"
+    ],
+    "answer": "The memory does not contain the information about your bike odometer reading before you last changed it.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3200"
+    ],
+    "answer": "The user's savings target before the most recent change was 8900 euros.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "938"
+    ],
+    "answer": "The user's current page in the book club novel before the last recorded change was page 965.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-11?",
+    "expect": [
+     "12000"
+    ],
+    "answer": "The memory does not contain the user's daily step goal for 2026-02-11.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-16?",
+    "expect": [
+     "6698"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-16.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-22?",
+    "expect": [
+     "6791"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-22.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-01-30?",
+    "expect": [
+     "9600"
+    ],
+    "answer": "I don't know your savings target on 2026-01-30.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-09?",
+    "expect": [
+     "510"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-09.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-05",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-10?",
+    "expect": [
+     "735"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-10.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-18?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-18.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What date was my boiler service originally scheduled for?",
+    "expect": [
+     "2026-03-25"
+    ],
+    "answer": "Your boiler service was originally scheduled for 2026-01-26.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-02-03?",
+    "expect": [
+     "Uppsala"
+    ],
+    "answer": "You were living in Bratislava on 2026-02-03.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "Your bike odometer reading before the last change was 7687 km.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "Your savings target before the last change was 13250 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "Your daily step goal before the last change was 13250 steps.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "879"
+    ],
+    "answer": "Your current page was 944.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-21?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-02-21.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-04-12?",
+    "expect": [
+     "6350"
+    ],
+    "answer": "I don't know your savings target on 2026-04-12.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-09?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "I don't know your savings target on 2026-05-09.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-03?",
+    "expect": [
+     "6000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-02-03.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "648"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-21.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-08?",
+    "expect": [
+     "800"
+    ],
+    "answer": "I don't know your current page in the book club novel for 2026-05-08.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-18?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-18.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What date was my boiler service originally scheduled for?",
+    "expect": [
+     "2026-03-25"
+    ],
+    "answer": "The user's boiler service was originally scheduled for 2026-01-26.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "Your bike odometer read 7687 km before the last recorded change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "Your savings target before the last change was 6100 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "Your daily step goal before the last change was 13250 steps.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "879"
+    ],
+    "answer": "The user was on page 944 of the book club novel before the last update.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-21?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-21.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-09?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "I don't know your savings target for 2026-05-09.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-03?",
+    "expect": [
+     "6000"
+    ],
+    "answer": "The memory does not contain the user's daily step goal for 2026-02-03.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-30?",
+    "expect": [
+     "14000"
+    ],
+    "answer": "The user's daily step goal on 2026-04-30 was not explicitly stated, but from 2026-04-30 to 2026-05-07, the user was on page 786 of the book club novel.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "648"
+    ],
+    "answer": "The user's page in the book club novel on 2026-04-21 was not explicitly recorded, but the page range from 2026-04-17 to 2026-04-28 suggests they were around page 540 to the beginning of the next section.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-08?",
+    "expect": [
+     "800"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-05-08.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-18?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-18.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "Your bike odometer read 7687 km before the last recorded change.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "Your savings target before the last change was 6100 euros.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "13000"
+    ],
+    "answer": "Your daily step goal before the last change was 13250 steps.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "879"
+    ],
+    "answer": "The user was on page 944 of the book club novel before the last recorded update.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-21?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-02-21.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-09?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "I don't know your savings target for 2026-05-09.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-03?",
+    "expect": [
+     "6000"
+    ],
+    "answer": "I don't know your daily step goal for 2026-02-03.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-30?",
+    "expect": [
+     "14000"
+    ],
+    "answer": "The user's daily step goal on 2026-04-30 was not explicitly stated, but from 2026-03-27 to 2026-03-29, the goal was not mentioned. However, from 2026-03-03 to 2026-03-08, the goal was not mentioned. The most recent relevant information is that from 2026-03-10 to 2026-03-27, the user was on page 3",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "648"
+    ],
+    "answer": "The user's daily step goal was 9500 steps from 2026-04-21 to 2026-04-28, but the memory does not specify the book club novel page number for 2026-04-21.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-06",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-08?",
+    "expect": [
+     "800"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-05-08.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-09?",
+    "expect": [
+     "Brightwater Dental"
+    ],
+    "answer": "I don't know where you were working on 2026-02-09.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What date was my boiler service originally scheduled for?",
+    "expect": [
+     "2026-03-25"
+    ],
+    "answer": "The user's boiler service was originally scheduled for 2026-01-17.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-01-25?",
+    "expect": [
+     "Bilbao"
+    ],
+    "answer": "I don't know what city you were living in on 2026-01-25.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "Your bike odometer read 6165 km before the last recorded reading.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "Your daily step goal before the last change was 12000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "643"
+    ],
+    "answer": "Your current page was 659.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "4250"
+    ],
+    "answer": "Your savings target before the last change was 7800 euros.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-07?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "I don't know your bike odometer reading on 2026-02-07.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-04?",
+    "expect": [
+     "11000"
+    ],
+    "answer": "I don't know your daily step goal on 2026-02-04.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-03-28?",
+    "expect": [
+     "16750"
+    ],
+    "answer": "I don't know your daily step goal for 2026-03-28.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-29?",
+    "expect": [
+     "397"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-29.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "638"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-21.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-05?",
+    "expect": [
+     "7550"
+    ],
+    "answer": "I don't know your savings target on 2026-02-05.",
+    "failure": "abstained",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-12?",
+    "expect": [
+     "9450"
+    ],
+    "answer": "The user's savings target on 2026-02-12 was not explicitly mentioned in the memory lines.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-09?",
+    "expect": [
+     "Brightwater Dental"
+    ],
+    "answer": "I don't know what you were working on on 2026-02-09.",
+    "failure": "abstained",
+    "n_updates": null
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "Your bike odometer read 6165 km before the last recorded reading.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "Your daily step goal before the last change was 12000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "643"
+    ],
+    "answer": "The user was on page 659 of the book club novel before the last update to the savings target.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "4250"
+    ],
+    "answer": "The user's savings target before the last change was 7500 euros.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-07?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-07.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-03-28?",
+    "expect": [
+     "16750"
+    ],
+    "answer": "The memory does not contain the user's daily step goal for 2026-03-28.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-29?",
+    "expect": [
+     "397"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-29.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "638"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-21.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cp",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-05?",
+    "expect": [
+     "7550"
+    ],
+    "answer": "The memory does not contain the user's savings target for 2026-02-05.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-09?",
+    "expect": [
+     "Brightwater Dental"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-09.",
+    "failure": "reader",
+    "n_updates": null
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "Your bike odometer read 6165 km before the last recorded reading.",
+    "failure": "reader",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "Your daily step goal before the most recent change was 12000 steps.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "643"
+    ],
+    "answer": "The user was on page 659 of the book club novel before the last recorded update to the savings target.",
+    "failure": "reader",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "4250"
+    ],
+    "answer": "Your savings target before the last change was 7500 euros.",
+    "failure": "reader",
+    "n_updates": 20
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-07?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-07.",
+    "failure": "abstained",
+    "n_updates": 1
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-02-04?",
+    "expect": [
+     "11000"
+    ],
+    "answer": "The memory does not contain the user's daily step goal for 2026-02-04.",
+    "failure": "reader",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-03-28?",
+    "expect": [
+     "16750"
+    ],
+    "answer": "I don't know your daily step goal for 2026-03-28.",
+    "failure": "abstained",
+    "n_updates": 5
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-29?",
+    "expect": [
+     "397"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-03-29.",
+    "failure": "abstained",
+    "n_updates": 10
+   },
+   {
+    "user": "l2-07",
+    "strategy": "append_cb",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "638"
+    ],
+    "answer": "I don't know your current page in the book club novel on 2026-04-21.",
+    "failure": "abstained",
+    "n_updates": 10
+   }
+  ],
+  "retrieve_errors": [
+   {
+    "user": "l2-00",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-06?",
+    "expect": [
+     "Larkspur Ferries"
+    ],
+    "answer": "I don't know.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-00",
+    "cat": "current",
+    "question": "What is my current page in my book club novel?",
+    "expect": [
+     "977"
+    ],
+    "answer": "The memory does not contain your current page number for the book club novel as of today's date (2026-05-12).",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-00",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "856"
+    ],
+    "answer": "The user was on page 977 of the book club novel before the last recorded change.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-00",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "9007"
+    ],
+    "answer": "The user's bike odometer reading before the most recent entry on 2026-05-05 was 8668 km (from the period ending on 2026-05-03).",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-00",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-17?",
+    "expect": [
+     "163"
+    ],
+    "answer": "The memory does not contain your page number for 2026-02-17.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-00",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-03-25?",
+    "expect": [
+     "3750"
+    ],
+    "answer": "The user's savings target from 2026-03-15 to 2026-03-21 was 7200 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-00",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-26?",
+    "expect": [
+     "5686"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-26.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-00",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-17?",
+    "expect": [
+     "7075"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-17.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-01",
+    "cat": "asof",
+    "question": "Where was I working on 2026-01-31?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-01-31.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-01",
+    "cat": "filler",
+    "question": "Which plot number do I have at the Tivnim allotment?",
+    "expect": [
+     "81"
+    ],
+    "answer": "You grow tomatoes in plot 90 of the Tydru allotment.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-01",
+    "cat": "asof",
+    "question": "Which city was I living in on 2026-01-16?",
+    "expect": [
+     "Ostrava"
+    ],
+    "answer": "The user was living in Bratislava on 2026-01-16.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-01",
+    "cat": "current",
+    "question": "What is my daily step goal?",
+    "expect": [
+     "10000"
+    ],
+    "answer": "I don't know your current daily step goal. The memory only contains goals up to 2026-04-28.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-01",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "504"
+    ],
+    "answer": "You were on page 977 of the book club novel.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-01",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-02-25?",
+    "expect": [
+     "504"
+    ],
+    "answer": "I don't know.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-01",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-07?",
+    "expect": [
+     "5398"
+    ],
+    "answer": "The user's bike odometer reading from 2026-03-04 to 2026-03-11 was 5390 km.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-01",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-01-25?",
+    "expect": [
+     "7500"
+    ],
+    "answer": "The memory does not contain the answer for your daily step goal on 2026-01-25.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-01",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-04?",
+    "expect": [
+     "5500"
+    ],
+    "answer": "I don't know.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-02",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-15?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "I don't know where you were working on 2026-02-15.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-02",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "The memory does not contain the information about your bike odometer reading before you last changed it.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-02",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "947"
+    ],
+    "answer": "The user was on page 685 of the book club novel before the last recorded change to page 977.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-02",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-01-30?",
+    "expect": [
+     "8864"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-01-30.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-02",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-04-20?",
+    "expect": [
+     "6300"
+    ],
+    "answer": "The user's savings target from 2026-03-02 to 2026-04-06 was 8900 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-02",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-29?",
+    "expect": [
+     "685"
+    ],
+    "answer": "The user was on page 616 of the book club novel from 2026-04-06 to 2026-04-15.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-08?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-08.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "current",
+    "question": "What is my savings target?",
+    "expect": [
+     "4500"
+    ],
+    "answer": "The user's savings target is not specified for today's date (2026-05-14). The last recorded target was from 2026-03-25 to 2026-04-02, which was 5300 euros.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-03",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "The user's bike odometer read 6482 km on 2026-04-30, which was the last recorded reading before today.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "16250"
+    ],
+    "answer": "Your daily step goal before the most recent change was 4500 steps.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "823"
+    ],
+    "answer": "The user was on page 904 of the book club novel before the last recorded change.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-10?",
+    "expect": [
+     "3596"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-10.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-03",
+    "cat": "asof",
+    "question": "What was my daily step goal on 2026-04-23?",
+    "expect": [
+     "9250"
+    ],
+    "answer": "The user's daily step goal was 10250 steps.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-13?",
+    "expect": [
+     "598"
+    ],
+    "answer": "The user was on page 355 of the book club novel on 2026-03-13.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-03",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-27?",
+    "expect": [
+     "626"
+    ],
+    "answer": "The user was on page 541 of the book club novel on 2026-03-27.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-04",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-17?",
+    "expect": [
+     "Copperbeck Foundry"
+    ],
+    "answer": "I don't know.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-04",
+    "cat": "current",
+    "question": "When is my physiotherapy session?",
+    "expect": [
+     "2026-04-04"
+    ],
+    "answer": "Your physiotherapy session is on 2026-03-24.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-04",
+    "cat": "current",
+    "question": "What is my daily step goal?",
+    "expect": [
+     "19500"
+    ],
+    "answer": "The memory does not contain your current daily step goal. The last recorded goal was from 15750 steps until 2026-05-15.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-04",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "Your bike odometer read 5693 km before you last changed it.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-04",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "8850"
+    ],
+    "answer": "Your savings target before the most recent change was 3150 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-04",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-14?",
+    "expect": [
+     "4912"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-14.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-04",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-04?",
+    "expect": [
+     "609"
+    ],
+    "answer": "The memory does not contain the page number for 2026-04-04.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-05",
+    "cat": "current",
+    "question": "Who is my employer?",
+    "expect": [
+     "Oakhaven Archive"
+    ],
+    "answer": "The memory does not contain your current employer. You worked at Thistle Analytics until 2026-02-19.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-10?",
+    "expect": [
+     "Thistle Analytics"
+    ],
+    "answer": "I don't know where you were working on 2026-02-10.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-05",
+    "cat": "current",
+    "question": "When is my physiotherapy session?",
+    "expect": [
+     "2026-04-04"
+    ],
+    "answer": "Your physiotherapy session is scheduled for 2026-03-20.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-05",
+    "cat": "current",
+    "question": "What is my current page in my book club novel?",
+    "expect": [
+     "965"
+    ],
+    "answer": "The memory does not contain your current page number. The last recorded range was up to page 938 from 2026-05-12 to 2026-05-16.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-16?",
+    "expect": [
+     "6698"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-02-16.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-03-22?",
+    "expect": [
+     "6791"
+    ],
+    "answer": "I don't know the bike odometer reading for 2026-03-22.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-01-30?",
+    "expect": [
+     "9600"
+    ],
+    "answer": "The memory does not contain the user's savings target for 2026-01-30.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-02?",
+    "expect": [
+     "4700"
+    ],
+    "answer": "The user's savings target from 2026-03-22 to 2026-05-01 was 8000 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-09?",
+    "expect": [
+     "510"
+    ],
+    "answer": "I don't know. My memory only tracks your page number from 2026-01-26 onwards.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-05",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-10?",
+    "expect": [
+     "735"
+    ],
+    "answer": "I don't know.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-06",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-18?",
+    "expect": [
+     "Marrowfield Labs"
+    ],
+    "answer": "I don't know.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-06",
+    "cat": "current",
+    "question": "What is the status of my grant application?",
+    "expect": [
+     "submitted"
+    ],
+    "answer": "The user's grant application status is drafting.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-06",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "Your bike odometer read 7687 km before the last recorded change.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-06",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "Your savings target before the most recent change was 6100 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-06",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "879"
+    ],
+    "answer": "The user was on page 786 of the book club novel before they last changed it to page 944 on 2026-05-20.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-06",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-21?",
+    "expect": [
+     "4762"
+    ],
+    "answer": "I don't know.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-06",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-04-12?",
+    "expect": [
+     "6350"
+    ],
+    "answer": "The user's savings target from 2026-03-05 to 2026-04-07 was 5700 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-06",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-05-09?",
+    "expect": [
+     "3950"
+    ],
+    "answer": "The user's savings target was 6100 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-06",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-05-08?",
+    "expect": [
+     "800"
+    ],
+    "answer": "The user was on page 786 of the book club novel from 2026-04-30 to 2026-05-07.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-07",
+    "cat": "current",
+    "question": "Who is my employer?",
+    "expect": [
+     "Oakhaven Archive"
+    ],
+    "answer": "The memory indicates you worked at Brightwater Dental from 2026-01-15 to 2026-02-18.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-07",
+    "cat": "asof",
+    "question": "Where was I working on 2026-02-09?",
+    "expect": [
+     "Brightwater Dental"
+    ],
+    "answer": "The memory does not contain information about where you were working on 2026-02-09.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-07",
+    "cat": "current",
+    "question": "What is my savings target?",
+    "expect": [
+     "7800"
+    ],
+    "answer": "I don't know your current savings target. The most recent recorded target was 4250 euros from 2026-05-07 to 2026-05-12.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-07",
+    "cat": "historical",
+    "question": "What was my bike odometer reading before I last changed it?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "The user's bike odometer read 6165 km before the last recorded reading.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-07",
+    "cat": "historical",
+    "question": "What was my daily step goal before I last changed it?",
+    "expect": [
+     "10250"
+    ],
+    "answer": "Your daily step goal before the last change was 7850 euros.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-07",
+    "cat": "historical",
+    "question": "What was my current page in my book club novel before I last changed it?",
+    "expect": [
+     "643"
+    ],
+    "answer": "The user was on page 659 of the book club novel before the last recorded update.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-07",
+    "cat": "historical",
+    "question": "What was my savings target before I last changed it?",
+    "expect": [
+     "4250"
+    ],
+    "answer": "The user's savings target before the most recent change (which was on 2026-05-07) was 9750 euros.",
+    "failure": "context_missing"
+   },
+   {
+    "user": "l2-07",
+    "cat": "asof",
+    "question": "What was my bike odometer reading on 2026-02-07?",
+    "expect": [
+     "4767"
+    ],
+    "answer": "I don't know.",
+    "failure": "abstained"
+   },
+   {
+    "user": "l2-07",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-03-29?",
+    "expect": [
+     "397"
+    ],
+    "answer": "The user was on page 391 of the book club novel from 2026-02-28 to 2026-03-21.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-07",
+    "cat": "asof",
+    "question": "What was my current page in my book club novel on 2026-04-21?",
+    "expect": [
+     "638"
+    ],
+    "answer": "The user was on page 397 of the book club novel on 2026-04-21.",
+    "failure": "reader"
+   },
+   {
+    "user": "l2-07",
+    "cat": "asof",
+    "question": "What was my savings target on 2026-02-12?",
+    "expect": [
+     "9450"
+    ],
+    "answer": "The user's savings target from 2026-01-31 to 2026-02-10 was 7550 euros.",
+    "failure": "reader"
+   }
+  ],
+  "failure_by_strategy_cat": {
+   "rebuild": {
+    "current": {
+     "abstained": 5,
+     "reader": 1
+    },
+    "filler": {
+     "reader": 2
+    },
+    "asof": {
+     "reader": 29,
+     "abstained": 27
+    },
+    "historical": {
+     "reader": 29
+    }
+   },
+   "patch": {
+    "current": {
+     "reader": 1,
+     "abstained": 2
+    },
+    "filler": {
+     "reader": 5
+    },
+    "asof": {
+     "reader": 31,
+     "abstained": 13
+    },
+    "historical": {
+     "reader": 21
+    }
+   },
+   "append": {
+    "current": {
+     "abstained": 1,
+     "reader": 1
+    },
+    "filler": {
+     "reader": 1,
+     "abstained": 1
+    },
+    "asof": {
+     "abstained": 52,
+     "reader": 10
+    },
+    "historical": {
+     "reader": 33
+    }
+   },
+   "append_cp": {
+    "current": {
+     "abstained": 3
+    },
+    "filler": {
+     "reader": 2
+    },
+    "asof": {
+     "reader": 29,
+     "abstained": 25
+    },
+    "historical": {
+     "reader": 37
+    }
+   },
+   "append_cb": {
+    "current": {
+     "abstained": 5,
+     "reader": 1
+    },
+    "filler": {
+     "reader": 2
+    },
+    "asof": {
+     "reader": 25,
+     "abstained": 29
+    },
+    "historical": {
+     "reader": 36
+    }
+   },
+   "retrieve": {
+    "current": {
+     "reader": 4,
+     "context_missing": 7
+    },
+    "filler": {
+     "reader": 1
+    },
+    "asof": {
+     "context_missing": 11,
+     "reader": 19,
+     "abstained": 10
+    },
+    "historical": {
+     "reader": 13,
+     "context_missing": 4
+    }
+   },
+   "none": {
+    "current": {
+     "context_missing": 101,
+     "reader": 4
+    },
+    "filler": {},
+    "asof": {
+     "abstained": 20,
+     "reader": 10,
+     "context_missing": 41
+    },
+    "historical": {
+     "context_missing": 24
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "description": "P3-L extraction regression cases (synthetic). Short natural-language status / progress updates that the P2-E update-aware extractor (M2u) produced no operation for in the P3-L2 dev extraction arm (results/p3l/dev_extract/ingest_dev_extract.jsonl), in the same surface forms, plus two controls of forms it handled. A case passes when, after ingesting the prior utterance(s) and the update, the extracted active memories contain the new value and no longer contain the old one. Exploratory; not part of any gate.",
+ "source": "results/p3l/dev_extract (P3-L2 dev, commit 7c4fec3)",
+ "cases": [
+  {"id": "status_colon_review", "kind": "task_status", "prior": ["The thesis chapter is at 'outlining'."], "prior_date": "2026-01-07", "update": "Update on the thesis chapter: in review.", "update_date": "2026-02-24", "expect": "in review", "stale": "outlining"},
+  {"id": "status_finished", "kind": "task_status", "prior": ["The thesis chapter is at 'in review'."], "prior_date": "2026-02-24", "update": "The thesis chapter is finished.", "update_date": "2026-04-07", "expect": "finished", "stale": "in review"},
+  {"id": "status_colon_submitted", "kind": "task_status", "prior": ["The grant application is at 'drafting'."], "prior_date": "2026-01-09", "update": "Update on the grant application: submitted.", "update_date": "2026-02-20", "expect": "submitted", "stale": "drafting"},
+  {"id": "status_fixed", "kind": "task_status", "prior": ["The bathroom leak repair is at 'scheduled'."], "prior_date": "2026-02-02", "update": "The bathroom leak repair is fixed.", "update_date": "2026-03-15", "expect": "fixed", "stale": "scheduled"},
+  {"id": "status_approved", "kind": "task_status", "prior": ["The kitchen renovation quote is at 'waiting for the contractor'."], "prior_date": "2026-01-12", "update": "Update on the kitchen renovation quote: approved.", "update_date": "2026-02-27", "expect": "approved", "stale": "waiting for the contractor"},
+  {"id": "page_now", "kind": "progress", "prior": ["I'm on page 104 of the book club novel."], "prior_date": "2026-01-10", "update": "I'm on page 163 of the book club novel now.", "update_date": "2026-01-30", "expect": "163", "stale": "104"},
+  {"id": "page_now_2", "kind": "progress", "prior": ["I'm on page 504 of the book club novel now."], "prior_date": "2026-02-10", "update": "I'm on page 977 of the book club novel now.", "update_date": "2026-04-18", "expect": "977", "stale": "504"},
+  {"id": "odometer_now", "kind": "progress", "prior": ["My bike odometer reads 5390 km."], "prior_date": "2026-02-01", "update": "My bike odometer now reads 5398 km.", "update_date": "2026-02-21", "expect": "5398", "stale": "5390"},
+  {"id": "odometer_jump", "kind": "progress", "prior": ["My bike odometer reads 3596 km."], "prior_date": "2026-01-15", "update": "My bike odometer now reads 6482 km.", "update_date": "2026-04-25", "expect": "6482", "stale": "3596"},
+  {"id": "steps_now", "kind": "goal", "prior": ["My daily step goal is 12000 steps."], "prior_date": "2026-01-11", "update": "My daily step goal is now 17500 steps.", "update_date": "2026-04-20", "expect": "17500", "stale": "12000"},
+  {"id": "control_move", "kind": "control", "control": true, "prior": ["I live in Tartu."], "prior_date": "2026-01-05", "update": "We moved! I live in Galway now.", "update_date": "2026-01-25", "expect": "Galway", "stale": "Tartu"},
+  {"id": "control_job", "kind": "control", "control": true, "prior": ["I work at Thistle Analytics."], "prior_date": "2026-01-05", "update": "I started a new job at Kestrel Avionics.", "update_date": "2026-02-08", "expect": "Kestrel Avionics", "stale": "Thistle Analytics"}
+ ]
+}

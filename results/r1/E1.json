@@ -1,0 +1,1630 @@
+{
+ "plan": "E1",
+ "n": 78,
+ "agree": 78,
+ "agreement": 1.0,
+ "tamper": {
+  "recheck_ok_after_tamper": false,
+  "state_ok_after_tamper": false
+ },
+ "rows": [
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B0",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B0",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B0",
+   "point": "post_durable",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B1",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B1",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B1",
+   "point": "post_durable",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B3",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B3",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B3",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B4",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B4",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B4",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B5",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B5",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "outbox",
+   "strategy": "B5",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "none",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "dup",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "omit",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "collateral",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 1,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "dup_and_omit",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "unclaimed",
+   "label": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "none",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "dup",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "omit",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "collateral",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 1,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "outbox",
+   "how": "dup_and_omit",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B0",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B0",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B0",
+   "point": "post_durable",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B1",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B1",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B1",
+   "point": "post_durable",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B3",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B3",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B3",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B4",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B4",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B4",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B5",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B5",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "kv",
+   "strategy": "B5",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "none",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "dup",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "omit",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "collateral",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 1,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "dup_and_omit",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "unclaimed",
+   "label": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "none",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "dup",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "omit",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "collateral",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 1,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "kv",
+   "how": "dup_and_omit",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B0",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B0",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B0",
+   "point": "post_durable",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B1",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B1",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B1",
+   "point": "post_durable",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B3",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B3",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B3",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B4",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B4",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B4",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B5",
+   "point": "pre_dispatch",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B5",
+   "point": "post_effect_pre_ack",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "agent",
+   "family": "file",
+   "strategy": "B5",
+   "point": "post_durable",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "none",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "dup",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "omit",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "collateral",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 1,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "dup_and_omit",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "unclaimed",
+   "label": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "none",
+   "label": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "dup",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "omit",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "collateral",
+   "label": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0
+   },
+   "got": {
+    "category": "completed_but_wrong",
+    "duplicates": 0,
+    "omissions": 0,
+    "collateral": 1,
+    "state_ok": true,
+    "recheck_ok": true
+   },
+   "agree": true
+  },
+  {
+   "kind": "constructed",
+   "family": "file",
+   "how": "dup_and_omit",
+   "label": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1
+   },
+   "got": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true
+   },
+   "agree": true
+  }
+ ],
+ "pass": true
+}

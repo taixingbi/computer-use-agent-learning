@@ -1,0 +1,29 @@
+{"t": 1798333390.969826, "phase": "warmup", "src": "orchestrator", "event": "phase"}
+{"t": 1798333390.969895, "phase": "baseline", "src": "orchestrator", "event": "phase"}
+{"t": 1798333401.28301, "phase": "baseline", "src": "stressor", "event": "ready", "pid": 63314, "swap0_mb": 2208.8125, "cfg": {"tick_s": 0.1, "touch_period_s": 1.0, "grow_floor_mb": 4608.0, "release_floor_mb": 4352.0, "max_swap_growth_mb": 64.0, "max_life_s": 420.0, "max_blocks_per_tick": 4, "cap_mb": 4096.0, "heartbeat": "heartbeat.txt", "controller": {"W": 12.0}}}
+{"t": 1798333401.843429, "phase": "control", "src": "orchestrator", "event": "phase"}
+{"t": 1798333402.285215, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.9, "headroom_mb": 5619.9, "touch_ms": 0.0}
+{"t": 1798333403.3707242, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.7, "headroom_mb": 5619.7, "touch_ms": 0.0}
+{"t": 1798333404.4448361, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.6, "headroom_mb": 5619.6, "touch_ms": 0.0}
+{"t": 1798333405.542376, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5619.5, "touch_ms": 0.0}
+{"t": 1798333406.634838, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5619.6, "touch_ms": 0.0}
+{"t": 1798333407.72119, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5619.8, "touch_ms": 0.0}
+{"t": 1798333408.812809, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.2, "touch_ms": 0.0}
+{"t": 1798333409.886582, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.5, "touch_ms": 0.0}
+{"t": 1798333410.985203, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.5, "touch_ms": 0.0}
+{"t": 1798333412.067015, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.6, "touch_ms": 0.0}
+{"t": 1798333413.164392, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.1, "touch_ms": 0.0}
+{"t": 1798333414.253641, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.2, "touch_ms": 0.0}
+{"t": 1798333414.353617, "phase": "settle", "src": "orchestrator", "event": "phase"}
+{"t": 1798333415.336968, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5620.0, "touch_ms": 0.0}
+{"t": 1798333416.431925, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5619.5, "headroom_mb": 5619.8, "touch_ms": 0.0}
+{"t": 1798333416.967704, "phase": "settle", "src": "stressor", "event": "action", "action": "allocate", "y_mb": 5619.5, "headroom_mb": 5619.6, "held_mb": 0, "target_before": 0.0, "target_mb": 256.0}
+{"t": 1798333417.4541912, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.5, "headroom_mb": 5363.6, "touch_ms": 4.0}
+{"t": 1798333418.540522, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.6, "headroom_mb": 5419.9, "touch_ms": 5.7}
+{"t": 1798333419.50586, "phase": "window", "src": "orchestrator", "event": "phase"}
+{"t": 1798333419.636239, "phase": "window", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.6, "headroom_mb": 5477.3, "touch_ms": 8.2}
+{"t": 1798333420.746958, "phase": "window", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.6, "headroom_mb": 5477.4, "touch_ms": 0.6}
+{"t": 1798333421.8329542, "phase": "window", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.6, "headroom_mb": 5477.5, "touch_ms": 0.6}
+{"t": 1798333422.935594, "phase": "window", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.6, "headroom_mb": 5476.8, "touch_ms": 0.6}
+{"t": 1798333424.030709, "phase": "window", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5363.6, "headroom_mb": 5477.3, "touch_ms": 0.7}
+{"t": 1798333424.910152, "phase": "window", "src": "orchestrator", "event": "abort", "reason": "stressor exited unexpectedly (rc -9)"}

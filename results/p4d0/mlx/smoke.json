@@ -1,0 +1,186 @@
+{
+ "model": "gemma-4-E4B-it-MLX-4bit (LM Studio copy, read-only)",
+ "mlx": "0.32.5",
+ "smoke": true,
+ "suffix": 64,
+ "decode": 16,
+ "mem_after_load": {
+  "active_mb": 6485.6844120025635,
+  "allocator_cache_mb": 0.0,
+  "footprint_mb": 8381.240669250488,
+  "resident_mb": 5544.109375,
+  "disk_written_mb": 0.015625,
+  "logical_writes_mb": 0.15625762939453125
+ },
+ "trials": [
+  {
+   "L": 1024,
+   "rep": 0,
+   "prefill_s": 0.934627000009641,
+   "state_mb": 56.0,
+   "active_delta_mb": 56.5,
+   "footprint_delta_mb": 56.5625,
+   "file_mb": 56.00496578216553,
+   "offload_write_s": 0.07764341705478728,
+   "logical_release_active_drop_mb": 56.5,
+   "logical_release_footprint_drop_mb": -24.140762329101562,
+   "allocator_cache_after_release_mb": 84.5,
+   "os_footprint_drop_after_clear_mb": 60.453125,
+   "active_drop_after_clear_mb": 56.5,
+   "cold1_verified": true,
+   "restore_cold_unverified_s": 0.015613541007041931,
+   "cold2_verified": true,
+   "restore_cold_verified_s": 0.04417704197112471,
+   "footprint_after_restore_delta_mb": 63.515625,
+   "recompute_prefill_s": 0.9118124999804422,
+   "greedy_identical": true,
+   "max_abs_logit_delta": 0.0,
+   "recompute_s": 0.9118124999804422,
+   "restore_over_recompute_verified": 0.048449699880262966
+  }
+ ],
+ "allocator_reuse": {
+  "first_footprint_delta_mb": 1172.1875,
+  "after_evict_no_clear": {
+   "active_drop_mb": 56.5,
+   "allocator_cache_mb": 1171.3243942260742,
+   "footprint_drop_mb": 0.0
+  },
+  "second_state_footprint_delta_mb": -1.609375,
+  "after_clear_footprint_vs_start_mb": -0.734375
+ },
+ "isolation": {
+  "n": 2,
+  "L": 1024,
+  "keep_all_footprint_delta_mb": 111.375,
+  "keep_all_state_mb": 112.0,
+  "offload_all_footprint_drop_mb": 86.87495422363281,
+  "restore_order": [
+   0,
+   1
+  ],
+  "results": [
+   {
+    "k": 0,
+    "identical_to_own": true,
+    "max_abs_logit_delta": 0.0,
+    "matches_other_refs": []
+   },
+   {
+    "k": 1,
+    "identical_to_own": true,
+    "max_abs_logit_delta": 0.0,
+    "matches_other_refs": []
+   }
+  ],
+  "pass": true
+ },
+ "amplification": {
+  "L": 1024,
+  "rounds": 2,
+  "naive": {
+   "file_bytes_written_mb": 112.00993156433105,
+   "proc_disk_written_mb": 112.015625,
+   "state_mb": 56.0
+  },
+  "skip_clean": {
+   "file_bytes_written_mb": 56.00496578216553,
+   "proc_disk_written_mb": 56.0078125,
+   "state_mb": 56.0
+  },
+  "dirty_append": [
+   {
+    "append_tokens": 128,
+    "state_growth_mb": -13.0390625,
+    "written_mb": 42.96583843231201
+   },
+   {
+    "append_tokens": 128,
+    "state_growth_mb": 2.0,
+    "written_mb": 44.96583843231201
+   },
+   {
+    "append_tokens": 128,
+    "state_growth_mb": 2.0,
+    "written_mb": 46.965840339660645
+   }
+  ],
+  "naive_over_skip_ratio": 2.0
+ },
+ "failures": {
+  "cases": {
+   "missing_verify1": {
+    "verify": true,
+    "restore_raised": "missing",
+    "recompute_s": 0.92347354197409,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   },
+   "missing_verify0": {
+    "verify": false,
+    "restore_raised": "missing",
+    "recompute_s": 0.9238347500795498,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   },
+   "truncated_verify1": {
+    "verify": true,
+    "restore_raised": "corrupt",
+    "recompute_s": 0.9250719170086086,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   },
+   "truncated_verify0": {
+    "verify": false,
+    "restore_raised": "corrupt",
+    "recompute_s": 0.9296808749204502,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   },
+   "bitflip_verify1": {
+    "verify": true,
+    "restore_raised": "corrupt",
+    "recompute_s": 0.9281390419928357,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   },
+   "bitflip_verify0": {
+    "verify": false,
+    "restore_raised": null,
+    "output_identical": false,
+    "max_abs_logit_delta": 17.9375,
+    "silent_wrong_output": true
+   },
+   "header_verify1": {
+    "verify": true,
+    "restore_raised": "corrupt",
+    "recompute_s": 0.9392098750686273,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   },
+   "header_verify0": {
+    "verify": false,
+    "restore_raised": "corrupt",
+    "recompute_s": 0.9382862499915063,
+    "recovered_output_identical": true,
+    "silent_wrong_output": false
+   }
+  },
+  "verified_all_detected": true,
+  "verified_all_recovered": true,
+  "unverified_silent_wrong": [
+   "bitflip_verify0"
+  ]
+ },
+ "file_bytes_written_mb": 918.967038154602,
+ "proc_disk_written_mb": 926.390625,
+ "elapsed_s": 43.212481875089,
+ "mem_end": {
+  "active_mb": 6485.6844120025635,
+  "allocator_cache_mb": 1.5,
+  "footprint_mb": 9056.772468566895,
+  "resident_mb": 5918.53125,
+  "disk_written_mb": 926.40625,
+  "logical_writes_mb": 919.649055480957
+ }
+}

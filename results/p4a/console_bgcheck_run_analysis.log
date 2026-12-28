@@ -1,0 +1,65 @@
+{
+ "n_rows": 384,
+ "errors": 0,
+ "skipped": 0,
+ "decision": "no practical effect",
+ "primary_probe_ttft": {
+  "n_pairs": 96,
+  "gm_ratio": 0.9966812559114026,
+  "ci95_stratified": [
+   0.9822737866276149,
+   1.0106767687921259
+  ],
+  "ci95_cluster_users_descriptive": [
+   0.9864924710901467,
+   1.00971281287635
+  ],
+  "per_user": {
+   "k-04": {
+    "n": 24,
+    "gm_ratio": 0.9944615224090697
+   },
+   "k-05": {
+    "n": 24,
+    "gm_ratio": 0.9838503369978452
+   },
+   "k-06": {
+    "n": 24,
+    "gm_ratio": 0.9934968072154416
+   },
+   "k-07": {
+    "n": 24,
+    "gm_ratio": 1.0151767539955592
+   }
+  }
+ },
+ "validity": {
+  "display_asleep_samples": 0,
+  "display_state_unknown_samples": 1,
+  "n_samples": 7509,
+  "pressure_max": 1,
+  "swap_growth_mb": 0.0,
+  "alloc_safety_events": [],
+  "alloc_rc": 0,
+  "B_targets_mb": [
+   2048,
+   2048,
+   2048,
+   2048,
+   2048,
+   2048,
+   2048,
+   2048
+  ],
+  "B_target_clipped_below_1800": false,
+  "power_sources": [
+   "AC Power"
+  ],
+  "power_change": false,
+  "thermal_states": {
+   "0": 1145,
+   "1": 6363,
+   "None": 1
+  }
+ }
+}

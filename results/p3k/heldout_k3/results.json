@@ -1,0 +1,314 @@
+{
+ "guard_start": {
+  "phase": "start",
+  "power_source": "AC Power",
+  "battery_pct": 100,
+  "available_mb": 12228.671875
+ },
+ "env": {
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "faiss": "1.16.1",
+  "lancedb": "0.42.1",
+  "pypdf": "7.4.2",
+  "page_size": 16384,
+  "total_ram_mb": 24576.0
+ },
+ "dataset": {
+  "BeIR/scifact": {
+   "sha": "b3b5335604bf5ee3c4447671af975ea25143d4f5",
+   "last_modified": "2026-04-09T17:52:02Z"
+  },
+  "BeIR/scifact-qrels": {
+   "sha": "2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029",
+   "last_modified": "2022-10-23T06:05:06Z"
+  }
+ },
+ "split": "test",
+ "design": {
+  "split": "test",
+  "expected_queries": 300,
+  "levels": [
+   "full",
+   "10000"
+  ],
+  "syn_fill_seed": 8631,
+  "chunks_per_mode": 100,
+  "modes": [
+   "lexical",
+   "dense",
+   "hybrid_doc",
+   "hybrid_chunk"
+  ],
+  "selected_mode_from_dev": "dense"
+ },
+ "levels": {
+  "full": {
+   "n_queries": 300,
+   "build": {
+    "level": "full",
+    "events": {
+     "added": 5183
+    },
+    "total_s": 157.80156716698548,
+    "flush_s": 0.005401415983214974,
+    "hash_s": 0.6536027144175023,
+    "extract_s": 0.5398768128361553,
+    "chunk_s": 0.3541780519881286,
+    "embed_s": 149.17423218069598,
+    "index_s": 4.123473440180533,
+    "embedded": 8626,
+    "reused_embeddings": 0,
+    "cache_hits": 0,
+    "embedding_measured": true,
+    "stats": {
+     "docs": {
+      "active": 5183
+     },
+     "live_chunks": 8626,
+     "source_bytes_active": 7799056,
+     "chunks_jsonl_bytes": 13174959,
+     "manifest_bytes": 3191469,
+     "vector_bytes": 26886250,
+     "live_text_chars": 7700716,
+     "index_version": 1
+    },
+    "verify": {
+     "live": 8626,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "build_footprint_delta_mb": 161.98446655273438,
+    "build_peak_footprint_mb": 283.6103820800781
+   },
+   "eval": {
+    "level": "full",
+    "os_cache_before_open": {
+     "bytes": 43252678,
+     "resident_bytes": 43252678,
+     "resident_frac": 1.0
+    },
+    "open_s": 0.3027354579535313,
+    "load_stats": {
+     "manifest_s": 0.010254875000100583,
+     "chunks_s": 0.04786604200489819,
+     "vectors_s": 0.005218458012677729,
+     "bm25_s": 0.2370336249587126,
+     "total_s": 0.3003729999763891,
+     "n_live": 8626,
+     "vector_reconcile": {
+      "unmapped_vectors": 0,
+      "mappings_without_vector": 0
+     },
+     "repair_on_open": {
+      "orphans_removed": 0,
+      "missing_vectors": 0,
+      "re_embedded": 0
+     }
+    },
+    "open_footprint_delta_mb": 99.18754577636719,
+    "after_eval_footprint_delta_mb": 103.03136444091797,
+    "peak_footprint_mb": 220.14163208007812,
+    "n_queries": 300
+   },
+   "summary": {
+    "lexical": {
+     "ndcg@10": 0.658116932457531,
+     "recall@5": 0.7178888888888889,
+     "recall@10": 0.7753333333333333,
+     "mrr@10": 0.6281746031746032,
+     "search_p50_ms": 4.222770949127153,
+     "search_p95_ms": 9.888564515858889,
+     "e2e_p50_ms": 4.222770949127153,
+     "e2e_p95_ms": 9.888564515858889,
+     "cold_e2e_ms": 0.8438749937340617
+    },
+    "dense": {
+     "ndcg@10": 0.6912051153991915,
+     "recall@5": 0.7534444444444445,
+     "recall@10": 0.8235555555555556,
+     "mrr@10": 0.6579100529100529,
+     "search_p50_ms": 1.8104994960594922,
+     "search_p95_ms": 3.0827629670966417,
+     "e2e_p50_ms": 19.359457975951955,
+     "e2e_p95_ms": 25.64988875528796,
+     "cold_e2e_ms": 29.230875021312386
+    },
+    "hybrid_doc": {
+     "ndcg@10": 0.696350197831463,
+     "recall@5": 0.7590555555555556,
+     "recall@10": 0.8270555555555555,
+     "mrr@10": 0.6627248677248677,
+     "search_p50_ms": 6.152249989099801,
+     "search_p95_ms": 12.308858631877222,
+     "e2e_p50_ms": 23.877750034444034,
+     "e2e_p95_ms": 34.49997081188484,
+     "cold_e2e_ms": 30.11429199250415
+    },
+    "hybrid_chunk": {
+     "ndcg@10": 0.7029116807249791,
+     "recall@5": 0.77,
+     "recall@10": 0.8377222222222223,
+     "mrr@10": 0.6681507936507937,
+     "search_p50_ms": 6.074665987398475,
+     "search_p95_ms": 12.206654233159492,
+     "e2e_p50_ms": 23.78854202106595,
+     "e2e_p95_ms": 34.365641744807355,
+     "cold_e2e_ms": 30.06208303850144
+    },
+    "query_embed": {
+     "p50_ms": 17.154250002931803,
+     "p95_ms": 23.673475038958706,
+     "cold_ms": 27.186667022760957
+    }
+   },
+   "store_bytes": {
+    "chunks.jsonl": 13174959,
+    "manifest.json": 3191469
+   }
+  },
+  "10000": {
+   "n_queries": 300,
+   "build": {
+    "level": "10000",
+    "events": {
+     "added": 5311
+    },
+    "total_s": 23.983081082988065,
+    "flush_s": 0.0057355829630978405,
+    "hash_s": 0.15321016719099134,
+    "extract_s": 0.3622434802236967,
+    "chunk_s": 0.08117077773204073,
+    "embed_s": 21.700668849924114,
+    "index_s": 0.8381733412388712,
+    "embedded": 10015,
+    "reused_embeddings": 0,
+    "cache_hits": 8626,
+    "embedding_measured": true,
+    "stats": {
+     "docs": {
+      "active": 5311
+     },
+     "live_chunks": 10015,
+     "source_bytes_active": 9071161,
+     "chunks_jsonl_bytes": 15071817,
+     "manifest_bytes": 3300836,
+     "vector_bytes": 31215911,
+     "live_text_chars": 8910719,
+     "index_version": 1
+    },
+    "verify": {
+     "live": 10015,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "build_footprint_delta_mb": 133.35946655273438,
+    "build_peak_footprint_mb": 345.2354278564453
+   },
+   "eval": {
+    "level": "10000",
+    "os_cache_before_open": {
+     "bytes": 49588564,
+     "resident_bytes": 49588564,
+     "resident_frac": 1.0
+    },
+    "open_s": 0.32520754099823534,
+    "load_stats": {
+     "manifest_s": 0.010119875019881874,
+     "chunks_s": 0.05011083395220339,
+     "vectors_s": 0.005922125012148172,
+     "bm25_s": 0.25658479100093246,
+     "total_s": 0.3227376249851659,
+     "n_live": 10015,
+     "vector_reconcile": {
+      "unmapped_vectors": 0,
+      "mappings_without_vector": 0
+     },
+     "repair_on_open": {
+      "orphans_removed": 0,
+      "missing_vectors": 0,
+      "re_embedded": 0
+     }
+    },
+    "open_footprint_delta_mb": 112.46879577636719,
+    "after_eval_footprint_delta_mb": 116.46886444091797,
+    "peak_footprint_mb": 233.65725708007812,
+    "n_queries": 300
+   },
+   "summary": {
+    "lexical": {
+     "ndcg@10": 0.6576629609483539,
+     "recall@5": 0.7178888888888889,
+     "recall@10": 0.7786666666666666,
+     "mrr@10": 0.626723544973545,
+     "search_p50_ms": 3.652291459729895,
+     "search_p95_ms": 9.649147654999977,
+     "e2e_p50_ms": 3.652291459729895,
+     "e2e_p95_ms": 9.649147654999977,
+     "cold_e2e_ms": 0.9377489623147994
+    },
+    "dense": {
+     "ndcg@10": 0.6912051153991915,
+     "recall@5": 0.7534444444444445,
+     "recall@10": 0.8235555555555556,
+     "mrr@10": 0.6579100529100529,
+     "search_p50_ms": 1.8886044854298234,
+     "search_p95_ms": 3.0513955047354098,
+     "e2e_p50_ms": 19.38620794680901,
+     "e2e_p95_ms": 27.365550462855026,
+     "cold_e2e_ms": 26.004001003457233
+    },
+    "hybrid_doc": {
+     "ndcg@10": 0.6984222994051956,
+     "recall@5": 0.7562777777777777,
+     "recall@10": 0.8370555555555556,
+     "mrr@10": 0.6625661375661376,
+     "search_p50_ms": 5.537084012757987,
+     "search_p95_ms": 12.145883665652931,
+     "e2e_p50_ms": 23.146499996073544,
+     "e2e_p95_ms": 34.40464970190077,
+     "cold_e2e_ms": 26.979958987794816
+    },
+    "hybrid_chunk": {
+     "ndcg@10": 0.7043388565567128,
+     "recall@5": 0.7622222222222222,
+     "recall@10": 0.8443888888888889,
+     "mrr@10": 0.6680119047619048,
+     "search_p50_ms": 5.462750035803765,
+     "search_p95_ms": 12.08346633939071,
+     "e2e_p50_ms": 23.058376042172313,
+     "e2e_p95_ms": 34.25982889020814,
+     "cold_e2e_ms": 26.945666992105544
+    },
+    "query_embed": {
+     "p50_ms": 17.581791034899652,
+     "p95_ms": 24.83760833274573,
+     "cold_ms": 24.225834000390023
+    }
+   },
+   "store_bytes": {
+    "chunks.jsonl": 15071817,
+    "manifest.json": 3300836
+   }
+  }
+ },
+ "guard_end": {
+  "phase": "end",
+  "power_source": "AC Power",
+  "battery_pct": 100,
+  "available_mb": 11753.4375
+ },
+ "wall_s": 201.27558302879333
+}

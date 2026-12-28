@@ -1,0 +1,58 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-17T21:10:09",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.039219856262207,
+   "llm_pid": 53382,
+   "t_loaded": 1797567006.40532,
+   "mem_after_load": {
+    "t": 1797567006.405338,
+    "pressure": 1,
+    "free_mb": 496.34375,
+    "active_mb": 11925.5625,
+    "inactive_mb": 5529.609375,
+    "speculative_mb": 326.890625,
+    "wired_mb": 2153.578125,
+    "purgeable_mb": 43.515625,
+    "compressed_mb": 3614.09375,
+    "compressed_stored_mb": 10833.953125,
+    "file_backed_mb": 5944.359375,
+    "anonymous_mb": 11837.703125,
+    "pageins": 31020714,
+    "pageouts": 5526543,
+    "swapins": 348272,
+    "swapouts": 513730,
+    "compressions": 35585637,
+    "decompressions": 29572425,
+    "available_mb": 6025.953125,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 1510.125,
+    "llm_footprint_mb": 7965.499458312988,
+    "llm_resident_mb": 6183.0,
+    "llm_lifetime_max_footprint_mb": 8010.281349182129,
+    "llm_disk_read_mb": 6617.82421875,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-17T21:10:11",
+   "event": "start",
+   "completed": 0,
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 100,
+    "low_power_mode": 0
+   }
+  },
+  {
+   "time": "2026-12-17T22:05:17",
+   "event": "complete"
+  }
+ ]
+}

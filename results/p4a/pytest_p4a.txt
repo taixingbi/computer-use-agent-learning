@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- ~/Desktop/work/paper/platform-personal-llm/adaptive-memory/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: ~/Desktop/work/paper/platform-personal-llm/adaptive-memory
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 26 items
+
+tests/unit/test_p4a_thermal.py::test_decide PASSED                       [  3%]
+tests/unit/test_p4a_thermal.py::test_m1_recovers_drift_and_condition PASSED [  7%]
+tests/unit/test_p4a_thermal.py::test_first_of_block_and_recovery PASSED  [ 11%]
+tests/unit/test_p4a_thermal.py::test_cluster_boot_ci_contains_estimate PASSED [ 15%]
+tests/unit/test_p4a_thermal.py::test_runner_schedule_and_clock PASSED    [ 19%]
+tests/unit/test_p4a_bgcheck.py::test_pairs_by_position_not_repeated_qid PASSED [ 23%]
+tests/unit/test_p4a_bgcheck.py::test_decision_rules PASSED               [ 26%]
+tests/unit/test_p4a_bgcheck.py::test_ols_recovers_condition_effect PASSED [ 30%]
+tests/unit/test_p4a_observability.py::test_parse_ioreg_extracts_and_converts PASSED [ 34%]
+tests/unit/test_p4a_observability.py::test_parse_ioreg_missing_block PASSED [ 38%]
+tests/unit/test_p4a_observability.py::test_iokit_reader_agrees_with_ioreg PASSED [ 42%]
+tests/unit/test_p4a_observability.py::test_gpu_stats_falls_back_to_ioreg PASSED [ 46%]
+tests/unit/test_p4a_observability.py::test_thermal_state_is_an_os_state PASSED [ 50%]
+tests/unit/test_p4a_observability.py::test_display_asleep_is_bool PASSED [ 53%]
+tests/unit/test_p4a_observability.py::test_disk_io_cumulative PASSED     [ 57%]
+tests/unit/test_p4a_observability.py::test_classify_lmstudio_processes[node-/Users/x/.lmstudio/.internal/utils/node-cmd0-llm] PASSED [ 61%]
+tests/unit/test_p4a_observability.py::test_classify_lmstudio_processes[node-/Users/x/.lmstudio/.internal/utils/node-cmd1-emb] PASSED [ 65%]
+tests/unit/test_p4a_observability.py::test_classify_lmstudio_processes[LM Studio Helper (GPU)-/Applications/LM Studio.app/Contents/Frameworks/x-cmd2-app] PASSED [ 69%]
+tests/unit/test_p4a_observability.py::test_classify_lmstudio_processes[python3.12-/usr/bin/python3-cmd3-None] PASSED [ 73%]
+tests/unit/test_p4a_observability.py::test_parse_cache_usage_lines PASSED [ 76%]
+tests/unit/test_p4a_observability.py::test_metric_registry_provenance PASSED [ 80%]
+tests/unit/test_p4a_observability.py::test_background_scan_excludes_tracked PASSED [ 84%]
+tests/unit/test_p4a_observability.py::test_sampler_fields_rate_window_and_pause PASSED [ 88%]
+tests/unit/test_p4a_observability.py::test_component_snapshot_self PASSED [ 92%]
+tests/integration/test_p4a_monitoring.py::test_sampler_attributes_allocator_footprint PASSED [ 96%]
+tests/integration/test_p4a_monitoring.py::test_window3_brackets_a_request_like_interval PASSED [100%]
+
+============================== 26 passed in 6.26s ==============================

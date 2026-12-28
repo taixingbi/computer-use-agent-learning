@@ -1,0 +1,45 @@
+{
+ "duration_s": 600.0627062320709,
+ "interval_s": 1.0,
+ "scheduled": 600,
+ "delivered": 596,
+ "delivered_share": 0.9933333333333333,
+ "cpu_s": 6.309398,
+ "cpu_pct_of_one_core": 1.0514564452135566,
+ "maxrss_mb": 28.375,
+ "sampler_overhead": {
+  "fast": {
+   "n": 596,
+   "wall_s": 3.1855773363495246,
+   "thread_cpu_s": 1.530996958,
+   "max_wall_s": 0.05460408399812877
+  },
+  "slow": {
+   "n": 120,
+   "wall_s": 4.7537910039536655,
+   "thread_cpu_s": 4.752603417,
+   "max_wall_s": 0.044282417045906186,
+   "gpu_fail": 0
+  }
+ },
+ "available_mb": {
+  "mean": 9618.224386535236,
+  "sd": 163.93167155464477,
+  "min": 9194.234375,
+  "max": 9852.5,
+  "p95_abs_step": 48.3125
+ },
+ "pressure_values": [
+  1
+ ],
+ "swap_growth_mb": 0.0,
+ "gpu_util_idle_mean": 1.4060402684563758,
+ "thermal_values": [
+  0
+ ],
+ "gate": {
+  "cpu_le_1pct": false,
+  "rss_le_60mb": true,
+  "delivered_ge_99pct": true
+ }
+}

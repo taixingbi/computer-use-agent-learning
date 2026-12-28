@@ -1,0 +1,31 @@
+# P0 runtime calibration configuration
+server:
+  base_url: http://127.0.0.1:1234/v1
+  rest_base_url: http://127.0.0.1:1234/api/v0   # LM Studio native REST (model metadata)
+  timeout_s: 600
+models:
+  primary: google/gemma-4-e4b
+  secondary: qwen/qwen3-vl-8b
+  embedding: text-embedding-nomic-embed-text-v1.5
+  primary_tokenizer_dir: ~/.lmstudio/models/lmstudio-community/gemma-4-E4B-it-MLX-4bit   # read-only
+decoding:
+  temperature: 0.0
+  top_p: 1.0
+  seed: 1234
+  max_tokens: 128
+  reasoning_effort: "none"     # Gemma 4 thinking is ON by default in LM Studio; "none" disables it (verified)
+benchmark:
+  smoke_lengths: [512, 1024, 2048]
+  smoke_repetitions: 3
+  full_lengths: [512, 1024, 2048, 4096, 8192, 16384]
+  full_repetitions: 20
+  conditions: [unique_prefix, warm_prefix]
+  inter_request_sleep_s: 1.0
+  context_margin_tokens: 256      # target + max_tokens + margin must fit loaded context
+safety:
+  max_pressure_level: 2           # kern.memorystatus_vm_pressure_level: 1 normal, 2 warn, 4 critical. Abort if > this
+  abort_on_sustained_warn_s: 30   # abort if level 2 persists this long
+  min_available_fraction: 0.10    # abort if psutil available/total below this
+  max_swap_growth_mb: 2048        # abort if swap used grows by more than this since run start
+monitor:
+  sample_interval_s: 0.25

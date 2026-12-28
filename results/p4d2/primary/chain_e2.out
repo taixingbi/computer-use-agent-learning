@@ -1,0 +1,27 @@
+FIXED reqs 225 sheds 87 GB 2.064 abort None
+D1 reqs 225 sheds 193 GB 3.015 abort None
+D2 reqs 225 sheds 267 GB 2.653 abort None
+LRU reqs 183 sheds 68 GB 0.0 abort None
+SAFETY STOP None [{'t': 1798117150.50528, 'event': 'safety_release', 'reason': 'pressure warn > 5.0 s', 'held_mb': 3072, 'pressure': 2, 'available_mb': 3349.0625, 'swap_growth_mb': 0.0, 'recv_t': 1798117150.505405}]
+2026-12-24 08:02:19 START tag=rtc_s22 power='AC Power' swap=1915.00M pressure=1 thermal=0
+2026-12-24 08:02:20 UNLOADED models_loaded=0
+2026-12-24 08:16:06 RUN rc=0 power='AC Power' swap=2756.69M pressure=1
+2026-12-24 08:16:11 RESTORED qwen=1 swap=2756.69M pressure=1
+LEDGER {'tag': 'rtc_s22', 't0': 1798117339, 't1': 1798118171, 'rc': 0, 'device_bytes': 6453932032, 'proc_disk_written_mb': 5160.6796875, 'store_bytes_written': 5404863606}
+seed 22 rc=0
+D1 reqs 226 sheds 121 GB 2.923 abort None
+D2 reqs 226 sheds 116 GB 2.482 abort None
+LRU reqs 85 sheds 18 GB 0.0 abort swap growth 806 MB
+SAFETY STOP swap growth 806 MB []
+2026-12-24 08:16:56 START tag=faults power='AC Power' swap=2756.69M pressure=1 thermal=0
+2026-12-24 08:16:56 UNLOADED models_loaded=0
+2026-12-24 08:21:16 RUN rc=0 power='AC Power' swap=2756.69M pressure=1
+2026-12-24 08:21:20 RESTORED qwen=1 swap=2756.69M pressure=1
+LEDGER {'tag': 'faults', 't0': 1798118216, 't1': 1798118480, 'rc': 0, 'device_bytes': 2198654976, 'proc_disk_written_mb': 2054.234375, 'store_bytes_written': 2113051800}
+faults rc=0
+AMDT2 projection store 16.09+6.57 device 18.63+7.25 -> RUN seed 23
+2026-12-24 08:22:05 START tag=rtc_s23 power='AC Power' swap=2756.69M pressure=1 thermal=0
+2026-12-24 08:22:06 UNLOADED models_loaded=0
+2026-12-24 08:28:50 RUN rc=143 power='AC Power' swap=2756.69M pressure=1
+2026-12-24 08:28:54 RESTORED qwen=1 swap=2756.69M pressure=1
+LEDGER {'tag': 'rtc_s23', 't0': 1798118525, 't1': 1798118934, 'rc': 143, 'device_bytes': 2558967808, 'proc_disk_written_mb': None, 'store_bytes_written': None}

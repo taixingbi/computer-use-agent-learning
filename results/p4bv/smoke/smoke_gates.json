@@ -1,0 +1,78 @@
+{
+ "gates": {
+  "V1_all_aligned": {
+   "pass": true,
+   "aligned": 112,
+   "requests": 112
+  },
+  "V2_reset_empties_cache": {
+   "pass": true,
+   "first_request_cached_after_each_reset": [
+    5,
+    5,
+    5
+   ],
+   "n_resets": 3
+  },
+  "V3_replay": {
+   "pass": true,
+   "n": 32,
+   "agree_A": 32,
+   "agree_B": 32
+  },
+  "V4_end_sentinel_every_block": {
+   "pass": true,
+   "blocks": 7,
+   "with_sentinel": 7
+  },
+  "V5_gpu_fields": {
+   "pass": true,
+   "n_samples_with_gpu": 3973
+  },
+  "V6_checkpoint_and_guards": {
+   "pass": true,
+   "verified_runs": 5,
+   "guards": {
+    "n_checks": 112,
+    "n_runner_checks": 112,
+    "n_requests": 112
+   }
+  },
+  "V7_drift_cycles": {
+   "pass": true,
+   "kinds": {
+    "THRASH": [
+     "h_thrash",
+     "p_anchor_cold",
+     "p_anchor_rev",
+     "p_cold2k",
+     "p_x",
+     "sentinel",
+     "warmup"
+    ],
+    "LIGHT": [
+     "h_light",
+     "p_anchor_cold",
+     "p_anchor_rev",
+     "p_cold2k",
+     "p_x",
+     "sentinel",
+     "warmup"
+    ],
+    "IDLE": [
+     "p_anchor_cold",
+     "p_anchor_rev",
+     "p_cold2k",
+     "p_x",
+     "sentinel",
+     "warmup"
+    ]
+   }
+  },
+  "V8_restore": {
+   "pass": true
+  }
+ },
+ "all_pass": true,
+ "session_check": true
+}

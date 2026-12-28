@@ -1,0 +1,1122 @@
+{
+ "configs": {
+  "default": {
+   "n_runs": 2,
+   "errors": [],
+   "caps": 13,
+   "cap_detail": [
+    {
+     "t": 1798136595.583831,
+     "cache_before_mb": 4950.7315101623535,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6590.6844120025635,
+     "active_after_mb": 6590.6844120025635,
+     "fp_before_mb": 12476.69393157959,
+     "fp_after_mb": 9182.81893157959,
+     "clear_s": 0.023227375000715256,
+     "where": "B2_recompute:n1",
+     "headroom_mb": 4771.609375,
+     "fp_mb": 12476.69393157959
+    },
+    {
+     "t": 1798136603.344846,
+     "cache_before_mb": 4583.287273406982,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6673.4344120025635,
+     "active_after_mb": 6673.4344120025635,
+     "fp_before_mb": 12192.240829467773,
+     "fp_after_mb": 8698.28768157959,
+     "clear_s": 0.020220750011503696,
+     "where": "B3:4608",
+     "headroom_mb": 5044.703125,
+     "fp_mb": 12192.240829467773
+    },
+    {
+     "t": 1798136610.912674,
+     "cache_before_mb": 4726.408084869385,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6581.4344120025635,
+     "active_after_mb": 6581.4344120025635,
+     "fp_before_mb": 12245.44393157959,
+     "fp_after_mb": 8167.88143157959,
+     "clear_s": 0.020364583004266024,
+     "where": "B4_sequential:s3",
+     "headroom_mb": 4971.96875,
+     "fp_mb": 12245.42830657959
+    },
+    {
+     "t": 1798136617.717419,
+     "cache_before_mb": 4668.526905059814,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6542.6844120025635,
+     "active_after_mb": 6542.6844120025635,
+     "fp_before_mb": 12148.991012573242,
+     "fp_after_mb": 7632.865943908691,
+     "clear_s": 0.022152042016386986,
+     "where": "B5_restore:n1",
+     "headroom_mb": 5000.8125,
+     "fp_mb": 12148.991012573242
+    },
+    {
+     "t": 1798136631.9305222,
+     "cache_before_mb": 5400.445751190186,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6485.6844120025635,
+     "active_after_mb": 6485.6844120025635,
+     "fp_before_mb": 12823.912818908691,
+     "fp_after_mb": 8264.88143157959,
+     "clear_s": 0.0280259579885751,
+     "where": "B7:r1280_0",
+     "headroom_mb": 4309.421875,
+     "fp_mb": 12823.897193908691
+    },
+    {
+     "t": 1798137522.113724,
+     "cache_before_mb": 4950.792530059814,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6590.6844120025635,
+     "active_after_mb": 6590.6844120025635,
+     "fp_before_mb": 12478.897079467773,
+     "fp_after_mb": 9130.568954467773,
+     "clear_s": 0.024236624944023788,
+     "where": "B2_recompute:n1",
+     "headroom_mb": 3570.546875,
+     "fp_mb": 12478.897079467773
+    },
+    {
+     "t": 1798137529.368078,
+     "cache_before_mb": 4276.768718719482,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6625.4344120025635,
+     "active_after_mb": 6625.4344120025635,
+     "fp_before_mb": 11841.631477355957,
+     "fp_after_mb": 8302.178329467773,
+     "clear_s": 0.024301707977429032,
+     "where": "B3:1536",
+     "headroom_mb": 4205.0,
+     "fp_mb": 11841.631477355957
+    },
+    {
+     "t": 1798137539.811258,
+     "cache_before_mb": 3993.5624961853027,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6581.4344120025635,
+     "active_after_mb": 6581.4344120025635,
+     "fp_before_mb": 11516.084579467773,
+     "fp_after_mb": 8613.006454467773,
+     "clear_s": 0.014542290940880775,
+     "where": "B4_sequential:s1",
+     "headroom_mb": 4548.21875,
+     "fp_mb": 11516.084579467773
+    },
+    {
+     "t": 1798137548.570653,
+     "cache_before_mb": 4346.877479553223,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6581.4344120025635,
+     "active_after_mb": 6581.4344120025635,
+     "fp_before_mb": 11869.428329467773,
+     "fp_after_mb": 8301.022079467773,
+     "clear_s": 0.015970000065863132,
+     "where": "B4_sequential:s5",
+     "headroom_mb": 4201.3125,
+     "fp_mb": 11869.428329467773
+    },
+    {
+     "t": 1798137567.469579,
+     "cache_before_mb": 4184.086109161377,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6485.6844120025635,
+     "active_after_mb": 6485.6844120025635,
+     "fp_before_mb": 11611.100387573242,
+     "fp_after_mb": 7963.678329467773,
+     "clear_s": 0.019733708002604544,
+     "where": "B7:r512_0",
+     "headroom_mb": 4486.21875,
+     "fp_mb": 11611.100387573242
+    },
+    {
+     "t": 1798137574.145041,
+     "cache_before_mb": 4125.29790687561,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6485.6844120025635,
+     "active_after_mb": 6485.6844120025635,
+     "fp_before_mb": 11552.162704467773,
+     "fp_after_mb": 7934.193954467773,
+     "clear_s": 0.016788541921414435,
+     "where": "B7:r512_1",
+     "headroom_mb": 4543.96875,
+     "fp_mb": 11552.162704467773
+    },
+    {
+     "t": 1798137581.021334,
+     "cache_before_mb": 4125.29790687561,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6485.6844120025635,
+     "active_after_mb": 6485.6844120025635,
+     "fp_before_mb": 11552.178329467773,
+     "fp_after_mb": 7934.209579467773,
+     "clear_s": 0.015686250058934093,
+     "where": "B7:r512_2",
+     "headroom_mb": 4545.125,
+     "fp_mb": 11552.178329467773
+    },
+    {
+     "t": 1798137587.91649,
+     "cache_before_mb": 4125.29790687561,
+     "cache_after_mb": 0.0,
+     "active_before_mb": 6485.6844120025635,
+     "active_after_mb": 6485.6844120025635,
+     "fp_before_mb": 11552.209579467773,
+     "fp_after_mb": 7783.740829467773,
+     "clear_s": 0.017231125035323203,
+     "where": "B7:r512_3",
+     "headroom_mb": 4544.546875,
+     "fp_mb": 11552.209579467773
+    }
+   ],
+   "segments": {
+    "B1_normal": {
+     "cache_max_mb": 1204.5736179351807,
+     "active_max_mb": 7213.87656211853,
+     "peak_mb": 7213.87656211853,
+     "boundary_max_mb": 1204.5737800598145,
+     "fp_max_mb": 8679.381454467773,
+     "headroom_min_mb": 7370.171875,
+     "cache_end_mb_max": 1204.5737800598145,
+     "ttft_p50_s": 0.12527218752074987,
+     "seconds_mean": 9.454249620437622
+    },
+    "B2_recompute": {
+     "cache_max_mb": 4023.2925300598145,
+     "active_max_mb": 8143.043794631958,
+     "peak_mb": 8143.043794631958,
+     "boundary_max_mb": 4950.792530059814,
+     "fp_max_mb": 12478.897079467773,
+     "headroom_min_mb": 3570.40625,
+     "cache_end_mb_max": 2417.2374687194824,
+     "ttft_p50_s": 0.16685310448519886,
+     "seconds_mean": 9.695401191711426
+    },
+    "B3_long": {
+     "cache_max_mb": 4276.759738922119,
+     "active_max_mb": 7659.969579696655,
+     "peak_mb": 7659.969579696655,
+     "boundary_max_mb": 1870.9744834899902,
+     "fp_max_mb": 12192.240829467773,
+     "headroom_min_mb": 4713.34375,
+     "cache_end_mb_max": 1967.4744834899902,
+     "ttft_p50_s": 0.11379568750271574,
+     "seconds_mean": 6.99145770072937
+    },
+    "B4_sequential": {
+     "cache_max_mb": 4725.735721588135,
+     "active_max_mb": 7643.756689071655,
+     "peak_mb": 7662.069189071655,
+     "boundary_max_mb": 4726.408084869385,
+     "fp_max_mb": 12245.42830657959,
+     "headroom_min_mb": 4201.125,
+     "cache_end_mb_max": 4258.49552154541,
+     "ttft_p50_s": 1.254718792042695,
+     "seconds_mean": 14.66896140575409
+    },
+    "B5_restore": {
+     "cache_max_mb": 4668.526742935181,
+     "active_max_mb": 6779.996995925903,
+     "peak_mb": 6780.004808425903,
+     "boundary_max_mb": 4668.526905059814,
+     "fp_max_mb": 12148.991012573242,
+     "headroom_min_mb": 5000.71875,
+     "cache_end_mb_max": 2561.773609161377,
+     "ttft_p50_s": 0.1250172290019691,
+     "seconds_mean": 6.718828558921814
+    },
+    "B6_interleaved": {
+     "cache_max_mb": 3352.8361053466797,
+     "active_max_mb": 7310.27011680603,
+     "peak_mb": 7331.25449180603,
+     "boundary_max_mb": 3318.336109161377,
+     "fp_max_mb": 10877.334762573242,
+     "headroom_min_mb": 5220.3125,
+     "cache_end_mb_max": 3450.336109161377,
+     "ttft_p50_s": 0.7453821669332683,
+     "seconds_mean": 5.3123849630355835
+    },
+    "B7_reuse": {
+     "cache_max_mb": 5355.210887908936,
+     "active_max_mb": 7616.944189071655,
+     "peak_mb": 7616.944189071655,
+     "boundary_max_mb": null,
+     "fp_max_mb": 12823.897193908691,
+     "headroom_min_mb": 4307.15625,
+     "cache_end_mb_max": 4125.516122817993,
+     "ttft_p50_s": null,
+     "seconds_mean": 23.006438493728638
+    }
+   },
+   "cache_p50_mb": 2136.741828918457,
+   "cache_p95_mb": 4084.343759536743,
+   "cache_max_4hz_mb": 5353.987245559692,
+   "fp_max_mb": 12823.897193908691,
+   "headroom_min_mb": 3570.40625,
+   "throughput_tok_s": 418.2387662943149,
+   "ttft_p50_s": 0.15295254194643348,
+   "ttft_p95_s": 1.872357250074856,
+   "service_total_s": [
+    36.34020412527025,
+    50.34712120622862
+   ],
+   "B3_ext_s": [
+    [
+     0.44590074999723583,
+     0.9593183749821037,
+     0.9656093750381842,
+     0.9845822500064969,
+     0.991704583982937
+    ],
+    [
+     0.6631077500060201,
+     1.5815997499739751,
+     1.464866833994165,
+     1.4855744160013273,
+     1.5113336250651628
+    ]
+   ],
+   "B3_kv_mb": [
+    94.0,
+    94.0
+   ],
+   "B5_restore_s": 0.0020057919900864363,
+   "B6_decode_s": [
+    2.7774636250687763,
+    3.2703448330285028
+   ],
+   "wall_s": [
+    62.69461512565613,
+    89.03282713890076
+   ]
+  },
+  "C2048": {
+   "n_runs": 2,
+   "errors": [],
+   "caps": 0,
+   "cap_detail": [],
+   "segments": {
+    "B1_normal": {
+     "cache_max_mb": 1204.5125980377197,
+     "active_max_mb": 7213.87656211853,
+     "peak_mb": 7213.87656211853,
+     "boundary_max_mb": 1204.5127601623535,
+     "fp_max_mb": 8678.943954467773,
+     "headroom_min_mb": 7520.5625,
+     "cache_end_mb_max": 1204.5127601623535,
+     "ttft_p50_s": 0.12785225047264248,
+     "seconds_mean": 9.935546040534973
+    },
+    "B2_recompute": {
+     "cache_max_mb": 2085.9716262817383,
+     "active_max_mb": 8143.043794631958,
+     "peak_mb": 8143.043794631958,
+     "boundary_max_mb": 3026.0497512817383,
+     "fp_max_mb": 11079.568954467773,
+     "headroom_min_mb": 5156.65625,
+     "cache_end_mb_max": 1910.964069366455,
+     "ttft_p50_s": 0.16812833346193656,
+     "seconds_mean": 9.634122133255005
+    },
+    "B3_long": {
+     "cache_max_mb": 2051.584785461426,
+     "active_max_mb": 7659.969579696655,
+     "peak_mb": 7659.969579696655,
+     "boundary_max_mb": 2047.991497039795,
+     "fp_max_mb": 10261.787704467773,
+     "headroom_min_mb": 6206.84375,
+     "cache_end_mb_max": 2053.7414932250977,
+     "ttft_p50_s": 0.11227024998515844,
+     "seconds_mean": 6.978681445121765
+    },
+    "B4_sequential": {
+     "cache_max_mb": 2063.778305053711,
+     "active_max_mb": 7643.756689071655,
+     "peak_mb": 7662.069189071655,
+     "boundary_max_mb": 2053.7414932250977,
+     "fp_max_mb": 10621.178329467773,
+     "headroom_min_mb": 5815.296875,
+     "cache_end_mb_max": 2046.0042819976807,
+     "ttft_p50_s": 1.2492894170572981,
+     "seconds_mean": 14.75326943397522
+    },
+    "B5_restore": {
+     "cache_max_mb": 2048.9517517089844,
+     "active_max_mb": 6779.985383987427,
+     "peak_mb": 6779.985383987427,
+     "boundary_max_mb": 2031.9407978057861,
+     "fp_max_mb": 9720.303443908691,
+     "headroom_min_mb": 6615.34375,
+     "cache_end_mb_max": 1744.99165725708,
+     "ttft_p50_s": 0.12632427050266415,
+     "seconds_mean": 6.975442409515381
+    },
+    "B6_interleaved": {
+     "cache_max_mb": 2054.2650871276855,
+     "active_max_mb": 7310.035985946655,
+     "peak_mb": 7330.973485946655,
+     "boundary_max_mb": 2367.9838371276855,
+     "fp_max_mb": 9979.897262573242,
+     "headroom_min_mb": 6350.140625,
+     "cache_end_mb_max": 1961.5697784423828,
+     "ttft_p50_s": 0.7535760624450631,
+     "seconds_mean": 5.597912430763245
+    },
+    "B7_reuse": {
+     "cache_max_mb": 2065.249198913574,
+     "active_max_mb": 7616.944189071655,
+     "peak_mb": 7616.944189071655,
+     "boundary_max_mb": null,
+     "fp_max_mb": 10582.740943908691,
+     "headroom_min_mb": 5468.15625,
+     "cache_end_mb_max": 2050.7149620056152,
+     "ttft_p50_s": null,
+     "seconds_mean": 23.338683605194092
+    }
+   },
+   "cache_p50_mb": 1861.850694656372,
+   "cache_p95_mb": 2052.5452270507812,
+   "cache_max_4hz_mb": 2085.9716262817383,
+   "fp_max_mb": 11079.568954467773,
+   "headroom_min_mb": 5156.65625,
+   "throughput_tok_s": 410.93489624051546,
+   "ttft_p50_s": 0.14850349992047995,
+   "ttft_p95_s": 1.873054749914445,
+   "service_total_s": [
+    38.64971991686616,
+    49.57836762617808
+   ],
+   "B3_ext_s": [
+    [
+     0.45166854094713926,
+     0.984417709056288,
+     1.000549125019461,
+     1.0151241660350934,
+     1.031444042106159
+    ],
+    [
+     0.6456474999431521,
+     1.5880224999273196,
+     1.4368475830415264,
+     1.4404067500727251,
+     1.483730041072704
+    ]
+   ],
+   "B3_kv_mb": [
+    94.0,
+    94.0
+   ],
+   "B5_restore_s": 0.0023348750546574593,
+   "B6_decode_s": [
+    2.77053983299993,
+    3.882433666032739
+   ],
+   "wall_s": [
+    66.27538514137268,
+    88.16642498970032
+   ]
+  },
+  "C1024": {
+   "n_runs": 2,
+   "errors": [],
+   "caps": 0,
+   "cap_detail": [],
+   "segments": {
+    "B1_normal": {
+     "cache_max_mb": 1024.9912605285645,
+     "active_max_mb": 7213.87656211853,
+     "peak_mb": 7213.87656211853,
+     "boundary_max_mb": 1023.4064178466797,
+     "fp_max_mb": 8518.459579467773,
+     "headroom_min_mb": 7851.015625,
+     "cache_end_mb_max": 1020.843921661377,
+     "ttft_p50_s": 0.12703922897344455,
+     "seconds_mean": 9.870276927947998
+    },
+    "B2_recompute": {
+     "cache_max_mb": 1062.6720294952393,
+     "active_max_mb": 8143.043794631958,
+     "peak_mb": 8143.043794631958,
+     "boundary_max_mb": 2007.79683303833,
+     "fp_max_mb": 9820.522102355957,
+     "headroom_min_mb": 6657.6875,
+     "cache_end_mb_max": 427.3896903991699,
+     "ttft_p50_s": 0.17016512498958036,
+     "seconds_mean": 9.634812831878662
+    },
+    "B3_long": {
+     "cache_max_mb": 1535.9721984863281,
+     "active_max_mb": 7643.452001571655,
+     "peak_mb": 7659.969579696655,
+     "boundary_max_mb": 1017.3428592681885,
+     "fp_max_mb": 9496.647079467773,
+     "headroom_min_mb": 7194.75,
+     "cache_end_mb_max": 1026.8428592681885,
+     "ttft_p50_s": 0.11356316704768687,
+     "seconds_mean": 6.992770075798035
+    },
+    "B4_sequential": {
+     "cache_max_mb": 1039.3135356903076,
+     "active_max_mb": 7662.069189071655,
+     "peak_mb": 7662.069189071655,
+     "boundary_max_mb": 1026.8428592681885,
+     "fp_max_mb": 9497.068954467773,
+     "headroom_min_mb": 6853.046875,
+     "cache_end_mb_max": 677.9288368225098,
+     "ttft_p50_s": 1.2658870204468258,
+     "seconds_mean": 14.576295018196106
+    },
+    "B5_restore": {
+     "cache_max_mb": 1024.4602241516113,
+     "active_max_mb": 6753.896379470825,
+     "peak_mb": 6779.990678787231,
+     "boundary_max_mb": 1023.0726928710938,
+     "fp_max_mb": 8506.365943908691,
+     "headroom_min_mb": 7754.5625,
+     "cache_end_mb_max": 1024.3401832580566,
+     "ttft_p50_s": 0.12364549998892471,
+     "seconds_mean": 6.611073851585388
+    },
+    "B6_interleaved": {
+     "cache_max_mb": 1279.676113128662,
+     "active_max_mb": 7293.473485946655,
+     "peak_mb": 7330.973485946655,
+     "boundary_max_mb": 1342.5198516845703,
+     "fp_max_mb": 8896.037796020508,
+     "headroom_min_mb": 7359.015625,
+     "cache_end_mb_max": 1024.900058746338,
+     "ttft_p50_s": 0.79916272952687,
+     "seconds_mean": 5.3649574518203735
+    },
+    "B7_reuse": {
+     "cache_max_mb": 1044.8473930358887,
+     "active_max_mb": 7583.819189071655,
+     "peak_mb": 7616.944189071655,
+     "boundary_max_mb": null,
+     "fp_max_mb": 9567.818954467773,
+     "headroom_min_mb": 6707.390625,
+     "cache_end_mb_max": 1026.9575443267822,
+     "ttft_p50_s": null,
+     "seconds_mean": 23.764607429504395
+    }
+   },
+   "cache_p50_mb": 961.0351848602295,
+   "cache_p95_mb": 1026.3204498291016,
+   "cache_max_4hz_mb": 1062.6720294952393,
+   "fp_max_mb": 9820.522102355957,
+   "headroom_min_mb": 6657.6875,
+   "throughput_tok_s": 414.92044108713344,
+   "ttft_p50_s": 0.14677012502215803,
+   "ttft_p95_s": 1.8645720420172438,
+   "service_total_s": [
+    38.38172308693174,
+    48.99888391571585
+   ],
+   "B3_ext_s": [
+    [
+     0.46106487489305437,
+     1.018891290994361,
+     1.042676292010583,
+     1.0539961659815162,
+     1.0706602080026641
+    ],
+    [
+     0.6167159579927102,
+     1.559054124983959,
+     1.421161292004399,
+     1.4195807919604704,
+     1.454185833921656
+    ]
+   ],
+   "B3_kv_mb": [
+    94.0,
+    94.0
+   ],
+   "B5_restore_s": 0.00213274999987334,
+   "B6_decode_s": [
+    2.7582942920271307,
+    3.1327547080582008
+   ],
+   "wall_s": [
+    67.06796002388,
+    86.56638383865356
+   ]
+  },
+  "C512": {
+   "n_runs": 2,
+   "errors": [],
+   "caps": 0,
+   "cap_detail": [],
+   "segments": {
+    "B1_normal": {
+     "cache_max_mb": 513.8414306640625,
+     "active_max_mb": 7143.51718711853,
+     "peak_mb": 7213.87656211853,
+     "boundary_max_mb": 509.956579208374,
+     "fp_max_mb": 8238.64705657959,
+     "headroom_min_mb": 8049.875,
+     "cache_end_mb_max": 433.3423652648926,
+     "ttft_p50_s": 0.11936110444366932,
+     "seconds_mean": 9.91446316242218
+    },
+    "B2_recompute": {
+     "cache_max_mb": 549.9901351928711,
+     "active_max_mb": 8143.043794631958,
+     "peak_mb": 8143.043794631958,
+     "boundary_max_mb": 1494.615125656128,
+     "fp_max_mb": 9542.14705657959,
+     "headroom_min_mb": 6838.59375,
+     "cache_end_mb_max": 427.3867607116699,
+     "ttft_p50_s": 0.17456347949337214,
+     "seconds_mean": 10.206496000289917
+    },
+    "B3_long": {
+     "cache_max_mb": 766.9033508300781,
+     "active_max_mb": 7642.969579696655,
+     "peak_mb": 7659.969579696655,
+     "boundary_max_mb": 512.0,
+     "fp_max_mb": 9050.31893157959,
+     "headroom_min_mb": 7519.140625,
+     "cache_end_mb_max": 512.0,
+     "ttft_p50_s": 0.11443229153519496,
+     "seconds_mean": 7.371322989463806
+    },
+    "B4_sequential": {
+     "cache_max_mb": 512.0,
+     "active_max_mb": 7656.28720664978,
+     "peak_mb": 7662.06845664978,
+     "boundary_max_mb": 512.0,
+     "fp_max_mb": 9028.30330657959,
+     "headroom_min_mb": 7370.46875,
+     "cache_end_mb_max": 512.0,
+     "ttft_p50_s": 1.3039063124451786,
+     "seconds_mean": 15.18440055847168
+    },
+    "B5_restore": {
+     "cache_max_mb": 512.0,
+     "active_max_mb": 6753.920581817627,
+     "peak_mb": 6779.9517993927,
+     "boundary_max_mb": 512.0,
+     "fp_max_mb": 8193.99080657959,
+     "headroom_min_mb": 8179.015625,
+     "cache_end_mb_max": 512.0,
+     "ttft_p50_s": 0.119290207978338,
+     "seconds_mean": 6.904531002044678
+    },
+    "B6_interleaved": {
+     "cache_max_mb": 512.0,
+     "active_max_mb": 7310.033056259155,
+     "peak_mb": 7330.970556259155,
+     "boundary_max_mb": 512.0,
+     "fp_max_mb": 8535.693954467773,
+     "headroom_min_mb": 7833.78125,
+     "cache_end_mb_max": 512.0,
+     "ttft_p50_s": 0.80005910404725,
+     "seconds_mean": 5.452368378639221
+    },
+    "B7_reuse": {
+     "cache_max_mb": 512.0,
+     "active_max_mb": 7616.944189071655,
+     "peak_mb": 7616.944189071655,
+     "boundary_max_mb": null,
+     "fp_max_mb": 9001.381454467773,
+     "headroom_min_mb": 7360.671875,
+     "cache_end_mb_max": 512.0,
+     "ttft_p50_s": null,
+     "seconds_mean": 24.65763545036316
+    }
+   },
+   "cache_p50_mb": 512.0,
+   "cache_p95_mb": 512.0,
+   "cache_max_4hz_mb": 549.9901351928711,
+   "fp_max_mb": 9542.14705657959,
+   "headroom_min_mb": 6838.59375,
+   "throughput_tok_s": 401.31851494366504,
+   "ttft_p50_s": 0.13794054195750505,
+   "ttft_p95_s": 2.221863624989055,
+   "service_total_s": [
+    41.58166791382246,
+    48.76053821411915
+   ],
+   "B3_ext_s": [
+    [
+     0.478456792072393,
+     1.1641457501100376,
+     1.178130374988541,
+     1.19124166702386,
+     1.2249043750343844
+    ],
+    [
+     0.6002459999872372,
+     1.5300078329164535,
+     1.3713286670390517,
+     1.4216795830288902,
+     1.4937351250555366
+    ]
+   ],
+   "B3_kv_mb": [
+    94.0,
+    94.0
+   ],
+   "B5_restore_s": 0.005240625003352761,
+   "B6_decode_s": [
+    3.033300540992059,
+    3.1158410829957575
+   ],
+   "wall_s": [
+    73.20172595977783,
+    86.18585205078125
+   ]
+  },
+  "C256": {
+   "n_runs": 2,
+   "errors": [],
+   "caps": 0,
+   "cap_detail": [],
+   "segments": {
+    "B1_normal": {
+     "cache_max_mb": 259.393123626709,
+     "active_max_mb": 7143.51718711853,
+     "peak_mb": 7213.87656211853,
+     "boundary_max_mb": 256.0267505645752,
+     "fp_max_mb": 8094.25643157959,
+     "headroom_min_mb": 8289.65625,
+     "cache_end_mb_max": 255.68734741210938,
+     "ttft_p50_s": 0.12026362505275756,
+     "seconds_mean": 9.810500621795654
+    },
+    "B2_recompute": {
+     "cache_max_mb": 1213.5312538146973,
+     "active_max_mb": 8143.0431842803955,
+     "peak_mb": 8143.0431842803955,
+     "boundary_max_mb": 1213.5312538146973,
+     "fp_max_mb": 9292.397079467773,
+     "headroom_min_mb": 7130.09375,
+     "cache_end_mb_max": 256.779390335083,
+     "ttft_p50_s": 0.17210481251822785,
+     "seconds_mean": 10.349301934242249
+    },
+    "B3_long": {
+     "cache_max_mb": 264.01691246032715,
+     "active_max_mb": 7659.969579696655,
+     "peak_mb": 7659.969579696655,
+     "boundary_max_mb": 256.0,
+     "fp_max_mb": 8772.72518157959,
+     "headroom_min_mb": 7600.828125,
+     "cache_end_mb_max": 256.0,
+     "ttft_p50_s": 0.11104787496151403,
+     "seconds_mean": 7.475611329078674
+    },
+    "B4_sequential": {
+     "cache_max_mb": 256.0,
+     "active_max_mb": 7662.06845664978,
+     "peak_mb": 7662.06845664978,
+     "boundary_max_mb": 256.0,
+     "fp_max_mb": 8764.06893157959,
+     "headroom_min_mb": 7594.203125,
+     "cache_end_mb_max": 256.0,
+     "ttft_p50_s": 1.2592842084704898,
+     "seconds_mean": 15.362244367599487
+    },
+    "B5_restore": {
+     "cache_max_mb": 256.0,
+     "active_max_mb": 6779.9517993927,
+     "peak_mb": 6779.9517993927,
+     "boundary_max_mb": 256.0,
+     "fp_max_mb": 7953.02205657959,
+     "headroom_min_mb": 8363.3125,
+     "cache_end_mb_max": 256.0,
+     "ttft_p50_s": 0.11690960399573669,
+     "seconds_mean": 6.843763947486877
+    },
+    "B6_interleaved": {
+     "cache_max_mb": 256.0,
+     "active_max_mb": 7330.970556259155,
+     "peak_mb": 7330.970556259155,
+     "boundary_max_mb": 256.0,
+     "fp_max_mb": 8377.49080657959,
+     "headroom_min_mb": 8023.984375,
+     "cache_end_mb_max": 256.0,
+     "ttft_p50_s": 0.8054065204341896,
+     "seconds_mean": 5.642394185066223
+    },
+    "B7_reuse": {
+     "cache_max_mb": 507.0,
+     "active_max_mb": 7616.944189071655,
+     "peak_mb": 7666.944189071655,
+     "boundary_max_mb": null,
+     "fp_max_mb": 8745.05330657959,
+     "headroom_min_mb": 7627.78125,
+     "cache_end_mb_max": 256.0,
+     "ttft_p50_s": null,
+     "seconds_mean": 24.845991134643555
+    }
+   },
+   "cache_p50_mb": 256.0,
+   "cache_p95_mb": 256.0,
+   "cache_max_4hz_mb": 291.0312557220459,
+   "fp_max_mb": 9292.397079467773,
+   "headroom_min_mb": 7130.09375,
+   "throughput_tok_s": 399.3940694710687,
+   "ttft_p50_s": 0.13939949998166412,
+   "ttft_p95_s": 2.2715886250371113,
+   "service_total_s": [
+    42.681899790186435,
+    48.09561237471644
+   ],
+   "B3_ext_s": [
+    [
+     0.49235729104839265,
+     1.2375082499347627,
+     1.2459711669944227,
+     1.2619428330799565,
+     1.2611679590772837
+    ],
+    [
+     0.5897866670275107,
+     1.5304800000740215,
+     1.408616750035435,
+     1.389001916977577,
+     1.426380250020884
+    ]
+   ],
+   "B3_kv_mb": [
+    94.0,
+    94.0
+   ],
+   "B5_restore_s": 0.0045389579609036446,
+   "B6_decode_s": [
+    3.0545892498921603,
+    3.2719781660707667
+   ],
+   "wall_s": [
+    75.4947361946106,
+    85.17080807685852
+   ]
+  },
+  "C0": {
+   "n_runs": 2,
+   "errors": [],
+   "caps": 0,
+   "cap_detail": [],
+   "segments": {
+    "B1_normal": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 7213.87656211853,
+     "peak_mb": 7213.87656211853,
+     "boundary_max_mb": 0.0,
+     "fp_max_mb": 7933.47518157959,
+     "headroom_min_mb": 8320.5625,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": 0.12462349998531863,
+     "seconds_mean": 9.776600956916809
+    },
+    "B2_recompute": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 8143.0431842803955,
+     "peak_mb": 8143.0431842803955,
+     "boundary_max_mb": 0.0,
+     "fp_max_mb": 8954.45955657959,
+     "headroom_min_mb": 7268.3125,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": 0.17658970842603594,
+     "seconds_mean": 10.623735070228577
+    },
+    "B3_long": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 7642.969579696655,
+     "peak_mb": 7659.969579696655,
+     "boundary_max_mb": 0.0,
+     "fp_max_mb": 8516.49080657959,
+     "headroom_min_mb": 7755.46875,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": 0.112245750031434,
+     "seconds_mean": 7.481126189231873
+    },
+    "B4_sequential": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 7656.28720664978,
+     "peak_mb": 7662.06845664978,
+     "boundary_max_mb": 0.0,
+     "fp_max_mb": 8516.88143157959,
+     "headroom_min_mb": 7801.75,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": 1.356007020920515,
+     "seconds_mean": 15.780541062355042
+    },
+    "B5_restore": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 6779.9517993927,
+     "peak_mb": 6779.9517993927,
+     "boundary_max_mb": 0.0,
+     "fp_max_mb": 7690.02205657959,
+     "headroom_min_mb": 8598.78125,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": 0.11990200000582263,
+     "seconds_mean": 7.062248110771179
+    },
+    "B6_interleaved": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 7310.033056259155,
+     "peak_mb": 7330.970556259155,
+     "boundary_max_mb": 0.0,
+     "fp_max_mb": 8211.31893157959,
+     "headroom_min_mb": 8073.53125,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": 0.8671889585093595,
+     "seconds_mean": 5.64529013633728
+    },
+    "B7_reuse": {
+     "cache_max_mb": 0.0,
+     "active_max_mb": 7616.944189071655,
+     "peak_mb": 7616.944189071655,
+     "boundary_max_mb": null,
+     "fp_max_mb": 8480.55330657959,
+     "headroom_min_mb": 7821.953125,
+     "cache_end_mb_max": 0.0,
+     "ttft_p50_s": null,
+     "seconds_mean": 25.534136533737183
+    }
+   },
+   "cache_p50_mb": 0.0,
+   "cache_p95_mb": 0.0,
+   "cache_max_4hz_mb": 0.0,
+   "fp_max_mb": 8954.45955657959,
+   "headroom_min_mb": 7268.3125,
+   "throughput_tok_s": 390.9632192064317,
+   "ttft_p50_s": 0.1297931249719113,
+   "ttft_p95_s": 2.4953962909057736,
+   "service_total_s": [
+    45.25691737537272,
+    47.478148786583915
+   ],
+   "B3_ext_s": [
+    [
+     0.5240487080300227,
+     1.3355543329380453,
+     1.2715722500579432,
+     1.2870984158944339,
+     1.3275385410524905
+    ],
+    [
+     0.5472559169866145,
+     1.4059422919526696,
+     1.367432083003223,
+     1.3774088330101222,
+     1.385676124948077
+    ]
+   ],
+   "B3_kv_mb": [
+    94.0,
+    94.0
+   ],
+   "B5_restore_s": 0.00553416705224663,
+   "B6_decode_s": [
+    2.9075598750496283,
+    3.2647995420265943
+   ],
+   "wall_s": [
+    80.18665599822998,
+    83.62179613113403
+   ]
+  }
+ },
+ "E1": {
+  "C256": {
+   "limit_mb": 256.0,
+   "max_read_mb": 1213.5312538146973,
+   "overshoot_mb": 957.5312538146973,
+   "E1a_pass": true,
+   "share_le_limit_plus64": 1.0,
+   "E1b_pass": true,
+   "E1c_binds_by_segment": {
+    "B1_normal": true,
+    "B2_recompute": true,
+    "B3_long": true,
+    "B4_sequential": true,
+    "B5_restore": true,
+    "B6_interleaved": true,
+    "B7_reuse": true
+   },
+   "selectable": true
+  },
+  "C512": {
+   "limit_mb": 512.0,
+   "max_read_mb": 1494.615125656128,
+   "overshoot_mb": 982.6151256561279,
+   "E1a_pass": true,
+   "share_le_limit_plus64": 1.0,
+   "E1b_pass": true,
+   "E1c_binds_by_segment": {
+    "B1_normal": true,
+    "B2_recompute": true,
+    "B3_long": true,
+    "B4_sequential": true,
+    "B5_restore": true,
+    "B6_interleaved": true,
+    "B7_reuse": true
+   },
+   "selectable": true
+  },
+  "C1024": {
+   "limit_mb": 1024.0,
+   "max_read_mb": 2007.79683303833,
+   "overshoot_mb": 983.7968330383301,
+   "E1a_pass": true,
+   "share_le_limit_plus64": 1.0,
+   "E1b_pass": true,
+   "E1c_binds_by_segment": {
+    "B1_normal": true,
+    "B2_recompute": true,
+    "B3_long": true,
+    "B4_sequential": true,
+    "B5_restore": true,
+    "B6_interleaved": true,
+    "B7_reuse": true
+   },
+   "selectable": true
+  },
+  "C2048": {
+   "limit_mb": 2048.0,
+   "max_read_mb": 3026.0497512817383,
+   "overshoot_mb": 978.0497512817383,
+   "E1a_pass": true,
+   "share_le_limit_plus64": 1.0,
+   "E1b_pass": true,
+   "E1c_binds_by_segment": {
+    "B1_normal": false,
+    "B2_recompute": true,
+    "B3_long": true,
+    "B4_sequential": true,
+    "B5_restore": true,
+    "B6_interleaved": true,
+    "B7_reuse": true
+   },
+   "selectable": true
+  },
+  "C0": {
+   "limit_mb": 0.0,
+   "max_read_mb": 0,
+   "overshoot_mb": 0.0,
+   "E1a_pass": true,
+   "share_le_limit_plus64": 1.0,
+   "E1b_pass": true,
+   "E1c_binds_by_segment": {
+    "B1_normal": true,
+    "B2_recompute": true,
+    "B3_long": true,
+    "B4_sequential": true,
+    "B5_restore": true,
+    "B6_interleaved": true,
+    "B7_reuse": true
+   },
+   "selectable": false
+  }
+ },
+ "K": {
+  "K1_items_compared": 803,
+  "K1_mismatches": [],
+  "K1_pass": true,
+  "K1_B7_within_run_pass": true,
+  "K2_live_fp": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "K2_pass": true,
+  "K3_restores": 96,
+  "K3_fp_ok": 96,
+  "K3_continuations_identical_across_configs": true,
+  "K4_weights": [
+   {
+    "config": "default",
+    "pass": 1,
+    "ok": true
+   },
+   {
+    "config": "C2048",
+    "pass": 1,
+    "ok": true
+   },
+   {
+    "config": "C1024",
+    "pass": 1,
+    "ok": true
+   },
+   {
+    "config": "C512",
+    "pass": 1,
+    "ok": true
+   },
+   {
+    "config": "C256",
+    "pass": 1,
+    "ok": true
+   },
+   {
+    "config": "C0",
+    "pass": 1,
+    "ok": true
+   },
+   {
+    "config": "C0",
+    "pass": 2,
+    "ok": true
+   },
+   {
+    "config": "C256",
+    "pass": 2,
+    "ok": true
+   },
+   {
+    "config": "C512",
+    "pass": 2,
+    "ok": true
+   },
+   {
+    "config": "C1024",
+    "pass": 2,
+    "ok": true
+   },
+   {
+    "config": "C2048",
+    "pass": 2,
+    "ok": true
+   },
+   {
+    "config": "default",
+    "pass": 2,
+    "ok": true
+   }
+  ],
+  "K4_pass": true,
+  "K5_errors": [],
+  "K5_pass": true,
+  "reference": [
+   "default",
+   1
+  ],
+  "K3_pass": true
+ },
+ "session": {
+  "swap_growth_mb": -24.0,
+  "session_stop": null,
+  "store_bytes": 1047649416,
+  "proc_disk_written_mb": 1001.4921875
+ }
+}

@@ -1,0 +1,63 @@
+[2026-12-23T07:20:24] RUN start {"mode": "p4c1v_smoke", "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}
+[2026-12-23T07:20:24] COOL start {"thermal": 0}
+[2026-12-23T07:20:44] COOL end {"waited_s": 20.010284185409546, "thermal": 0, "nominal": true}
+[2026-12-23T07:21:55] COOL_BASELINE start {"pk": 0.524346727832425, "pks": [0.5186910165769116, 0.5292190243944345, 0.524346727832425]}
+[2026-12-23T07:21:55] IDLE0 start 
+[2026-12-23T07:22:15] IDLE0 end 
+[2026-12-23T07:22:15] PRUN start {"cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "pattern": "cyclic"}
+[2026-12-23T07:22:15] RESET start 
+[2026-12-23T07:22:31] RESET end {"unload": {"rc": 0, "wall_s": 0.6067099571228027}, "load": {"rc": 0, "wall_s": 5.477491855621338}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-23T07:22:31] GAP start {"block": 0}
+[2026-12-23T07:23:31] GAP end 
+[2026-12-23T07:23:31] BLOCK start {"block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "
+[2026-12-23T07:23:33] TRACE_T0 start {"t0": 1798028613.148939, "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "patter
+[2026-12-23T07:23:41] DISPATCH start {"rid": 0, "sid": 0, "policy": "HG", "est_store_mib_after": 448.0, "wall_start": 1798028613.217866}
+[2026-12-23T07:23:48] DISPATCH start {"rid": 1, "sid": 1, "policy": "HG", "est_store_mib_after": 896.0, "wall_start": 1798028621.106941}
+[2026-12-23T07:23:56] DISPATCH start {"rid": 2, "sid": 2, "policy": "HG", "est_store_mib_after": 1344.0, "wall_start": 1798028628.2773602}
+[2026-12-23T07:24:04] DISPATCH start {"rid": 3, "sid": 3, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028636.222008}
+[2026-12-23T07:24:11] DISPATCH start {"rid": 4, "sid": 4, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028644.152458}
+[2026-12-23T07:24:19] DISPATCH start {"rid": 5, "sid": 5, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028652.100053}
+[2026-12-23T07:24:43] DISPATCH start {"rid": 6, "sid": 0, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028675.741845}
+[2026-12-23T07:24:50] DISPATCH start {"rid": 7, "sid": 1, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028683.77933}
+[2026-12-23T07:24:53] SENTINEL start {"block": 0, "pk": 0.5299047965601813, "ratio": 1.0105999874371918, "flag": false, "pos": "end"}
+[2026-12-23T07:24:53] BLOCK end {"block": 0}
+[2026-12-23T07:24:56] VERIFY start {"cell": "HS-3", "rep": "HG", "n_rows": 10, "aligned": 10, "verified": true}
+[2026-12-23T07:24:56] PRUN start {"cell": "HS-3", "rep": "FIFO", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "FIFO", "order_pos": 1, "L": null, "N": 6, "pattern": "cyclic"}
+[2026-12-23T07:24:56] RESET start 
+[2026-12-23T07:25:12] RESET end {"unload": {"rc": 0, "wall_s": 0.619879961013794}, "load": {"rc": 0, "wall_s": 5.469484806060791}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": 
+[2026-12-23T07:25:12] GAP start {"block": 1}
+[2026-12-23T07:26:12] GAP end 
+[2026-12-23T07:26:12] BLOCK start {"block": 1, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "HS-3", "rep": "FIFO", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy":
+[2026-12-23T07:26:14] TRACE_T0 start {"t0": 1798028774.172986, "cell": "HS-3", "rep": "FIFO", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "FIFO", "order_pos": 1, "L": null, "N": 6, "pa
+[2026-12-23T07:26:22] DISPATCH start {"rid": 0, "sid": 0, "policy": "FIFO", "est_store_mib_after": 448.0, "wall_start": 1798028774.245284}
+[2026-12-23T07:26:29] DISPATCH start {"rid": 1, "sid": 1, "policy": "FIFO", "est_store_mib_after": 896.0, "wall_start": 1798028782.127795}
+[2026-12-23T07:26:37] DISPATCH start {"rid": 2, "sid": 2, "policy": "FIFO", "est_store_mib_after": 1344.0, "wall_start": 1798028789.319573}
+[2026-12-23T07:26:45] DISPATCH start {"rid": 3, "sid": 3, "policy": "FIFO", "est_store_mib_after": 1792.0, "wall_start": 1798028797.2319438}
+[2026-12-23T07:26:52] DISPATCH start {"rid": 4, "sid": 4, "policy": "FIFO", "est_store_mib_after": 1792.0, "wall_start": 1798028805.162393}
+[2026-12-23T07:27:00] DISPATCH start {"rid": 5, "sid": 5, "policy": "FIFO", "est_store_mib_after": 1792.0, "wall_start": 1798028813.099424}
+[2026-12-23T07:27:24] DISPATCH start {"rid": 6, "sid": 0, "policy": "FIFO", "est_store_mib_after": 1792.0, "wall_start": 1798028836.762517}
+[2026-12-23T07:27:31] DISPATCH start {"rid": 7, "sid": 1, "policy": "FIFO", "est_store_mib_after": 1792.0, "wall_start": 1798028844.742781}
+[2026-12-23T07:27:34] SENTINEL start {"block": 1, "pk": 0.5293732522078222, "ratio": 1.009586260595496, "flag": false, "pos": "end"}
+[2026-12-23T07:27:34] BLOCK end {"block": 1}
+[2026-12-23T07:27:37] VERIFY start {"cell": "HS-3", "rep": "FIFO", "n_rows": 10, "aligned": 10, "verified": true}
+[2026-12-23T07:27:37] PRUN start {"cell": "LS-4", "rep": "HG", "mode": "dev-c1", "workload": "LS", "seed": 4, "policy": "HG", "order_pos": 0, "L": null, "N": 4, "pattern": "uniform"}
+[2026-12-23T07:27:37] RESET start 
+[2026-12-23T07:27:53] RESET end {"unload": {"rc": 0, "wall_s": 0.6956648826599121}, "load": {"rc": 0, "wall_s": 5.519707202911377}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-23T07:27:53] GAP start {"block": 2}
+[2026-12-23T07:28:53] GAP end 
+[2026-12-23T07:28:53] BLOCK start {"block": 2, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "LS-4", "rep": "HG", "mode": "dev-c1", "workload": "LS", "seed": 4, "policy": "
+[2026-12-23T07:28:55] TRACE_T0 start {"t0": 1798028935.355577, "cell": "LS-4", "rep": "HG", "mode": "dev-c1", "workload": "LS", "seed": 4, "policy": "HG", "order_pos": 0, "L": null, "N": 4, "patter
+[2026-12-23T07:29:01] DISPATCH start {"rid": 0, "sid": 0, "policy": "HG", "est_store_mib_after": 224.0, "wall_start": 1798028935.415136}
+[2026-12-23T07:29:04] DISPATCH start {"rid": 1, "sid": 0, "policy": "HG", "est_store_mib_after": 238.0, "wall_start": 1798028941.1144042}
+[2026-12-23T07:29:09] DISPATCH start {"rid": 2, "sid": 1, "policy": "HG", "est_store_mib_after": 462.0, "wall_start": 1798028944.996156}
+[2026-12-23T07:29:13] DISPATCH start {"rid": 3, "sid": 0, "policy": "HG", "est_store_mib_after": 476.0, "wall_start": 1798028950.0684328}
+[2026-12-23T07:29:17] DISPATCH start {"rid": 4, "sid": 0, "policy": "HG", "est_store_mib_after": 490.0, "wall_start": 1798028953.9736671}
+[2026-12-23T07:29:21] DISPATCH start {"rid": 5, "sid": 1, "policy": "HG", "est_store_mib_after": 504.0, "wall_start": 1798028957.640435}
+[2026-12-23T07:29:27] DISPATCH start {"rid": 6, "sid": 3, "policy": "HG", "est_store_mib_after": 728.0, "wall_start": 1798028961.541549}
+[2026-12-23T07:29:30] DISPATCH start {"rid": 7, "sid": 3, "policy": "HG", "est_store_mib_after": 742.0, "wall_start": 1798028967.2573252}
+[2026-12-23T07:29:32] SENTINEL start {"block": 2, "pk": 0.5294311790522642, "ratio": 1.0096967349083261, "flag": false, "pos": "end"}
+[2026-12-23T07:29:32] BLOCK end {"block": 2}
+[2026-12-23T07:29:36] VERIFY start {"cell": "LS-4", "rep": "HG", "n_rows": 10, "aligned": 10, "verified": true}
+[2026-12-23T07:29:36] RUN_OK start 
+aligned 36 / 36
+[2026-12-23T07:29:36] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

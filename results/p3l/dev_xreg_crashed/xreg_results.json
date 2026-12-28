@@ -1,0 +1,495 @@
+[
+ {
+  "id": "status_colon_review",
+  "kind": "task_status",
+  "control": false,
+  "update": "Update on the thesis chapter: in review.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "The thesis chapter is at 'outlining'.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The thesis chapter is at outlining.",
+      "old_text": null,
+      "new_text": "The thesis chapter is at outlining."
+     }
+    ],
+    "ingest_s": 6.76384104200406
+   },
+   {
+    "text": "Update on the thesis chapter: in review.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The thesis chapter is in review.",
+      "old_text": "The thesis chapter is at outlining.",
+      "new_text": "The user's thesis chapter is in review."
+     }
+    ],
+    "ingest_s": 6.5329475839971565
+   }
+  ],
+  "active": [
+   "The user's thesis chapter is in review."
+  ]
+ },
+ {
+  "id": "status_finished",
+  "kind": "task_status",
+  "control": false,
+  "update": "The thesis chapter is finished.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "The thesis chapter is at 'in review'.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The thesis chapter is in review.",
+      "old_text": null,
+      "new_text": "The thesis chapter is in review."
+     }
+    ],
+    "ingest_s": 5.187269999994896
+   },
+   {
+    "text": "The thesis chapter is finished.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The thesis chapter is finished.",
+      "old_text": "The thesis chapter is in review.",
+      "new_text": "The user's thesis chapter is finished."
+     }
+    ],
+    "ingest_s": 6.242485291033518
+   }
+  ],
+  "active": [
+   "The user's thesis chapter is finished."
+  ]
+ },
+ {
+  "id": "status_colon_submitted",
+  "kind": "task_status",
+  "control": false,
+  "update": "Update on the grant application: submitted.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "The grant application is at 'drafting'.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The grant application is at drafting.",
+      "old_text": null,
+      "new_text": "The grant application is at drafting."
+     }
+    ],
+    "ingest_s": 5.198072791041341
+   },
+   {
+    "text": "Update on the grant application: submitted.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The grant application has been submitted.",
+      "old_text": "The grant application is at drafting.",
+      "new_text": "The user has submitted the grant application."
+     }
+    ],
+    "ingest_s": 6.288683166960254
+   }
+  ],
+  "active": [
+   "The user has submitted the grant application."
+  ]
+ },
+ {
+  "id": "status_fixed",
+  "kind": "task_status",
+  "control": false,
+  "update": "The bathroom leak repair is fixed.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "The bathroom leak repair is at 'scheduled'.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The bathroom leak repair is scheduled.",
+      "old_text": null,
+      "new_text": "The bathroom leak repair is scheduled."
+     }
+    ],
+    "ingest_s": 5.384831957984716
+   },
+   {
+    "text": "The bathroom leak repair is fixed.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The bathroom leak repair is fixed.",
+      "old_text": "The bathroom leak repair is scheduled.",
+      "new_text": "The user confirmed that the bathroom leak repair is fixed."
+     }
+    ],
+    "ingest_s": 6.731669583008625
+   }
+  ],
+  "active": [
+   "The user confirmed that the bathroom leak repair is fixed."
+  ]
+ },
+ {
+  "id": "status_approved",
+  "kind": "task_status",
+  "control": false,
+  "update": "Update on the kitchen renovation quote: approved.",
+  "pass": false,
+  "new_value_active": true,
+  "stale_value_active": true,
+  "update_ops": [
+   "ADD"
+  ],
+  "log": [
+   {
+    "text": "The kitchen renovation quote is at 'waiting for the contractor'.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The kitchen renovation quote is waiting for the contractor.",
+      "old_text": null,
+      "new_text": "The kitchen renovation quote is waiting for the contractor."
+     }
+    ],
+    "ingest_s": 6.2104188749799505
+   },
+   {
+    "text": "Update on the kitchen renovation quote: approved.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The kitchen renovation quote is approved.",
+      "old_text": null,
+      "new_text": "The kitchen renovation quote is approved."
+     }
+    ],
+    "ingest_s": 7.094886042003054
+   }
+  ],
+  "active": [
+   "The kitchen renovation quote is waiting for the contractor.",
+   "The kitchen renovation quote is approved."
+  ]
+ },
+ {
+  "id": "page_now",
+  "kind": "progress",
+  "control": false,
+  "update": "I'm on page 163 of the book club novel now.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "I'm on page 104 of the book club novel.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The user is on page 104 of the book club novel.",
+      "old_text": null,
+      "new_text": "The user is on page 104 of the book club novel."
+     }
+    ],
+    "ingest_s": 6.954101333045401
+   },
+   {
+    "text": "I'm on page 163 of the book club novel now.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The user is on page 163 of the book club novel.",
+      "old_text": "The user is on page 104 of the book club novel.",
+      "new_text": "The user is on page 163 of the book club novel."
+     }
+    ],
+    "ingest_s": 9.403580540965777
+   }
+  ],
+  "active": [
+   "The user is on page 163 of the book club novel."
+  ]
+ },
+ {
+  "id": "page_now_2",
+  "kind": "progress",
+  "control": false,
+  "update": "I'm on page 977 of the book club novel now.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "I'm on page 504 of the book club novel now.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The user is on page 504 of the book club novel.",
+      "old_text": null,
+      "new_text": "The user is on page 504 of the book club novel."
+     }
+    ],
+    "ingest_s": 7.232666916970629
+   },
+   {
+    "text": "I'm on page 977 of the book club novel now.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The user is on page 977 of the book club novel now.",
+      "old_text": "The user is on page 504 of the book club novel.",
+      "new_text": "The user is on page 977 of the book club novel."
+     }
+    ],
+    "ingest_s": 9.231265833019279
+   }
+  ],
+  "active": [
+   "The user is on page 977 of the book club novel."
+  ]
+ },
+ {
+  "id": "odometer_now",
+  "kind": "progress",
+  "control": false,
+  "update": "My bike odometer now reads 5398 km.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "My bike odometer reads 5390 km.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The bike odometer reads 5390 km.",
+      "old_text": null,
+      "new_text": "The bike odometer reads 5390 km."
+     }
+    ],
+    "ingest_s": 6.8454728329670615
+   },
+   {
+    "text": "My bike odometer now reads 5398 km.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The bike odometer reads 5398 km.",
+      "old_text": "The bike odometer reads 5390 km.",
+      "new_text": "The user's bike odometer reads 5398 km."
+     }
+    ],
+    "ingest_s": 8.151619917014614
+   }
+  ],
+  "active": [
+   "The user's bike odometer reads 5398 km."
+  ]
+ },
+ {
+  "id": "odometer_jump",
+  "kind": "progress",
+  "control": false,
+  "update": "My bike odometer now reads 6482 km.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "My bike odometer reads 3596 km.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The bike odometer reads 3596 km.",
+      "old_text": null,
+      "new_text": "The bike odometer reads 3596 km."
+     }
+    ],
+    "ingest_s": 6.930014792014845
+   },
+   {
+    "text": "My bike odometer now reads 6482 km.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The bike odometer reads 6482 km.",
+      "old_text": "The bike odometer reads 3596 km.",
+      "new_text": "The user's bike odometer reads 6482 km."
+     }
+    ],
+    "ingest_s": 9.217203375010286
+   }
+  ],
+  "active": [
+   "The user's bike odometer reads 6482 km."
+  ]
+ },
+ {
+  "id": "steps_now",
+  "kind": "goal",
+  "control": false,
+  "update": "My daily step goal is now 17500 steps.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "My daily step goal is 12000 steps.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The user's daily step goal is 12000 steps.",
+      "old_text": null,
+      "new_text": "The user's daily step goal is 12000 steps."
+     }
+    ],
+    "ingest_s": 7.8416922080214135
+   },
+   {
+    "text": "My daily step goal is now 17500 steps.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The user's daily step goal is 17500 steps.",
+      "old_text": "The user's daily step goal is 12000 steps.",
+      "new_text": "The user's daily step goal is 17500 steps."
+     }
+    ],
+    "ingest_s": 9.814756499952637
+   }
+  ],
+  "active": [
+   "The user's daily step goal is 17500 steps."
+  ]
+ },
+ {
+  "id": "control_move",
+  "kind": "control",
+  "control": true,
+  "update": "We moved! I live in Galway now.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "I live in Tartu.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The user lives in Tartu.",
+      "old_text": null,
+      "new_text": "The user lives in Tartu."
+     }
+    ],
+    "ingest_s": 5.633436125004664
+   },
+   {
+    "text": "We moved! I live in Galway now.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The user lives in Galway.",
+      "old_text": "The user lives in Tartu.",
+      "new_text": "The user lives in Galway."
+     }
+    ],
+    "ingest_s": 6.871329833986238
+   }
+  ],
+  "active": [
+   "The user lives in Galway."
+  ]
+ },
+ {
+  "id": "control_job",
+  "kind": "control",
+  "control": true,
+  "update": "I started a new job at Kestrel Avionics.",
+  "pass": true,
+  "new_value_active": true,
+  "stale_value_active": false,
+  "update_ops": [
+   "UPDATE"
+  ],
+  "log": [
+   {
+    "text": "I work at Thistle Analytics.",
+    "ops": [
+     {
+      "event": "ADD",
+      "fact": "The user works at Thistle Analytics.",
+      "old_text": null,
+      "new_text": "The user works at Thistle Analytics."
+     }
+    ],
+    "ingest_s": 6.113326416001655
+   },
+   {
+    "text": "I started a new job at Kestrel Avionics.",
+    "ops": [
+     {
+      "event": "UPDATE",
+      "fact": "The user started a new job at Kestrel Avionics.",
+      "old_text": "The user works at Thistle Analytics.",
+      "new_text": "The user started a new job at Kestrel Avionics."
+     }
+    ],
+    "ingest_s": 7.572181708004791
+   }
+  ],
+  "active": [
+   "The user started a new job at Kestrel Avionics."
+  ]
+ }
+]

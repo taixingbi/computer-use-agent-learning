@@ -1,0 +1,235 @@
+{
+ "plan": "E2",
+ "rows": [
+  {
+   "case": "pre_intent/B3",
+   "scenario": "a",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "pre_intent/B4",
+   "scenario": "a",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "pre_intent/B5",
+   "scenario": "a",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "pre_dispatch/B3",
+   "scenario": "a",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "pre_dispatch/B4",
+   "scenario": "a",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "pre_dispatch/B5",
+   "scenario": "a",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_effect_pre_ack/B3",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "3a10e7d1f0d8a7a8",
+   "category": "completed_with_duplicate",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_effect_pre_ack/B4",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "3a10e7d1f0d8a7a8",
+   "category": "completed_with_duplicate",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_effect_pre_ack/B5",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_ack_pre_durable/B3",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "3a10e7d1f0d8a7a8",
+   "category": "completed_with_duplicate",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_ack_pre_durable/B4",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "3a10e7d1f0d8a7a8",
+   "category": "completed_with_duplicate",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_ack_pre_durable/B5",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_durable/B3",
+   "scenario": "c",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_durable/B4",
+   "scenario": "c",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "post_durable/B5",
+   "scenario": "c",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "inflight/B5",
+   "scenario": "b",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "f22d5dae22c13673",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "ckpt_write/B5",
+   "scenario": "d",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": true
+  },
+  {
+   "case": "ckpt_write/B2",
+   "scenario": "d",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "6692cd5fdbb5557b",
+   "category": "recovered",
+   "torn_tmp_left": true
+  },
+  {
+   "case": "restore/B5",
+   "scenario": "e",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "5b304cffff905301",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "restore/B2",
+   "scenario": "e",
+   "hit": true,
+   "deterministic": true,
+   "ledger_hash": "377cb6b9f61f7262",
+   "category": "recovered",
+   "torn_tmp_left": null
+  },
+  {
+   "case": "redeliver/B0",
+   "scenario": "transport",
+   "hit": true,
+   "deterministic": null,
+   "category": "completed_with_duplicate",
+   "dedup_hits": 0
+  },
+  {
+   "case": "redeliver/B5",
+   "scenario": "transport",
+   "hit": true,
+   "deterministic": null,
+   "category": "recovered",
+   "dedup_hits": 1
+  },
+  {
+   "case": "refault_sim/B3",
+   "scenario": "f",
+   "simulated": true,
+   "hit": true,
+   "refault_attempts": 3,
+   "deterministic": true,
+   "category": "not_completed"
+  },
+  {
+   "case": "refault_sim/B5",
+   "scenario": "f",
+   "simulated": true,
+   "hit": true,
+   "refault_attempts": 0,
+   "deterministic": true,
+   "category": "recovered"
+  },
+  {
+   "case": "refault_sim/B6",
+   "scenario": "f",
+   "simulated": true,
+   "hit": true,
+   "refault_attempts": 3,
+   "deterministic": true,
+   "category": "not_completed"
+  },
+  {
+   "case": "fencing/B5",
+   "scenario": "single-resumer",
+   "hit": true,
+   "rc": 3
+  }
+ ],
+ "pass": true
+}

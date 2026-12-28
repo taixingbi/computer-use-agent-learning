@@ -1,0 +1,57 @@
+{
+ "macbook_air_m5|google/gemma-4-e4b": {
+  "struct": {
+   "n": 30,
+   "answerable_strict": 0.14285714285714285,
+   "answerable_normalized": 0.19047619047619047,
+   "abstention_acc": 1.0,
+   "incorrect_abstention": 0.47619047619047616,
+   "ctx_tokens_med": 265.5,
+   "e2e_med_s": 0.5432797290050075,
+   "ttft_med_s": 0.46508964549866505,
+   "decode_gap_med_ms": 37.66000000000008,
+   "resource_violations": 0,
+   "fallback_rate": null
+  },
+  "rag": {
+   "n": 30,
+   "answerable_strict": 0.3333333333333333,
+   "answerable_normalized": 0.42857142857142855,
+   "abstention_acc": 1.0,
+   "incorrect_abstention": 0.23809523809523808,
+   "ctx_tokens_med": 3979.5,
+   "e2e_med_s": 3.406631104000553,
+   "ttft_med_s": 3.0140607915018336,
+   "decode_gap_med_ms": 39.21999999999998,
+   "resource_violations": 0,
+   "fallback_rate": null
+  },
+  "oracle": {
+   "n": 30,
+   "answerable_strict": 0.2857142857142857,
+   "answerable_normalized": 0.3333333333333333,
+   "abstention_acc": 1.0,
+   "incorrect_abstention": 0.42857142857142855,
+   "ctx_tokens_med": 6249.5,
+   "e2e_med_s": 3.8619507500043255,
+   "ttft_med_s": 3.797247103997506,
+   "decode_gap_med_ms": 39.88000000000014,
+   "resource_violations": 0,
+   "fallback_rate": null
+  },
+  "struct_fb": {
+   "n": 30,
+   "answerable_strict": 0.3333333333333333,
+   "answerable_normalized": 0.42857142857142855,
+   "abstention_acc": 1.0,
+   "incorrect_abstention": 0.09523809523809523,
+   "ctx_tokens_med": 3580.5,
+   "e2e_med_s": 3.2282162705014343,
+   "ttft_med_s": 2.6890458755151485,
+   "decode_gap_med_ms": 37.99249999999997,
+   "resource_violations": 0,
+   "fallback_rate": 0.6333333333333333
+  }
+ },
+ "_answer_identity": {}
+}

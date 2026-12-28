@@ -1,0 +1,1113 @@
+{
+ "traces": [
+  "results/p4d2/holdout/probe_h11.json",
+  "results/p4d2/holdout/probe_h12.json",
+  "results/p4d2/holdout/probe_h13.json"
+ ],
+ "detectors": {
+  "D1_external": {
+   "tp": 2075,
+   "fn": 2,
+   "fp": 1586,
+   "tn": 2820,
+   "precision": 0.5667850314121825,
+   "recall": 0.999037072701011,
+   "fpr": 0.35996368588288696,
+   "false_episodes": 139,
+   "neg_hours": 0.3059722222222222,
+   "false_per_h": 454.2896050839764,
+   "false_per_h_upper95": 520.9435772108494,
+   "frac_neg_at_floor": 0.053109396277803,
+   "n_events_nonburst": 9,
+   "n_events_burst": 9,
+   "tpr_nonburst": 1.0,
+   "tpr_burst": 1.0,
+   "lat_pos_median_s": 0.0,
+   "lat_pos_max_s": 0.0,
+   "lat_cmd_median_s": 2.499998092651367,
+   "recovery_median_s": 2.7499771118164062,
+   "recovery_max_s": 10.999976873397827,
+   "update_p99_us": 9.916024282574654,
+   "events": [
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.24997305870056152,
+     "recovery_s": 2.7499520778656006,
+     "dur_s": 6.9999988079071045,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.0,
+     "recovery_s": 1.9999918937683105,
+     "dur_s": 5.250409126281738,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.49999094009399414,
+     "lat_from_cmd_s": 0.7500002384185791,
+     "recovery_s": 2.7499561309814453,
+     "dur_s": 6.000015735626221,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.500023126602173,
+     "recovery_s": 2.499987840652466,
+     "dur_s": 39.750036001205444,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.496724843978882,
+     "recovery_s": 2.5000147819519043,
+     "dur_s": 74.00337719917297,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.749998092651367,
+     "recovery_s": 2.7499771118164062,
+     "dur_s": 42.000061988830566,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.2460649013519287,
+     "recovery_s": 2.999945878982544,
+     "dur_s": 10.753960371017456,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.2499699592590332,
+     "recovery_s": 2.2499587535858154,
+     "dur_s": 8.499953269958496,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.24999499320983887,
+     "recovery_s": 2.9999611377716064,
+     "dur_s": 1.2499909400939941,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.4999048709869385,
+     "recovery_s": 2.2500319480895996,
+     "dur_s": 41.750004053115845,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.749980926513672,
+     "recovery_s": 2.4999780654907227,
+     "dur_s": 38.250110149383545,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.4999730587005615,
+     "recovery_s": 10.999976873397827,
+     "dur_s": 75.75008392333984,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.5001909732818604,
+     "recovery_s": 8.499961853027344,
+     "dur_s": 43.50006604194641,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.499998092651367,
+     "recovery_s": 4.749945878982544,
+     "dur_s": 72.25008296966553,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 2.2563562393188477,
+     "recovery_s": 8.249017000198364,
+     "dur_s": 37.993374824523926,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.2500112056732178,
+     "recovery_s": 2.750007152557373,
+     "dur_s": 5.749960899353027,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.24469518661499023,
+     "recovery_s": 2.2499821186065674,
+     "dur_s": 6.005237817764282,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 0.0,
+     "lat_from_cmd_s": 0.0,
+     "recovery_s": 2.25954008102417,
+     "dur_s": 3.491594076156616,
+     "trace": "probe_h13.json"
+    }
+   ],
+   "per_trace": [
+    {
+     "trace": "probe_h11.json",
+     "false_episodes": 41,
+     "fe_by_seg": {
+      "neg_infer": 17,
+      "burst": 6,
+      "high": 2,
+      "sustained": 1,
+      "cpu": 8,
+      "neg_idle": 1,
+      "mod": 6
+     },
+     "event_tpr": 1.0,
+     "fpr": 0.3152099105299381
+    },
+    {
+     "trace": "probe_h12.json",
+     "false_episodes": 37,
+     "fe_by_seg": {
+      "neg_infer": 18,
+      "burst": 7,
+      "high": 1,
+      "neg_idle": 1,
+      "cpu": 7,
+      "sustained": 3
+     },
+     "event_tpr": 1.0,
+     "fpr": 0.27100271002710025
+    },
+    {
+     "trace": "probe_h13.json",
+     "false_episodes": 61,
+     "fe_by_seg": {
+      "neg_infer": 24,
+      "mod": 6,
+      "sustained": 6,
+      "cpu": 11,
+      "high": 4,
+      "burst": 10
+     },
+     "event_tpr": 1.0,
+     "fpr": 0.4928909952606635
+    }
+   ]
+  },
+  "headroom": {
+   "tp": 14,
+   "fn": 2063,
+   "fp": 0,
+   "tn": 4406,
+   "precision": 1.0,
+   "recall": 0.006740491092922484,
+   "fpr": 0.0,
+   "false_episodes": 0,
+   "neg_hours": 0.3059722222222222,
+   "false_per_h": 0.0,
+   "false_per_h_upper95": 9.791738538356787,
+   "frac_neg_at_floor": 0.0,
+   "n_events_nonburst": 9,
+   "n_events_burst": 9,
+   "tpr_nonburst": 0.2222222222222222,
+   "tpr_burst": 0.0,
+   "lat_pos_median_s": 23.250043988227844,
+   "lat_pos_max_s": 36.500038146972656,
+   "lat_cmd_median_s": 25.753212571144104,
+   "recovery_median_s": 0.12498748302459717,
+   "recovery_max_s": 0.24997496604919434,
+   "update_p99_us": 0.16705598682165146,
+   "events": [
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 6.9999988079071045,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 5.250409126281738,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 6.000015735626221,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "high",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 39.750036001205444,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 74.00337719917297,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "mod",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 42.000061988830566,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 10.753960371017456,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 8.499953269958496,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 1.2499909400939941,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 41.750004053115845,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 36.500038146972656,
+     "lat_from_cmd_s": 39.25001907348633,
+     "recovery_s": 0.24997496604919434,
+     "dur_s": 38.250110149383545,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 75.75008392333984,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 43.50006604194641,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 72.25008296966553,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 10.000049829483032,
+     "lat_from_cmd_s": 12.25640606880188,
+     "recovery_s": 0.0,
+     "dur_s": 37.993374824523926,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 5.749960899353027,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 6.005237817764282,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 3.491594076156616,
+     "trace": "probe_h13.json"
+    }
+   ],
+   "per_trace": [
+    {
+     "trace": "probe_h11.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 0.0,
+     "fpr": 0.0
+    },
+    {
+     "trace": "probe_h12.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 0.16666666666666666,
+     "fpr": 0.0
+    },
+    {
+     "trace": "probe_h13.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 0.16666666666666666,
+     "fpr": 0.0
+    }
+   ]
+  },
+  "os_pressure": {
+   "tp": 3,
+   "fn": 2074,
+   "fp": 4,
+   "tn": 4402,
+   "precision": 0.42857142857142855,
+   "recall": 0.0014443909484833895,
+   "fpr": 0.0009078529278256923,
+   "false_episodes": 1,
+   "neg_hours": 0.3059722222222222,
+   "false_per_h": 3.2682705401724923,
+   "false_per_h_upper95": 15.504675442578302,
+   "frac_neg_at_floor": 0.0009078529278256923,
+   "n_events_nonburst": 9,
+   "n_events_burst": 9,
+   "tpr_nonburst": 0.1111111111111111,
+   "tpr_burst": 0.0,
+   "lat_pos_median_s": 34.993053913116455,
+   "lat_pos_max_s": 34.993053913116455,
+   "lat_cmd_median_s": 37.49307703971863,
+   "recovery_median_s": 0.0,
+   "recovery_max_s": 0.0,
+   "update_p99_us": 0.08405186235904694,
+   "events": [
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 6.9999988079071045,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 5.250409126281738,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 6.000015735626221,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 34.993053913116455,
+     "lat_from_cmd_s": 37.49307703971863,
+     "recovery_s": 0.0,
+     "dur_s": 39.750036001205444,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 74.00337719917297,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "mod",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 42.000061988830566,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 10.753960371017456,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 8.499953269958496,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 1.2499909400939941,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 41.750004053115845,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "high",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 38.250110149383545,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 75.75008392333984,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 43.50006604194641,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 72.25008296966553,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "high",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 37.993374824523926,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 5.749960899353027,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 6.005237817764282,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": false,
+     "lat_from_pos_s": null,
+     "lat_from_cmd_s": null,
+     "recovery_s": null,
+     "dur_s": 3.491594076156616,
+     "trace": "probe_h13.json"
+    }
+   ],
+   "per_trace": [
+    {
+     "trace": "probe_h11.json",
+     "false_episodes": 1,
+     "fe_by_seg": {
+      "neg_infer": 1
+     },
+     "event_tpr": 0.16666666666666666,
+     "fpr": 0.0027529249827942187
+    },
+    {
+     "trace": "probe_h12.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 0.0,
+     "fpr": 0.0
+    },
+    {
+     "trace": "probe_h13.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 0.0,
+     "fpr": 0.0
+    }
+   ]
+  },
+  "sustained": {
+   "tp": 1935,
+   "fn": 142,
+   "fp": 0,
+   "tn": 4406,
+   "precision": 1.0,
+   "recall": 0.9316321617717862,
+   "fpr": 0.0,
+   "false_episodes": 0,
+   "neg_hours": 0.3059722222222222,
+   "false_per_h": 0.0,
+   "false_per_h_upper95": 9.791738538356787,
+   "frac_neg_at_floor": 0.0,
+   "n_events_nonburst": 9,
+   "n_events_burst": 9,
+   "tpr_nonburst": 1.0,
+   "tpr_burst": 1.0,
+   "lat_pos_median_s": 2.0000009536743164,
+   "lat_pos_max_s": 2.753261089324951,
+   "lat_cmd_median_s": 4.749983310699463,
+   "recovery_median_s": 2.999526023864746,
+   "recovery_max_s": 3.4999258518218994,
+   "update_p99_us": 0.625033862888813,
+   "events": [
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.7499918937683105,
+     "lat_from_cmd_s": 1.999964952468872,
+     "recovery_s": 3.2500219345092773,
+     "dur_s": 6.9999988079071045,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.7485532760620117,
+     "lat_from_cmd_s": 1.7485532760620117,
+     "recovery_s": 2.7499959468841553,
+     "dur_s": 5.250409126281738,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 2.2499449253082275,
+     "lat_from_cmd_s": 2.4999542236328125,
+     "recovery_s": 3.498394250869751,
+     "dur_s": 6.000015735626221,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 2.4999358654022217,
+     "lat_from_cmd_s": 4.9999589920043945,
+     "recovery_s": 2.999208927154541,
+     "dur_s": 39.750036001205444,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 2.753261089324951,
+     "lat_from_cmd_s": 5.249985933303833,
+     "recovery_s": 3.0000009536743164,
+     "dur_s": 74.00337719917297,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 1.9999852180480957,
+     "lat_from_cmd_s": 4.749983310699463,
+     "recovery_s": 2.7499771118164062,
+     "dur_s": 42.000061988830566,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.9980993270874023,
+     "lat_from_cmd_s": 2.244164228439331,
+     "recovery_s": 3.499995708465576,
+     "dur_s": 10.753960371017456,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.49996018409729,
+     "lat_from_cmd_s": 1.7499301433563232,
+     "recovery_s": 2.750145673751831,
+     "dur_s": 8.499953269958496,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.4999492168426514,
+     "lat_from_cmd_s": 1.7499442100524902,
+     "recovery_s": 3.4999940395355225,
+     "dur_s": 1.2499909400939941,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 2.4999279975891113,
+     "lat_from_cmd_s": 4.99983286857605,
+     "recovery_s": 3.0000269412994385,
+     "dur_s": 41.750004053115845,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 2.7500250339508057,
+     "lat_from_cmd_s": 5.5000059604644775,
+     "recovery_s": 2.999957799911499,
+     "dur_s": 38.250110149383545,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 2.0000009536743164,
+     "lat_from_cmd_s": 4.499974012374878,
+     "recovery_s": 2.7500131130218506,
+     "dur_s": 75.75008392333984,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 1.9999938011169434,
+     "lat_from_cmd_s": 4.500184774398804,
+     "recovery_s": 3.4999258518218994,
+     "dur_s": 43.50006604194641,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 1.7421901226043701,
+     "lat_from_cmd_s": 4.242188215255737,
+     "recovery_s": 2.7499730587005615,
+     "dur_s": 72.25008296966553,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 1.9999587535858154,
+     "lat_from_cmd_s": 4.256314992904663,
+     "recovery_s": 2.999526023864746,
+     "dur_s": 37.993374824523926,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.4999828338623047,
+     "lat_from_cmd_s": 1.7499940395355225,
+     "recovery_s": 3.2499799728393555,
+     "dur_s": 5.749960899353027,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.497586965560913,
+     "lat_from_cmd_s": 1.7422821521759033,
+     "recovery_s": 2.750014066696167,
+     "dur_s": 6.005237817764282,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.7511110305786133,
+     "lat_from_cmd_s": 1.7511110305786133,
+     "recovery_s": 2.759531021118164,
+     "dur_s": 3.491594076156616,
+     "trace": "probe_h13.json"
+    }
+   ],
+   "per_trace": [
+    {
+     "trace": "probe_h11.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 1.0,
+     "fpr": 0.0
+    },
+    {
+     "trace": "probe_h12.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 1.0,
+     "fpr": 0.0
+    },
+    {
+     "trace": "probe_h13.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 1.0,
+     "fpr": 0.0
+    }
+   ]
+  },
+  "combined": {
+   "tp": 1935,
+   "fn": 142,
+   "fp": 4,
+   "tn": 4402,
+   "precision": 0.9979370809695719,
+   "recall": 0.9316321617717862,
+   "fpr": 0.0009078529278256923,
+   "false_episodes": 1,
+   "neg_hours": 0.3059722222222222,
+   "false_per_h": 3.2682705401724923,
+   "false_per_h_upper95": 15.504675442578302,
+   "frac_neg_at_floor": 0.0009078529278256923,
+   "n_events_nonburst": 9,
+   "n_events_burst": 9,
+   "tpr_nonburst": 1.0,
+   "tpr_burst": 1.0,
+   "lat_pos_median_s": 2.0000009536743164,
+   "lat_pos_max_s": 2.753261089324951,
+   "lat_cmd_median_s": 4.749983310699463,
+   "recovery_median_s": 2.999526023864746,
+   "recovery_max_s": 3.4999258518218994,
+   "update_p99_us": 0.708969309926033,
+   "events": [
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.7499918937683105,
+     "lat_from_cmd_s": 1.999964952468872,
+     "recovery_s": 3.2500219345092773,
+     "dur_s": 6.9999988079071045,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.7485532760620117,
+     "lat_from_cmd_s": 1.7485532760620117,
+     "recovery_s": 2.7499959468841553,
+     "dur_s": 5.250409126281738,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 2.2499449253082275,
+     "lat_from_cmd_s": 2.4999542236328125,
+     "recovery_s": 3.498394250869751,
+     "dur_s": 6.000015735626221,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 2.4999358654022217,
+     "lat_from_cmd_s": 4.9999589920043945,
+     "recovery_s": 2.999208927154541,
+     "dur_s": 39.750036001205444,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 2.753261089324951,
+     "lat_from_cmd_s": 5.249985933303833,
+     "recovery_s": 3.0000009536743164,
+     "dur_s": 74.00337719917297,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 1.9999852180480957,
+     "lat_from_cmd_s": 4.749983310699463,
+     "recovery_s": 2.7499771118164062,
+     "dur_s": 42.000061988830566,
+     "trace": "probe_h11.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.9980993270874023,
+     "lat_from_cmd_s": 2.244164228439331,
+     "recovery_s": 3.499995708465576,
+     "dur_s": 10.753960371017456,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.49996018409729,
+     "lat_from_cmd_s": 1.7499301433563232,
+     "recovery_s": 2.750145673751831,
+     "dur_s": 8.499953269958496,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.4999492168426514,
+     "lat_from_cmd_s": 1.7499442100524902,
+     "recovery_s": 3.4999940395355225,
+     "dur_s": 1.2499909400939941,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 2.4999279975891113,
+     "lat_from_cmd_s": 4.99983286857605,
+     "recovery_s": 3.0000269412994385,
+     "dur_s": 41.750004053115845,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 2.7500250339508057,
+     "lat_from_cmd_s": 5.5000059604644775,
+     "recovery_s": 2.999957799911499,
+     "dur_s": 38.250110149383545,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 2.0000009536743164,
+     "lat_from_cmd_s": 4.499974012374878,
+     "recovery_s": 2.7500131130218506,
+     "dur_s": 75.75008392333984,
+     "trace": "probe_h12.json"
+    },
+    {
+     "seg": "mod",
+     "detected": true,
+     "lat_from_pos_s": 1.9999938011169434,
+     "lat_from_cmd_s": 4.500184774398804,
+     "recovery_s": 3.4999258518218994,
+     "dur_s": 43.50006604194641,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "sustained",
+     "detected": true,
+     "lat_from_pos_s": 1.7421901226043701,
+     "lat_from_cmd_s": 4.242188215255737,
+     "recovery_s": 2.7499730587005615,
+     "dur_s": 72.25008296966553,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "high",
+     "detected": true,
+     "lat_from_pos_s": 1.9999587535858154,
+     "lat_from_cmd_s": 4.256314992904663,
+     "recovery_s": 2.999526023864746,
+     "dur_s": 37.993374824523926,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.4999828338623047,
+     "lat_from_cmd_s": 1.7499940395355225,
+     "recovery_s": 3.2499799728393555,
+     "dur_s": 5.749960899353027,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.497586965560913,
+     "lat_from_cmd_s": 1.7422821521759033,
+     "recovery_s": 2.750014066696167,
+     "dur_s": 6.005237817764282,
+     "trace": "probe_h13.json"
+    },
+    {
+     "seg": "burst",
+     "detected": true,
+     "lat_from_pos_s": 1.7511110305786133,
+     "lat_from_cmd_s": 1.7511110305786133,
+     "recovery_s": 2.759531021118164,
+     "dur_s": 3.491594076156616,
+     "trace": "probe_h13.json"
+    }
+   ],
+   "per_trace": [
+    {
+     "trace": "probe_h11.json",
+     "false_episodes": 1,
+     "fe_by_seg": {
+      "neg_infer": 1
+     },
+     "event_tpr": 1.0,
+     "fpr": 0.0027529249827942187
+    },
+    {
+     "trace": "probe_h12.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 1.0,
+     "fpr": 0.0
+    },
+    {
+     "trace": "probe_h13.json",
+     "false_episodes": 0,
+     "fe_by_seg": {},
+     "event_tpr": 1.0,
+     "fpr": 0.0
+    }
+   ]
+  }
+ },
+ "frozen_detector": {
+  "kind": "sustained",
+  "params": {
+   "signal": "external_mb",
+   "win": 8,
+   "skew_max": 32.0,
+   "t_on": 1000.0,
+   "t_off": 500.0,
+   "k_on": 4,
+   "k_off": 8,
+   "tau_s": 120.0,
+   "floor": 0.25
+  }
+ },
+ "sample_p99_ms": 0.27487496845424175,
+ "gates": {
+  "B1_specificity": true,
+  "B2_sensitivity": true,
+  "B3_latency": true,
+  "B4_overhead": true,
+  "B5_vs_D1": true,
+  "detection": "GO"
+ }
+}

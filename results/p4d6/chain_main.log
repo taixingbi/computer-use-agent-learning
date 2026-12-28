@@ -1,0 +1,51 @@
+ledger 5.930262528 GB; phase W 0.090841088 GB; session allowance 82569737472 B
+2026-12-25 08:14:30 START tag=limit_s101 power='AC Power' swap=2685.19M pressure=1 thermal=0
+2026-12-25 08:14:30 UNLOADED models_loaded=0
+2026-12-25 08:20:00 RUN rc=0 power='AC Power' swap=2685.19M pressure=1
+2026-12-25 08:20:04 RESTORED qwen=1 swap=2685.19M pressure=1
+LEDGER {'tag': 'limit_s101', 'phase': 'W', 't0': 1798204470, 't1': 1798204804, 'rc': 0, 'device_bytes': 51748864, 'proc_disk_written_mb': 0.23046875, 'store_bytes_written': 0, 'swap_before_mb': 2685.19}
+seed 101 rc=0
+ledger 5.982011392 GB; phase W 0.142589952 GB; session allowance 82517988608 B
+2026-12-25 08:20:04 START tag=limit_s102 power='AC Power' swap=2685.19M pressure=1 thermal=0
+2026-12-25 08:20:04 UNLOADED models_loaded=0
+2026-12-25 08:25:34 RUN rc=0 power='AC Power' swap=2685.19M pressure=1
+2026-12-25 08:25:38 RESTORED qwen=1 swap=2685.19M pressure=1
+LEDGER {'tag': 'limit_s102', 'phase': 'W', 't0': 1798204804, 't1': 1798205138, 'rc': 0, 'device_bytes': 65826816, 'proc_disk_written_mb': 0.328125, 'store_bytes_written': 0, 'swap_before_mb': 2685.19}
+seed 102 rc=0
+ledger 6.047838208 GB; phase W 0.208416768 GB; session allowance 82452161792 B
+2026-12-25 08:25:38 START tag=limit_s103 power='AC Power' swap=2685.19M pressure=1 thermal=0
+2026-12-25 08:25:39 UNLOADED models_loaded=0
+2026-12-25 08:31:33 RUN rc=0 power='AC Power' swap=2685.19M pressure=1
+2026-12-25 08:31:37 RESTORED qwen=1 swap=2685.19M pressure=1
+LEDGER {'tag': 'limit_s103', 'phase': 'W', 't0': 1798205138, 't1': 1798205497, 'rc': 0, 'device_bytes': 70017024, 'proc_disk_written_mb': 0.328125, 'store_bytes_written': 0, 'swap_before_mb': 2685.19}
+seed 103 rc=0
+seed 111 gap 12.0 runs UNB,CAP6,LRU512,OFF512,OFFH
+ledger 6.117855232 GB; phase C 4.311089152 GB; session allowance 82382144768 B
+2026-12-25 08:31:37 START tag=pol_s111 power='AC Power' swap=2685.19M pressure=1 thermal=0
+2026-12-25 08:31:38 UNLOADED models_loaded=0
+2026-12-25 08:46:08 RUN rc=0 power='AC Power' swap=2685.19M pressure=1
+2026-12-25 08:46:13 RESTORED qwen=1 swap=2685.19M pressure=1
+LEDGER {'tag': 'pol_s111', 'phase': 'C', 't0': 1798205497, 't1': 1798206373, 'rc': 0, 'device_bytes': 9095733248, 'proc_disk_written_mb': 8498.59765625, 'store_bytes_written': 8908901754, 'swap_before_mb': 2685.19}
+seed 111 rc=0
+seed 112 gap 12.0 runs CAP6,LRU512,OFF512,OFFH,UNB
+ledger 15.21358848 GB; phase C 13.4068224 GB; session allowance 73286411520 B
+2026-12-25 08:46:13 START tag=pol_s112 power='AC Power' swap=2685.19M pressure=1 thermal=0
+2026-12-25 08:46:13 UNLOADED models_loaded=0
+2026-12-25 08:59:07 RUN rc=0 power='AC Power' swap=2685.19M pressure=1
+2026-12-25 08:59:11 RESTORED qwen=1 swap=2685.19M pressure=1
+LEDGER {'tag': 'pol_s112', 'phase': 'C', 't0': 1798206373, 't1': 1798207151, 'rc': 0, 'device_bytes': 2786086912, 'proc_disk_written_mb': 2535.6015625, 'store_bytes_written': 2656636951, 'swap_before_mb': 2685.19}
+seed 112 rc=0
+seed 113 gap 12.0 runs LRU512,OFF512,OFFH,UNB,CAP6
+ledger 17.999675392 GB; phase C 16.192909312 GB; session allowance 70500324608 B
+2026-12-25 08:59:11 START tag=pol_s113 power='AC Power' swap=2685.19M pressure=1 thermal=0
+2026-12-25 08:59:12 UNLOADED models_loaded=0
+2026-12-25 09:16:06 RUN rc=0 power='AC Power' swap=2677.19M pressure=1
+2026-12-25 09:16:10 RESTORED qwen=1 swap=2677.19M pressure=1
+LEDGER {'tag': 'pol_s113', 'phase': 'C', 't0': 1798207151, 't1': 1798208170, 'rc': 0, 'device_bytes': 6757814272, 'proc_disk_written_mb': 6277.18359375, 'store_bytes_written': 6577807883, 'swap_before_mb': 2685.19}
+seed 113 rc=0
+ledger 24.757489664 GB; phase F 0.0 GB; session allowance 63742510335 B
+2026-12-25 09:16:11 START tag=fault power='AC Power' swap=2677.19M pressure=1 thermal=0
+2026-12-25 09:16:11 UNLOADED models_loaded=0
+2026-12-25 09:18:32 RUN rc=0 power='AC Power' swap=2677.19M pressure=1
+2026-12-25 09:18:35 RESTORED qwen=1 swap=2677.19M pressure=1
+LEDGER {'tag': 'fault', 'phase': 'F', 't0': 1798208170, 't1': 1798208315, 'rc': 0, 'device_bytes': 5078212608, 'proc_disk_written_mb': 4823.1796875, 'store_bytes_written': 5022277294, 'swap_before_mb': 2677.19}

@@ -1,0 +1,472 @@
+{
+ "limit_prev_bytes": 24481313587,
+ "limit_readback_bytes": 536870912,
+ "limit_bytes": 536870912,
+ "mlx": "0.32.5",
+ "before_load": {
+  "t": 1798156932.760271,
+  "active_mb": 0.00098419189453125,
+  "cache_mb": 0.0,
+  "peak_mb": 0.00098419189453125,
+  "fp_mb": 272.9385070800781,
+  "headroom_mb": 14818.09375,
+  "swap_mb": 3261.625,
+  "pressure": 1,
+  "avail_mb": 13721.0
+ },
+ "after_load": {
+  "t": 1798156935.076975,
+  "active_mb": 6485.684383392334,
+  "cache_mb": 0.021266937255859375,
+  "peak_mb": 6485.684383392334,
+  "fp_mb": 7373.474952697754,
+  "headroom_mb": 8919.796875,
+  "swap_mb": 3261.625,
+  "pressure": 1,
+  "avail_mb": 9925.96875
+ },
+ "limit_readback_after_load": 536870912,
+ "cache_classes": [
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "KVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "KVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "KVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "RotatingKVCache",
+  "KVCache"
+ ],
+ "n_layers_total": 42,
+ "kv_vs_length": [
+  {
+   "L": 512,
+   "prefill_s": 0.46585966693237424,
+   "kv_alloc_mb": 28.0,
+   "kv_logical_mb": 28.0,
+   "kv_alloc_after_1_decode_mb": 32.0,
+   "kv_logical_after_1_decode_mb": 28.015625,
+   "layers_with_state": 24,
+   "active_delta_mb": 32.50002861022949,
+   "peak_mb": 7205.188329696655,
+   "shapes_first6": [
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      512,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      512,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      512,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      512,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      512,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "KVCache",
+     [
+      1,
+      2,
+      512,
+      512
+     ],
+     "mlx.core.bfloat16"
+    ]
+   ],
+   "mem": {
+    "t": 1798156935.588793,
+    "active_mb": 6518.1844120025635,
+    "cache_mb": 512.0002193450928,
+    "peak_mb": 7205.188329696655,
+    "fp_mb": 7966.147148132324,
+    "headroom_mb": 8366.265625,
+    "swap_mb": 3261.625,
+    "pressure": 1,
+    "avail_mb": 7308.171875
+   }
+  },
+  {
+   "L": 1024,
+   "prefill_s": 0.9153601670404896,
+   "kv_alloc_mb": 56.0,
+   "kv_logical_mb": 56.0,
+   "kv_alloc_after_1_decode_mb": 40.0,
+   "kv_logical_after_1_decode_mb": 36.015625,
+   "layers_with_state": 24,
+   "active_delta_mb": 40.5,
+   "peak_mb": 7484.692235946655,
+   "shapes_first6": [
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      1024,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      1024,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      1024,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      1024,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      1024,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "KVCache",
+     [
+      1,
+      2,
+      1024,
+      512
+     ],
+     "mlx.core.bfloat16"
+    ]
+   ],
+   "mem": {
+    "t": 1798156936.546565,
+    "active_mb": 6526.1844120025635,
+    "cache_mb": 512.0,
+    "peak_mb": 7484.692235946655,
+    "fp_mb": 7974.115898132324,
+    "headroom_mb": 8459.3125,
+    "swap_mb": 3261.625,
+    "pressure": 1,
+    "avail_mb": 7403.671875
+   }
+  },
+  {
+   "L": 2048,
+   "prefill_s": 2.021363750100136,
+   "kv_alloc_mb": 112.0,
+   "kv_logical_mb": 112.0,
+   "kv_alloc_after_1_decode_mb": 56.0,
+   "kv_logical_after_1_decode_mb": 52.015625,
+   "layers_with_state": 24,
+   "active_delta_mb": 56.5,
+   "peak_mb": 8211.700044631958,
+   "shapes_first6": [
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2048,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2048,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2048,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2048,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2048,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "KVCache",
+     [
+      1,
+      2,
+      2048,
+      512
+     ],
+     "mlx.core.bfloat16"
+    ]
+   ],
+   "mem": {
+    "t": 1798156938.658853,
+    "active_mb": 6542.1844120025635,
+    "cache_mb": 512.0,
+    "peak_mb": 8211.700044631958,
+    "fp_mb": 7992.834648132324,
+    "headroom_mb": 8669.4375,
+    "swap_mb": 3261.625,
+    "pressure": 1,
+    "avail_mb": 7763.078125
+   }
+  },
+  {
+   "L": 4096,
+   "prefill_s": 4.034138582996093,
+   "kv_alloc_mb": 163.9609375,
+   "kv_logical_mb": 163.9609375,
+   "kv_alloc_after_1_decode_mb": 88.0,
+   "kv_logical_after_1_decode_mb": 84.015625,
+   "layers_with_state": 24,
+   "active_delta_mb": 88.5,
+   "peak_mb": 8211.700044631958,
+   "shapes_first6": [
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2559,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2559,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2559,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2559,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "RotatingKVCache",
+     [
+      1,
+      2,
+      2559,
+      256
+     ],
+     "mlx.core.bfloat16"
+    ],
+    [
+     "KVCache",
+     [
+      1,
+      2,
+      4096,
+      512
+     ],
+     "mlx.core.bfloat16"
+    ]
+   ],
+   "mem": {
+    "t": 1798156942.779706,
+    "active_mb": 6574.1844120025635,
+    "cache_mb": 512.0,
+    "peak_mb": 8211.700044631958,
+    "fp_mb": 8027.115921020508,
+    "headroom_mb": 8638.90625,
+    "swap_mb": 3261.625,
+    "pressure": 1,
+    "avail_mb": 7812.453125
+   }
+  }
+ ],
+ "branch": {
+  "parent_kv_alloc_mb": 112.0,
+  "active_after_fork_delta_mb": -8.000492095947266,
+  "active_after_first_write_delta_mb": 52.249507904052734,
+  "branch_kv_alloc_mb": 59.7109375,
+  "parent_fp_unchanged": true,
+  "tokens_equal_recompute": true
+ },
+ "batched": [
+  {
+   "B": 2,
+   "L": 512,
+   "rows_equal": [
+    true,
+    true
+   ],
+   "first_divergence": [
+    null,
+    null
+   ],
+   "kv_alloc_mb": 56.0,
+   "peak_mb": 7554.938329696655
+  },
+  {
+   "B": 4,
+   "L": 512,
+   "rows_equal": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "first_divergence": [
+    null,
+    null,
+    1,
+    0
+   ],
+   "kv_alloc_mb": 112.0,
+   "peak_mb": 8159.938325881958
+  },
+  {
+   "B": 2,
+   "L": 2048,
+   "rows_equal": [
+    true,
+    true
+   ],
+   "first_divergence": [
+    null,
+    null
+   ],
+   "kv_alloc_mb": 183.921875,
+   "peak_mb": 8281.696138381958
+  }
+ ],
+ "roundtrip": {
+  "bytes": 54598006,
+  "offload_s": 0.042730042012408376,
+  "restore_ok": true,
+  "restore_s": 0.028089083032682538,
+  "info": {},
+  "fp_equal": true,
+  "continuation_equal_recompute": true
+ },
+ "store_bytes_written": 54598006,
+ "end": {
+  "t": 1798156975.422945,
+  "active_mb": 6598.8094120025635,
+  "cache_mb": 512.0,
+  "peak_mb": 8281.696138381958,
+  "fp_mb": 8056.178466796875,
+  "headroom_mb": 8545.46875,
+  "swap_mb": 3261.625,
+  "pressure": 1,
+  "avail_mb": 7831.9375
+ },
+ "proc_disk_written_mb": 52.2421875
+}

@@ -1,0 +1,17 @@
+2026-12-20 12:12:11 START 'AC Power'
+Unloading "qwen/qwen3-vl-8b"...
+Unloaded 1 model.
+[?25lLoading text-embedding-nomic-embed-text-v1.5 0% ⠋[?25lLoading text-embedding-nomic-embed-text-v1.5 0% ⠙[?25lLoading text-embedding-nomic-embed-text-v1.5 2% ⠙[?25lLoading text-embedding-nomic-embed-text-v1.5 2% ⠹[?25lLoading text-embedding-nomic-embed-text-v1.5 100% ⠹[K[?25hModel loaded successfully in 215.00ms.
+(80.21 MiB)
+To use the model in the API/SDK, use the identifier "text-embedding-nomic-embed-text-v1.5".
+
+IDENTIFIER                              MODEL                                   STATUS    SIZE        CONTEXT    PARALLEL    LOAD CONFIG    DEVICE    TTL
+text-embedding-nomic-embed-text-v1.5    text-embedding-nomic-embed-text-v1.5    IDLE      84.11 MB    2048       -           LM Studio      Local        
+
+pipe 100   faiss chunks=116 embed=1.4s open=3ms R@5 lex=0.83 dense=0.95 hyb=0.93
+pipe 100   lance chunks=116 embed=0.0s open=6ms R@5 lex=0.83 dense=0.95 hyb=0.93
+pipe 1000  faiss chunks=1013 embed=12.8s open=24ms R@5 lex=0.77 dense=0.96 hyb=0.94
+pipe 1000  lance chunks=1013 embed=0.0s open=33ms R@5 lex=0.77 dense=0.96 hyb=0.94
+done in 37s -> results/p3k/dev_smoke/results.json
+2026-12-20 12:12:50 END rc=0
+2026-12-20 12:12:54 LM Studio restored: 1 qwen instance(s)

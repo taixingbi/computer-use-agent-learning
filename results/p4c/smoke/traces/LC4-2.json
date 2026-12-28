@@ -1,0 +1,80 @@
+{
+ "workload": "LC4",
+ "seed": 2,
+ "requests": [
+  {
+   "rid": 0,
+   "sid": 3,
+   "arr": 0.0,
+   "L": 4096,
+   "turn": 0
+  },
+  {
+   "rid": 1,
+   "sid": 3,
+   "arr": 0.956,
+   "L": 4096,
+   "turn": 1
+  },
+  {
+   "rid": 2,
+   "sid": 0,
+   "arr": 5.403,
+   "L": 4096,
+   "turn": 0
+  },
+  {
+   "rid": 3,
+   "sid": 0,
+   "arr": 6.896,
+   "L": 4096,
+   "turn": 1
+  },
+  {
+   "rid": 4,
+   "sid": 3,
+   "arr": 8.54,
+   "L": 4096,
+   "turn": 2
+  },
+  {
+   "rid": 5,
+   "sid": 2,
+   "arr": 9.079,
+   "L": 4096,
+   "turn": 0
+  },
+  {
+   "rid": 6,
+   "sid": 2,
+   "arr": 9.127,
+   "L": 4096,
+   "turn": 1
+  },
+  {
+   "rid": 7,
+   "sid": 1,
+   "arr": 9.913,
+   "L": 4096,
+   "turn": 0
+  }
+ ],
+ "order": [
+  "FIFO",
+  "CA"
+ ],
+ "w_max_s": 20.0,
+ "code_hash": "472d0535ae858e62",
+ "workload_spec": {
+  "lengths": [
+   4096,
+   4096,
+   4096,
+   4096
+  ],
+  "pop": "uniform",
+  "arr": "poisson",
+  "gap_s": 2.0,
+  "n": 24
+ }
+}

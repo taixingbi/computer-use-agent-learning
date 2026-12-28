@@ -1,0 +1,59 @@
+{
+ "load": {
+  "ctx": 8192,
+  "load_rc": 0,
+  "load_s": 6.311894655227661,
+  "llm_pid": 30741,
+  "t_loaded": 1797559399.688433,
+  "mem_after_load": {
+   "t": 1797559399.688436,
+   "pressure": 1,
+   "free_mb": 385.828125,
+   "active_mb": 10966.203125,
+   "inactive_mb": 6111.734375,
+   "speculative_mb": 321.265625,
+   "wired_mb": 2418.140625,
+   "purgeable_mb": 11.828125,
+   "compressed_mb": 3839.671875,
+   "compressed_stored_mb": 10232.265625,
+   "file_backed_mb": 5423.34375,
+   "anonymous_mb": 11975.859375,
+   "pageins": 27564236,
+   "pageouts": 4742925,
+   "swapins": 348152,
+   "swapouts": 505670,
+   "compressions": 33207470,
+   "decompressions": 27499080,
+   "available_mb": 6497.5625,
+   "swap_total_mb": 2048.0,
+   "swap_used_mb": 1392.1875,
+   "llm_footprint_mb": 7948.8743896484375,
+   "llm_resident_mb": 4663.5,
+   "llm_lifetime_max_footprint_mb": 7979.236396789551,
+   "llm_disk_read_mb": 6623.4140625,
+   "llm_disk_written_mb": 0.16796875
+  }
+ },
+ "preflight": {
+  "time": "2026-12-17T19:03:19",
+  "loaded_llms": [
+   "google/gemma-4-e4b"
+  ],
+  "loaded_embeddings": [],
+  "ctx": {
+   "google/gemma-4-e4b": 8192
+  },
+  "pressure": 1,
+  "swap_total_mb": 2048.0,
+  "swap_used_mb": 1392.1875,
+  "available_mb": 6502.1875,
+  "power": {
+   "power_source": "AC Power",
+   "battery_pct": 100,
+   "adapter_watts": 100,
+   "low_power_mode": 0
+  },
+  "battery_policy": null,
+  "ok": true
+ }
+}

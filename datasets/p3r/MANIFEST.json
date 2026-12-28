@@ -1,0 +1,56 @@
+{
+ "bank_dev": {
+  "file": "bank_dev.jsonl",
+  "sha256": "fdfea922f33b6b96a4b084d90460dd840008eb5bcb7d3c83bc9ad77c161126ae",
+  "source_protocol_sha256": "c6366c8dc2e8e3b97d72166c0b15eb423fd02cd7a2ae31d9fd992956c59d9f54",
+  "n_rows": 120
+ },
+ "bank_heldout": {
+  "file": "bank_heldout.jsonl",
+  "sha256": "1fa7a2551be1987de19dc0f85e2f938f0b269fe812cef49d0816ee15d8d9c74a",
+  "source_protocol_sha256": "139feee199c3bb6fff53e8725ec90585d5c61483129219dbb283f1b5c2350b03",
+  "n_rows": 600
+ },
+ "ctx_bank": {
+  "file": "ctx_bank.json",
+  "sha256": "1ca30fe2701e58628a6d967db9306f53282115ee9710c04de92d63d213c69348",
+  "tokens": {
+   "1024": 964,
+   "2048": 1988,
+   "4096": 4036,
+   "8192": 8132,
+   "16384": 16324
+  }
+ },
+ "ctx_bank_heldout": {
+  "file": "ctx_bank_heldout.json",
+  "sha256": "1985fe37bd7590994a5deca320e48766001413a765416d23e6a4aa745c62f412",
+  "tokens": {
+   "1024": 964,
+   "2048": 1988,
+   "4096": 4036,
+   "8192": 8132,
+   "16384": 16324
+  },
+  "source": "held-out users (first 40 of the P3-A held-out protocol)"
+ },
+ "design_dev": {
+  "file": "design_dev.json",
+  "sha256": "87622c5a0ce44f97e1c59a6702f156d40cce6e2c21f70131a04202fce0e1b0fd"
+ },
+ "design_heldout": {
+  "file": "design_heldout.json",
+  "sha256": "899af8ad90f708731964a158d7ec0794dc2e43a042d0028523db05bb9f598c29",
+  "n_blocks": 8
+ },
+ "frozen": {
+  "frozen_at": "2026-12-17T16:31:40",
+  "protocol": "d9bbbf5e6d80c19efc20c7dea7bfbaf356e6a35d90e4b9ef953936e108bdc927",
+  "levels": "61decb3b48fb655bbdfbf9594e68ff6daadf42e9ebbf802c57a7eddfca180831",
+  "analyze": "77e33c37cf351c0e5aa6c0deeb5392f712c8024322b5499bcf9f592480e55eed",
+  "run": "9b7e4967b5766b46837329c45444e41e2ab99bfeb84ca2abb6986ac97935708e",
+  "mem_workload": "3a8792ca1b4279693b8949a119969e8bf18ca140581398eac8720311bc59d6c6",
+  "resource_monitor": "0a59bd604b6f80efa1e3dfd7fe833abe8c5356df8439c5bac2bfc49626997a05",
+  "frozen_resource_model": "992c91129117f7c23c90adc86ee0aaeea0a6051e00a3c853e39212dbb6a75a45"
+ }
+}

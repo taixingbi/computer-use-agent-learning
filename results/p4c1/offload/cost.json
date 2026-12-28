@@ -1,0 +1,1273 @@
+{
+ "model_dir": "~/.lmstudio/models/lmstudio-community/gemma-4-E4B-it-MLX-4bit",
+ "load_s": 3.9132067499449477,
+ "mlx": "0.32.5",
+ "python": "3.11.9",
+ "page_bytes": 16384,
+ "step": 2048,
+ "suffix": 128,
+ "decode": 16,
+ "runs": [
+  {
+   "L": 2048,
+   "rep": 0,
+   "recompute_prefill_s": 1.9316698329057544,
+   "kv_mb_in_memory_delta": 112.0,
+   "serialize_write_s": 0.021446916973218322,
+   "fsync_s": 0.00025100004859268665,
+   "export_total_s": 0.02169791702181101,
+   "file_bytes": 117445724,
+   "state_bytes": 117440512,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 112.0,
+   "read_warm_s": 0.016134916921146214,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.013245375012047589,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.023071167059242725,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.982145348026224,
+   "cold_restore": {
+    "resident_before_drop": 0.982145348026224,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.023732541012577713,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.13714341598097235,
+   "greedy_restored": [
+    2260,
+    3104,
+    236761,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "recompute_prefill_again_s": 1.9303562910063192,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    2260,
+    3104,
+    236761,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "greedy_identical": true,
+   "recompute_s": 1.9303562910063192
+  },
+  {
+   "L": 2048,
+   "rep": 1,
+   "recompute_prefill_s": 1.9268913340056315,
+   "kv_mb_in_memory_delta": 112.0,
+   "serialize_write_s": 0.01527879189234227,
+   "fsync_s": 0.0003690830199047923,
+   "export_total_s": 0.01564787491224706,
+   "file_bytes": 117445724,
+   "state_bytes": 117440512,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 112.0,
+   "read_warm_s": 0.01585887500550598,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.010143207968212664,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.014122124994173646,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.982145348026224,
+   "cold_restore": {
+    "resident_before_drop": 0.982145348026224,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.019111832953058183,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.13222250004764646,
+   "greedy_restored": [
+    80394,
+    9130,
+    14561,
+    70908,
+    106912,
+    85503,
+    70908,
+    8884,
+    6953,
+    41865,
+    63475,
+    37793,
+    8583,
+    8858,
+    12002,
+    35280
+   ],
+   "recompute_prefill_again_s": 1.9295733749167994,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    80394,
+    9130,
+    14561,
+    70908,
+    106912,
+    85503,
+    70908,
+    8884,
+    6953,
+    41865,
+    63475,
+    37793,
+    8583,
+    8858,
+    12002,
+    35280
+   ],
+   "greedy_identical": true,
+   "recompute_s": 1.9268913340056315
+  },
+  {
+   "L": 2048,
+   "rep": 2,
+   "recompute_prefill_s": 1.940702582942322,
+   "kv_mb_in_memory_delta": 112.0,
+   "serialize_write_s": 0.01480929204262793,
+   "fsync_s": 0.0003964579664170742,
+   "export_total_s": 0.015205750009045005,
+   "file_bytes": 117445724,
+   "state_bytes": 117440512,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 112.0,
+   "read_warm_s": 0.011094416957348585,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.012968416907824576,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.010595416999422014,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.982145348026224,
+   "cold_restore": {
+    "resident_before_drop": 0.982145348026224,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.010689041926525533,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.1345021250890568,
+   "greedy_restored": [
+    41865,
+    33563,
+    7972,
+    12010,
+    7208,
+    12002,
+    38268,
+    12707,
+    35280,
+    63475,
+    79310,
+    41865,
+    41865,
+    2436,
+    12707,
+    14561
+   ],
+   "recompute_prefill_again_s": 1.9466495419619605,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    41865,
+    33563,
+    7972,
+    12010,
+    7208,
+    12002,
+    38268,
+    12707,
+    35280,
+    63475,
+    79310,
+    41865,
+    41865,
+    2436,
+    12707,
+    14561
+   ],
+   "greedy_identical": true,
+   "recompute_s": 1.940702582942322
+  },
+  {
+   "L": 2048,
+   "rep": 3,
+   "recompute_prefill_s": 1.944622959010303,
+   "kv_mb_in_memory_delta": 112.0,
+   "serialize_write_s": 0.014797375071793795,
+   "fsync_s": 0.0003745410358533263,
+   "export_total_s": 0.015171916107647121,
+   "file_bytes": 117445724,
+   "state_bytes": 117440512,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 112.0,
+   "read_warm_s": 0.009666958008892834,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.011662874952889979,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.010382916079834104,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.982145348026224,
+   "cold_restore": {
+    "resident_before_drop": 0.982145348026224,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.013906333013437688,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.13385600002948195,
+   "greedy_restored": [
+    70908,
+    33563,
+    2436,
+    14561,
+    21164,
+    28138,
+    38268,
+    8583,
+    79310,
+    35280,
+    38268,
+    2436,
+    12002,
+    63475,
+    34976,
+    34976
+   ],
+   "recompute_prefill_again_s": 1.9519865419715643,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    70908,
+    33563,
+    2436,
+    14561,
+    21164,
+    28138,
+    38268,
+    8583,
+    79310,
+    35280,
+    38268,
+    2436,
+    12002,
+    63475,
+    34976,
+    34976
+   ],
+   "greedy_identical": true,
+   "recompute_s": 1.944622959010303
+  },
+  {
+   "L": 2048,
+   "rep": 4,
+   "recompute_prefill_s": 1.963690917007625,
+   "kv_mb_in_memory_delta": 112.0,
+   "serialize_write_s": 0.01676704199053347,
+   "fsync_s": 0.0004071249859407544,
+   "export_total_s": 0.017174166976474226,
+   "file_bytes": 117445724,
+   "state_bytes": 117440512,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 112.0,
+   "read_warm_s": 0.01331054198089987,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.012077832943759859,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.010084958979859948,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.982145348026224,
+   "cold_restore": {
+    "resident_before_drop": 0.982145348026224,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.012723042047582567,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.1347847500583157,
+   "greedy_restored": [
+    5378,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "recompute_prefill_again_s": 1.9686958329984918,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    5378,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "greedy_identical": true,
+   "recompute_s": 1.963690917007625
+  },
+  {
+   "L": 4096,
+   "rep": 0,
+   "recompute_prefill_s": 4.125416917027906,
+   "kv_mb_in_memory_delta": 164.0,
+   "serialize_write_s": 0.02068195806350559,
+   "fsync_s": 0.0004059169441461563,
+   "export_total_s": 0.021087875007651746,
+   "file_bytes": 171930746,
+   "state_bytes": 171925504,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 164.0,
+   "read_warm_s": 0.011594415991567075,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.02009437489323318,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.014556334004737437,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9817038307604345,
+   "cold_restore": {
+    "resident_before_drop": 0.9817038307604345,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.01781070895958692,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.13833333307411522,
+   "greedy_restored": [
+    70908,
+    8858,
+    12707,
+    8858,
+    21164,
+    33563,
+    12010,
+    7972,
+    45694,
+    37793,
+    21164,
+    35280,
+    41865,
+    106912,
+    70908,
+    106912
+   ],
+   "recompute_prefill_again_s": 4.189060708042234,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    70908,
+    8858,
+    12707,
+    8858,
+    21164,
+    33563,
+    12010,
+    7972,
+    45694,
+    37793,
+    21164,
+    35280,
+    41865,
+    106912,
+    70908,
+    106912
+   ],
+   "greedy_identical": true,
+   "recompute_s": 4.125416917027906
+  },
+  {
+   "L": 4096,
+   "rep": 1,
+   "recompute_prefill_s": 4.26135558297392,
+   "kv_mb_in_memory_delta": 164.0,
+   "serialize_write_s": 0.021115500014275312,
+   "fsync_s": 0.00035375007428228855,
+   "export_total_s": 0.0214692500885576,
+   "file_bytes": 171930746,
+   "state_bytes": 171925504,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 164.0,
+   "read_warm_s": 0.010244083008728921,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.01389470905996859,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.01605566602665931,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9817038307604345,
+   "cold_restore": {
+    "resident_before_drop": 0.9817038307604345,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.017553500016219914,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.14523820905014873,
+   "greedy_restored": [
+    5542,
+    8583,
+    12707,
+    85503,
+    12002,
+    85503,
+    41865,
+    7972,
+    28138,
+    21164,
+    6953,
+    37793,
+    12707,
+    12010,
+    7972,
+    37793
+   ],
+   "recompute_prefill_again_s": 4.3889764159685,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    5542,
+    8583,
+    12707,
+    85503,
+    12002,
+    85503,
+    41865,
+    7972,
+    28138,
+    21164,
+    6953,
+    37793,
+    12707,
+    12010,
+    7972,
+    37793
+   ],
+   "greedy_identical": true,
+   "recompute_s": 4.26135558297392
+  },
+  {
+   "L": 4096,
+   "rep": 2,
+   "recompute_prefill_s": 4.473215332953259,
+   "kv_mb_in_memory_delta": 164.0,
+   "serialize_write_s": 0.02040216699242592,
+   "fsync_s": 0.0003208749694749713,
+   "export_total_s": 0.02072304196190089,
+   "file_bytes": 171930746,
+   "state_bytes": 171925504,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 164.0,
+   "read_warm_s": 0.014395124977454543,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.015542624983936548,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.01897479093167931,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9817038307604345,
+   "cold_restore": {
+    "resident_before_drop": 0.9817038307604345,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.025307666044682264,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.1361999170621857,
+   "greedy_restored": [
+    2436,
+    106912,
+    35280,
+    70908,
+    34976,
+    21164,
+    33563,
+    7972,
+    9130,
+    12707,
+    33563,
+    38268,
+    106912,
+    35280,
+    6953,
+    37793
+   ],
+   "recompute_prefill_again_s": 4.43772024998907,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    2436,
+    106912,
+    35280,
+    70908,
+    34976,
+    21164,
+    33563,
+    7972,
+    9130,
+    12707,
+    33563,
+    38268,
+    106912,
+    35280,
+    6953,
+    37793
+   ],
+   "greedy_identical": true,
+   "recompute_s": 4.43772024998907
+  },
+  {
+   "L": 4096,
+   "rep": 3,
+   "recompute_prefill_s": 4.411762792035006,
+   "kv_mb_in_memory_delta": 164.0,
+   "serialize_write_s": 0.019743209006264806,
+   "fsync_s": 0.00037066591903567314,
+   "export_total_s": 0.02011387492530048,
+   "file_bytes": 171930746,
+   "state_bytes": 171925504,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 164.0,
+   "read_warm_s": 0.012011209037154913,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.013975916896015406,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.01689508301205933,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9817038307604345,
+   "cold_restore": {
+    "resident_before_drop": 0.9817038307604345,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.01683187496382743,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.1481906670378521,
+   "greedy_restored": [
+    8583,
+    6953,
+    8858,
+    33563,
+    12002,
+    45694,
+    35280,
+    63475,
+    38268,
+    12002,
+    45694,
+    49757,
+    21164,
+    12002,
+    21164,
+    6953
+   ],
+   "recompute_prefill_again_s": 4.511753667029552,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    8583,
+    6953,
+    8858,
+    33563,
+    12002,
+    45694,
+    35280,
+    63475,
+    38268,
+    12002,
+    45694,
+    49757,
+    21164,
+    12002,
+    21164,
+    6953
+   ],
+   "greedy_identical": true,
+   "recompute_s": 4.411762792035006
+  },
+  {
+   "L": 4096,
+   "rep": 4,
+   "recompute_prefill_s": 4.560334499925375,
+   "kv_mb_in_memory_delta": 164.0,
+   "serialize_write_s": 0.020051417057402432,
+   "fsync_s": 0.00036166596692055464,
+   "export_total_s": 0.020413083024322987,
+   "file_bytes": 171930746,
+   "state_bytes": 171925504,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 164.0,
+   "read_warm_s": 0.012411584029905498,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.01393820799421519,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.015411457978188992,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9817038307604345,
+   "cold_restore": {
+    "resident_before_drop": 0.9817038307604345,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.01805062498897314,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.14787462493404746,
+   "greedy_restored": [
+    5378,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "recompute_prefill_again_s": 4.582929417025298,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    5378,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "greedy_identical": true,
+   "recompute_s": 4.560334499925375
+  },
+  {
+   "L": 8192,
+   "rep": 0,
+   "recompute_prefill_s": 9.62325708300341,
+   "kv_mb_in_memory_delta": 228.0,
+   "serialize_write_s": 0.028246042085811496,
+   "fsync_s": 0.00037058291491121054,
+   "export_total_s": 0.028616625000722706,
+   "file_bytes": 239039618,
+   "state_bytes": 239034368,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 228.0,
+   "read_warm_s": 0.016854540910571814,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.02058937505353242,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.02028529206290841,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9824537354352296,
+   "cold_restore": {
+    "resident_before_drop": 0.9824537354352296,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.026907167048193514,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.1554424159694463,
+   "greedy_restored": [
+    12010,
+    80394,
+    6953,
+    2436,
+    8583,
+    8858,
+    12002,
+    8884,
+    79310,
+    45694,
+    79310,
+    35280,
+    33563,
+    79310,
+    41865,
+    6953
+   ],
+   "recompute_prefill_again_s": 9.627931833034381,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    12010,
+    80394,
+    6953,
+    2436,
+    8583,
+    8858,
+    12002,
+    8884,
+    79310,
+    45694,
+    79310,
+    35280,
+    33563,
+    79310,
+    41865,
+    6953
+   ],
+   "greedy_identical": true,
+   "recompute_s": 9.62325708300341
+  },
+  {
+   "L": 8192,
+   "rep": 1,
+   "recompute_prefill_s": 10.100134458043613,
+   "kv_mb_in_memory_delta": 228.0,
+   "serialize_write_s": 0.02657166705466807,
+   "fsync_s": 0.0003375000087544322,
+   "export_total_s": 0.0269091670634225,
+   "file_bytes": 239039618,
+   "state_bytes": 239034368,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 228.0,
+   "read_warm_s": 0.014662666013464332,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.01907091704197228,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.020406249910593033,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9824537354352296,
+   "cold_restore": {
+    "resident_before_drop": 0.9824537354352296,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.02274695795495063,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.16986475000157952,
+   "greedy_restored": [
+    5559,
+    21164,
+    8583,
+    8858,
+    21164,
+    38268,
+    2436,
+    8583,
+    41865,
+    2436,
+    12707,
+    70908,
+    6953,
+    79310,
+    28138,
+    85503
+   ],
+   "recompute_prefill_again_s": 10.660192416980863,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    5559,
+    21164,
+    8583,
+    8858,
+    21164,
+    38268,
+    2436,
+    8583,
+    41865,
+    2436,
+    12707,
+    70908,
+    6953,
+    79310,
+    28138,
+    85503
+   ],
+   "greedy_identical": true,
+   "recompute_s": 10.100134458043613
+  },
+  {
+   "L": 8192,
+   "rep": 2,
+   "recompute_prefill_s": 11.24332166602835,
+   "kv_mb_in_memory_delta": 228.0,
+   "serialize_write_s": 0.02795820904430002,
+   "fsync_s": 0.00039499998092651367,
+   "export_total_s": 0.028353209025226533,
+   "file_bytes": 239039618,
+   "state_bytes": 239034368,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 228.0,
+   "read_warm_s": 0.014792416943237185,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.019121874938718975,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.02085966698359698,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9824537354352296,
+   "cold_restore": {
+    "resident_before_drop": 0.9824537354352296,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.021503458032384515,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.18073608307167888,
+   "greedy_restored": [
+    38268,
+    236761,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "recompute_prefill_again_s": 11.905975708039477,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    38268,
+    236761,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "greedy_identical": true,
+   "recompute_s": 11.24332166602835
+  },
+  {
+   "L": 8192,
+   "rep": 3,
+   "recompute_prefill_s": 12.233644167077728,
+   "kv_mb_in_memory_delta": 228.0,
+   "serialize_write_s": 0.027311457903124392,
+   "fsync_s": 0.0003640420036390424,
+   "export_total_s": 0.027675499906763434,
+   "file_bytes": 239039618,
+   "state_bytes": 239034368,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 228.0,
+   "read_warm_s": 0.014486290980130434,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.01910529099404812,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.020596625050529838,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9824537354352296,
+   "cold_restore": {
+    "resident_before_drop": 0.9824537354352296,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.02148208301514387,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.19108470797073096,
+   "greedy_restored": [
+    12002,
+    70908,
+    49757,
+    28138,
+    63475,
+    70908,
+    7208,
+    45694,
+    14561,
+    63475,
+    8583,
+    7972,
+    8583,
+    2436,
+    85503,
+    70908
+   ],
+   "recompute_prefill_again_s": 12.452524708933197,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    12002,
+    70908,
+    49757,
+    28138,
+    63475,
+    70908,
+    7208,
+    45694,
+    14561,
+    63475,
+    8583,
+    7972,
+    8583,
+    2436,
+    85503,
+    70908
+   ],
+   "greedy_identical": true,
+   "recompute_s": 12.233644167077728
+  },
+  {
+   "L": 8192,
+   "rep": 4,
+   "recompute_prefill_s": 12.479991417028941,
+   "kv_mb_in_memory_delta": 228.0,
+   "serialize_write_s": 0.026507167029194534,
+   "fsync_s": 0.00034437491558492184,
+   "export_total_s": 0.026851541944779456,
+   "file_bytes": 239039618,
+   "state_bytes": 239034368,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 228.0,
+   "read_warm_s": 0.015343375038355589,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.019126249942928553,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.0208718340145424,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9824537354352296,
+   "cold_restore": {
+    "resident_before_drop": 0.9824537354352296,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.021799916052259505,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.188282374991104,
+   "greedy_restored": [
+    12010,
+    7208,
+    38268,
+    41865,
+    8858,
+    12010,
+    63475,
+    6953,
+    35280,
+    33563,
+    14561,
+    41865,
+    35280,
+    63475,
+    2436,
+    79310
+   ],
+   "recompute_prefill_again_s": 12.466437665978447,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    12010,
+    7208,
+    38268,
+    41865,
+    8858,
+    12010,
+    63475,
+    6953,
+    35280,
+    33563,
+    14561,
+    41865,
+    35280,
+    63475,
+    2436,
+    79310
+   ],
+   "greedy_identical": true,
+   "recompute_s": 12.466437665978447
+  }
+ ],
+ "repeat_restore": {
+  "2048": {
+   "s": [
+    0.005169583018869162,
+    0.004579833941534162,
+    0.00457112502772361,
+    0.0045223330380395055,
+    0.004497625050134957
+   ],
+   "mean_s": 0.004668100015260279,
+   "cv": 0.05410823451011653,
+   "resident_during": 1.0
+  },
+  "4096": {
+   "s": [
+    0.007847875007428229,
+    0.007430208032019436,
+    0.007391083985567093,
+    0.007353040971793234,
+    0.0073115830309689045
+   ],
+   "mean_s": 0.0074667582055553796,
+   "cv": 0.026060643205306974,
+   "resident_during": 1.0
+  },
+  "8192": {
+   "s": [
+    0.009683916927315295,
+    0.008708874927833676,
+    0.008685124921612442,
+    0.008687583031132817,
+    0.008769750013016164
+   ],
+   "mean_s": 0.008907049964182078,
+   "cv": 0.0437441642306135,
+   "resident_during": 1.0
+  }
+ },
+ "small_reads": {
+  "2048": {
+   "cold": {
+    "resident_before_drop": 1.0,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "n": 64,
+   "bytes": 16384,
+   "p50_ms": 0.07554201874881983,
+   "p95_ms": 0.5279589677229524,
+   "max_ms": 2.5060829939320683
+  },
+  "4096": {
+   "cold": {
+    "resident_before_drop": 1.0,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "n": 64,
+   "bytes": 16384,
+   "p50_ms": 0.08891592733561993,
+   "p95_ms": 0.11883291881531477,
+   "max_ms": 2.5752909714356065
+  },
+  "8192": {
+   "cold": {
+    "resident_before_drop": 1.0,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "n": 64,
+   "bytes": 16384,
+   "p50_ms": 0.0903330510482192,
+   "p95_ms": 0.12408394832164049,
+   "max_ms": 2.737125032581389
+  }
+ }
+}

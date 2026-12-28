@@ -1,0 +1,260 @@
+{
+ "_safety_aborts": [],
+ "google/gemma-4-e4b|base": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "errors": 0,
+  "answerable_strict": 0.4,
+  "answerable_strict_ci95": [
+   0.2857142857142857,
+   0.5142857142857142
+  ],
+  "answerable_normalized": 0.38571428571428573,
+  "answerable_normalized_ci95": [
+   0.2714285714285714,
+   0.5
+  ],
+  "answerable_lenient": 0.4714285714285714,
+  "answerable_lenient_ci95": [
+   0.35714285714285715,
+   0.5857142857142857
+  ],
+  "incorrect_abstention_rate": 0.3142857142857143,
+  "correct_abstention_rate": 1.0,
+  "truncated_rate": 0.0,
+  "ttft_median_s": 4.6466690829984145,
+  "tpot_median_ms_outputs_ge8": 31.81158330941495,
+  "e2e_median_s": 4.919871458499983,
+  "prompt_tokens_median": 6361.5,
+  "completion_tokens_median": 7.0,
+  "ctx_tokens_gemma_tok_median": 6255.5,
+  "pressure_max": 1,
+  "available_mb_min": 3887.75,
+  "power": [
+   "AC Power"
+  ],
+  "by_type_normalized": {
+   "knowledge-update": 0.5833333333333334,
+   "multi-session": 0.05263157894736842,
+   "single-session-assistant": 0.7777777777777778,
+   "single-session-user": 0.8,
+   "temporal-reasoning": 0.2
+  }
+ },
+ "google/gemma-4-e4b|encourage": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "errors": 0,
+  "answerable_strict": 0.18571428571428572,
+  "answerable_strict_ci95": [
+   0.1,
+   0.2857142857142857
+  ],
+  "answerable_normalized": 0.21428571428571427,
+  "answerable_normalized_ci95": [
+   0.12857142857142856,
+   0.3142857142857143
+  ],
+  "answerable_lenient": 0.22857142857142856,
+  "answerable_lenient_ci95": [
+   0.12857142857142856,
+   0.32857142857142857
+  ],
+  "incorrect_abstention_rate": 0.5285714285714286,
+  "correct_abstention_rate": 0.9333333333333333,
+  "truncated_rate": 0.15,
+  "ttft_median_s": 4.631300437999016,
+  "tpot_median_ms_outputs_ge8": 36.943124732399106,
+  "e2e_median_s": 5.431466770503903,
+  "prompt_tokens_median": 6400.5,
+  "completion_tokens_median": 27.5,
+  "ctx_tokens_gemma_tok_median": 6255.5,
+  "pressure_max": 1,
+  "available_mb_min": 3994.890625,
+  "power": [
+   "AC Power"
+  ],
+  "by_type_normalized": {
+   "knowledge-update": 0.25,
+   "multi-session": 0.2631578947368421,
+   "single-session-assistant": 0.2222222222222222,
+   "single-session-user": 0.1,
+   "temporal-reasoning": 0.2
+  }
+ },
+ "google/gemma-4-e4b|turns": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "errors": 0,
+  "answerable_strict": 0.4857142857142857,
+  "answerable_strict_ci95": [
+   0.37142857142857144,
+   0.6
+  ],
+  "answerable_normalized": 0.5,
+  "answerable_normalized_ci95": [
+   0.38571428571428573,
+   0.6142857142857143
+  ],
+  "answerable_lenient": 0.6285714285714286,
+  "answerable_lenient_ci95": [
+   0.5142857142857142,
+   0.7428571428571429
+  ],
+  "incorrect_abstention_rate": 0.05714285714285714,
+  "correct_abstention_rate": 0.9666666666666667,
+  "truncated_rate": 0.0,
+  "ttft_median_s": 0.4028051875066012,
+  "tpot_median_ms_outputs_ge8": 30.749162000979087,
+  "e2e_median_s": 0.7046704584936379,
+  "prompt_tokens_median": 238.0,
+  "completion_tokens_median": 14.0,
+  "ctx_tokens_gemma_tok_median": 134.0,
+  "pressure_max": 1,
+  "available_mb_min": 5274.15625,
+  "power": [
+   "AC Power"
+  ],
+  "by_type_normalized": {
+   "knowledge-update": 0.75,
+   "multi-session": 0.05263157894736842,
+   "single-session-assistant": 0.6666666666666666,
+   "single-session-user": 0.9,
+   "temporal-reasoning": 0.5
+  }
+ },
+ "qwen/qwen3-vl-8b|base": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "errors": 0,
+  "answerable_strict": 0.5714285714285714,
+  "answerable_strict_ci95": [
+   0.45714285714285713,
+   0.6857142857142857
+  ],
+  "answerable_normalized": 0.5857142857142857,
+  "answerable_normalized_ci95": [
+   0.4714285714285714,
+   0.7
+  ],
+  "answerable_lenient": 0.6571428571428571,
+  "answerable_lenient_ci95": [
+   0.5428571428571428,
+   0.7714285714285715
+  ],
+  "incorrect_abstention_rate": 0.2,
+  "correct_abstention_rate": 0.9,
+  "truncated_rate": 0.0,
+  "ttft_median_s": 13.412202978994173,
+  "tpot_median_ms_outputs_ge8": 31.9233913692837,
+  "e2e_median_s": 13.539238583500264,
+  "prompt_tokens_median": 6121.0,
+  "completion_tokens_median": 6.0,
+  "ctx_tokens_gemma_tok_median": 6255.5,
+  "pressure_max": 1,
+  "available_mb_min": 2230.796875,
+  "power": [
+   "AC Power"
+  ],
+  "by_type_normalized": {
+   "knowledge-update": 0.75,
+   "multi-session": 0.42105263157894735,
+   "single-session-assistant": 0.7777777777777778,
+   "single-session-user": 1.0,
+   "temporal-reasoning": 0.35
+  }
+ },
+ "qwen/qwen3-vl-8b|encourage": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "errors": 0,
+  "answerable_strict": 0.6142857142857143,
+  "answerable_strict_ci95": [
+   0.5,
+   0.7285714285714285
+  ],
+  "answerable_normalized": 0.6428571428571429,
+  "answerable_normalized_ci95": [
+   0.5285714285714286,
+   0.7428571428571429
+  ],
+  "answerable_lenient": 0.7142857142857143,
+  "answerable_lenient_ci95": [
+   0.6,
+   0.8142857142857143
+  ],
+  "incorrect_abstention_rate": 0.1,
+  "correct_abstention_rate": 0.8333333333333334,
+  "truncated_rate": 0.04,
+  "ttft_median_s": 13.471431124999071,
+  "tpot_median_ms_outputs_ge8": 43.55710552231025,
+  "e2e_median_s": 13.793519666498469,
+  "prompt_tokens_median": 6160.0,
+  "completion_tokens_median": 6.0,
+  "ctx_tokens_gemma_tok_median": 6255.5,
+  "pressure_max": 1,
+  "available_mb_min": 3028.75,
+  "power": [
+   "AC Power"
+  ],
+  "by_type_normalized": {
+   "knowledge-update": 0.75,
+   "multi-session": 0.5263157894736842,
+   "single-session-assistant": 0.7777777777777778,
+   "single-session-user": 0.9,
+   "temporal-reasoning": 0.5
+  }
+ },
+ "qwen/qwen3-vl-8b|turns": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "errors": 0,
+  "answerable_strict": 0.6142857142857143,
+  "answerable_strict_ci95": [
+   0.5,
+   0.7285714285714285
+  ],
+  "answerable_normalized": 0.6714285714285714,
+  "answerable_normalized_ci95": [
+   0.5571428571428572,
+   0.7714285714285715
+  ],
+  "answerable_lenient": 0.7571428571428571,
+  "answerable_lenient_ci95": [
+   0.6571428571428571,
+   0.8571428571428571
+  ],
+  "incorrect_abstention_rate": 0.1,
+  "correct_abstention_rate": 0.9666666666666667,
+  "truncated_rate": 0.0,
+  "ttft_median_s": 0.5771700419863919,
+  "tpot_median_ms_outputs_ge8": 24.955831871516743,
+  "e2e_median_s": 0.6052186044980772,
+  "prompt_tokens_median": 231.5,
+  "completion_tokens_median": 6.0,
+  "ctx_tokens_gemma_tok_median": 134.0,
+  "pressure_max": 1,
+  "available_mb_min": 5799.90625,
+  "power": [
+   "AC Power"
+  ],
+  "by_type_normalized": {
+   "knowledge-update": 0.8333333333333334,
+   "multi-session": 0.631578947368421,
+   "single-session-assistant": 0.6666666666666666,
+   "single-session-user": 0.9,
+   "temporal-reasoning": 0.5
+  }
+ },
+ "_repro_vs_p2b_oracle": {
+  "n": 100,
+  "identical_answer": 91,
+  "same_strict": 100
+ }
+}

@@ -1,0 +1,15 @@
+2026-12-16 21:19:27 START ef0_full: .venv/bin/python experiments/p2f_cross_device/ef0_calibration.py --device macbook_air_m5 --phase full
+2026-12-16 22:02:51 END ef0_full rc=0
+2026-12-16 22:03:21 START ef1_smoke: .venv/bin/python experiments/p2f_cross_device/ef1_prefix.py --device macbook_air_m5 --phase smoke
+2026-12-16 22:11:23 END ef1_smoke rc=0
+2026-12-16 22:11:53 START ef1_full: .venv/bin/python experiments/p2f_cross_device/ef1_prefix.py --device macbook_air_m5 --phase full
+2026-12-16 22:53:45 END ef1_full rc=0
+2026-12-16 22:54:15 START ef2_smoke: .venv/bin/python experiments/p2f_cross_device/ef2_replay.py --device macbook_air_m5 --limit 3 --tag smoke
+2026-12-16 22:54:41 END ef2_smoke rc=0
+2026-12-16 22:55:11 START ef2_full: .venv/bin/python experiments/p2f_cross_device/ef2_replay.py --device macbook_air_m5
+2026-12-16 22:59:18 END ef2_full rc=0
+2026-12-16 22:59:48 START ef3_smoke: .venv/bin/python experiments/p2f_cross_device/ef3_sustained.py --device macbook_air_m5 --phase smoke
+2026-12-16 23:10:02 END ef3_smoke rc=0
+2026-12-16 23:10:32 START ef3_full: .venv/bin/python experiments/p2f_cross_device/ef3_sustained.py --device macbook_air_m5 --phase full
+2026-12-17 00:35:49 END ef3_full rc=0
+2026-12-17 00:36:19 CHAIN DONE

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d6/audit6.py", line 166, in <module>
+    main()
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d6/audit6.py", line 56, in main
+    cache = lm.make_cache()
+            ^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/mlx/nn/layers/base.py", line 103, in __getattr__
+    super(Module, self).__getattribute__(key)
+AttributeError: 'LanguageModel' object has no attribute 'make_cache'

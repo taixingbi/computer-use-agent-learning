@@ -1,0 +1,392 @@
+{
+ "cases": {
+  "missing": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 0,
+    "partial": 0,
+    "recompute": 5
+   },
+   "restore_s_med": 1.0124989785254002e-05,
+   "serve_s_med": 0.5563612920232117
+  },
+  "truncated": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 0,
+    "partial": 5,
+    "recompute": 0
+   },
+   "restore_s_med": 0.12490254198201,
+   "serve_s_med": 0.12490662501659244
+  },
+  "corrupted": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 0,
+    "partial": 5,
+    "recompute": 0
+   },
+   "restore_s_med": 0.12610454100649804,
+   "serve_s_med": 0.12610883300658315
+  },
+  "corrupt_base": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 0,
+    "partial": 0,
+    "recompute": 5
+   },
+   "restore_s_med": 0.011142375064082444,
+   "serve_s_med": 0.5676978749688715
+  },
+  "failed_io": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 0,
+    "partial": 0,
+    "recompute": 5
+   },
+   "restore_s_med": 0.013545457972213626,
+   "serve_s_med": 0.5720036668935791
+  },
+  "press_restore": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 5,
+    "partial": 0,
+    "recompute": 0
+   },
+   "restore_s_med": 0.023990249959751964,
+   "serve_s_med": 0.047238165978342295
+  },
+  "press_gone_offload": {
+   "n": 5,
+   "success": 5,
+   "silent_wrong": 0,
+   "paths": {
+    "restore": 0,
+    "partial": 0,
+    "recompute": 0
+   },
+   "restore_s_med": 0,
+   "serve_s_med": null
+  }
+ },
+ "positive_control": {
+  "n": 5,
+  "silent_wrong": 5,
+  "paths": {
+   "restore": 5,
+   "partial": 0,
+   "recompute": 0
+  }
+ },
+ "press_restore": [
+  {
+   "case": "press_restore",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741309,
+   "restore_ok": true,
+   "restore_s": 0.03562945802696049,
+   "info": {},
+   "path": "restore",
+   "fp_match": true,
+   "serve_s": 0.0582632499281317,
+   "tokens_match": true,
+   "detected": true,
+   "shed_sessions": 3,
+   "fp_release_mb": 118.29682922363281,
+   "active_still_resident": true,
+   "success": true,
+   "silent_wrong": false,
+   "others_restore_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "case": "press_restore",
+   "rep": 1,
+   "verify": true,
+   "offload_bytes": 5741309,
+   "restore_ok": true,
+   "restore_s": 0.02384645806159824,
+   "info": {},
+   "path": "restore",
+   "fp_match": true,
+   "serve_s": 0.04643245809711516,
+   "tokens_match": true,
+   "detected": true,
+   "shed_sessions": 3,
+   "fp_release_mb": 143.7968521118164,
+   "active_still_resident": true,
+   "success": true,
+   "silent_wrong": false,
+   "others_restore_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "case": "press_restore",
+   "rep": 2,
+   "verify": true,
+   "offload_bytes": 5741309,
+   "restore_ok": true,
+   "restore_s": 0.023990249959751964,
+   "info": {},
+   "path": "restore",
+   "fp_match": true,
+   "serve_s": 0.046793708112090826,
+   "tokens_match": true,
+   "detected": true,
+   "shed_sessions": 3,
+   "fp_release_mb": 143.484375,
+   "active_still_resident": true,
+   "success": true,
+   "silent_wrong": false,
+   "others_restore_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "case": "press_restore",
+   "rep": 3,
+   "verify": true,
+   "offload_bytes": 5741309,
+   "restore_ok": true,
+   "restore_s": 0.023495083092711866,
+   "info": {},
+   "path": "restore",
+   "fp_match": true,
+   "serve_s": 0.047238165978342295,
+   "tokens_match": true,
+   "detected": true,
+   "shed_sessions": 3,
+   "fp_release_mb": 143.8125,
+   "active_still_resident": true,
+   "success": true,
+   "silent_wrong": false,
+   "others_restore_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "case": "press_restore",
+   "rep": 4,
+   "verify": true,
+   "offload_bytes": 5741309,
+   "restore_ok": true,
+   "restore_s": 0.02487741701770574,
+   "info": {},
+   "path": "restore",
+   "fp_match": true,
+   "serve_s": 0.04852762492373586,
+   "tokens_match": true,
+   "detected": true,
+   "shed_sessions": 3,
+   "fp_release_mb": 116.578125,
+   "active_still_resident": true,
+   "success": true,
+   "silent_wrong": false,
+   "others_restore_ok": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "press_gone_offload": [
+  {
+   "case": "press_gone_offload",
+   "rep": 0,
+   "detected": true,
+   "offloads": [
+    {
+     "sid": "pgo_0_0",
+     "bytes": 29432147,
+     "s": 0.05785787501372397
+    },
+    {
+     "sid": "pgo_0_1",
+     "bytes": 29432147,
+     "s": 0.0392329579917714
+    },
+    {
+     "sid": "pgo_0_2",
+     "bytes": 29432147,
+     "s": 0.01725662499666214
+    }
+   ],
+   "t_off_after_release_s": 3.172354221343994,
+   "rise_after_off_s": 5.003782749176025,
+   "cooldown_respected": true,
+   "restores_verified_match": [
+    true,
+    true,
+    true
+   ],
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "press_gone_offload",
+   "rep": 1,
+   "detected": true,
+   "offloads": [
+    {
+     "sid": "pgo_1_0",
+     "bytes": 29432147,
+     "s": 0.06421849993057549
+    },
+    {
+     "sid": "pgo_1_1",
+     "bytes": 29432147,
+     "s": 0.038269458105787635
+    },
+    {
+     "sid": "pgo_1_2",
+     "bytes": 29432147,
+     "s": 0.01692166703287512
+    }
+   ],
+   "t_off_after_release_s": 3.240145206451416,
+   "rise_after_off_s": 5.0009589195251465,
+   "cooldown_respected": true,
+   "restores_verified_match": [
+    true,
+    true,
+    true
+   ],
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "press_gone_offload",
+   "rep": 2,
+   "detected": true,
+   "offloads": [
+    {
+     "sid": "pgo_2_0",
+     "bytes": 29432147,
+     "s": 0.06102374999318272
+    },
+    {
+     "sid": "pgo_2_1",
+     "bytes": 29432147,
+     "s": 0.04663795803207904
+    },
+    {
+     "sid": "pgo_2_2",
+     "bytes": 29432147,
+     "s": 0.017525290953926742
+    }
+   ],
+   "t_off_after_release_s": 3.14703106880188,
+   "rise_after_off_s": 5.005507946014404,
+   "cooldown_respected": true,
+   "restores_verified_match": [
+    true,
+    true,
+    true
+   ],
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "press_gone_offload",
+   "rep": 3,
+   "detected": true,
+   "offloads": [
+    {
+     "sid": "pgo_3_0",
+     "bytes": 29432147,
+     "s": 0.0637221250217408
+    },
+    {
+     "sid": "pgo_3_1",
+     "bytes": 29432147,
+     "s": 0.040795625071041286
+    },
+    {
+     "sid": "pgo_3_2",
+     "bytes": 29432147,
+     "s": 0.017315834062173963
+    }
+   ],
+   "t_off_after_release_s": 3.1795170307159424,
+   "rise_after_off_s": 4.999989986419678,
+   "cooldown_respected": true,
+   "restores_verified_match": [
+    true,
+    true,
+    true
+   ],
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "press_gone_offload",
+   "rep": 4,
+   "detected": true,
+   "offloads": [
+    {
+     "sid": "pgo_4_0",
+     "bytes": 29432147,
+     "s": 0.06459808291401714
+    },
+    {
+     "sid": "pgo_4_1",
+     "bytes": 29432147,
+     "s": 0.040916332975029945
+    },
+    {
+     "sid": "pgo_4_2",
+     "bytes": 29432147,
+     "s": 0.017123374971561134
+    }
+   ],
+   "t_off_after_release_s": 3.1500020027160645,
+   "rise_after_off_s": 5.000041961669922,
+   "cooldown_respected": true,
+   "restores_verified_match": [
+    true,
+    true,
+    true
+   ],
+   "success": true,
+   "silent_wrong": false
+  }
+ ],
+ "gates": {
+  "F1_no_silent_wrong": true,
+  "F2_all_correct": true,
+  "F3_positive_control": true,
+  "F4_press_restore": true,
+  "F4_press_gone_offload": true,
+  "phase_f": "PASS"
+ },
+ "guard": null,
+ "cotenant_safety": [],
+ "store_bytes_written": 2113051800
+}

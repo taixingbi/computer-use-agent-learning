@@ -1,0 +1,117 @@
+B 0 0.0
+P0 0 1.043
+P1 0 0.327
+P2 0 0.32
+P0 1 1.049
+P1 1 0.292
+P2 1 0.283
+B 1 0.0
+P1 2 0.29
+P2 2 0.284
+B 2 0.0
+P0 2 0.993
+{
+ "P0": {
+  "overhead_pct_one_core": [
+   1.0429196909573974,
+   1.0487292980887823,
+   0.9925775060627864
+  ],
+  "mean": 1.0280754983696554,
+  "upper95": 1.1047896126735852,
+  "gross_cpu_pct_mean": 1.0281421632152705,
+  "maxrss_mb_max": 26.53125,
+  "delivered_share_min": 0.9944444444444445,
+  "signal_presence_min": {
+   "available_mb": 1.0,
+   "pressure": 1.0,
+   "swap_used_mb": 1.0,
+   "swap_growth_mb": 1.0,
+   "llm_footprint_mb": 1.0,
+   "gpu_device_util_pct": 1.0,
+   "thermal_state": 1.0,
+   "disk_written_mb": 1.0,
+   "llm_disk_written_mb": 1.0
+  },
+  "bg_present_share_mean": 1.0,
+  "slow_thread_cpu_s_mean": 1.3744050416666667,
+  "fast_thread_cpu_s_mean": 0.44978013899999997,
+  "gate": {
+   "cpu_le_1pct": false,
+   "rss_le_60mb": true,
+   "delivered_ge_99pct": true,
+   "signals_ge_99pct": true
+  }
+ },
+ "P1": {
+  "overhead_pct_one_core": [
+   0.3266839176324468,
+   0.2919919319082662,
+   0.2903158286017088
+  ],
+  "mean": 0.3029972260474739,
+  "upper95": 0.35400165446600546,
+  "gross_cpu_pct_mean": 0.30306389089308916,
+  "maxrss_mb_max": 25.890625,
+  "delivered_share_min": 0.9944444444444445,
+  "signal_presence_min": {
+   "available_mb": 1.0,
+   "pressure": 1.0,
+   "swap_used_mb": 1.0,
+   "swap_growth_mb": 1.0,
+   "llm_footprint_mb": 1.0,
+   "gpu_device_util_pct": 1.0,
+   "thermal_state": 1.0,
+   "disk_written_mb": 1.0,
+   "llm_disk_written_mb": 1.0
+  },
+  "bg_present_share_mean": 0.664804469273743,
+  "slow_thread_cpu_s_mean": 0.08572848599999999,
+  "fast_thread_cpu_s_mean": 0.4332915556666667,
+  "gate": {
+   "cpu_le_1pct": true,
+   "rss_le_60mb": true,
+   "delivered_ge_99pct": true,
+   "signals_ge_99pct": true
+  }
+ },
+ "P2": {
+  "overhead_pct_one_core": [
+   0.3199504724531752,
+   0.2829866244942235,
+   0.2838622455261489
+  ],
+  "mean": 0.2955997808245159,
+  "upper95": 0.348001583095087,
+  "gross_cpu_pct_mean": 0.2956664456701311,
+  "maxrss_mb_max": 25.890625,
+  "delivered_share_min": 0.9944444444444445,
+  "signal_presence_min": {
+   "available_mb": 1.0,
+   "pressure": 1.0,
+   "swap_used_mb": 1.0,
+   "swap_growth_mb": 1.0,
+   "llm_footprint_mb": 1.0,
+   "gpu_device_util_pct": 1.0,
+   "thermal_state": 1.0,
+   "disk_written_mb": 1.0,
+   "llm_disk_written_mb": 1.0
+  },
+  "bg_present_share_mean": 0.0,
+  "slow_thread_cpu_s_mean": 0.078280083,
+  "fast_thread_cpu_s_mean": 0.42703527766666666,
+  "gate": {
+   "cpu_le_1pct": true,
+   "rss_le_60mb": true,
+   "delivered_ge_99pct": true,
+   "signals_ge_99pct": true
+  }
+ },
+ "B": {
+  "cpu_pct_one_core": [
+   7.333001025565359e-05,
+   6.944327049194277e-05,
+   5.722125609802005e-05
+  ]
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "note": "P3-K held-out design, frozen with docs/P3K_PROTOCOL.md. Every experiment runs once. Dev outputs (results/p3k/*_dev) are never re-used as evidence.",
+ "users": {
+  "uids": [
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215
+  ],
+  "seed_base": 8400,
+  "seeds": "8600-8615 (seed_base + uid)",
+  "corpus_seed": 8641,
+  "calibration_users": [
+   100,
+   101,
+   102,
+   103
+  ],
+  "calibration_note": "gate thresholds re-calibrated on the calibration users over the held-out corpus, without generation; held-out users are never used for calibration"
+ },
+ "scorer": {
+  "primary": "value match on the answer with markdown backslash escapes removed (k45.unescape)",
+  "secondary": "dev scorer on the raw answer, reported as correct_raw / stale_raw"
+ },
+ "seeded_ltm_ids": "LTM record ids seeded per user (k45.seeded_ids('ltm_<uid>')): identical facts carry identical labels in every arm",
+ "k3": {
+  "split": "test",
+  "expected_queries": 300,
+  "levels": [
+   "full",
+   "10000"
+  ],
+  "syn_fill_seed": 8631,
+  "chunks_per_mode": 100,
+  "modes": [
+   "lexical",
+   "dense",
+   "hybrid_doc",
+   "hybrid_chunk"
+  ],
+  "selected_mode_from_dev": "dense"
+ },
+ "k45": {
+  "session": "user['session'] (24 turns incl. repeats, document switching/returning, one memory update before M3b)",
+  "common": {
+   "doc_query": "expand",
+   "k_expand": 3,
+   "cap": 10000,
+   "out_reserve": 128,
+   "ks_mode": "dense",
+   "backend": "faiss"
+  },
+  "arms": {
+   "A": {
+    "policy": "retrieve",
+    "budget": 4096,
+    "mem_frac": 0.25,
+    "routing": "both",
+    "doc_query": "expand",
+    "role": "primary (recommended configuration)"
+   },
+   "B": {
+    "policy": "stable_m+dyn_d",
+    "budget": 4096,
+    "mem_frac": 0.5,
+    "routing": "both",
+    "doc_query": "expand",
+    "role": "latency/quality trade-off"
+   },
+   "C": {
+    "policy": "retrieve_reassign",
+    "budget": 4096,
+    "mem_frac": 0.25,
+    "routing": "both",
+    "doc_query": "expand",
+    "role": "reassignment baseline"
+   },
+   "D": {
+    "policy": "retrieve",
+    "budget": 4096,
+    "mem_frac": 0.25,
+    "routing": "gate",
+    "doc_query": "expand",
+    "role": "routing gate"
+   },
+   "E": {
+    "policy": "retrieve",
+    "budget": 4096,
+    "mem_frac": 0.25,
+    "routing": "both",
+    "doc_query": "plain",
+    "role": "plain document query baseline"
+   }
+  }
+ },
+ "k6gen": {
+  "session": "user['k6_session']: MD1, MD8, document UPDATE (port changed), MD1u, MD3, D1, document REMOVAL, MD3r, MD8, MD1u2",
+  "common": {
+   "policy": "retrieve",
+   "budget": 4096,
+   "mem_frac": 0.5,
+   "rebuild": true,
+   "doc_query": "expand"
+  },
+  "arms": {
+   "R": {
+    "history_rule": null,
+    "role": "baseline: document block rebuilt, conversation history not invalidated"
+   },
+   "RI": {
+    "history_rule": "remove",
+    "role": "frozen rule: history invalidation (citation + unsupported-content dependencies) at every document event"
+   },
+   "RF": {
+    "history_rule": "forget_on_remove",
+    "role": "the removal event is an explicit request to forget (stricter invalidation); updates as RI"
+   }
+  },
+  "ground_truth_logging": "entries carrying a changed value (whole-word; update: old port; removal: values unique to the removed document) and entries whose question asks for the changed fact; logged only, never used by a rule",
+  "note": "all arms in the same run with seeded LTM ids, per-user corpus copies"
+ },
+ "k6det": {
+  "seed_corpus": 8651,
+  "seed_stress": 8661,
+  "wc_users": [
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215
+  ],
+  "wc_corpus_seed": 8641,
+  "wc_seed_base": 8400,
+  "backends": [
+   "faiss",
+   "lance"
+  ]
+ },
+ "statistics": {
+  "unit_k3": "query (300)",
+  "unit_k45_k6": "user (16)",
+  "bootstrap": "5,000 resamples, seed 0, 95% percentile CI",
+  "sign_flip": "two-sided; exact for users (2^16), Monte Carlo 10,000 for queries",
+  "latency": "geometric mean of per-user ratios of per-user geometric means",
+  "holm": "over the confirmatory family H1-H3"
+ },
+ "confirmatory": {
+  "H1": {
+   "exp": "k3",
+   "claim": "dense - lexical nDCG@10 > 0 (full level)",
+   "pass": "CI lower > 0 and Holm p < 0.05"
+  },
+  "H2": {
+   "exp": "k45",
+   "claim": "E -> A (expand vs plain) improves MD accuracy",
+   "pass": "A - E MD accuracy CI lower > 0 and Holm p < 0.05"
+  },
+  "H3": {
+   "exp": "k45",
+   "claim": "B has lower TTFT than A",
+   "pass": "TTFT ratio B/A CI upper < 1 and Holm p < 0.05"
+  }
+ },
+ "decision_criteria": {
+  "E1": {
+   "exp": "k3",
+   "claim": "no practically relevant hybrid gain",
+   "pass": "hybrid_chunk - dense and hybrid_doc - dense nDCG@10 CI upper < 0.02"
+  },
+  "E2": {
+   "exp": "k3",
+   "claim": "dense latency",
+   "pass": "dense warm end-to-end P95 <= 100 ms at the 10000 level"
+  },
+  "N1": {
+   "exp": "k45",
+   "claim": "B non-inferior to A in accuracy",
+   "pass": "B - A accuracy CI lower > -0.05; otherwise reported as a trade-off only"
+  },
+  "N2": {
+   "exp": "k45",
+   "claim": "gate D non-inferior to A",
+   "pass": "D - A accuracy CI lower > -0.05"
+  },
+  "N3": {
+   "exp": "k45",
+   "claim": "reassignment C vs A",
+   "pass": "reported: C - A accuracy and TTFT ratio with CI (no claim)"
+  },
+  "G": {
+   "exp": "k6det+k6gen",
+   "claim": "integrity gate",
+   "pass": "both backends: 0 removed / superseded / dangling / citation_bad / errors in every probe, verify ok after every committed event and after repair for every crash state, disk consistent after sync; k6gen (all arms): 0 non-live chunks in any prompt document section, verify ok after every document event"
+  },
+  "I1": {
+   "exp": "k6gen",
+   "claim": "history invalidation prevents re-introduction of changed document content",
+   "reference": "arm R (same users, same run)",
+   "pass": "RI: 0 prompts after a document event containing a ground-truth changed value (any section, question excluded) and 0 kept history entries carrying one; reported with the R counts"
+  },
+  "I2": {
+   "exp": "k6gen",
+   "claim": "unrelated conversation content is preserved",
+   "reference": "ground truth (entries neither carrying a changed value nor asking for the changed fact)",
+   "pass": "RI false-invalidation rate <= 0.10 of unrelated entries (pooled), with a user-level bootstrap CI reported"
+  },
+  "I3": {
+   "exp": "k6gen",
+   "claim": "citations resolve to the current document version",
+   "reference": "none (absolute)",
+   "pass": "RI: every cited document label in answers after an event resolves to a live chunk or to an older chunk with identical content in the live version; unresolved / changed citations reported"
+  },
+  "I4": {
+   "exp": "k6gen",
+   "claim": "invalidation overhead",
+   "reference": "arm R",
+   "pass": "reported: invalidation time per event (p50/max), next-turn TTFT ratio RI/R and cached-fraction difference (no threshold)"
+  }
+ },
+ "secondary": [
+  "RF vs RI: dropped entries, disclosure, false invalidation (explicit forget is stricter by design)",
+  "RI - R stale rate and accuracy on MD3r and MD1u, invalid-citation rate",
+  "per-category accuracy (M, D, MD, N), coverage, cached fraction (rt_cached only), prompt tokens, e2e ratios",
+  "raw-answer scorer results for every arm",
+  "K3 Recall@5/10, MRR@10, latency components, footprints, store bytes"
+ ],
+ "reference_baselines": {
+  "H1": "lexical BM25 (same queries, same chunks)",
+  "H2": "arm E (plain document query), same users",
+  "H3": "arm A",
+  "E1": "dense (selected mode)",
+  "E2": "absolute limit 100 ms",
+  "N1": "arm A",
+  "N2": "arm A",
+  "N3": "arm A",
+  "G": "absolute zero counts",
+  "I1": "arm R",
+  "I2": "ground truth",
+  "I3": "absolute",
+  "I4": "arm R"
+ },
+ "ci_rule": "95% percentile bootstrap CI (5,000 resamples, seed 0) over the unit (query for K3; user for K4-K6, i.e. clustered by user: per-user means first); superiority: CI excludes 0 in the claimed direction and Holm-adjusted sign-flip p < 0.05 (H1-H3 only); non-inferiority: CI lower bound > margin; equivalence-type (E1): CI upper bound < 0.02; absolute gates: counts"
+}

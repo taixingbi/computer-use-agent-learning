@@ -1,0 +1,105 @@
+{
+ "sizes": {
+  "1024": {
+   "n": 5,
+   "state_mb": 56.0,
+   "file_mb": 56.00496578216553,
+   "recompute_s": 0.9324184160213917,
+   "offload_write_s": 0.0696948750410229,
+   "restore_cold_unverified_s": 0.014928875025361776,
+   "restore_cold_verified_s": 0.04199812503065914,
+   "restore_over_recompute_verified": 0.045042144501890244,
+   "active_drop_mb": 56.5,
+   "logical_release_footprint_drop_mb": -38.4375,
+   "allocator_cache_after_release_mb": 84.5,
+   "os_footprint_drop_mb": 46.0625,
+   "os_drop_over_state": 0.8225446428571429,
+   "active_drop_over_state_min": 1.0089285714285714,
+   "cold_verified": 5,
+   "identical": 5,
+   "max_abs_logit_delta": 0.0
+  },
+  "2048": {
+   "n": 5,
+   "state_mb": 112.0,
+   "file_mb": 112.0049877166748,
+   "recompute_s": 1.9748834159690887,
+   "offload_write_s": 0.10273633303586394,
+   "restore_cold_unverified_s": 0.021406916086561978,
+   "restore_cold_verified_s": 0.060645250021480024,
+   "restore_over_recompute_verified": 0.0307082684127564,
+   "active_drop_mb": 112.5,
+   "logical_release_footprint_drop_mb": -56.0,
+   "allocator_cache_after_release_mb": 168.5,
+   "os_footprint_drop_mb": 112.5,
+   "os_drop_over_state": 1.0044642857142858,
+   "active_drop_over_state_min": 1.0044642857142858,
+   "cold_verified": 5,
+   "identical": 5,
+   "max_abs_logit_delta": 0.0
+  },
+  "4096": {
+   "n": 5,
+   "state_mb": 163.9609375,
+   "file_mb": 163.9659538269043,
+   "recompute_s": 4.293940708041191,
+   "offload_write_s": 0.1206678330199793,
+   "restore_cold_unverified_s": 0.029137333040125668,
+   "restore_cold_verified_s": 0.0820175000699237,
+   "restore_over_recompute_verified": 0.019100752815783155,
+   "active_drop_mb": 164.5,
+   "logical_release_footprint_drop_mb": -16.156455993652344,
+   "allocator_cache_after_release_mb": 164.5,
+   "os_footprint_drop_mb": 148.4687271118164,
+   "os_drop_over_state": 0.9055127969844428,
+   "active_drop_over_state_min": 1.003287749559251,
+   "cold_verified": 5,
+   "identical": 5,
+   "max_abs_logit_delta": 0.0
+  }
+ },
+ "gates": {
+  "C1": {
+   "identical": 15,
+   "n": 15,
+   "max_abs_logit_delta": 0.0,
+   "pass": true
+  },
+  "C2": {
+   "n": 4,
+   "pass": true
+  },
+  "C3a": {
+   "min_active_drop_over_state": 1.003287749559251,
+   "pass": true
+  },
+  "C3b": {
+   "1024": 0.8225446428571429,
+   "2048": 1.0044642857142858,
+   "4096": 0.9055127969844428,
+   "pass": true
+  },
+  "C4": {
+   "2048": 0.0307082684127564,
+   "4096": 0.019100752815783155,
+   "pass": true
+  },
+  "C5": {
+   "verified_all_detected": true,
+   "verified_all_recovered": true,
+   "unverified_silent_wrong": [
+    "bitflip_verify0"
+   ],
+   "pass": true
+  },
+  "C6": {
+   "naive_mb": 560.024938583374,
+   "skip_clean_mb": 112.0049877166748,
+   "state_mb": 112.0,
+   "skip_files_equiv": 1.0,
+   "rounds": 5,
+   "pass": true
+  },
+  "decision": "GO"
+ }
+}

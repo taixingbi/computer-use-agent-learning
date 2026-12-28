@@ -1,0 +1,145 @@
+{
+ "workload": "HS",
+ "seed": 9524,
+ "requests": [
+  {
+   "rid": 0,
+   "sid": 0,
+   "arr": 0.0,
+   "L": 8192,
+   "turn": 0
+  },
+  {
+   "rid": 1,
+   "sid": 1,
+   "arr": 0.3,
+   "L": 8192,
+   "turn": 0
+  },
+  {
+   "rid": 2,
+   "sid": 2,
+   "arr": 0.6,
+   "L": 8192,
+   "turn": 0
+  },
+  {
+   "rid": 3,
+   "sid": 3,
+   "arr": 0.9,
+   "L": 8192,
+   "turn": 0
+  },
+  {
+   "rid": 4,
+   "sid": 4,
+   "arr": 1.2,
+   "L": 8192,
+   "turn": 0
+  },
+  {
+   "rid": 5,
+   "sid": 5,
+   "arr": 1.5,
+   "L": 8192,
+   "turn": 0
+  },
+  {
+   "rid": 6,
+   "sid": 0,
+   "arr": 1.8,
+   "L": 8192,
+   "turn": 1
+  },
+  {
+   "rid": 7,
+   "sid": 1,
+   "arr": 2.1,
+   "L": 8192,
+   "turn": 1
+  },
+  {
+   "rid": 8,
+   "sid": 2,
+   "arr": 2.4,
+   "L": 8192,
+   "turn": 1
+  },
+  {
+   "rid": 9,
+   "sid": 3,
+   "arr": 2.7,
+   "L": 8192,
+   "turn": 1
+  },
+  {
+   "rid": 10,
+   "sid": 4,
+   "arr": 3.0,
+   "L": 8192,
+   "turn": 1
+  },
+  {
+   "rid": 11,
+   "sid": 5,
+   "arr": 3.3,
+   "L": 8192,
+   "turn": 1
+  },
+  {
+   "rid": 12,
+   "sid": 0,
+   "arr": 3.6,
+   "L": 8192,
+   "turn": 2
+  },
+  {
+   "rid": 13,
+   "sid": 1,
+   "arr": 3.9,
+   "L": 8192,
+   "turn": 2
+  },
+  {
+   "rid": 14,
+   "sid": 2,
+   "arr": 4.2,
+   "L": 8192,
+   "turn": 2
+  },
+  {
+   "rid": 15,
+   "sid": 3,
+   "arr": 4.5,
+   "L": 8192,
+   "turn": 2
+  }
+ ],
+ "order": [
+  "FIFO",
+  "CA",
+  "CG",
+  "HG"
+ ],
+ "w_max_s": 20.0,
+ "b_max": 4,
+ "gate_cg": "queue",
+ "gate_hg": "HL256",
+ "code_hash": "428b969235a48d4c",
+ "workload_spec": {
+  "lengths": [
+   8192,
+   8192,
+   8192,
+   8192,
+   8192,
+   8192
+  ],
+  "pop": "cyclic",
+  "arr": "bursty",
+  "gap_s": 11.0,
+  "n": 16,
+  "contention": "high",
+  "load": "near-saturation"
+ }
+}

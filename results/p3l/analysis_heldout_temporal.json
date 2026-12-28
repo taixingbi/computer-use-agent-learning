@@ -1,0 +1,167 @@
+{
+ "tag": "heldout_temporal",
+ "health": {
+  "n_requests": 1680,
+  "errors": 0,
+  "aligned": 1680,
+  "token_mismatch": 0,
+  "truncated": 1,
+  "over_cap": 0,
+  "power": {
+   "AC Power": 1680
+  },
+  "battery_min": 100,
+  "guard_waits": 0,
+  "skips": 0,
+  "safety_or_pause": [],
+  "integrity_violations": {},
+  "footprint_max_mb": 9581.313995361328,
+  "available_min_mb": 4527.859375,
+  "state": "complete"
+ },
+ "per_arm": {
+  "gen_only": {
+   "n": 560,
+   "temporal_acc": 0.3697916666666667,
+   "current_acc": 0.9479166666666666,
+   "by_kind": {
+    "after_value": 0.6875,
+    "ambiguous": 0.09375,
+    "as_of": 0.24519230769230768,
+    "as_of_period": 0.625,
+    "before_value": 0.8125,
+    "current": 0.9479166666666666,
+    "known_at": 0.0,
+    "original": 0.71875,
+    "previous": 0.4375,
+    "unsupported": 0.020833333333333332
+   },
+   "ambiguous_all_values": 0.09375,
+   "ambiguous_clarification": 0.0,
+   "unsupported_acc": 0.020833333333333332,
+   "prompt_tokens_mean": 3096.3357142857144,
+   "ttft_p50": 0.38755122950533405,
+   "session_latency_s_mean": 42.95164167167604
+  },
+  "meta": {
+   "n": 560,
+   "temporal_acc": 0.5885416666666666,
+   "current_acc": 1.0,
+   "by_kind": {
+    "after_value": 0.5625,
+    "ambiguous": 0.1875,
+    "as_of": 0.5384615384615384,
+    "as_of_period": 0.8125,
+    "before_value": 1.0,
+    "current": 1.0,
+    "known_at": 0.125,
+    "original": 0.65625,
+    "previous": 0.7291666666666666,
+    "unsupported": 0.6458333333333334
+   },
+   "ambiguous_all_values": 0.1875,
+   "ambiguous_clarification": 0.0625,
+   "unsupported_acc": 0.6458333333333334,
+   "prompt_tokens_mean": 4088.3357142857144,
+   "ttft_p50": 0.5639791460416745,
+   "session_latency_s_mean": 48.71237613003177
+  },
+  "resolver": {
+   "n": 560,
+   "temporal_acc": 0.8515625,
+   "current_acc": 1.0,
+   "by_kind": {
+    "after_value": 0.6875,
+    "ambiguous": 0.5625,
+    "as_of": 0.8990384615384616,
+    "as_of_period": 1.0,
+    "before_value": 1.0,
+    "current": 1.0,
+    "known_at": 0.15625,
+    "original": 1.0,
+    "previous": 0.9166666666666666,
+    "unsupported": 0.7083333333333334
+   },
+   "ambiguous_all_values": 0.5625,
+   "ambiguous_clarification": 0.0,
+   "unsupported_acc": 0.7083333333333334,
+   "prompt_tokens_mean": 4146.905357142857,
+   "ttft_p50": 0.5969739585125353,
+   "session_latency_s_mean": 49.50041558403973
+  }
+ },
+ "gate_G_L5": {
+  "comparisons": {
+   "resolver-meta": {
+    "n_units": 16,
+    "estimate": 0.26302083333333337,
+    "ci": [
+     0.22395833333333334,
+     0.2994791666666667
+    ],
+    "p_signflip": 3.0517578125e-05,
+    "holm_p": 6.103515625e-05
+   },
+   "resolver-gen_only": {
+    "n_units": 16,
+    "estimate": 0.4817708333333333,
+    "ci": [
+     0.4140625,
+     0.546875
+    ],
+    "p_signflip": 3.0517578125e-05,
+    "holm_p": 6.103515625e-05
+   }
+  },
+  "current_resolver_vs_meta": {
+   "n_units": 16,
+   "estimate": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p_signflip": 1.0
+  },
+  "criteria": {
+   "temporal_superior": true,
+   "current_noninferior": true
+  },
+  "passes": true
+ },
+ "secondary_meta_vs_gen_only": {
+  "n_units": 16,
+  "estimate": 0.21875,
+  "ci": [
+   0.16145833333333334,
+   0.27604166666666663
+  ],
+  "p_signflip": 6.103515625e-05
+ },
+ "resolver_diagnostics": {
+  "parse_acc": 0.7142857142857143,
+  "parse_acc_by_kind": {
+   "after_value": 1.0,
+   "ambiguous": 1.0,
+   "as_of": 0.9230769230769231,
+   "as_of_period": 1.0,
+   "before_value": 0.0,
+   "current": 1.0,
+   "known_at": 0.0,
+   "original": 0.5,
+   "previous": 0.3333333333333333,
+   "unsupported": 0.3333333333333333
+  },
+  "unsupported_flagged": 0.3333333333333333,
+  "false_unsupported": 0.0,
+  "link_acc": 0.896484375,
+  "link_errors": 53,
+  "resolution_errors_given_correct_link": 105,
+  "parse_errors": 128,
+  "resolution_acc_given_link": 0.7712418300653595,
+  "ambiguous_status_on_ambiguous": 1.0,
+  "reader_acc_resolution_right": 0.9209039548022598,
+  "reader_acc_resolution_wrong": 0.7278481012658228,
+  "resolve_ms_mean": 16.354077706013673,
+  "resolve_ms_p95": 27.4964461714262
+ }
+}

@@ -1,0 +1,36 @@
+[2026-12-21T19:25:20] RUN start {"mode": "smoke", "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"id
+[2026-12-21T19:25:20] COOL start {"thermal": 0}
+[2026-12-21T19:25:40] COOL end {"waited_s": 20.004995107650757, "thermal": 0, "nominal": true}
+[2026-12-21T19:26:47] COOL_BASELINE start {"pk": 0.5647027033960401, "pks": [0.5578632926761468, 0.5647027033960401, 0.5683209146543338]}
+[2026-12-21T19:26:47] IDLE0 start 
+[2026-12-21T19:27:07] IDLE0 end 
+[2026-12-21T19:27:18] RELOAD start 
+[2026-12-21T19:27:35] RELOAD end {"unload": {"rc": 0, "wall_s": 0.6709530353546143}, "load": {"rc": 0, "wall_s": 5.7370219230651855}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey"
+[2026-12-21T19:27:41] OVERCAP start {"sent": false, "local_tokens": 11002}
+[2026-12-21T19:27:41] CELL start {"cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:27:41] BLOCK start {"block": 1, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 1, "mode": "dev-smoke
+[2026-12-21T19:27:44] SENTINEL start {"block": 1, "pk": 0.526648068789211, "ratio": 0.9326112051917335, "flag": false}
+[2026-12-21T19:28:01] CELL end {"cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:28:01] CELL start {"cell": "L2K-N2-RR", "L": 2048, "N": 2, "pattern": "RR", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:28:18] CELL end {"cell": "L2K-N2-RR", "L": 2048, "N": 2, "pattern": "RR", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:28:18] CELL start {"cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:28:32] GAP start {"block": 2}
+[2026-12-21T19:29:32] GAP end 
+[2026-12-21T19:29:32] BLOCK start {"block": 2, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 1, "mode": "dev-smo
+[2026-12-21T19:29:35] SENTINEL start {"block": 2, "pk": 0.5309330287855119, "ratio": 0.9401991979010507, "flag": false}
+[2026-12-21T19:29:39] CELL end {"cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:29:39] CELL start {"cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:29:56] CELL end {"cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:29:56] CELL start {"cell": "L2K-N2-RR", "L": 2048, "N": 2, "pattern": "RR", "rep": 2, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:30:14] CELL end {"cell": "L2K-N2-RR", "L": 2048, "N": 2, "pattern": "RR", "rep": 2, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:30:14] CELL start {"cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 2, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:30:23] GAP start {"block": 3}
+[2026-12-21T19:31:23] GAP end 
+[2026-12-21T19:31:23] BLOCK start {"block": 3, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 2, "mode": "dev-smoke
+[2026-12-21T19:31:26] SENTINEL start {"block": 3, "pk": 0.5267323575709469, "ratio": 0.9327604674163148, "flag": false}
+[2026-12-21T19:31:34] CELL end {"cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 2, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:31:34] CELL start {"cell": "L8K-N2-RR", "L": 8192, "N": 2, "pattern": "RR", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:31:56] CELL end {"cell": "L8K-N2-RR", "L": 8192, "N": 2, "pattern": "RR", "rep": 1, "mode": "dev-smoke", "sentinel_cond": "ON"}
+[2026-12-21T19:31:56] RUN_OK start 
+aligned 76 / 76
+[2026-12-21T19:31:56] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

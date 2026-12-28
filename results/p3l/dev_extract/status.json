@@ -1,0 +1,86 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-18T22:43:15",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.674400091171265,
+   "llm_pid": 38409,
+   "t_loaded": 1797651792.0859299,
+   "mem_after_load": {
+    "t": 1797651792.085938,
+    "pressure": 1,
+    "free_mb": 430.171875,
+    "active_mb": 11154.65625,
+    "inactive_mb": 6058.390625,
+    "speculative_mb": 354.734375,
+    "wired_mb": 2446.875,
+    "purgeable_mb": 8.125,
+    "compressed_mb": 3636.4375,
+    "compressed_stored_mb": 10087.28125,
+    "file_backed_mb": 5042.5625,
+    "anonymous_mb": 12525.21875,
+    "pageins": 36694856,
+    "pageouts": 5837051,
+    "swapins": 350336,
+    "swapouts": 513730,
+    "compressions": 40525493,
+    "decompressions": 33851491,
+    "available_mb": 6488.5625,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 1486.125,
+    "llm_footprint_mb": 7964.421195983887,
+    "llm_resident_mb": 2964.65625,
+    "llm_lifetime_max_footprint_mb": 7994.314338684082,
+    "llm_disk_read_mb": 6631.3828125,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-18T22:43:15",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-18T22:49:13",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "m2u",
+   "n_active": 9
+  },
+  {
+   "time": "2026-12-18T22:55:24",
+   "event": "session_done",
+   "user": "l2-01",
+   "strategy": "m2u",
+   "n_active": 8
+  },
+  {
+   "time": "2026-12-18T23:02:44",
+   "event": "session_done",
+   "user": "l2-02",
+   "strategy": "m2u",
+   "n_active": 9
+  },
+  {
+   "time": "2026-12-18T23:09:51",
+   "event": "session_done",
+   "user": "l2-03",
+   "strategy": "m2u",
+   "n_active": 9
+  },
+  {
+   "time": "2026-12-18T23:09:52",
+   "event": "done"
+  }
+ ]
+}

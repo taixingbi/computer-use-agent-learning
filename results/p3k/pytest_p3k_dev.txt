@@ -1,0 +1,28 @@
+........................................................................ [ 27%]
+........................................................................ [ 54%]
+........................................................................ [ 81%]
+..................................................                       [100%]
+=============================== warnings summary ===============================
+tests/integration/test_p3k_store_lifecycle.py::test_document_lifecycle_end_to_end[lance]
+tests/unit/test_p3k_knowledge.py::test_compact_removes_superseded_text_from_chunk_file
+  <repo>/src/adaptive_memory/knowledge/vectors.py:203: UserWarning: optimize(cleanup_older_than=0) removes every version except the latest. Any concurrent reader or writer still using an older version will fail. Use a longer cleanup_older_than unless no other process is working on this table.
+    self.tbl.optimize(cleanup_older_than=timedelta(seconds=0))
+
+tests/unit/test_p2.py: 20 warnings
+tests/unit/test_p2e.py: 12 warnings
+tests/unit/test_p3l_lifecycle.py: 1 warning
+tests/unit/test_pipeline.py: 24 warnings
+tests/unit/test_store.py: 1 warning
+  <repo>/src/adaptive_memory/memory/vector.py:24: DeprecationWarning: table_names() is deprecated, iterate list_tables() for all names or use table_exists([name]) to check existence
+    if self.TABLE in self.db.table_names():
+
+tests/unit/test_p2.py: 20 warnings
+tests/unit/test_p2e.py: 12 warnings
+tests/unit/test_p3l_lifecycle.py: 1 warning
+tests/unit/test_pipeline.py: 24 warnings
+tests/unit/test_store.py: 1 warning
+  /opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/events.py:88: DeprecationWarning: table_names() is deprecated, iterate list_tables() for all names or use table_exists([name]) to check existence
+    self._context.run(self._callback, *self._args)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+266 passed, 118 warnings in 7.58s

@@ -1,0 +1,10 @@
+Query-vs-document cosine (as used at decision time: fact embedded as search_query, memory as search_document)
+dup       0.791  'User is allergic to peanuts' <- 'User has a peanut allergy'
+dup       0.825  'User lives in Porto' <- 'User lives in Porto, Portugal'
+dup       0.906  "User's cat is named Miso" <- "The user's cat is called Miso"
+update    0.889  "User's sister Priya lives in Toronto" <- "User's sister Priya lives in Vancouver"
+update    0.549  'User works at Northwind as a data analyst' <- 'User works at Contoso as a product manager'
+update    0.815  'User prefers meetings in the morning' <- 'User prefers meetings after 2pm'
+update    0.790  'User lives in Lyon' <- 'User lives in Paris'
+update    0.721  "User's gym is FitHub" <- "User's gym is Iron Temple"
+unrelated 0.515  'User drives a teal Honda Fit' <- 'User collects vintage postcards'

@@ -1,0 +1,10 @@
+slot0_prefill_5000 True {'tokens': [752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843], 'content': ' meadow meadow meadow meadow meadow meadow mead
+slot1_prefill_5000_while_slot0_resident True {'tokens': [752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843], 'content': ' meadow meadow meadow meadow meadow meadow mead
+slot0_after_slot1_attempt True {'tokens': [752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843], 'content': ' meadow meadow meadow meadow meadow meadow mead
+slot0_save True {'resp': {'id_slot': 0, 'filename': 'pool_s0.bin', 'n_saved': 5015, 'n_written': 61705188, 'timings': {'save_ms': 16.719}}, 'client_ms': 17.10125000681728}
+slot0_erase True {'resp': {'id_slot': 0, 'n_erased': 5015}, 'client_ms': 0.6060419837012887}
+slot1_prefill_5000_after_offload True {'tokens': [752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843], 'content': ' meadow meadow meadow meadow meadow meadow mead
+slot1_erase True {'resp': {'id_slot': 1, 'n_erased': 5015}, 'client_ms': 0.5401660455390811}
+slot0_restore True {'resp': {'id_slot': 0, 'filename': 'pool_s0.bin', 'n_restored': 5015, 'n_read': 61705188, 'timings': {'restore_ms': 5.148}}, 'client_ms': 5.421000067144632}
+slot0_after_restore True {'tokens': [752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843, 752, 5843], 'content': ' meadow meadow meadow meadow meadow meadow mead
+identical after restore True

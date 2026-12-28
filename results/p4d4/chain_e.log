@@ -1,0 +1,21 @@
+seed 71 runs W1:C256,W1:C512,W1:C1024,W1:C2048,W1:default,W2r2:default,W2r2:C256,W2r2:C512,W2r2:C1024,W2r2:C2048
+2026-12-24 14:27:09 START tag=limit_s71 power='AC Power' swap=3397.19M pressure=1 thermal=0
+2026-12-24 14:27:09 UNLOADED models_loaded=0
+2026-12-24 15:17:01 RUN rc=0 power='AC Power' swap=3389.19M pressure=1
+2026-12-24 15:17:05 RESTORED qwen=1 swap=3389.19M pressure=1
+LEDGER {'tag': 'limit_s71', 'phase': 'E', 't0': 1798140429, 't1': 1798143425, 'rc': 0, 'device_bytes': 618176512, 'proc_disk_written_mb': 28.72265625, 'store_bytes_written': 0, 'swap_before_mb': 3397.19}
+seed 71 rc=0
+seed 72 runs W1:C512,W1:C1024,W1:C2048,W1:default,W1:C256,W2r2:C1024,W2r2:C2048,W2r2:default,W2r2:C256,W2r2:C512
+2026-12-24 15:17:05 START tag=limit_s72 power='AC Power' swap=3389.19M pressure=1 thermal=0
+2026-12-24 15:17:06 UNLOADED models_loaded=0
+2026-12-24 16:05:44 RUN rc=0 power='AC Power' swap=3325.62M pressure=1
+2026-12-24 16:05:48 RESTORED qwen=1 swap=3325.62M pressure=1
+LEDGER {'tag': 'limit_s72', 'phase': 'E', 't0': 1798143425, 't1': 1798146348, 'rc': 0, 'device_bytes': 722571264, 'proc_disk_written_mb': 26.953125, 'store_bytes_written': 0, 'swap_before_mb': 3389.19}
+seed 72 rc=0
+seed 73 runs W1:C1024,W1:C2048,W1:default,W1:C256,W1:C512,W2r2:C256,W2r2:C512,W2r2:C1024,W2r2:C2048,W2r2:default
+2026-12-24 16:05:49 START tag=limit_s73 power='AC Power' swap=3325.62M pressure=1 thermal=0
+2026-12-24 16:05:49 UNLOADED models_loaded=0
+2026-12-24 16:54:47 RUN rc=0 power='AC Power' swap=3317.62M pressure=1
+2026-12-24 16:54:51 RESTORED qwen=1 swap=3317.62M pressure=1
+LEDGER {'tag': 'limit_s73', 'phase': 'E', 't0': 1798146349, 't1': 1798149291, 'rc': 0, 'device_bytes': 630136832, 'proc_disk_written_mb': 25.74609375, 'store_bytes_written': 0, 'swap_before_mb': 3325.62}
+seed 73 rc=0

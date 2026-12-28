@@ -1,0 +1,5 @@
+{"t": 1798328610.389815, "event": "series_start", "order": [["F1", "F", 1001], ["M1", "M", null], ["M2", "M", null], ["F2", "F", 1002], ["F3", "F", 1003], ["M3", "M", null]]}
+{"t": 1798328730.529263, "event": "warmup", "requests": 20}
+{"t": 1798328850.563029, "event": "trial_start", "tag": "F1", "kind": "F", "seed": 1001, "thermal": 0}
+{"t": 1798329055.863432, "event": "trial_done", "tag": "F1", "stop": {"abort": "thermal level 2", "watchdog_kill": true, "l2": 0, "stressor_rc": -9}}
+{"t": 1798329055.8665652, "event": "series_stop", "reason": "safety stop or abort", "tag": "F1", "remaining": ["M1", "M2", "F2", "F3", "M3"]}

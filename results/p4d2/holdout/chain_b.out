@@ -1,0 +1,21 @@
+2026-12-24 07:04:12 START tag=probe_h11 power='AC Power' swap=1915.00M pressure=1 thermal=0
+2026-12-24 07:04:12 UNLOADED models_loaded=0
+2026-12-24 07:14:41 RUN rc=0 power='AC Power' swap=1915.00M pressure=1
+2026-12-24 07:14:46 RESTORED qwen=1 swap=1915.00M pressure=1
+LEDGER {'tag': 'probe_h11', 't0': 1798113852, 't1': 1798114486, 'rc': 0, 'device_bytes': 151044096, 'proc_disk_written_mb': 0.01953125, 'store_bytes_written': 0}
+seed 11 rc=0
+{"n_samples": 2377, "n_requests": 327, "abort": null, "high_stop": {"why": "pressure", "held_mb": 3073.4865493774414, "t": 1798114104.981121, "headroom_mb": 3249.390625, "pressure": 2}, "safety": [], "late_p99_s": 0.01071725005749613}
+2026-12-24 07:15:16 START tag=probe_h12 power='AC Power' swap=1915.00M pressure=1 thermal=0
+2026-12-24 07:15:17 UNLOADED models_loaded=0
+2026-12-24 07:25:52 RUN rc=0 power='AC Power' swap=1915.00M pressure=1
+2026-12-24 07:25:56 RESTORED qwen=1 swap=1915.00M pressure=1
+LEDGER {'tag': 'probe_h12', 't0': 1798114516, 't1': 1798115156, 'rc': 0, 'device_bytes': 117780480, 'proc_disk_written_mb': 0.01953125, 'store_bytes_written': 0}
+seed 12 rc=0
+{"n_samples": 2401, "n_requests": 320, "abort": null, "high_stop": null, "safety": [], "late_p99_s": 0.010704666026867926}
+2026-12-24 07:26:26 START tag=probe_h13 power='AC Power' swap=1915.00M pressure=1 thermal=0
+2026-12-24 07:26:27 UNLOADED models_loaded=0
+2026-12-24 07:36:53 RUN rc=0 power='AC Power' swap=1915.00M pressure=1
+2026-12-24 07:36:58 RESTORED qwen=1 swap=1915.00M pressure=1
+LEDGER {'tag': 'probe_h13', 't0': 1798115186, 't1': 1798115818, 'rc': 0, 'device_bytes': 114061312, 'proc_disk_written_mb': 0.01953125, 'store_bytes_written': 0}
+seed 13 rc=0
+{"n_samples": 2369, "n_requests": 307, "abort": null, "high_stop": null, "safety": [], "late_p99_s": 0.010345042101107538}

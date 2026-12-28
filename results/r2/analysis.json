@@ -1,0 +1,6472 @@
+{
+ "n_records": 1728,
+ "by_kind": {
+  "elig": 9,
+  "kill": 1512,
+  "mem": 189,
+  "ctrl": 18
+ },
+ "eligibility": [
+  {
+   "family": "outbox",
+   "inst": 0,
+   "category": "recovered"
+  },
+  {
+   "family": "outbox",
+   "inst": 1,
+   "category": "recovered"
+  },
+  {
+   "family": "outbox",
+   "inst": 2,
+   "category": "recovered"
+  },
+  {
+   "family": "kv",
+   "inst": 0,
+   "category": "recovered"
+  },
+  {
+   "family": "kv",
+   "inst": 1,
+   "category": "recovered"
+  },
+  {
+   "family": "kv",
+   "inst": 2,
+   "category": "recovered"
+  },
+  {
+   "family": "file",
+   "inst": 0,
+   "category": "recovered"
+  },
+  {
+   "family": "file",
+   "inst": 1,
+   "category": "recovered"
+  },
+  {
+   "family": "file",
+   "inst": 2,
+   "category": "recovered"
+  }
+ ],
+ "baselines": {
+  "B0": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 84,
+     "rate": 0.345679012345679,
+     "ci95": [
+      0.2887015102545162,
+      0.4074599147240935
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 159,
+     "rate": 0.654320987654321,
+     "ci95": [
+      0.5925400852759065,
+      0.7112984897454838
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 243,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015563016930695634
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 159,
+    "rate": 0.654320987654321,
+    "ci95": [
+     0.5925400852759065,
+     0.7112984897454838
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 240,
+    "per_100_faults": 98.76543209876543,
+    "episodes": 159,
+    "ci95_episodes": [
+     0.5925400852759065,
+     0.7112984897454838
+    ]
+   },
+   "lost_work_resends": 363,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.5039827823638916,
+    "p95": 15.013285160064697
+   },
+   "min_headroom_during_recovery_mb": 6746.203125,
+   "ckpt_bytes_per_episode_mean": 0.0,
+   "journal_bytes_per_episode_mean": 17.0,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 84,
+      "rate": 0.3888888888888889,
+      "ci95": [
+       0.3263585072130789,
+       0.4553024705090629
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 132,
+      "rate": 0.6111111111111112,
+      "ci95": [
+       0.5446975294909372,
+       0.6736414927869211
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 132,
+     "rate": 0.6111111111111112,
+     "ci95": [
+      0.5446975294909372,
+      0.6736414927869211
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 204,
+     "per_100_faults": 94.44444444444444,
+     "episodes": 132,
+     "ci95_episodes": [
+      0.5446975294909372,
+      0.6736414927869211
+     ]
+    },
+    "lost_work_resends": 306,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.4727869033813477,
+     "p95": 2.6886038780212402
+    },
+    "min_headroom_during_recovery_mb": 8942.140625,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 17.0
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754409628553641,
+       1.0
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 27,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 27,
+     "rate": 1.0,
+     "ci95": [
+      0.8754409628553641,
+      1.0
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 36,
+     "per_100_faults": 133.33333333333334,
+     "episodes": 27,
+     "ci95_episodes": [
+      0.8754409628553641,
+      1.0
+     ]
+    },
+    "lost_work_resends": 57,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 14.9445481300354,
+     "p95": 16.04409384727478
+    },
+    "min_headroom_during_recovery_mb": 6746.203125,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 17.0
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 30,
+       "rate": 0.5555555555555556,
+       "ci95": [
+        0.42375413911364457,
+        0.6799774312440219
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 24,
+       "rate": 0.4444444444444444,
+       "ci95": [
+        0.3200225687559781,
+        0.5762458608863554
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 30,
+      "per_100_faults": 55.55555555555556,
+      "episodes": 24,
+      "ci95_episodes": [
+       0.3200225687559781,
+       0.5762458608863554
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.475376009941101,
+      "p95": 2.7204089164733887
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 18,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.1454449167155174,
+        0.32415490224122073
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 63,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6758450977587792,
+        0.8545550832844825
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 108,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 63,
+      "ci95_episodes": [
+       0.6758450977587792,
+       0.8545550832844825
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.456186056137085,
+      "p95": 2.7310171127319336
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 6,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.10607095489408958,
+        0.4075729546307081
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 21,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.5924270453692919,
+        0.8939290451059105
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 36,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 21,
+      "ci95_episodes": [
+       0.5924270453692919,
+       0.8939290451059105
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.546509027481079,
+      "p95": 2.6787240505218506
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 30,
+       "rate": 0.5555555555555556,
+       "ci95": [
+        0.42375413911364457,
+        0.6799774312440219
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 24,
+       "rate": 0.4444444444444444,
+       "ci95": [
+        0.3200225687559781,
+        0.5762458608863554
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 30,
+      "per_100_faults": 55.55555555555556,
+      "episodes": 24,
+      "ci95_episodes": [
+       0.3200225687559781,
+       0.5762458608863554
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.4602794647216797,
+      "p95": 2.656057119369507
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 9,
+      "ci95_episodes": [
+       0.7008472464490407,
+       1.0
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.498775959014893,
+      "p95": 16.601217031478882
+     },
+     "min_headroom_during_recovery_mb": 6746.203125
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 9,
+      "ci95_episodes": [
+       0.7008472464490407,
+       1.0
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 13.930174827575684,
+      "p95": 16.04409384727478
+     },
+     "min_headroom_during_recovery_mb": 6984.171875
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 9,
+      "ci95_episodes": [
+       0.7008472464490407,
+       1.0
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.013285160064697,
+      "p95": 15.807976961135864
+     },
+     "min_headroom_during_recovery_mb": 7084.390625
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    }
+   }
+  },
+  "B1": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 84,
+     "rate": 0.345679012345679,
+     "ci95": [
+      0.2887015102545162,
+      0.4074599147240935
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 159,
+     "rate": 0.654320987654321,
+     "ci95": [
+      0.5925400852759065,
+      0.7112984897454838
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 243,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015563016930695634
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 159,
+    "rate": 0.654320987654321,
+    "ci95": [
+     0.5925400852759065,
+     0.7112984897454838
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 240,
+    "per_100_faults": 98.76543209876543,
+    "episodes": 159,
+    "ci95_episodes": [
+     0.5925400852759065,
+     0.7112984897454838
+    ]
+   },
+   "lost_work_resends": 363,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.65993595123291,
+    "p95": 15.301234245300293
+   },
+   "min_headroom_during_recovery_mb": 7198.984375,
+   "ckpt_bytes_per_episode_mean": 0.0,
+   "journal_bytes_per_episode_mean": 779.4444444444445,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 84,
+      "rate": 0.3888888888888889,
+      "ci95": [
+       0.3263585072130789,
+       0.4553024705090629
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 132,
+      "rate": 0.6111111111111112,
+      "ci95": [
+       0.5446975294909372,
+       0.6736414927869211
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 132,
+     "rate": 0.6111111111111112,
+     "ci95": [
+      0.5446975294909372,
+      0.6736414927869211
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 204,
+     "per_100_faults": 94.44444444444444,
+     "episodes": 132,
+     "ci95_episodes": [
+      0.5446975294909372,
+      0.6736414927869211
+     ]
+    },
+    "lost_work_resends": 306,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.6259409189224243,
+     "p95": 2.9324679374694824
+    },
+    "min_headroom_during_recovery_mb": 8833.765625,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 779.4444444444445
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754409628553641,
+       1.0
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 27,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 27,
+     "rate": 1.0,
+     "ci95": [
+      0.8754409628553641,
+      1.0
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 36,
+     "per_100_faults": 133.33333333333334,
+     "episodes": 27,
+     "ci95_episodes": [
+      0.8754409628553641,
+      1.0
+     ]
+    },
+    "lost_work_resends": 57,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 15.291110277175903,
+     "p95": 17.109681844711304
+    },
+    "min_headroom_during_recovery_mb": 7198.984375,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 779.4444444444445
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 30,
+       "rate": 0.5555555555555556,
+       "ci95": [
+        0.42375413911364457,
+        0.6799774312440219
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 24,
+       "rate": 0.4444444444444444,
+       "ci95": [
+        0.3200225687559781,
+        0.5762458608863554
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 30,
+      "per_100_faults": 55.55555555555556,
+      "episodes": 24,
+      "ci95_episodes": [
+       0.3200225687559781,
+       0.5762458608863554
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.6299794912338257,
+      "p95": 2.9093470573425293
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 18,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.1454449167155174,
+        0.32415490224122073
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 63,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6758450977587792,
+        0.8545550832844825
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 108,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 63,
+      "ci95_episodes": [
+       0.6758450977587792,
+       0.8545550832844825
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.6465249061584473,
+      "p95": 2.9746129512786865
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 6,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.10607095489408958,
+        0.4075729546307081
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 21,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.5924270453692919,
+        0.8939290451059105
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 36,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 21,
+      "ci95_episodes": [
+       0.5924270453692919,
+       0.8939290451059105
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.6704399585723877,
+      "p95": 2.962508201599121
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 30,
+       "rate": 0.5555555555555556,
+       "ci95": [
+        0.42375413911364457,
+        0.6799774312440219
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 24,
+       "rate": 0.4444444444444444,
+       "ci95": [
+        0.3200225687559781,
+        0.5762458608863554
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 30,
+      "per_100_faults": 55.55555555555556,
+      "episodes": 24,
+      "ci95_episodes": [
+       0.3200225687559781,
+       0.5762458608863554
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.6065714359283447,
+      "p95": 2.817497730255127
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 9,
+      "ci95_episodes": [
+       0.7008472464490407,
+       1.0
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.509357213973999,
+      "p95": 17.109681844711304
+     },
+     "min_headroom_during_recovery_mb": 7210.375
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 9,
+      "ci95_episodes": [
+       0.7008472464490407,
+       1.0
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 14.568854093551636,
+      "p95": 17.586321115493774
+     },
+     "min_headroom_during_recovery_mb": 7198.984375
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 133.33333333333334,
+      "episodes": 9,
+      "ci95_episodes": [
+       0.7008472464490407,
+       1.0
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.244243144989014,
+      "p95": 16.027230978012085
+     },
+     "min_headroom_during_recovery_mb": 7306.625
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    }
+   }
+  },
+  "B2": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 165,
+     "rate": 0.6790123456790124,
+     "ci95": [
+      0.6179186342229567,
+      0.734534112801856
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 78,
+     "rate": 0.32098765432098764,
+     "ci95": [
+      0.26546588719814396,
+      0.38208136577704327
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 252,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015015540865910781
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 78,
+    "rate": 0.32098765432098764,
+    "ci95": [
+     0.26546588719814396,
+     0.38208136577704327
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 78,
+    "per_100_faults": 32.098765432098766,
+    "episodes": 78,
+    "ci95_episodes": [
+     0.26546588719814396,
+     0.38208136577704327
+    ]
+   },
+   "lost_work_resends": 93,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.2865219116210938,
+    "p95": 4.561132907867432
+   },
+   "min_headroom_during_recovery_mb": 7228.109375,
+   "ckpt_bytes_per_episode_mean": 380315767.0617284,
+   "journal_bytes_per_episode_mean": 17.0,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 141,
+      "rate": 0.6527777777777778,
+      "ci95": [
+       0.5871171545984272,
+       0.7130990010336279
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 75,
+      "rate": 0.3472222222222222,
+      "ci95": [
+       0.28690099896637206,
+       0.4128828454015729
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 75,
+     "rate": 0.3472222222222222,
+     "ci95": [
+      0.28690099896637206,
+      0.4128828454015729
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 75,
+     "per_100_faults": 34.72222222222222,
+     "episodes": 75,
+     "ci95_episodes": [
+      0.28690099896637206,
+      0.4128828454015729
+     ]
+    },
+    "lost_work_resends": 81,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.260565996170044,
+     "p95": 2.6825971603393555
+    },
+    "min_headroom_during_recovery_mb": 9059.453125,
+    "ckpt_bytes_per_episode_mean": 146572208.44444445,
+    "journal_bytes_per_episode_mean": 17.0
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 24,
+      "rate": 0.8888888888888888,
+      "ci95": [
+       0.7194181745602705,
+       0.9614803521050127
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 3,
+      "rate": 0.1111111111111111,
+      "ci95": [
+       0.03851964789498724,
+       0.2805818254397295
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 36,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.09642183044857634
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 3,
+     "rate": 0.1111111111111111,
+     "ci95": [
+      0.03851964789498724,
+      0.2805818254397295
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 3,
+     "per_100_faults": 11.11111111111111,
+     "episodes": 3,
+     "ci95_episodes": [
+      0.03851964789498724,
+      0.2805818254397295
+     ]
+    },
+    "lost_work_resends": 12,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 4.481426954269409,
+     "p95": 15.170889139175415
+    },
+    "min_headroom_during_recovery_mb": 7228.109375,
+    "ckpt_bytes_per_episode_mean": 2250264236.0,
+    "journal_bytes_per_episode_mean": 17.0
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.2738817930221558,
+      "p95": 2.668632984161377
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 18,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.1454449167155174,
+        0.32415490224122073
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 63,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6758450977587792,
+        0.8545550832844825
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 63,
+      "per_100_faults": 77.77777777777777,
+      "episodes": 63,
+      "ci95_episodes": [
+       0.6758450977587792,
+       0.8545550832844825
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.2242257595062256,
+      "p95": 2.7430901527404785
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 27,
+       "rate": 1.0,
+       "ci95": [
+        0.8754409628553641,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.2660012245178223,
+      "p95": 2.4038569927215576
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 42,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6506107316841219,
+        0.8680471201042104
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 12,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.13195287989578958,
+        0.34938926831587813
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 22.22222222222222,
+      "episodes": 12,
+      "ci95_episodes": [
+       0.13195287989578958,
+       0.34938926831587813
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.290166974067688,
+      "p95": 2.656372308731079
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 6,
+       "rate": 0.6666666666666666,
+       "ci95": [
+        0.35419734749908977,
+        0.879418401317257
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 3,
+       "rate": 0.3333333333333333,
+       "ci95": [
+        0.12058159868274293,
+        0.6458026525009102
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 3,
+      "per_100_faults": 33.333333333333336,
+      "episodes": 3,
+      "ci95_episodes": [
+       0.12058159868274293,
+       0.6458026525009102
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 14.481348991394043,
+      "p95": 15.30886697769165
+     },
+     "min_headroom_during_recovery_mb": 9405.859375
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 18,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1758845505823749
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 4.481426954269409,
+      "p95": 4.840674161911011
+     },
+     "min_headroom_during_recovery_mb": 10073.84375
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 3.1746439933776855,
+      "p95": 3.909708023071289
+     },
+     "min_headroom_during_recovery_mb": 7228.109375
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    }
+   }
+  },
+  "B3": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 168,
+     "rate": 0.691358024691358,
+     "ci95": [
+      0.630676030485398,
+      0.7460838025411258
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 75,
+     "rate": 0.30864197530864196,
+     "ci95": [
+      0.25391619745887406,
+      0.3693239695146019
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 244,
+    "refault_attempts": 1,
+    "rate": 0.004098360655737705,
+    "ci95": [
+     0.0007238093800681408,
+     0.02284608364838229
+    ],
+    "episodes_with_refault": 1
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 75,
+    "rate": 0.30864197530864196,
+    "ci95": [
+     0.25391619745887406,
+     0.3693239695146019
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 75,
+    "per_100_faults": 30.864197530864196,
+    "episodes": 75,
+    "ci95_episodes": [
+     0.25391619745887406,
+     0.3693239695146019
+    ]
+   },
+   "lost_work_resends": 84,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.602860927581787,
+    "p95": 15.468574047088623
+   },
+   "min_headroom_during_recovery_mb": 7029.921875,
+   "ckpt_bytes_per_episode_mean": 0.0,
+   "journal_bytes_per_episode_mean": 2003.6543209876543,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 141,
+      "rate": 0.6527777777777778,
+      "ci95": [
+       0.5871171545984272,
+       0.7130990010336279
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 75,
+      "rate": 0.3472222222222222,
+      "ci95": [
+       0.28690099896637206,
+       0.4128828454015729
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 75,
+     "rate": 0.3472222222222222,
+     "ci95": [
+      0.28690099896637206,
+      0.4128828454015729
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 75,
+     "per_100_faults": 34.72222222222222,
+     "episodes": 75,
+     "ci95_episodes": [
+      0.28690099896637206,
+      0.4128828454015729
+     ]
+    },
+    "lost_work_resends": 81,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.5654178857803345,
+     "p95": 2.880833148956299
+    },
+    "min_headroom_during_recovery_mb": 8649.703125,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 2003.6666666666667
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754409628553641,
+       1.0
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 28,
+     "refault_attempts": 1,
+     "rate": 0.03571428571428571,
+     "ci95": [
+      0.00633235649754188,
+      0.17712576118498663
+     ],
+     "episodes_with_refault": 1
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 0,
+     "per_100_faults": 0.0,
+     "episodes": 0,
+     "ci95_episodes": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ]
+    },
+    "lost_work_resends": 3,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 15.465842008590698,
+     "p95": 16.426113843917847
+    },
+    "min_headroom_during_recovery_mb": 7029.921875,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 2003.5555555555557
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.560397982597351,
+      "p95": 2.818128824234009
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 18,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.1454449167155174,
+        0.32415490224122073
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 63,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6758450977587792,
+        0.8545550832844825
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 63,
+      "per_100_faults": 77.77777777777777,
+      "episodes": 63,
+      "ci95_episodes": [
+       0.6758450977587792,
+       0.8545550832844825
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.5483081340789795,
+      "p95": 2.8546712398529053
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 27,
+       "rate": 1.0,
+       "ci95": [
+        0.8754409628553641,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.71250581741333,
+      "p95": 2.971324920654297
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 42,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6506107316841219,
+        0.8680471201042104
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 12,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.13195287989578958,
+        0.34938926831587813
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 22.22222222222222,
+      "episodes": 12,
+      "ci95_episodes": [
+       0.13195287989578958,
+       0.34938926831587813
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.553792953491211,
+      "p95": 2.789220094680786
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.468574047088623,
+      "p95": 16.381808757781982
+     },
+     "min_headroom_during_recovery_mb": 7478.375
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 14.525265216827393,
+      "p95": 16.426113843917847
+     },
+     "min_headroom_during_recovery_mb": 7106.40625
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 10,
+      "refault_attempts": 1,
+      "rate": 0.1,
+      "ci95": [
+       0.01787574951572113,
+       0.4041563854975721
+      ],
+      "episodes_with_refault": 1
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.496301174163818,
+      "p95": 34.86068511009216
+     },
+     "min_headroom_during_recovery_mb": 7029.921875
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    }
+   }
+  },
+  "B4": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 168,
+     "rate": 0.691358024691358,
+     "ci95": [
+      0.630676030485398,
+      0.7460838025411258
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 75,
+     "rate": 0.30864197530864196,
+     "ci95": [
+      0.25391619745887406,
+      0.3693239695146019
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 243,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015563016930695634
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 75,
+    "rate": 0.30864197530864196,
+    "ci95": [
+     0.25391619745887406,
+     0.3693239695146019
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 75,
+    "per_100_faults": 30.864197530864196,
+    "episodes": 75,
+    "ci95_episodes": [
+     0.25391619745887406,
+     0.3693239695146019
+    ]
+   },
+   "lost_work_resends": 84,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.6651182174682617,
+    "p95": 15.432255029678345
+   },
+   "min_headroom_during_recovery_mb": 6649.390625,
+   "ckpt_bytes_per_episode_mean": 0.0,
+   "journal_bytes_per_episode_mean": 953.358024691358,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 141,
+      "rate": 0.6527777777777778,
+      "ci95": [
+       0.5871171545984272,
+       0.7130990010336279
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 75,
+      "rate": 0.3472222222222222,
+      "ci95": [
+       0.28690099896637206,
+       0.4128828454015729
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 75,
+     "rate": 0.3472222222222222,
+     "ci95": [
+      0.28690099896637206,
+      0.4128828454015729
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 75,
+     "per_100_faults": 34.72222222222222,
+     "episodes": 75,
+     "ci95_episodes": [
+      0.28690099896637206,
+      0.4128828454015729
+     ]
+    },
+    "lost_work_resends": 81,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.6420525312423706,
+     "p95": 2.9887118339538574
+    },
+    "min_headroom_during_recovery_mb": 8702.71875,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 955.5
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754409628553641,
+       1.0
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 27,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 0,
+     "per_100_faults": 0.0,
+     "episodes": 0,
+     "ci95_episodes": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ]
+    },
+    "lost_work_resends": 3,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 15.431339979171753,
+     "p95": 16.5886390209198
+    },
+    "min_headroom_during_recovery_mb": 6649.390625,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 936.2222222222222
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.6371665000915527,
+      "p95": 2.993358850479126
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 18,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.1454449167155174,
+        0.32415490224122073
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 63,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6758450977587792,
+        0.8545550832844825
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 63,
+      "per_100_faults": 77.77777777777777,
+      "episodes": 63,
+      "ci95_episodes": [
+       0.6758450977587792,
+       0.8545550832844825
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.686811923980713,
+      "p95": 3.0199220180511475
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 27,
+       "rate": 1.0,
+       "ci95": [
+        0.8754409628553641,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.698065996170044,
+      "p95": 2.9683940410614014
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 42,
+       "rate": 0.7777777777777778,
+       "ci95": [
+        0.6506107316841219,
+        0.8680471201042104
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 12,
+       "rate": 0.2222222222222222,
+       "ci95": [
+        0.13195287989578958,
+        0.34938926831587813
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 12,
+      "per_100_faults": 22.22222222222222,
+      "episodes": 12,
+      "ci95_episodes": [
+       0.13195287989578958,
+       0.34938926831587813
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.6156121492385864,
+      "p95": 2.8212199211120605
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.431339979171753,
+      "p95": 16.5886390209198
+     },
+     "min_headroom_during_recovery_mb": 6972.15625
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.34018588066101,
+      "p95": 16.022733211517334
+     },
+     "min_headroom_during_recovery_mb": 7045.21875
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.432255029678345,
+      "p95": 18.174379110336304
+     },
+     "min_headroom_during_recovery_mb": 6649.390625
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 6,
+     "dup_episodes": 21
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 15,
+     "dup_episodes": 12
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    }
+   }
+  },
+  "B5": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 243,
+     "rate": 1.0,
+     "ci95": [
+      0.9844369830693043,
+      1.0
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 252,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015015540865910781
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015563016930695634
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 0,
+    "per_100_faults": 0.0,
+    "episodes": 0,
+    "ci95_episodes": [
+     0.0,
+     0.015563016930695634
+    ]
+   },
+   "lost_work_resends": 11,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.3927810192108154,
+    "p95": 4.542526960372925
+   },
+   "min_headroom_during_recovery_mb": 7199.0,
+   "ckpt_bytes_per_episode_mean": 333748595.06995887,
+   "journal_bytes_per_episode_mean": 980.0,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 216,
+      "rate": 1.0,
+      "ci95": [
+       0.9825256002503623,
+       1.0
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 0,
+     "per_100_faults": 0.0,
+     "episodes": 0,
+     "ci95_episodes": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ]
+    },
+    "lost_work_resends": 8,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.354578375816345,
+     "p95": 3.335064649581909
+    },
+    "min_headroom_during_recovery_mb": 8735.953125,
+    "ckpt_bytes_per_episode_mean": 121962781.03703703,
+    "journal_bytes_per_episode_mean": 981.8055555555555
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754409628553641,
+       1.0
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 36,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.09642183044857634
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 0,
+     "per_100_faults": 0.0,
+     "episodes": 0,
+     "ci95_episodes": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ]
+    },
+    "lost_work_resends": 3,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 4.477384090423584,
+     "p95": 15.405871868133545
+    },
+    "min_headroom_during_recovery_mb": 7199.0,
+    "ckpt_bytes_per_episode_mean": 2028035107.3333333,
+    "journal_bytes_per_episode_mean": 965.5555555555555
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.3177400827407837,
+      "p95": 2.7950949668884277
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 81,
+       "rate": 1.0,
+       "ci95": [
+        0.954720325877871,
+        0.9999999999999999
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.04527967412212876
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.6364290714263916,
+      "p95": 3.3614068031311035
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 27,
+       "rate": 1.0,
+       "ci95": [
+        0.8754409628553641,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.246734857559204,
+      "p95": 2.3803420066833496
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.285286545753479,
+      "p95": 2.7810449600219727
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 14.644607067108154,
+      "p95": 16.11180591583252
+     },
+     "min_headroom_during_recovery_mb": 9336.390625
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 18,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1758845505823749
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 4.477384090423584,
+      "p95": 4.63896918296814
+     },
+     "min_headroom_during_recovery_mb": 9975.109375
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 3.1636011600494385,
+      "p95": 3.7354319095611572
+     },
+     "min_headroom_during_recovery_mb": 7199.0
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    }
+   }
+  },
+  "B6": {
+   "n": 243,
+   "fault_hit": 243,
+   "categories": {
+    "recovered": {
+     "k": 243,
+     "rate": 1.0,
+     "ci95": [
+      0.9844369830693043,
+      1.0
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.015563016930695634
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 245,
+    "refault_attempts": 2,
+    "rate": 0.00816326530612245,
+    "ci95": [
+     0.0022414768957745006,
+     0.029270939034680858
+    ],
+    "episodes_with_refault": 1
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.015563016930695634
+    ],
+    "claimed": 243
+   },
+   "duplicates": {
+    "total": 0,
+    "per_100_faults": 0.0,
+    "episodes": 0,
+    "ci95_episodes": [
+     0.0,
+     0.015563016930695634
+    ]
+   },
+   "lost_work_resends": 13,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 243,
+    "median": 2.720979928970337,
+    "p95": 15.52591586112976
+   },
+   "min_headroom_during_recovery_mb": 6304.03125,
+   "ckpt_bytes_per_episode_mean": 0.0,
+   "journal_bytes_per_episode_mean": 980.0,
+   "kill": {
+    "n": 216,
+    "fault_hit": 216,
+    "categories": {
+     "recovered": {
+      "k": 216,
+      "rate": 1.0,
+      "ci95": [
+       0.9825256002503623,
+       1.0
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       1.734723475976807e-18,
+       0.017474399749637923
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 216,
+     "refault_attempts": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "episodes_with_refault": 0
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ],
+     "claimed": 216
+    },
+    "duplicates": {
+     "total": 0,
+     "per_100_faults": 0.0,
+     "episodes": 0,
+     "ci95_episodes": [
+      1.734723475976807e-18,
+      0.017474399749637923
+     ]
+    },
+    "lost_work_resends": 8,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 216,
+     "median": 2.6820284128189087,
+     "p95": 3.3138179779052734
+    },
+    "min_headroom_during_recovery_mb": 8883.765625,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 981.8055555555555
+   },
+   "memory": {
+    "n": 27,
+    "fault_hit": 27,
+    "categories": {
+     "recovered": {
+      "k": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754409628553641,
+       1.0
+      ]
+     },
+     "completed_with_lost_work": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_but_wrong": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "completed_with_duplicate": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "not_completed": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "missing_outcome": {
+      "k": 0,
+      "rate": 0.0,
+      "ci95": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     }
+    },
+    "projected_refault": {
+     "recovery_attempts": 29,
+     "refault_attempts": 2,
+     "rate": 0.06896551724137931,
+     "ci95": [
+      0.019120864097994433,
+      0.21964947595851925
+     ],
+     "episodes_with_refault": 1
+    },
+    "observed_os_pressure": {
+     "max_level": 1,
+     "samples_level_ge2": 0
+    },
+    "max_swap_growth_mb_in_attempt": 0.0,
+    "guard_trips": 0,
+    "attempt_timeouts": 0,
+    "overclaim": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ],
+     "claimed": 27
+    },
+    "duplicates": {
+     "total": 0,
+     "per_100_faults": 0.0,
+     "episodes": 0,
+     "ci95_episodes": [
+      6.938893903907228e-18,
+      0.12455903714463581
+     ]
+    },
+    "lost_work_resends": 5,
+    "lost_committed_resends": 0,
+    "episodes_lost_committed": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "omissions": 0,
+    "recovery_time_s": {
+     "n": 27,
+     "median": 15.47526502609253,
+     "p95": 17.338631868362427
+    },
+    "min_headroom_during_recovery_mb": 6304.03125,
+    "ckpt_bytes_per_episode_mean": 0.0,
+    "journal_bytes_per_episode_mean": 965.5555555555555
+   },
+   "by_scenario": {
+    "a": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.635907530784607,
+      "p95": 2.9735770225524902
+     }
+    },
+    "b": {
+     "n": 81,
+     "categories": {
+      "recovered": {
+       "k": 81,
+       "rate": 1.0,
+       "ci95": [
+        0.954720325877871,
+        0.9999999999999999
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.04527967412212876
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.04527967412212876
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 81,
+      "median": 2.8406550884246826,
+      "p95": 3.333439826965332
+     }
+    },
+    "c": {
+     "n": 27,
+     "categories": {
+      "recovered": {
+       "k": 27,
+       "rate": 1.0,
+       "ci95": [
+        0.8754409628553641,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.12455903714463581
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.12455903714463581
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 27,
+      "median": 2.694815158843994,
+      "p95": 2.9416110515594482
+     }
+    },
+    "llm": {
+     "n": 54,
+     "categories": {
+      "recovered": {
+       "k": 54,
+       "rate": 1.0,
+       "ci95": [
+        0.9335841332189981,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        6.938893903907228e-18,
+        0.06641586678100189
+       ]
+      }
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       6.938893903907228e-18,
+       0.06641586678100189
+      ]
+     },
+     "lost_committed_resends": 0,
+     "recovery_time_s": {
+      "n": 54,
+      "median": 2.593115448951721,
+      "p95": 2.8462913036346436
+     }
+    },
+    "d": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 11,
+      "refault_attempts": 2,
+      "rate": 0.18181818181818182,
+      "ci95": [
+       0.05136660067100063,
+       0.4769861375782448
+      ],
+      "episodes_with_refault": 1
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.77225112915039,
+      "p95": 48.26439881324768
+     },
+     "min_headroom_during_recovery_mb": 6304.03125
+    },
+    "e": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 13.9254629611969,
+      "p95": 16.238200902938843
+     },
+     "min_headroom_during_recovery_mb": 6871.453125
+    },
+    "f": {
+     "n": 9,
+     "categories": {
+      "recovered": {
+       "k": 9,
+       "rate": 1.0,
+       "ci95": [
+        0.7008472464490407,
+        1.0
+       ]
+      },
+      "completed_with_lost_work": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_but_wrong": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "completed_with_duplicate": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "not_completed": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      },
+      "missing_outcome": {
+       "k": 0,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.2991527535509594
+       ]
+      }
+     },
+     "projected_refault": {
+      "recovery_attempts": 9,
+      "refault_attempts": 0,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2991527535509594
+      ],
+      "episodes_with_refault": 0
+     },
+     "duplicates": {
+      "total": 0,
+      "per_100_faults": 0.0,
+      "episodes": 0,
+      "ci95_episodes": [
+       0.0,
+       0.2991527535509594
+      ]
+     },
+     "recovery_time_s": {
+      "n": 9,
+      "median": 15.642712831497192,
+      "p95": 16.45508098602295
+     },
+     "min_headroom_during_recovery_mb": 7035.6875
+    }
+   },
+   "by_point": {
+    "pre_intent": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "pre_dispatch": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "inflight": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "post_effect_pre_ack": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "post_ack_pre_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "post_durable": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_prefill": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    },
+    "mid_decode": {
+     "n": 27,
+     "recovered": 27,
+     "dup_episodes": 0
+    }
+   }
+  }
+ },
+ "controls": {
+  "damaged": {
+   "n": 9,
+   "fault_hit": 9,
+   "categories": {
+    "recovered": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "not_completed": {
+     "k": 9,
+     "rate": 1.0,
+     "ci95": [
+      0.7008472464490407,
+      1.0
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 9,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2991527535509594
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2991527535509594
+    ],
+    "claimed": 0
+   },
+   "duplicates": {
+    "total": 0,
+    "per_100_faults": 0.0,
+    "episodes": 0,
+    "ci95_episodes": [
+     0.0,
+     0.2991527535509594
+    ]
+   },
+   "lost_work_resends": 0,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 0,
+   "unresolved": 0,
+   "omissions": 3,
+   "recovery_time_s": {
+    "n": 9,
+    "median": 1.9061992168426514,
+    "p95": 2.070133924484253
+   },
+   "min_headroom_during_recovery_mb": 10753.109375,
+   "ckpt_bytes_per_episode_mean": 128009244.0,
+   "journal_bytes_per_episode_mean": 135.0
+  },
+  "late": {
+   "n": 9,
+   "fault_hit": 9,
+   "categories": {
+    "recovered": {
+     "k": 9,
+     "rate": 1.0,
+     "ci95": [
+      0.7008472464490407,
+      1.0
+     ]
+    },
+    "completed_with_lost_work": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "completed_but_wrong": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "completed_with_duplicate": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "not_completed": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    },
+    "missing_outcome": {
+     "k": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2991527535509594
+     ]
+    }
+   },
+   "projected_refault": {
+    "recovery_attempts": 9,
+    "refault_attempts": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2991527535509594
+    ],
+    "episodes_with_refault": 0
+   },
+   "observed_os_pressure": {
+    "max_level": 1,
+    "samples_level_ge2": 0
+   },
+   "max_swap_growth_mb_in_attempt": 0.0,
+   "guard_trips": 0,
+   "attempt_timeouts": 0,
+   "overclaim": {
+    "k": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2991527535509594
+    ],
+    "claimed": 9
+   },
+   "duplicates": {
+    "total": 0,
+    "per_100_faults": 0.0,
+    "episodes": 0,
+    "ci95_episodes": [
+     0.0,
+     0.2991527535509594
+    ]
+   },
+   "lost_work_resends": 0,
+   "lost_committed_resends": 0,
+   "episodes_lost_committed": 0,
+   "orphaned": 0,
+   "ambiguous": 9,
+   "unresolved": 0,
+   "omissions": 0,
+   "recovery_time_s": {
+    "n": 9,
+    "median": 3.4549388885498047,
+    "p95": 3.6964879035949707
+   },
+   "min_headroom_during_recovery_mb": 10438.515625,
+   "ckpt_bytes_per_episode_mean": 0.0,
+   "journal_bytes_per_episode_mean": 1019.5555555555555
+  }
+ },
+ "kill_criterion": {
+  "per_baseline": {
+   "B3": {
+    "recovered_all": 0.691358024691358,
+    "recovered_all_ci95": [
+     0.630676030485398,
+     0.7460838025411258
+    ],
+    "recovered_memory_only": 1.0,
+    "refault_rate_memory": 0.03571428571428571,
+    "fires_declared_reading": false,
+    "fires_alternative_reading": false
+   },
+   "B5": {
+    "recovered_all": 1.0,
+    "recovered_all_ci95": [
+     0.9844369830693043,
+     1.0
+    ],
+    "recovered_memory_only": 1.0,
+    "refault_rate_memory": 0.0,
+    "fires_declared_reading": true,
+    "fires_alternative_reading": true
+   }
+  },
+  "fires": true,
+  "fires_alternative": true
+ },
+ "rq2_entry": {
+  "B5_median_recovery_s": 2.3927810192108154,
+  "oracle_median_recovery_s": 2.3803420066833496,
+  "gap": 0.005225724913705987,
+  "n_cells": 243,
+  "B5_projected_refault_rate_memory": 0.0,
+  "gap_condition": false,
+  "refault_condition": false,
+  "enter_RQ2": false
+ },
+ "paired_B5_vs": {
+  "B0": {
+   "cells": 243,
+   "B5_only_recovered": 159,
+   "other_only_recovered": 0,
+   "exact_mcnemar_p": 2.7369110631344083e-48
+  },
+  "B1": {
+   "cells": 243,
+   "B5_only_recovered": 159,
+   "other_only_recovered": 0,
+   "exact_mcnemar_p": 2.7369110631344083e-48
+  },
+  "B2": {
+   "cells": 243,
+   "B5_only_recovered": 78,
+   "other_only_recovered": 0,
+   "exact_mcnemar_p": 6.617444900424222e-24
+  },
+  "B3": {
+   "cells": 243,
+   "B5_only_recovered": 75,
+   "other_only_recovered": 0,
+   "exact_mcnemar_p": 5.293955920339377e-23
+  },
+  "B4": {
+   "cells": 243,
+   "B5_only_recovered": 75,
+   "other_only_recovered": 0,
+   "exact_mcnemar_p": 5.293955920339377e-23
+  },
+  "B6": {
+   "cells": 243,
+   "B5_only_recovered": 0,
+   "other_only_recovered": 0,
+   "exact_mcnemar_p": 1.0
+  }
+ },
+ "writes": {
+  "sessions": [
+   {
+    "tag": "ELIG",
+    "GB": 1.382371328,
+    "rc": 0,
+    "s": 188,
+    "swap_before_mb": 2565.0,
+    "swap_after_mb": 2541.0
+   },
+   {
+    "tag": "K1",
+    "GB": 10.977681408,
+    "rc": 0,
+    "s": 2990,
+    "swap_before_mb": 2541.0,
+    "swap_after_mb": 2509.0
+   },
+   {
+    "tag": "K2",
+    "GB": 10.989907968,
+    "rc": 0,
+    "s": 3151,
+    "swap_before_mb": 2509.0,
+    "swap_after_mb": 2493.0
+   },
+   {
+    "tag": "M1",
+    "GB": 44.64867328,
+    "rc": 0,
+    "s": 2432,
+    "swap_before_mb": 2493.0,
+    "swap_after_mb": 2493.0
+   },
+   {
+    "tag": "K3",
+    "GB": 10.82066944,
+    "rc": 0,
+    "s": 3110,
+    "swap_before_mb": 2493.0,
+    "swap_after_mb": 2485.0
+   },
+   {
+    "tag": "K4",
+    "GB": 10.688139264,
+    "rc": 0,
+    "s": 2809,
+    "swap_before_mb": 2485.0,
+    "swap_after_mb": 2485.0
+   },
+   {
+    "tag": "M2",
+    "GB": 47.132553216,
+    "rc": 0,
+    "s": 2135,
+    "swap_before_mb": 2485.0,
+    "swap_after_mb": 2485.0
+   },
+   {
+    "tag": "K5",
+    "GB": 10.171813888,
+    "rc": 0,
+    "s": 2812,
+    "swap_before_mb": 2485.0,
+    "swap_after_mb": 2485.0
+   },
+   {
+    "tag": "K6",
+    "GB": 10.572808192,
+    "rc": 0,
+    "s": 3016,
+    "swap_before_mb": 2485.0,
+    "swap_after_mb": 2477.0
+   },
+   {
+    "tag": "M3",
+    "GB": 45.861408768,
+    "rc": 0,
+    "s": 2435,
+    "swap_before_mb": 2477.0,
+    "swap_after_mb": 2477.0
+   },
+   {
+    "tag": "CTRL",
+    "GB": 1.245298688,
+    "rc": 0,
+    "s": 359,
+    "swap_before_mb": 2477.0,
+    "swap_after_mb": 2477.0
+   }
+  ],
+  "total_GB": 204.49132544,
+  "per_episode_GB_mean": 0.1183398874074074
+ }
+}

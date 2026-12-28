@@ -1,0 +1,489 @@
+{
+ "pooled": {
+  "ON": {
+   "n_revisits": 96,
+   "n_clusters": 32,
+   "R": 1.0,
+   "R_ci": [
+    1.0,
+    1.0
+   ],
+   "T": 1.0392011778990375,
+   "T_ci": [
+    1.0274368916015686,
+    1.0507537632635395
+   ],
+   "class": "not_contended",
+   "revisit_ttft_gm": 0.2869026917318965
+  },
+  "OFF": {
+   "n_revisits": 96,
+   "n_clusters": 32,
+   "R": 1.0,
+   "R_ci": [
+    1.0,
+    1.0
+   ],
+   "T": 1.0093637970102483,
+   "T_ci": [
+    0.9801357871274876,
+    1.0397909675163914
+   ],
+   "class": "not_contended",
+   "revisit_ttft_gm": 0.28360778036704204
+  },
+  "dR": 0.0
+ },
+ "pooled_S3": {
+  "ON": "not_contended",
+  "OFF": "not_contended"
+ },
+ "pairs": [
+  {
+   "pair": 1,
+   "order": "ON->OFF",
+   "ON": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.032973494717664,
+    "T_ci": [
+     1.0126179782143325,
+     1.053168146757342
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.28583611875132264
+   },
+   "OFF": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.0073965482096325,
+    "T_ci": [
+     0.9778562451669541,
+     1.0373719891791429
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.28969295019200314
+   },
+   "class_differs": false,
+   "lambda": 0.9866864849899721
+  },
+  {
+   "pair": 2,
+   "order": "OFF->ON",
+   "ON": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.0344271035054595,
+    "T_ci": [
+     1.0106334488245448,
+     1.0551514065695446
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.2862383496858152
+   },
+   "OFF": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 0.9818840410707232,
+    "T_ci": [
+     0.9574967754895143,
+     1.0051352261178927
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.28235642171868225
+   },
+   "class_differs": false,
+   "lambda": 1.0137483254090838
+  },
+  {
+   "pair": 3,
+   "order": "OFF->ON",
+   "ON": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.0389663581424093,
+    "T_ci": [
+     1.0191638887111947,
+     1.057081003523526
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.2861828090217004
+   },
+   "OFF": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.0212195881379758,
+    "T_ci": [
+     1.006824519222555,
+     1.0349615566543913
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.28036416467384584
+   },
+   "class_differs": false,
+   "lambda": 1.020753880420572
+  },
+  {
+   "pair": 4,
+   "order": "ON->OFF",
+   "ON": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.0505288093060254,
+    "T_ci": [
+     1.0250184014353776,
+     1.0740356225962562
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.28936768091600895
+   },
+   "OFF": {
+    "n_revisits": 24,
+    "n_clusters": 8,
+    "R": 1.0,
+    "R_ci": [
+     1.0,
+     1.0
+    ],
+    "T": 1.0275692484366303,
+    "T_ci": [
+     1.0146429105705213,
+     1.0385630883382568
+    ],
+    "class": "not_contended",
+    "revisit_ttft_gm": 0.2821073913278125
+   },
+   "class_differs": false,
+   "lambda": 1.0257359070034429
+  }
+ ],
+ "iso": {
+  "ON": {
+   "revisit_ttft_gm": 0.2760800293855808,
+   "R": 1.0,
+   "n": 14
+  },
+  "OFF": {
+   "revisit_ttft_gm": 0.2809767709195563,
+   "R": 1.0,
+   "n": 14
+  }
+ },
+ "Lambda": {
+  "ratio": 1.0116178454645715,
+  "ci": [
+   0.9964224832807782,
+   1.0258238440678447
+  ],
+  "n_on": 72,
+  "n_off": 72
+ },
+ "Lambda_b1": {
+  "ratio": 1.00206786682245,
+  "ci": [
+   0.9837465135894243,
+   1.0205668355244464
+  ],
+  "n_on": 30,
+  "n_off": 30
+ },
+ "Lambda_carry": {
+  "ratio": 1.0184949311463734,
+  "ci": [
+   1.0021891362536959,
+   1.0328466009607031
+  ],
+  "n_on": 42,
+  "n_off": 42
+ },
+ "dR_carry": 0.0,
+ "R_blocks": {
+  "ON_b1": 1.0,
+  "OFF_b1": 1.0,
+  "ON_b2+": 1.0,
+  "OFF_b2+": 1.0
+ },
+ "first_request": {
+  "ratio": 1.0892591937878728,
+  "n_on": 4,
+  "n_off": 4,
+  "ON_gm": 0.3001205485485183,
+  "OFF_gm": 0.27552721176018374
+ },
+ "order": {
+  "ON->OFF": 1.0060217475826396,
+  "OFF->ON": 1.017245072207862
+ },
+ "store": [
+  {
+   "session": "sentinel_cb1",
+   "cell": "L4K-N1-ISO",
+   "rep": 1,
+   "sentinel": "ON",
+   "used_mib_max": 14.0,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": null,
+   "n_lines": 1
+  },
+  {
+   "session": "sentinel_cb1",
+   "cell": "L4K-N1-ISO",
+   "rep": 1,
+   "sentinel": "OFF",
+   "used_mib_max": 14.0,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": null,
+   "n_lines": 1
+  },
+  {
+   "session": "sentinel_cb1",
+   "cell": "L4K-N8-RR",
+   "rep": 1,
+   "sentinel": "ON",
+   "used_mib_max": 1784.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 274.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb1",
+   "cell": "L4K-N8-RR",
+   "rep": 1,
+   "sentinel": "OFF",
+   "used_mib_max": 1788.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 144.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb1",
+   "cell": "L4K-N8-RR",
+   "rep": 2,
+   "sentinel": "OFF",
+   "used_mib_max": 1788.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 144.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb1",
+   "cell": "L4K-N8-RR",
+   "rep": 2,
+   "sentinel": "ON",
+   "used_mib_max": 1790.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 254.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb2",
+   "cell": "L4K-N1-ISO",
+   "rep": 2,
+   "sentinel": "OFF",
+   "used_mib_max": 14.0,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": null,
+   "n_lines": 1
+  },
+  {
+   "session": "sentinel_cb2",
+   "cell": "L4K-N1-ISO",
+   "rep": 2,
+   "sentinel": "ON",
+   "used_mib_max": 14.0,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": null,
+   "n_lines": 1
+  },
+  {
+   "session": "sentinel_cb2",
+   "cell": "L4K-N8-RR",
+   "rep": 3,
+   "sentinel": "OFF",
+   "used_mib_max": 1782.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 164.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb2",
+   "cell": "L4K-N8-RR",
+   "rep": 3,
+   "sentinel": "ON",
+   "used_mib_max": 1784.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 274.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb2",
+   "cell": "L4K-N8-RR",
+   "rep": 4,
+   "sentinel": "ON",
+   "used_mib_max": 1790.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 254.1,
+   "n_lines": 2
+  },
+  {
+   "session": "sentinel_cb2",
+   "cell": "L4K-N8-RR",
+   "rep": 4,
+   "sentinel": "OFF",
+   "used_mib_max": 1782.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_delta": 164.1,
+   "n_lines": 2
+  }
+ ],
+ "sentinels": [
+  {
+   "block": 0,
+   "ratio": 0.9831677934008097,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb1"
+  },
+  {
+   "block": 2,
+   "ratio": 0.9918648662811775,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb1"
+  },
+  {
+   "block": 3,
+   "ratio": 0.9854108383185353,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb1"
+  },
+  {
+   "block": 8,
+   "ratio": 0.9940169887994433,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb1"
+  },
+  {
+   "block": 9,
+   "ratio": 0.9870418656476618,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb1"
+  },
+  {
+   "block": 1,
+   "ratio": 0.9785025918744817,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb2"
+  },
+  {
+   "block": 4,
+   "ratio": 0.9962608364510329,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb2"
+  },
+  {
+   "block": 5,
+   "ratio": 0.9921566996889325,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb2"
+  },
+  {
+   "block": 6,
+   "ratio": 0.978070876270466,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb2"
+  },
+  {
+   "block": 7,
+   "ratio": 0.9964697767388164,
+   "flag": false,
+   "pos": "end",
+   "session": "sentinel_cb2"
+  }
+ ],
+ "criteria": {
+  "1_pooled_class_differs": false,
+  "2_abs_dR_ge_0.10": false,
+  "3_pair_class_differs_in_2plus": false,
+  "4_Lambda_ge_1.10_ci_lo_gt_1.05": false,
+  "5_carry": false
+ },
+ "material": false,
+ "validity": {
+  "sessions_present": [
+   "sentinel_cb1",
+   "sentinel_cb2"
+  ],
+  "session_checks_pass": {
+   "sentinel_cb1": true,
+   "sentinel_cb2": true
+  },
+  "n_requests": 330,
+  "n_aligned": 330,
+  "stops": 0,
+  "resets_ok": true,
+  "pressure_max": 1,
+  "power": [
+   "AC Power"
+  ],
+  "guard_invocation": {
+   "sentinel_cb1": {
+    "n_checks": 165,
+    "n_runner_checks": 165,
+    "n_requests": 165,
+    "runner_checks_every_request": true
+   },
+   "sentinel_cb2": {
+    "n_checks": 165,
+    "n_runner_checks": 165,
+    "n_requests": 165,
+    "runner_checks_every_request": true
+   }
+  },
+  "pairs_complete": true,
+  "valid": true
+ },
+ "decision": "not material: end-of-block sentinel is a candidate for the primary run, subject to review"
+}

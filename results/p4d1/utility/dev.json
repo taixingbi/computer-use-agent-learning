@@ -1,0 +1,102 @@
+{
+ "costm": {
+  "recompute": {
+   "a": -0.2271102300146599,
+   "b": 0.0010996893457136789
+  },
+  "restore": {
+   "a": 0.0313120000064373,
+   "b": 1.265693012036146e-05
+  }
+ },
+ "dev_devices": 66,
+ "calibration": {
+  "0.5": {
+   "recency": {
+    "theta": 0.125,
+    "dev_net_cost": 1574.0474995860031
+   },
+   "lfu": {
+    "theta": 0.125,
+    "dev_net_cost": 1569.1667537440567
+   },
+   "hist": {
+    "theta": 1.0,
+    "dev_net_cost": 1568.7614277556288
+   },
+   "logit_d0": {
+    "theta": 0.25,
+    "dev_net_cost": 1572.3327867057326
+   },
+   "rf600": {
+    "theta": 0.125,
+    "dev_net_cost": 1572.6246618591188
+   },
+   "logit600": {
+    "theta": 1.0,
+    "dev_net_cost": 1573.4989984961949
+   }
+  },
+  "2.0": {
+   "recency": {
+    "theta": 0.125,
+    "dev_net_cost": 1731.4774234260033
+   },
+   "lfu": {
+    "theta": 0.5,
+    "dev_net_cost": 1722.1879699136268
+   },
+   "hist": {
+    "theta": 0.25,
+    "dev_net_cost": 1723.8737364916287
+   },
+   "logit_d0": {
+    "theta": 0.25,
+    "dev_net_cost": 1721.887032330688
+   },
+   "rf600": {
+    "theta": 1.0,
+    "dev_net_cost": 1728.8799735394064
+   },
+   "logit600": {
+    "theta": 1.0,
+    "dev_net_cost": 1725.436328338666
+   }
+  },
+  "8.0": {
+   "recency": {
+    "theta": 1.0,
+    "dev_net_cost": 1864.446474095881
+   },
+   "lfu": {
+    "theta": 1.0,
+    "dev_net_cost": 1856.9252707164953
+   },
+   "hist": {
+    "theta": 2.0,
+    "dev_net_cost": 1855.2006761591156
+   },
+   "logit_d0": {
+    "theta": 1.0,
+    "dev_net_cost": 1848.776865226255
+   },
+   "rf600": {
+    "theta": 2.0,
+    "dev_net_cost": 1850.629218788735
+   },
+   "logit600": {
+    "theta": 2.0,
+    "dev_net_cost": 1866.8713378634293
+   }
+  }
+ },
+ "selection": {
+  "rule": "argmin over {rf600, logit600} of dev net cost summed over lambdas",
+  "scores": {
+   "rf600": 5152.13385418726,
+   "logit600": 5165.80666469829
+  },
+  "selected": "rf600"
+ },
+ "frozen_hash": "e4dd42507e65e2a0"
+}

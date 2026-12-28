@@ -1,0 +1,102 @@
+{
+ "exclusions": {
+  "n_probes": 144,
+  "after_errors": 144,
+  "after_alignment": 144,
+  "after_cached_ge_256": 144,
+  "display_or_power_flagged": 0,
+  "primary_set": 144,
+  "run_valid": true,
+  "cached_probe_examples": []
+ },
+ "completed": true,
+ "stopped": [],
+ "Q1_drift": {
+  "D1_per_30min": 1.043818702993697,
+  "ci95": [
+   1.0078857031624162,
+   1.0834204556297153
+  ],
+  "decision": "inconclusive",
+  "n": 120
+ },
+ "Q2a_cooling_level": {
+  "D2_B_vs_A": 0.9741525926331307,
+  "ci95": [
+   0.9522662783084969,
+   0.9949989029936881
+  ],
+  "decision": "absent",
+  "n": 120
+ },
+ "Q2b_gap_recovery": {
+  "G_B_vs_A": 0.983107703141673,
+  "ci95": [
+   0.9600049465326528,
+   0.9982915095597771
+  ],
+  "decision": "absent",
+  "recovery_gm_A": 0.996634226040198,
+  "recovery_gm_B": 0.9797987848347579,
+  "n_A": 11,
+  "n_B": 12
+ },
+ "Q3_first_of_block": {
+  "F_both": 1.0494337522293202,
+  "ci95": [
+   1.0256982458669401,
+   1.078363650027405
+  ],
+  "decision": "inconclusive",
+  "n_blocks": 24,
+  "F_A": 1.0769646386665797,
+  "ci95_A": [
+   1.0298650674898726,
+   1.1311853917426462
+  ],
+  "F_B": 1.022606649074082,
+  "ci95_B": [
+   1.0192778461053222,
+   1.0260458570662274
+  ],
+  "F_switch_blocks": 1.0246099745104713,
+  "F_same_cond_blocks": 1.0560656955135095,
+  "F_by_segment": {
+   "0": 1.0287809435010848,
+   "1": 1.0205936167495933,
+   "2": 1.016759504314705,
+   "3": 1.0347629362696884,
+   "4": 1.023659216482468,
+   "5": 1.0236620436334696,
+   "6": 1.234483811737249,
+   "7": 1.0294564037027039
+  }
+ },
+ "cache": {
+  "n_aligned": 288,
+  "rt_cached_max": 0,
+  "n_rt_cached_gt0": 0,
+  "p2g_exact": 1.0,
+  "disk_store": {
+   "n_lines": 24,
+   "used_mib_max": 1788.7,
+   "cap_mib": 1792.0,
+   "evicted_mib_during": 60074.6,
+   "minutes": 31.533333333333335
+  }
+ },
+ "validity": {
+  "display_asleep_samples": 0,
+  "n_samples": 9007,
+  "pressure_max": 1,
+  "swap_growth_mb": 0.0,
+  "power_sources": [
+   "AC Power"
+  ],
+  "errors": 0,
+  "skipped": 0,
+  "retries": 0,
+  "bg_footprint_mb_mean": 8305.447488503114,
+  "bg_n_readable_mean": 425.1603375527426
+ }
+}

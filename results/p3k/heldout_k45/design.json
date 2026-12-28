@@ -1,0 +1,53 @@
+{
+ "session": "user['session'] (24 turns incl. repeats, document switching/returning, one memory update before M3b)",
+ "common": {
+  "doc_query": "expand",
+  "k_expand": 3,
+  "cap": 10000,
+  "out_reserve": 128,
+  "ks_mode": "dense",
+  "backend": "faiss"
+ },
+ "arms": {
+  "A": {
+   "policy": "retrieve",
+   "budget": 4096,
+   "mem_frac": 0.25,
+   "routing": "both",
+   "doc_query": "expand",
+   "role": "primary (recommended configuration)"
+  },
+  "B": {
+   "policy": "stable_m+dyn_d",
+   "budget": 4096,
+   "mem_frac": 0.5,
+   "routing": "both",
+   "doc_query": "expand",
+   "role": "latency/quality trade-off"
+  },
+  "C": {
+   "policy": "retrieve_reassign",
+   "budget": 4096,
+   "mem_frac": 0.25,
+   "routing": "both",
+   "doc_query": "expand",
+   "role": "reassignment baseline"
+  },
+  "D": {
+   "policy": "retrieve",
+   "budget": 4096,
+   "mem_frac": 0.25,
+   "routing": "gate",
+   "doc_query": "expand",
+   "role": "routing gate"
+  },
+  "E": {
+   "policy": "retrieve",
+   "budget": 4096,
+   "mem_frac": 0.25,
+   "routing": "both",
+   "doc_query": "plain",
+   "role": "plain document query baseline"
+  }
+ }
+}

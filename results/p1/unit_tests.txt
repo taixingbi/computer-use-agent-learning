@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /Users/hunter/Desktop/work/paper/platform-personal-llm/adaptive-memory/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/hunter/Desktop/work/paper/platform-personal-llm/adaptive-memory
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 37 items
+
+tests/unit/test_client.py::test_chat_parses_usage PASSED                 [  2%]
+tests/unit/test_client.py::test_stream_timing_uses_server_token_count PASSED [  5%]
+tests/unit/test_client.py::test_http_error_raises PASSED                 [  8%]
+tests/unit/test_client.py::test_embed_orders_by_index PASSED             [ 10%]
+tests/unit/test_pipeline.py::test_add PASSED                             [ 13%]
+tests/unit/test_pipeline.py::test_update_supersedes_and_reindexes PASSED [ 16%]
+tests/unit/test_pipeline.py::test_delete_explicit_forget PASSED          [ 18%]
+tests/unit/test_pipeline.py::test_delete_purge_mode PASSED               [ 21%]
+tests/unit/test_pipeline.py::test_noop_by_llm PASSED                     [ 24%]
+tests/unit/test_pipeline.py::test_exact_duplicate_skips_llm_decision PASSED [ 27%]
+tests/unit/test_pipeline.py::test_semantic_duplicate_threshold PASSED    [ 29%]
+tests/unit/test_pipeline.py::test_irrelevant_turn_produces_no_ops PASSED [ 32%]
+tests/unit/test_pipeline.py::test_multiple_facts_processed_sequentially PASSED [ 35%]
+tests/unit/test_pipeline.py::test_candidate_ids_are_integer_indices_not_uuids PASSED [ 37%]
+tests/unit/test_pipeline.py::test_invalid_json_then_retry_succeeds PASSED [ 40%]
+tests/unit/test_pipeline.py::test_extraction_fails_twice_no_writes PASSED [ 43%]
+tests/unit/test_pipeline.py::test_decision_schema_violation_fallback_noop PASSED [ 45%]
+tests/unit/test_pipeline.py::test_hallucinated_target_index_rejected PASSED [ 48%]
+tests/unit/test_pipeline.py::test_forget_request_cannot_add PASSED       [ 51%]
+tests/unit/test_pipeline.py::test_llm_transport_error_fallback PASSED    [ 54%]
+tests/unit/test_pipeline.py::test_truncated_output_error_then_success PASSED [ 56%]
+tests/unit/test_pipeline.py::test_apply_failure_rolls_back_and_reconciles PASSED [ 59%]
+tests/unit/test_pipeline.py::test_cross_session_persistence PASSED       [ 62%]
+tests/unit/test_pipeline.py::test_api_forget_and_user_isolation PASSED   [ 64%]
+tests/unit/test_pipeline.py::test_context_budget_and_answer PASSED       [ 67%]
+tests/unit/test_pipeline.py::test_answer_failure_abstains PASSED         [ 70%]
+tests/unit/test_pipeline.py::test_context_has_no_memories_marker PASSED  [ 72%]
+tests/unit/test_prompts.py::test_synthetic_text_deterministic PASSED     [ 75%]
+tests/unit/test_prompts.py::test_prompt_builder_exact_length[512] PASSED [ 78%]
+tests/unit/test_prompts.py::test_prompt_builder_exact_length[2048] PASSED [ 81%]
+tests/unit/test_prompts.py::test_prompt_builder_exact_length[16384] PASSED [ 83%]
+tests/unit/test_store.py::test_add_and_list PASSED                       [ 86%]
+tests/unit/test_store.py::test_normalized_hash_ignores_case_and_punctuation PASSED [ 89%]
+tests/unit/test_store.py::test_supersede_versioning PASSED               [ 91%]
+tests/unit/test_store.py::test_delete_tombstone_and_purge PASSED         [ 94%]
+tests/unit/test_store.py::test_persistence_across_reopen PASSED          [ 97%]
+tests/unit/test_store.py::test_lance_index_user_isolation_and_remove PASSED [100%]
+
+============================== 37 passed in 1.14s ==============================

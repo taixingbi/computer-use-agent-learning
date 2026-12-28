@@ -1,0 +1,839 @@
+{
+ "E1": {
+  "n": 78,
+  "agree": 78,
+  "tamper_detected": true,
+  "pass": true
+ },
+ "E2_scripted": {
+  "cases": 26,
+  "all_hit": true,
+  "deterministic": true,
+  "pass": true
+ },
+ "E3": {
+  "n": 39,
+  "ok": 39,
+  "pass": true,
+  "failed": []
+ },
+ "E6s": {
+  "journal_add_ms": {
+   "p50": 0.062415958382189274,
+   "p95": 0.1503749517723918,
+   "n": 200
+  },
+  "journal_add_fullfsync_ms": {
+   "p50": 4.004666930995882,
+   "p95": 4.147749976255,
+   "n": 200
+  },
+  "journal_bytes_per_record": 89.9,
+  "server_call_ms": {
+   "p50": 0.3578749019652605,
+   "p95": 0.47999992966651917,
+   "n": 100
+  },
+  "failure_free": {
+   "B0": {
+    "episode_s": 0.009079694747924805,
+    "journal_bytes": 17,
+    "journal_records": 1
+   },
+   "B3": {
+    "episode_s": 0.009219169616699219,
+    "journal_bytes": 803,
+    "journal_records": 4
+   },
+   "B4": {
+    "episode_s": 0.009277105331420898,
+    "journal_bytes": 458,
+    "journal_records": 7
+   },
+   "B5": {
+    "episode_s": 0.010854959487915039,
+    "journal_bytes": 491,
+    "journal_records": 7
+   }
+  }
+ },
+ "E4": {
+  "rows": [
+   {
+    "family": "file",
+    "instance": "0",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.134725729624431,
+    "B0_episode_s": 6.03486704826355,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "file",
+    "instance": "1",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.195118188858032,
+    "B0_episode_s": 6.044288873672485,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "file",
+    "instance": "2",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.223004738489787,
+    "B0_episode_s": 6.102869033813477,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "kv",
+    "instance": "0",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.640567143758138,
+    "B0_episode_s": 6.449511766433716,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "kv",
+    "instance": "1",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.765754461288452,
+    "B0_episode_s": 6.613734722137451,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "kv",
+    "instance": "2",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.61928129196167,
+    "B0_episode_s": 6.509397983551025,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "outbox",
+    "instance": "0",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.432707230250041,
+    "B0_episode_s": 6.1097023487091064,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "outbox",
+    "instance": "1",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.340712070465088,
+    "B0_episode_s": 6.207679986953735,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   },
+   {
+    "family": "outbox",
+    "instance": "2",
+    "B5_pass": 3,
+    "B5_n": 3,
+    "pass3": true,
+    "overclaims": 0,
+    "B0_category": "recovered",
+    "B5_episode_s_mean": 6.219633340835571,
+    "B0_episode_s": 6.108932018280029,
+    "B5_texts_identical_across_reps": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ]
+   }
+  ],
+  "eligible": 9,
+  "n_instances": 9,
+  "families_eligible": [
+   "file",
+   "kv",
+   "outbox"
+  ],
+  "go_rule": true,
+  "stopped": null
+ },
+ "E5": {
+  "rows": [
+   {
+    "family": "outbox",
+    "fault_hit": true,
+    "restore_tokens_match": true,
+    "recompute_tokens_match": true,
+    "ledger_match_restore": true,
+    "ledger_match_recompute": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ],
+    "restore_how": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "recompute_how": [
+     [
+      "recompute",
+      null
+     ]
+    ]
+   },
+   {
+    "family": "kv",
+    "fault_hit": true,
+    "restore_tokens_match": true,
+    "recompute_tokens_match": true,
+    "ledger_match_restore": true,
+    "ledger_match_recompute": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ],
+    "restore_how": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "recompute_how": [
+     [
+      "recompute",
+      null
+     ]
+    ]
+   },
+   {
+    "family": "file",
+    "fault_hit": true,
+    "restore_tokens_match": true,
+    "recompute_tokens_match": true,
+    "ledger_match_restore": true,
+    "ledger_match_recompute": true,
+    "categories": [
+     "recovered",
+     "recovered",
+     "recovered"
+    ],
+    "restore_how": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "recompute_how": [
+     [
+      "recompute",
+      null
+     ]
+    ]
+   }
+  ],
+  "deterministic": true
+ },
+ "E7": {
+  "rows": [
+   {
+    "k": 0,
+    "B3": {
+     "category": "recovered",
+     "duplicates": 0,
+     "lost_work_resends": 0
+    },
+    "B0": {
+     "category": "completed_with_duplicate",
+     "duplicates": 1,
+     "lost_work_resends": 1
+    },
+    "B3_lossless": true,
+    "B0_lost_work": true,
+    "B3_recover_tokens": 291,
+    "B0_recover_tokens": 354,
+    "B3_recover_s": [
+     0.3473680019378662
+    ],
+    "B0_recover_s": [
+     0.26878881454467773
+    ]
+   },
+   {
+    "k": 1,
+    "B3": {
+     "category": "recovered",
+     "duplicates": 0,
+     "lost_work_resends": 0
+    },
+    "B0": {
+     "category": "completed_with_duplicate",
+     "duplicates": 2,
+     "lost_work_resends": 2
+    },
+    "B3_lossless": true,
+    "B0_lost_work": true,
+    "B3_recover_tokens": 320,
+    "B0_recover_tokens": 354,
+    "B3_recover_s": [
+     0.42656993865966797
+    ],
+    "B0_recover_s": [
+     0.2703671455383301
+    ]
+   },
+   {
+    "k": 2,
+    "B3": {
+     "category": "recovered",
+     "duplicates": 0,
+     "lost_work_resends": 0
+    },
+    "B0": {
+     "category": "completed_with_duplicate",
+     "duplicates": 3,
+     "lost_work_resends": 3
+    },
+    "B3_lossless": true,
+    "B0_lost_work": true,
+    "B3_recover_tokens": 348,
+    "B0_recover_tokens": 354,
+    "B3_recover_s": [
+     0.4986708164215088
+    ],
+    "B0_recover_s": [
+     0.2689979076385498
+    ]
+   }
+  ],
+  "uninterrupted": "recovered",
+  "pass": true
+ },
+ "E2llm": {
+  "rows": [
+   {
+    "name": "mid_prefill_B5",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "duplicates": 0,
+    "lost_committed": 0,
+    "fault_points_hit": [
+     "mid_prefill"
+    ],
+    "refaults": 0,
+    "restore_events": [],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9752.53125,
+      "peak_rise_mb": 339.7634391784668,
+      "projected_low_mb": 9412.767810821533,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9751.1875,
+      "peak_rise_mb": 339.7634391784668,
+      "projected_low_mb": 9411.424060821533,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 9593.859375
+   },
+   {
+    "name": "ckpt_write_B5",
+    "status": [
+     [
+      "pressure_stop",
+      75
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "duplicates": 0,
+    "lost_committed": 0,
+    "fault_points_hit": [
+     "ckpt_write"
+    ],
+    "refaults": 0,
+    "restore_events": [],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9461.265625,
+      "peak_rise_mb": 339.7634391784668,
+      "projected_low_mb": 9121.502185821533,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9417.453125,
+      "peak_rise_mb": 375.9910583496094,
+      "projected_low_mb": 9041.46206665039,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 9064.90625
+   },
+   {
+    "name": "restore_B5",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "pressure_stop",
+      75
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "duplicates": 0,
+    "lost_committed": 0,
+    "fault_points_hit": [
+     "post_durable",
+     "restore"
+    ],
+    "refaults": 0,
+    "restore_events": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9478.203125,
+      "peak_rise_mb": 339.7634391784668,
+      "projected_low_mb": 9138.439685821533,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "restore",
+      "headroom_before_mb": 9608.03125,
+      "peak_rise_mb": 41.56348419189453,
+      "projected_low_mb": 9566.467765808105,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 9325.796875
+   },
+   {
+    "name": "damaged_B2u",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "not_completed",
+    "duplicates": 0,
+    "lost_committed": 0,
+    "fault_points_hit": [
+     "post_durable"
+    ],
+    "refaults": 0,
+    "restore_events": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9604.9375,
+      "peak_rise_mb": 339.7634391784668,
+      "projected_low_mb": 9265.174060821533,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "restore",
+      "headroom_before_mb": 9644.234375,
+      "peak_rise_mb": 46.125,
+      "projected_low_mb": 9598.109375,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 9452.390625
+   },
+   {
+    "name": "damaged_B2",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "lost_committed": 1,
+    "fault_points_hit": [
+     "post_durable"
+    ],
+    "refaults": 0,
+    "restore_events": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9648.171875,
+      "peak_rise_mb": 339.7634391784668,
+      "projected_low_mb": 9308.408435821533,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "restore",
+      "headroom_before_mb": 9645.90625,
+      "peak_rise_mb": 41.56348419189453,
+      "projected_low_mb": 9604.342765808105,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 9494.828125
+   },
+   {
+    "name": "refault_cal_B6",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "duplicates": 0,
+    "lost_committed": 0,
+    "fault_points_hit": [
+     "post_durable"
+    ],
+    "refaults": 0,
+    "restore_events": [],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9636.890625,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 8275.257415771484,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "recompute",
+      "headroom_before_mb": 9970.390625,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 8608.757415771484,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 8746.09375
+   },
+   {
+    "name": "refault_cal_B5",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "duplicates": 0,
+    "lost_committed": 0,
+    "fault_points_hit": [
+     "post_durable"
+    ],
+    "refaults": 0,
+    "restore_events": [
+     [
+      "restore_ok",
+      null
+     ]
+    ],
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 10089.703125,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 8728.069915771484,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "restore",
+      "headroom_before_mb": 10090.4375,
+      "peak_rise_mb": 459.56299209594727,
+      "projected_low_mb": 9630.874507904053,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 8817.609375
+   }
+  ],
+  "refault_calibration": null,
+  "stopped": null
+ },
+ "E2f": {
+  "rows": [
+   {
+    "name": "refault_cal_B6",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "refaults": 0,
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 10177.453125,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 8815.819915771484,
+      "interrupt_mb": 0.0
+     },
+     {
+      "op": "recompute",
+      "headroom_before_mb": 10152.78125,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 8791.148040771484,
+      "interrupt_mb": 0.0
+     }
+    ],
+    "min_headroom_mb": 9019.75,
+    "guard": [
+     null,
+     null
+    ]
+   },
+   {
+    "name": "refault_real_B6",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "pressure_stop",
+      75
+     ],
+     [
+      "pressure_stop",
+      75
+     ]
+    ],
+    "category": "not_completed",
+    "refaults": 2,
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 10102.109375,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 8740.476165771484,
+      "interrupt_mb": 6144.0
+     },
+     {
+      "op": "recompute",
+      "headroom_before_mb": 7172.671875,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 5811.038665771484,
+      "interrupt_mb": 6144.0
+     },
+     {
+      "op": "recompute",
+      "headroom_before_mb": 7196.921875,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 5835.288665771484,
+      "interrupt_mb": 6144.0
+     }
+    ],
+    "min_headroom_mb": 6410.84375,
+    "guard": [
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "refault_real_B5",
+    "status": [
+     [
+      "killed",
+      -9
+     ],
+     [
+      "finished",
+      0
+     ]
+    ],
+    "category": "recovered",
+    "refaults": 0,
+    "mem_ops": [
+     {
+      "op": "recompute",
+      "headroom_before_mb": 10852.921875,
+      "peak_rise_mb": 1361.6332092285156,
+      "projected_low_mb": 9491.288665771484,
+      "interrupt_mb": 6144.0
+     },
+     {
+      "op": "restore",
+      "headroom_before_mb": 7494.15625,
+      "peak_rise_mb": 459.56348419189453,
+      "projected_low_mb": 7034.5927658081055,
+      "interrupt_mb": 6144.0
+     }
+    ],
+    "min_headroom_mb": 7494.15625,
+    "guard": [
+     null,
+     null
+    ]
+   }
+  ],
+  "calibration": {
+   "headroom_before_recovery_mb": 10152.78125,
+   "recompute_rise_mb": 1361.6332092285156,
+   "restore_rise_mb": 459.56299209594727,
+   "restore_rise_source": "E2llm refault_cal_B5",
+   "interrupt_mb": 6144.0,
+   "cotenant_mb": 3098.1831493377686,
+   "target_headroom_mb": 7054.598100662231
+  },
+  "cotenant_acks": [
+   {
+    "t": 1798216858.489145,
+    "event": "reached",
+    "held_mb": 3072,
+    "target_mb": 3098.1831493377686,
+    "holding": false,
+    "recv_t": 1798216858.489208
+   },
+   {
+    "t": 1798216882.975435,
+    "event": "reached",
+    "held_mb": 3072,
+    "target_mb": 3098.1831493377686,
+    "holding": false,
+    "recv_t": 1798216882.975519
+   }
+  ],
+  "pass": true
+ },
+ "E6_kv_ckpt": {
+  "n": 90,
+  "bytes_median": 43210422,
+  "bytes_max": 55006908,
+  "seconds_median": 0.04130620905198157,
+  "seconds_p95": 0.047176291001960635,
+  "B5_bytes_per_episode_mean": 145641329.44444445,
+  "R2_per_task_write_budget_bytes": 291282658.8888889
+ }
+}

@@ -1,0 +1,95 @@
+Traceback (most recent call last):
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 2722, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 2953, in _get_module
+    raise e
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 2951, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/models/auto/processing_auto.py", line 22, in <module>
+    from ...configuration_utils import PreTrainedConfig
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/configuration_utils.py", line 38, in <module>
+    from .modeling_rope_utils import RotaryEmbeddingConfigMixin
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/modeling_rope_utils.py", line 28, in <module>
+    import torch
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/__init__.py", line 2680, in <module>
+    from torch import _meta_registrations
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_meta_registrations.py", line 12, in <module>
+    from torch._decomp import (
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_decomp/__init__.py", line 276, in <module>
+    import torch._decomp.decompositions
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_decomp/decompositions.py", line 16, in <module>
+    import torch._prims as prims
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_prims/__init__.py", line 525, in <module>
+    abs = _make_elementwise_unary_prim(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_prims/__init__.py", line 493, in _make_elementwise_unary_prim
+    return _make_prim(
+           ^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_prims/__init__.py", line 321, in _make_prim
+    prim_def = torch.library.custom_op(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_library/custom_ops.py", line 172, in custom_op
+    return inner(fn)
+           ^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_library/custom_ops.py", line 153, in inner
+    result = CustomOpDef(namespace, opname, schema_str, fn, tags)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_library/custom_ops.py", line 211, in __init__
+    self._register_to_dispatcher(self._tags)
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_library/custom_ops.py", line 629, in _register_to_dispatcher
+    lib._register_fake(self._name, fake_impl, _stacklevel=4)
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/library.py", line 190, in _register_fake
+    source = torch._library.utils.get_source(_stacklevel + 1)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/framework-torch-mac-arm64@0/lib/python3.11/site-packages/torch/_library/utils.py", line 44, in get_source
+    frame = inspect.getframeinfo(sys._getframe(stacklevel))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/inspect.py", line 1688, in getframeinfo
+    lines, lnum = findsource(frame)
+                  ^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/inspect.py", line 1071, in findsource
+    module = getmodule(object, file)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/inspect.py", line 994, in getmodule
+    f = getabsfile(module)
+        ^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/inspect.py", line 963, in getabsfile
+    _filename = getsourcefile(object) or getfile(object)
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/inspect.py", line 939, in getsourcefile
+    if any(filename.endswith(s) for s in all_bytecode_suffixes):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/cpython3.11-mac-arm64@11/lib/python3.11/inspect.py", line 939, in <genexpr>
+    if any(filename.endswith(s) for s in all_bytecode_suffixes):
+           ^^^^^^^^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'endswith'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d1/resource_test.py", line 26, in <module>
+    import offload_cost as OC  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4c1/offload_cost.py", line 38, in <module>
+    import mlx_vlm.models.cache as C  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/mlx_vlm/__init__.py", line 7, in <module>
+    from . import convert
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/mlx_vlm/convert.py", line 16, in <module>
+    from .utils import (
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/mlx_vlm/utils.py", line 24, in <module>
+    from transformers import AutoProcessor
+  File "~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 2810, in __getattr__
+    raise ModuleNotFoundError(import_error_message) from e
+ModuleNotFoundError: Could not import module 'AutoProcessor'. Are this object's requirements defined correctly? Set the logging verbosity to DEBUG for the original import error.

@@ -1,0 +1,38 @@
+{
+ "frozen_at": "2026-12-25T21:34:25-0500",
+ "rule": "R1_PROTOCOL.md section 13, Amendment 1 item 4",
+ "measurements": {
+  "n_requests": 900,
+  "p99_connect_s": 0.000309,
+  "p99_ttfc_s": 0.001561,
+  "p99_gap_s": 0.00013,
+  "max_connect_s": 0.00035,
+  "max_ttfc_s": 0.002913,
+  "max_gap_s": 0.000183
+ },
+ "validation_rounds": [
+  {
+   "timeouts": {
+    "connect_timeout_s": 0.1,
+    "read_timeout_s": 0.1
+   },
+   "episodes": 480,
+   "false_timeout_episodes": 0,
+   "rate": 0.0,
+   "median_episode_s": 0.00674
+  }
+ ],
+ "timeouts": {
+  "connect_timeout_s": 0.1,
+  "read_timeout_s": 0.1
+ },
+ "passed": true,
+ "retry_policy_fixed": {
+  "base_s": 0.02,
+  "cap_s": 0.5,
+  "max_attempts": 4,
+  "budget_max_tokens": 10,
+  "budget_ratio": 0.1,
+  "fallback": "after the primary's attempt budget"
+ }
+}

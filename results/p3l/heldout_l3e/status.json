@@ -1,0 +1,394 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-19T17:40:47",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.069885969161987,
+   "llm_pid": 10489,
+   "t_loaded": 1797720043.775727,
+   "mem_after_load": {
+    "t": 1797720043.775736,
+    "pressure": 1,
+    "free_mb": 453.234375,
+    "active_mb": 6073.015625,
+    "inactive_mb": 5436.890625,
+    "speculative_mb": 390.515625,
+    "wired_mb": 7620.671875,
+    "purgeable_mb": 8.515625,
+    "compressed_mb": 4141.171875,
+    "compressed_stored_mb": 10562.625,
+    "file_backed_mb": 6462.859375,
+    "anonymous_mb": 5437.5625,
+    "pageins": 48185277,
+    "pageouts": 6498642,
+    "swapins": 358349,
+    "swapouts": 513730,
+    "compressions": 47353950,
+    "decompressions": 39562598,
+    "available_mb": 5890.125,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 937.875,
+    "llm_footprint_mb": 7966.749320983887,
+    "llm_resident_mb": 6946.03125,
+    "llm_lifetime_max_footprint_mb": 8011.671813964844,
+    "llm_disk_read_mb": 6722.1640625,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-19T17:40:47",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-19T17:41:31",
+   "event": "session_done",
+   "user": "ho-l3e-120-00",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:42:23",
+   "event": "session_done",
+   "user": "ho-l3e-120-00",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:43:09",
+   "event": "session_done",
+   "user": "ho-l3e-120-00",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:44:04",
+   "event": "session_done",
+   "user": "ho-l3e-120-01",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:44:48",
+   "event": "session_done",
+   "user": "ho-l3e-120-01",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:45:34",
+   "event": "session_done",
+   "user": "ho-l3e-120-01",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:46:23",
+   "event": "session_done",
+   "user": "ho-l3e-120-02",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:47:06",
+   "event": "session_done",
+   "user": "ho-l3e-120-02",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:47:59",
+   "event": "session_done",
+   "user": "ho-l3e-120-02",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:48:46",
+   "event": "session_done",
+   "user": "ho-l3e-120-03",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:49:36",
+   "event": "session_done",
+   "user": "ho-l3e-120-03",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:50:20",
+   "event": "session_done",
+   "user": "ho-l3e-120-03",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:51:11",
+   "event": "session_done",
+   "user": "ho-l3e-120-04",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:51:56",
+   "event": "session_done",
+   "user": "ho-l3e-120-04",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:52:39",
+   "event": "session_done",
+   "user": "ho-l3e-120-04",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:53:32",
+   "event": "session_done",
+   "user": "ho-l3e-120-05",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:54:24",
+   "event": "session_done",
+   "user": "ho-l3e-120-05",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:55:18",
+   "event": "session_done",
+   "user": "ho-l3e-120-05",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:56:08",
+   "event": "session_done",
+   "user": "ho-l3e-120-06",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:57:02",
+   "event": "session_done",
+   "user": "ho-l3e-120-06",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:57:48",
+   "event": "session_done",
+   "user": "ho-l3e-120-06",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:58:44",
+   "event": "session_done",
+   "user": "ho-l3e-120-07",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T17:59:30",
+   "event": "session_done",
+   "user": "ho-l3e-120-07",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:00:18",
+   "event": "session_done",
+   "user": "ho-l3e-120-07",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:01:11",
+   "event": "session_done",
+   "user": "ho-l3e-120-08",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:02:04",
+   "event": "session_done",
+   "user": "ho-l3e-120-08",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:02:57",
+   "event": "session_done",
+   "user": "ho-l3e-120-08",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:03:50",
+   "event": "session_done",
+   "user": "ho-l3e-120-09",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:04:37",
+   "event": "session_done",
+   "user": "ho-l3e-120-09",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:05:22",
+   "event": "session_done",
+   "user": "ho-l3e-120-09",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:06:17",
+   "event": "session_done",
+   "user": "ho-l3e-120-10",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:07:01",
+   "event": "session_done",
+   "user": "ho-l3e-120-10",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:07:45",
+   "event": "session_done",
+   "user": "ho-l3e-120-10",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:08:33",
+   "event": "session_done",
+   "user": "ho-l3e-120-11",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:09:19",
+   "event": "session_done",
+   "user": "ho-l3e-120-11",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:10:14",
+   "event": "session_done",
+   "user": "ho-l3e-120-11",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:11:05",
+   "event": "session_done",
+   "user": "ho-l3e-120-12",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:11:54",
+   "event": "session_done",
+   "user": "ho-l3e-120-12",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:12:42",
+   "event": "session_done",
+   "user": "ho-l3e-120-12",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:13:38",
+   "event": "session_done",
+   "user": "ho-l3e-120-13",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:14:25",
+   "event": "session_done",
+   "user": "ho-l3e-120-13",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:15:10",
+   "event": "session_done",
+   "user": "ho-l3e-120-13",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:15:59",
+   "event": "session_done",
+   "user": "ho-l3e-120-14",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:16:44",
+   "event": "session_done",
+   "user": "ho-l3e-120-14",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:17:34",
+   "event": "session_done",
+   "user": "ho-l3e-120-14",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:18:25",
+   "event": "session_done",
+   "user": "ho-l3e-120-15",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:19:12",
+   "event": "session_done",
+   "user": "ho-l3e-120-15",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:19:58",
+   "event": "session_done",
+   "user": "ho-l3e-120-15",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T18:20:02",
+   "event": "done"
+  }
+ ]
+}

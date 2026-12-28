@@ -1,0 +1,12 @@
+~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+W1 C512 reqs 152 / 152 abort None fpchecks 132 / 132 weights_ok True
+W1 C1024 reqs 152 / 152 abort None fpchecks 131 / 131 weights_ok True
+W1 C2048 reqs 39 / 152 abort {'why': 'headroom 4012 MB < 4096', 't': 1798144298.906912, 'el': 70.59960198402405, 'seg': 'burst', 'avail_mb': 6790.71875, 'pressure': 1, 'swap_growth_mb': 0.0, 'mx_cache_mb': 1796.7218952178955, 'mx_active_mb': 7157.871959686279, 'headroom_mb': 4012.28125, 'fp_mb': 9897.740898132324, 'co_held_mb': 2049.00146484375} fpchecks 13 / 13 weights_ok True
+W1 default reqs 12 / 152 abort {'why': 'headroom 3742 MB < 4096', 't': 1798144372.410346, 'el': 21.455914974212646, 'seg': 'neg_infer', 'avail_mb': 7108.734375, 'pressure': 1, 'swap_growth_mb': 0.0, 'mx_cache_mb': 4304.534393310547, 'mx_active_mb': 6855.739881515503, 'headroom_mb': 3741.90625, 'fp_mb': 12099.912796020508, 'co_held_mb': 0.0} fpchecks 2 / 2 weights_ok True
+W1 C256 reqs 152 / 152 abort None fpchecks 126 / 126 weights_ok True
+W2r2 C1024 reqs 96 / 96 abort None fpchecks 73 / 73 weights_ok True
+W2r2 C2048 reqs 96 / 96 abort None fpchecks 69 / 69 weights_ok True
+W2r2 default reqs 96 / 96 abort None fpchecks 73 / 73 weights_ok True
+W2r2 C256 reqs 96 / 96 abort None fpchecks 69 / 69 weights_ok True
+W2r2 C512 reqs 96 / 96 abort None fpchecks 73 / 73 weights_ok True

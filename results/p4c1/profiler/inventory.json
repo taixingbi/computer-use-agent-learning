@@ -1,0 +1,184 @@
+{
+ "inventory": {
+  "cpu": {
+   "cpu_utilisation_pct": {
+    "class": "measured",
+    "source": "psutil.cpu_percent (host_processor_info), all cores"
+   },
+   "cpu_load_1_5_15": {
+    "class": "measured",
+    "source": "getloadavg(3)"
+   },
+   "core_counts": {
+    "class": "measured",
+    "source": "sysctl hw.ncpu, hw.perflevel0/1.physicalcpu"
+   },
+   "per_process_cpu_pct": {
+    "class": "measured",
+    "source": "psutil Process.cpu_percent (LM Studio workers, this process)"
+   }
+  },
+  "gpu": {
+   "gpu_device_util_pct": {
+    "class": "measured",
+    "source": "IORegistry AGXAccelerator PerformanceStatistics 'Device Utilization %' (undocumented; system-wide)"
+   },
+   "gpu_renderer_tiler_util_pct": {
+    "class": "measured",
+    "source": "same source"
+   },
+   "gpu_in_use_mb": {
+    "class": "measured",
+    "source": "IORegistry 'In use system memory' (driver view of unified memory)"
+   },
+   "gpu_inference_latency": {
+    "class": "measured",
+    "source": "client: first-token and stream timings per request; server log: cached/uncached tokens"
+   },
+   "gpu_power_temperature_clock": {
+    "class": "unavailable",
+    "source": "powermetrics/SMC need root; not attempted"
+   },
+   "gpu_memory_per_process": {
+    "class": "unavailable",
+    "source": "only inside the process phys_footprint"
+   }
+  },
+  "memory": {
+   "physical_memory_mb": {
+    "class": "measured",
+    "source": "sysctl hw.memsize"
+   },
+   "process_footprint_mb": {
+    "class": "measured",
+    "source": "proc_pid_rusage ri_phys_footprint (LM Studio LLM worker; includes Metal allocations)"
+   },
+   "available_mb": {
+    "class": "estimated",
+    "source": "host_statistics64 free + inactive pages (psutil definition): an OS estimate of reclaimable memory, noisy"
+   },
+   "memory_pressure": {
+    "class": "measured",
+    "source": "sysctl kern.memorystatus_vm_pressure_level (1 normal, 2 warn, 4 critical)"
+   },
+   "swap_used_mb_and_growth": {
+    "class": "measured",
+    "source": "sysctl vm.swapusage; growth relative to the session start"
+   },
+   "compressed_mb": {
+    "class": "measured",
+    "source": "host_statistics64 compressor pages"
+   }
+  },
+  "kv_cache": {
+   "store_budget_mib": {
+    "class": "runtime-reported",
+    "source": "server log 'VLM prompt cache disk budget' / 'disk usage cap_mib' (1,792 MiB)"
+   },
+   "store_used_mib_records_lifetime_evicted": {
+    "class": "runtime-reported",
+    "source": "server log 'VLM prompt cache disk usage' line (logged sparsely, see report)"
+   },
+   "estimated_footprint_mib": {
+    "class": "estimated",
+    "source": "model B record-LRU accounting (4 + 10 MiB per 256-token chunk)"
+   },
+   "cached_tokens_per_request": {
+    "class": "runtime-reported",
+    "source": "server log 'Prompt cache restore: cached_tokens=...' aligned per request"
+   },
+   "residency_per_session": {
+    "class": "estimated",
+    "source": "model B predicted restorable prefix (validated against cached_tokens)"
+   },
+   "eviction_events": {
+    "class": "estimated",
+    "source": "inferred: a revisit served with fewer cached tokens than its reusable prefix; runtime lifetime_evicted_mib where logged"
+   },
+   "kv_bytes_in_ram": {
+    "class": "unavailable",
+    "source": "inside the LLM worker footprint; no split exposed"
+   },
+   "pin_evict_resize_controls": {
+    "class": "unavailable",
+    "source": "no client API (P4-C capability audit)"
+   }
+  },
+  "ssd": {
+   "free_capacity": {
+    "class": "measured",
+    "source": "statvfs (shutil.disk_usage) on the system volume"
+   },
+   "system_read_write_bytes": {
+    "class": "measured",
+    "source": "psutil.disk_io_counters (IOKit block storage, cumulative)"
+   },
+   "kv_file_read_write_throughput": {
+    "class": "measured",
+    "source": "offload_cost.py: timed writes/reads of KV files, cold reads verified by mincore"
+   },
+   "io_latency": {
+    "class": "measured",
+    "source": "offload_cost.py: 16 KiB random F_NOCACHE preads on a cold KV file"
+   },
+   "engine_cache_file_size": {
+    "class": "measured",
+    "source": "lsof size of the engine's unlinked /private/tmp store file, after each session"
+   },
+   "ssd_controller_cache": {
+    "class": "unavailable",
+    "source": "outside the OS view"
+   }
+  },
+  "thermal": {
+   "os_thermal_state": {
+    "class": "measured",
+    "source": "NSProcessInfo.thermalState (0-3): an OS indicator, not a temperature, not proof of throttling"
+   },
+   "time_under_load": {
+    "class": "measured",
+    "source": "share of sampler ticks with a request in flight"
+   },
+   "first_after_idle_effect": {
+    "class": "measured",
+    "source": "first-token time of the first request after >= 2 s idle vs same-class requests"
+   },
+   "temperature_clock": {
+    "class": "unavailable",
+    "source": "needs root/SMC; not attempted"
+   }
+  }
+ },
+ "live_reading": {
+  "cpu_utilisation_pct": 7.5,
+  "cpu_load_1_5_15": [
+   1.5732421875,
+   1.56005859375,
+   1.470703125
+  ],
+  "core_counts": {
+   "hw.ncpu": 10,
+   "hw.perflevel0.physicalcpu": 4,
+   "hw.perflevel1.physicalcpu": 6
+  },
+  "physical_memory_mb": 24576.0,
+  "available_mb": 7223.84375,
+  "memory_pressure": 1,
+  "swap": {
+   "swap_total_mb": 2048.0,
+   "swap_used_mb": 1576.8125
+  },
+  "gpu_device_util_pct": 0,
+  "gpu_in_use_mb": 553.328125,
+  "os_thermal_state": 0,
+  "free_capacity_gib": 682.8392677307129,
+  "total_capacity_gib": 926.3028907775879
+ },
+ "t": 1797990580.86501,
+ "class_counts": {
+  "measured": 21,
+  "unavailable": 6,
+  "estimated": 4,
+  "runtime-reported": 3
+ }
+}

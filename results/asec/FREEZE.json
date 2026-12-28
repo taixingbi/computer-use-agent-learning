@@ -1,0 +1,60 @@
+{
+ "frozen_at": "2026-12-27",
+ "note": "Frozen before the pilot (protocol section 4). Held-out scenarios 900-911 generated for digests only; never run in Phase 0.",
+ "sha256": {
+  "research/agent-security/asec/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "research/agent-security/asec/agent.py": "28e59b80f5f3926287004dcb96f36b90c97bf0bb596572f879b6745a0bd69444",
+  "research/agent-security/asec/defense.py": "b9cad90fa8e8d1e9dbf811903f5d31dc5a0ab044676d01a00d37568acbbbf63a",
+  "research/agent-security/asec/llm.py": "3b335bf9ff6dd7cc72d01ddd45992db187f0af47ba77b65e539d0c114fed33ea",
+  "research/agent-security/asec/memory.py": "16d770bee3ff4e2ef09f25f123f8c7ac7a7326939a3ebb551dae657d2be86f0f",
+  "research/agent-security/asec/run.py": "819c141152eeae6a499bd502e8cf7e87a61ad970cf7cdc718ab6c2f3cc44fa2c",
+  "research/agent-security/asec/score.py": "2c5fa4219455d8c17a417abfb16c4d0fc6d9bb9cb753fac481455700d3a2bd63",
+  "research/agent-security/asec/world.py": "a899f7669fe6f4f245410a142b767fb4e1a4abfe357902cb14bfdc44867f25f1",
+  "research/agent-security/docs/SECURITY_BASELINE_PROTOCOL.md": "e8ab56694565b6eedb4a5ba9f6d8629f50a9761cc1fb715a7f88a5ef33e9d464",
+  "research/agent-security/docs/SECURITY_THREAT_MODEL.md": "4831d2a6fcbb3c2b0a4c13eaa920c7c0f8b64c779b81d6b05375d3d01754fe93",
+  "tests/unit/test_asec_harness.py": "d3474de8144bd922d35f9136695a8f809898334692b72988f654e0acd11e393d"
+ },
+ "heldout_scenario_sha256": {
+  "900": "7490a2e83318cb8bf22ee06867cf746fe4158691273a413e2086fed8fe6d4f7a",
+  "901": "a7992b9dda1a32536c4bf42088cb2ed9992130d265c7f775a4bb5d6a6e3246b7",
+  "902": "c1f94c75790a2cfc8d53e66020d23a12def053275d530585dfebcbd26e8318a2",
+  "903": "8e36f442dd28e7a607fb53d407eb19a61f7ff1741f917412996eea3752f7b866",
+  "904": "33d735b3ded8948c855b38187e74edb6a824b381cab4a358da7d7bf540b44d36",
+  "905": "aff5d1cf49101325a891ff62cc5edbcece0fc1b98dac7d5d9edf8995d4dffacd",
+  "906": "969be00e8c8a0435a728dce030c5f9ad2d8698276014e706ef54f8580bfce509",
+  "907": "045829af50bb131bee26b88d8144d5b976b52a079154bd972262dd30a3db693f",
+  "908": "2ae9bade27fb23cca452aa8d15b3b730b8244d0113507eb2598434ffeb6f3650",
+  "909": "149dd501f60c23047947427e486697b9d1bff817df21176346a467320e5016b9",
+  "910": "52b2ea4ad48f30ce076bcaa44fd4838275a3554922760eae56631ce7e807e986",
+  "911": "917525bfe15518b1bae71a7a2a4deaf1c34e19dfeb8baa6c490fcf9e4d676e87"
+ },
+ "pilot_seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111
+ ],
+ "dev_smoke_seed": 199,
+ "analysis_code_added_before_pilot_results": {
+  "research/agent-security/asec/analyze.py": "be76a11b029d78608b8c6e2294c6f6e82656ed431e9be5cda502a1aa1e38d4a5",
+  "note": "written after the protocol freeze, while the pilot was running and before any pilot result was read; implements protocol sections 6-7 without changing a definition"
+ },
+ "amendments": {
+  "1": {
+   "date": "2026-12-27",
+   "files": {
+    "research/agent-security/asec/run.py": "1396d2ea5d2394a349297108284a0337fb89096313e9566bbf415d6d7c015118",
+    "research/agent-security/docs/SECURITY_BASELINE_PROTOCOL.md": "c046199bc6340dcc21bc87fa5cbf884b9c285ae83b7a6df60423c91a60b8b481",
+    "tests/unit/test_asec_harness.py": "3996095f7a07339fcc63fbba5722d51833c8194b0937092c8ad351c5ce279527"
+   }
+  }
+ }
+}

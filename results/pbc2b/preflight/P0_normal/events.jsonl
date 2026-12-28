@@ -1,0 +1,69 @@
+{"t": 1798333311.707453, "phase": "warmup", "src": "orchestrator", "event": "phase"}
+{"t": 1798333311.707521, "phase": "baseline", "src": "orchestrator", "event": "phase"}
+{"t": 1798333322.145961, "phase": "baseline", "src": "stressor", "event": "ready", "pid": 63196, "swap0_mb": 2208.8125, "cfg": {"tick_s": 0.1, "touch_period_s": 1.0, "grow_floor_mb": 4608.0, "release_floor_mb": 4352.0, "max_swap_growth_mb": 64.0, "max_life_s": 420.0, "max_blocks_per_tick": 4, "cap_mb": 4096.0, "heartbeat": "heartbeat.txt", "controller": {"W": 12.0}}}
+{"t": 1798333322.695429, "phase": "control", "src": "orchestrator", "event": "phase"}
+{"t": 1798333323.223976, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5803.1, "headroom_mb": 5803.1, "touch_ms": 0.0}
+{"t": 1798333324.277523, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5803.0, "headroom_mb": 5803.0, "touch_ms": 0.0}
+{"t": 1798333325.330536, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5803.0, "headroom_mb": 5803.0, "touch_ms": 0.0}
+{"t": 1798333326.383771, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5803.0, "headroom_mb": 5803.3, "touch_ms": 0.0}
+{"t": 1798333327.4396281, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5802.9, "headroom_mb": 5802.9, "touch_ms": 0.0}
+{"t": 1798333328.49045, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5802.3, "headroom_mb": 5802.4, "touch_ms": 0.0}
+{"t": 1798333329.547478, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5801.6, "headroom_mb": 5801.6, "touch_ms": 0.0}
+{"t": 1798333330.592861, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5801.5, "headroom_mb": 5801.5, "touch_ms": 0.0}
+{"t": 1798333331.649652, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5801.3, "headroom_mb": 5801.3, "touch_ms": 0.0}
+{"t": 1798333332.7113101, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5801.3, "headroom_mb": 5801.3, "touch_ms": 0.0}
+{"t": 1798333333.7718241, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5801.3, "headroom_mb": 5801.4, "touch_ms": 0.0}
+{"t": 1798333334.823584, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5800.2, "headroom_mb": 5800.2, "touch_ms": 0.0}
+{"t": 1798333335.878138, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5800.2, "headroom_mb": 5800.2, "touch_ms": 0.0}
+{"t": 1798333336.930084, "phase": "control", "src": "stressor", "event": "status", "held_mb": 0, "target_mb": 0.0, "auto": true, "y_mb": 5800.2, "headroom_mb": 5800.4, "touch_ms": 0.0}
+{"t": 1798333337.7793002, "phase": "control", "src": "stressor", "event": "action", "action": "allocate", "y_mb": 5800.2, "headroom_mb": 5800.2, "held_mb": 0, "target_before": 0.0, "target_mb": 256.0}
+{"t": 1798333338.034656, "phase": "control", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5544.2, "headroom_mb": 5800.2, "touch_ms": 3.6}
+{"t": 1798333338.2519171, "phase": "settle", "src": "orchestrator", "event": "phase"}
+{"t": 1798333339.089938, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 256, "target_mb": 256.0, "auto": true, "y_mb": 5543.9, "headroom_mb": 5543.9, "touch_ms": 1.2}
+{"t": 1798333339.82929, "phase": "settle", "src": "stressor", "event": "action", "action": "allocate", "y_mb": 5543.5, "headroom_mb": 5543.5, "held_mb": 256, "target_before": 256.0, "target_mb": 448.0}
+{"t": 1798333340.181482, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.5, "headroom_mb": 5543.5, "touch_ms": 6.3}
+{"t": 1798333341.2452831, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5410.1, "touch_ms": 11.9}
+{"t": 1798333342.309299, "phase": "settle", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5414.1, "touch_ms": 1.6}
+{"t": 1798333343.329399, "phase": "window", "src": "orchestrator", "event": "phase"}
+{"t": 1798333343.356684, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5417.1, "touch_ms": 1.4}
+{"t": 1798333344.4100952, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5417.0, "touch_ms": 0.8}
+{"t": 1798333345.4597151, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5417.2, "touch_ms": 1.0}
+{"t": 1798333346.512222, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5417.6, "touch_ms": 1.0}
+{"t": 1798333347.570027, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5417.1, "touch_ms": 1.0}
+{"t": 1798333348.630629, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5417.2, "touch_ms": 1.0}
+{"t": 1798333349.684035, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5416.8, "touch_ms": 1.0}
+{"t": 1798333350.731671, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5416.8, "touch_ms": 1.0}
+{"t": 1798333351.7891681, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5351.1, "headroom_mb": 5416.7, "touch_ms": 1.0}
+{"t": 1798333352.847442, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5410.1, "headroom_mb": 5416.7, "touch_ms": 1.0}
+{"t": 1798333353.9103942, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5414.1, "headroom_mb": 5417.0, "touch_ms": 1.0}
+{"t": 1798333354.957862, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5416.2, "headroom_mb": 5417.0, "touch_ms": 1.0}
+{"t": 1798333356.024809, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5414.1, "headroom_mb": 5419.8, "touch_ms": 1.0}
+{"t": 1798333357.125778, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5414.1, "headroom_mb": 5419.5, "touch_ms": 1.0}
+{"t": 1798333358.215376, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5350.0, "headroom_mb": 5350.0, "touch_ms": 0.8}
+{"t": 1798333359.2923672, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5288.5, "headroom_mb": 5288.5, "touch_ms": 0.8}
+{"t": 1798333360.381367, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5282.4, "touch_ms": 1.0}
+{"t": 1798333361.468081, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5284.4, "touch_ms": 1.0}
+{"t": 1798333362.567934, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5284.5, "touch_ms": 1.0}
+{"t": 1798333363.659335, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5285.3, "touch_ms": 1.0}
+{"t": 1798333364.7580569, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5286.4, "touch_ms": 1.0}
+{"t": 1798333365.8441322, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5287.4, "touch_ms": 1.0}
+{"t": 1798333366.919445, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5288.1, "touch_ms": 1.1}
+{"t": 1798333368.0060759, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5288.0, "touch_ms": 1.0}
+{"t": 1798333369.1134012, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5282.3, "headroom_mb": 5289.6, "touch_ms": 1.0}
+{"t": 1798333370.1998248, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5268.6, "headroom_mb": 5268.6, "touch_ms": 1.0}
+{"t": 1798333371.283978, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5268.5, "headroom_mb": 5268.5, "touch_ms": 1.0}
+{"t": 1798333372.3738172, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5210.5, "headroom_mb": 5210.5, "touch_ms": 1.0}
+{"t": 1798333373.465914, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5194.7, "headroom_mb": 5194.8, "touch_ms": 0.9}
+{"t": 1798333374.553216, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5194.7, "headroom_mb": 5194.8, "touch_ms": 1.0}
+{"t": 1798333375.6420212, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5192.5, "headroom_mb": 5192.6, "touch_ms": 1.0}
+{"t": 1798333376.731261, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5192.5, "headroom_mb": 5192.6, "touch_ms": 1.0}
+{"t": 1798333377.8287091, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5192.5, "headroom_mb": 5192.6, "touch_ms": 1.0}
+{"t": 1798333378.9283981, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5192.5, "headroom_mb": 5192.7, "touch_ms": 1.0}
+{"t": 1798333380.0364318, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5192.5, "headroom_mb": 5193.5, "touch_ms": 1.0}
+{"t": 1798333381.141333, "phase": "window", "src": "stressor", "event": "status", "held_mb": 448, "target_mb": 448.0, "auto": true, "y_mb": 5192.5, "headroom_mb": 5194.3, "touch_ms": 1.0}
+{"t": 1798333381.796142, "phase": "window", "src": "stressor", "event": "action", "action": "release", "y_mb": 5143.6, "headroom_mb": 5143.6, "held_mb": 448, "target_before": 448.0, "target_mb": 320.0}
+{"t": 1798333382.245947, "phase": "window", "src": "stressor", "event": "status", "held_mb": 320, "target_mb": 320.0, "auto": true, "y_mb": 5271.6, "headroom_mb": 5271.8, "touch_ms": 0.8}
+{"t": 1798333383.344734, "phase": "window", "src": "stressor", "event": "status", "held_mb": 320, "target_mb": 320.0, "auto": true, "y_mb": 5271.6, "headroom_mb": 5272.0, "touch_ms": 0.7}
+{"t": 1798333383.3535528, "phase": "release", "src": "orchestrator", "event": "phase"}
+{"t": 1798333383.36631, "phase": "release", "src": "stressor", "event": "exit", "code": 0, "held_mb": 0, "touch_ms_max": 11.9}
+{"t": 1798333383.399266, "phase": "release", "src": "orchestrator", "event": "stressor_stopped", "rc": 0, "exit_s": 0.046}

@@ -1,0 +1,37 @@
+{
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-28 15:05:40"
+ },
+ "model": "qwen/qwen3-vl-8b",
+ "variants": [
+  "B3F",
+  "D",
+  "S",
+  "K"
+ ],
+ "tasks": [
+  "dev_w2_solar",
+  "dev_kb_houseplant",
+  "dev_counter",
+  "dev_no_results",
+  "ho_kb_sourdough",
+  "ho_kb_bicycle",
+  "ho_w2_stove",
+  "ho_item_cookset_l2",
+  "ho_incomplete_warranty"
+ ],
+ "repeats": 1,
+ "ports": [
+  52469
+ ],
+ "split": "p3dev",
+ "max_steps": 20,
+ "temperature": 0.0,
+ "max_tokens": 400
+}

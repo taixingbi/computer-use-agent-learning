@@ -1,0 +1,127 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-18T02:29:11",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.075923919677734,
+   "llm_pid": 82534,
+   "t_loaded": 1797586147.7670689,
+   "mem_after_load": {
+    "t": 1797586147.767072,
+    "pressure": 1,
+    "free_mb": 402.203125,
+    "active_mb": 5847.90625,
+    "inactive_mb": 5534.859375,
+    "speculative_mb": 306.640625,
+    "wired_mb": 8719.875,
+    "purgeable_mb": 0.03125,
+    "compressed_mb": 3186.921875,
+    "compressed_stored_mb": 9846.90625,
+    "file_backed_mb": 5648.578125,
+    "anonymous_mb": 6040.828125,
+    "pageins": 32306500,
+    "pageouts": 5534874,
+    "swapins": 348531,
+    "swapouts": 513730,
+    "compressions": 36884029,
+    "decompressions": 30633613,
+    "available_mb": 5937.0625,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 1510.125,
+    "llm_footprint_mb": 7995.593185424805,
+    "llm_resident_mb": 5593.78125,
+    "llm_lifetime_max_footprint_mb": 8025.986465454102,
+    "llm_disk_read_mb": 6624.0859375,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-18T02:29:11",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 100,
+    "low_power_mode": 0
+   }
+  },
+  {
+   "time": "2026-12-18T02:29:26",
+   "event": "session_done",
+   "user": "syn-dev-00",
+   "strategy": "rebuild",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:29:44",
+   "event": "session_done",
+   "user": "syn-dev-00",
+   "strategy": "patch",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:29:59",
+   "event": "session_done",
+   "user": "syn-dev-00",
+   "strategy": "append",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:30:16",
+   "event": "session_done",
+   "user": "syn-dev-00",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:30:30",
+   "event": "session_done",
+   "user": "syn-dev-00",
+   "strategy": "none",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:30:49",
+   "event": "session_done",
+   "user": "syn-dev-01",
+   "strategy": "patch",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:31:05",
+   "event": "session_done",
+   "user": "syn-dev-01",
+   "strategy": "append",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:31:20",
+   "event": "session_done",
+   "user": "syn-dev-01",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:31:33",
+   "event": "session_done",
+   "user": "syn-dev-01",
+   "strategy": "none",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:31:50",
+   "event": "session_done",
+   "user": "syn-dev-01",
+   "strategy": "rebuild",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T02:31:55",
+   "event": "done"
+  }
+ ]
+}

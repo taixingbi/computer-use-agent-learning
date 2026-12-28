@@ -1,0 +1,764 @@
+{
+ "suite": "llm",
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-28 00:35:48"
+ },
+ "orch": null,
+ "model": "qwen/qwen3-vl-8b",
+ "conditions": [
+  {
+   "condition": {
+    "workflow": "w3",
+    "planner": "llm",
+    "layout": 2,
+    "fault": null,
+    "fault_at": 3,
+    "live": false
+   },
+   "summary": {
+    "n": 2,
+    "task_success": 0,
+    "task_success_rate": 0.0,
+    "tool_calls": 16,
+    "tool_call_success_rate": 1.0,
+    "invalid_decisions": 2,
+    "invalid_decision_rate": 0.1,
+    "text_parsed_calls": 0,
+    "actions_mean": 8.0,
+    "steps_mean": 10.0,
+    "wall_ms_median": 17790.1,
+    "wall_ms_max": 19353.3,
+    "llm_ms_median": 17109.4,
+    "tool_ms_median": 656.2,
+    "recoveries_attempted": 0,
+    "recoveries_succeeded": 0,
+    "recovery_rate": null,
+    "stop_reasons": {
+     "finished": 2
+    },
+    "agent_rss_mib_peak": 968.7,
+    "lms_rss_mib_peak": 4216.6,
+    "agent_cpu_pct_mean": 11.8,
+    "lms_cpu_pct_mean": 35.0
+   },
+   "runs": [
+    {
+     "task": "On the shop at http://127.0.0.1:59018/catalog?layout=2, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5",
+     "stop_reason": "finished",
+     "steps": 10,
+     "tool_calls": 8,
+     "tool_ok": 8,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 1,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 18623.0,
+     "tool_ms": 707.6,
+     "wall_ms": 19353.3,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:59018/catalog?layout=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 512.0,
+       "llm_ms": 1749.9,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?layout=2",
+       "notes": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.0,
+       "llm_ms": 1037.0,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?layout=2",
+       "notes": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 65.5,
+       "llm_ms": 1452.8,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?page=2&cat=&layout=2",
+       "notes": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.8,
+       "llm_ms": 1729.6,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?page=2&cat=&layout=2",
+       "notes": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e25"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 61.7,
+       "llm_ms": 1905.8,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.6,
+       "llm_ms": 1703.9,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:59018/item/12"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.5,
+       "llm_ms": 2356.9,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.5,
+       "llm_ms": 1466.1,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 9,
+       "invalid": "reply contained no tool call",
+       "tool": null,
+       "raw": "finish.answer=\"SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5\""
+      },
+      {
+       "step": 10,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5"
+      }
+     ],
+     "variant": "B0",
+     "repeated_actions": 0,
+     "duplicate_consecutive": 0,
+     "blocked_duplicates": 0,
+     "reopened_pages": 0,
+     "pages_read": 3,
+     "max_stall": 2,
+     "finish_rejections": 0,
+     "verifier_flagged": null,
+     "verifier_notes": 0,
+     "aux_calls": 0,
+     "aux_ms": 0.0,
+     "orch_note_chars": 0,
+     "subgoals": [],
+     "subgoals_done": 0,
+     "facts": {},
+     "check": {
+      "success": false,
+      "fields_correct": {
+       "sku": false,
+       "price": false,
+       "stock": true,
+       "rating": false
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1749.9,
+       "ok": true,
+       "prompt_tokens": 2107,
+       "completion_tokens": 41,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_open",
+          "arguments": "{\"url\":\"http://127.0.0.1:59018/catalog?layout=2\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1037.0,
+       "ok": true,
+       "prompt_tokens": 2266,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1452.8,
+       "ok": true,
+       "prompt_tokens": 2603,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e13\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1729.6,
+       "ok": true,
+       "prompt_tokens": 2627,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1905.8,
+       "ok": true,
+       "prompt_tokens": 2810,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e25\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1703.9,
+       "ok": true,
+       "prompt_tokens": 2874,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 2356.9,
+       "ok": true,
+       "prompt_tokens": 2899,
+       "completion_tokens": 41,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_navigate",
+          "arguments": "{\"url\":\"http://127.0.0.1:59018/item/12\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1466.1,
+       "ok": true,
+       "prompt_tokens": 2978,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 2350.4,
+       "ok": true,
+       "prompt_tokens": 3112,
+       "completion_tokens": 40,
+       "reply": {
+        "content": "finish.answer=\"SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5\"",
+        "tool_calls": []
+       }
+      },
+      {
+       "ms": 2870.8,
+       "ok": true,
+       "prompt_tokens": 3156,
+       "completion_tokens": 58,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "finish",
+          "arguments": "{\"answer\":\"SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5\",\"success\":true}"
+         }
+        ]
+       }
+      }
+     ],
+     "connect_ms": [
+      275.6
+     ],
+     "resources": {
+      "samples": 70,
+      "agent_rss_mib_peak": 965.9,
+      "agent_rss_mib_mean": 874.5,
+      "agent_cpu_pct_peak": 102.3,
+      "agent_cpu_pct_mean": 11.0,
+      "lms_rss_mib_peak": 3857.1,
+      "lms_rss_mib_mean": 3822.2,
+      "lms_cpu_pct_peak": 125.5,
+      "lms_cpu_pct_mean": 32.4,
+      "sys_avail_mib_min": 6592,
+      "swap_used_mib_max": 2121
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 2,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:59018/catalog?layout=2, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5",
+     "stop_reason": "finished",
+     "steps": 10,
+     "tool_calls": 8,
+     "tool_ok": 8,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 1,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 15595.8,
+     "tool_ms": 604.9,
+     "wall_ms": 16226.9,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:59018/catalog?layout=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 425.9,
+       "llm_ms": 1691.6,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?layout=2",
+       "notes": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 21.6,
+       "llm_ms": 1029.9,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?layout=2",
+       "notes": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 63.7,
+       "llm_ms": 1329.8,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?page=2&cat=&layout=2",
+       "notes": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.2,
+       "llm_ms": 1080.3,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/catalog?page=2&cat=&layout=2",
+       "notes": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e25"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 47.1,
+       "llm_ms": 1333.2,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.6,
+       "llm_ms": 1039.6,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:59018/item/12"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.1,
+       "llm_ms": 1889.3,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.7,
+       "llm_ms": 1266.7,
+       "recovered": null,
+       "url": "http://127.0.0.1:59018/item/12",
+       "notes": null
+      },
+      {
+       "step": 9,
+       "invalid": "reply contained no tool call",
+       "tool": null,
+       "raw": "finish.answer=\"SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5\""
+      },
+      {
+       "step": 10,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5"
+      }
+     ],
+     "variant": "B0",
+     "repeated_actions": 0,
+     "duplicate_consecutive": 0,
+     "blocked_duplicates": 0,
+     "reopened_pages": 0,
+     "pages_read": 3,
+     "max_stall": 2,
+     "finish_rejections": 0,
+     "verifier_flagged": null,
+     "verifier_notes": 0,
+     "aux_calls": 0,
+     "aux_ms": 0.0,
+     "orch_note_chars": 0,
+     "subgoals": [],
+     "subgoals_done": 0,
+     "facts": {},
+     "check": {
+      "success": false,
+      "fields_correct": {
+       "sku": false,
+       "price": false,
+       "stock": true,
+       "rating": false
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1691.6,
+       "ok": true,
+       "prompt_tokens": 2107,
+       "completion_tokens": 41,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_open",
+          "arguments": "{\"url\":\"http://127.0.0.1:59018/catalog?layout=2\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1029.9,
+       "ok": true,
+       "prompt_tokens": 2266,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1329.8,
+       "ok": true,
+       "prompt_tokens": 2603,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e13\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1080.3,
+       "ok": true,
+       "prompt_tokens": 2627,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1333.2,
+       "ok": true,
+       "prompt_tokens": 2810,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e25\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1039.6,
+       "ok": true,
+       "prompt_tokens": 2874,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1889.3,
+       "ok": true,
+       "prompt_tokens": 2899,
+       "completion_tokens": 41,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_navigate",
+          "arguments": "{\"url\":\"http://127.0.0.1:59018/item/12\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1266.7,
+       "ok": true,
+       "prompt_tokens": 2978,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 2290.4,
+       "ok": true,
+       "prompt_tokens": 3112,
+       "completion_tokens": 40,
+       "reply": {
+        "content": "finish.answer=\"SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5\"",
+        "tool_calls": []
+       }
+      },
+      {
+       "ms": 2644.9,
+       "ok": true,
+       "prompt_tokens": 3156,
+       "completion_tokens": 58,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "finish",
+          "arguments": "{\"answer\":\"SKU: CS-DU-02, Price: $64.00, Stock: In stock (11), Rating: 4.2 / 5\",\"success\":true}"
+         }
+        ]
+       }
+      }
+     ],
+     "connect_ms": [
+      283.2
+     ],
+     "resources": {
+      "samples": 59,
+      "agent_rss_mib_peak": 968.7,
+      "agent_rss_mib_mean": 868.6,
+      "agent_cpu_pct_peak": 169.1,
+      "agent_cpu_pct_mean": 12.5,
+      "lms_rss_mib_peak": 4216.6,
+      "lms_rss_mib_mean": 3847.2,
+      "lms_cpu_pct_peak": 141.7,
+      "lms_cpu_pct_mean": 37.6,
+      "sys_avail_mib_min": 6093,
+      "swap_used_mib_max": 2121
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 2,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    }
+   ]
+  }
+ ]
+}

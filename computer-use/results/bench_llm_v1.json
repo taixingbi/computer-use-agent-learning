@@ -1,0 +1,4015 @@
+{
+ "suite": "llm",
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-27 20:44:18"
+ },
+ "model": "qwen/qwen3-vl-8b",
+ "conditions": [
+  {
+   "condition": {
+    "workflow": "w1",
+    "planner": "llm",
+    "layout": 1,
+    "fault": null,
+    "fault_at": 3,
+    "live": false
+   },
+   "summary": {
+    "n": 3,
+    "task_success": 3,
+    "task_success_rate": 1.0,
+    "tool_calls": 6,
+    "tool_call_success_rate": 1.0,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 3,
+    "actions_mean": 2.0,
+    "steps_mean": 3.0,
+    "wall_ms_median": 3946.0,
+    "wall_ms_max": 5942.8,
+    "llm_ms_median": 3493.4,
+    "tool_ms_median": 463.3,
+    "recoveries_attempted": 0,
+    "recoveries_succeeded": 0,
+    "recovery_rate": null,
+    "stop_reasons": {
+     "finished": 3
+    },
+    "agent_rss_mib_peak": 935.6,
+    "lms_rss_mib_peak": 3948.6,
+    "agent_cpu_pct_mean": 19.9,
+    "lms_cpu_pct_mean": 46.7
+   },
+   "runs": [
+    {
+     "task": "Open Chrome and navigate to http://127.0.0.1:64207/. Verify that the browser is on that URL and return the page title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "Local Test Shop",
+     "stop_reason": "finished",
+     "steps": 3,
+     "tool_calls": 2,
+     "tool_ok": 2,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 5202.9,
+     "tool_ms": 733.6,
+     "wall_ms": 5942.8,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 700.1,
+       "llm_ms": 3425.7,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 33.5,
+       "llm_ms": 1056.6,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "finish": true,
+       "success": true,
+       "answer": "Local Test Shop"
+      }
+     ],
+     "check": {
+      "success": true,
+      "title_in_answer": true,
+      "expected_title": "Local Test Shop",
+      "expected_url": "http://127.0.0.1:64207/"
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 3425.7,
+       "ok": true,
+       "prompt_tokens": 2087,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1056.6,
+       "ok": true,
+       "prompt_tokens": 2230,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 720.6,
+       "ok": true,
+       "prompt_tokens": 2395,
+       "completion_tokens": 11
+      }
+     ],
+     "connect_ms": [
+      275.1
+     ],
+     "resources": {
+      "samples": 21,
+      "agent_rss_mib_peak": 932.1,
+      "agent_rss_mib_mean": 433.9,
+      "agent_cpu_pct_peak": 124.0,
+      "agent_cpu_pct_mean": 18.0,
+      "lms_rss_mib_peak": 3948.6,
+      "lms_rss_mib_mean": 3816.1,
+      "lms_cpu_pct_peak": 118.9,
+      "lms_cpu_pct_mean": 29.5,
+      "sys_avail_mib_min": 6476,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w1",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "Open Chrome and navigate to http://127.0.0.1:64207/. Verify that the browser is on that URL and return the page title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "Local Test Shop",
+     "stop_reason": "finished",
+     "steps": 3,
+     "tool_calls": 2,
+     "tool_ok": 2,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 3493.4,
+     "tool_ms": 448.3,
+     "wall_ms": 3946.0,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 432.1,
+       "llm_ms": 1719.2,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 16.2,
+       "llm_ms": 1052.1,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "finish": true,
+       "success": true,
+       "answer": "Local Test Shop"
+      }
+     ],
+     "check": {
+      "success": true,
+      "title_in_answer": true,
+      "expected_title": "Local Test Shop",
+      "expected_url": "http://127.0.0.1:64207/"
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1719.2,
+       "ok": true,
+       "prompt_tokens": 2087,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1052.1,
+       "ok": true,
+       "prompt_tokens": 2230,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 722.2,
+       "ok": true,
+       "prompt_tokens": 2395,
+       "completion_tokens": 11
+      }
+     ],
+     "connect_ms": [
+      307.4
+     ],
+     "resources": {
+      "samples": 14,
+      "agent_rss_mib_peak": 932.8,
+      "agent_rss_mib_mean": 539.0,
+      "agent_cpu_pct_peak": 93.0,
+      "agent_cpu_pct_mean": 19.7,
+      "lms_rss_mib_peak": 3777.8,
+      "lms_rss_mib_mean": 3763.1,
+      "lms_cpu_pct_peak": 145.3,
+      "lms_cpu_pct_mean": 55.3,
+      "sys_avail_mib_min": 6483,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w1",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "Open Chrome and navigate to http://127.0.0.1:64207/. Verify that the browser is on that URL and return the page title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "Local Test Shop",
+     "stop_reason": "finished",
+     "steps": 3,
+     "tool_calls": 2,
+     "tool_ok": 2,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 3429.6,
+     "tool_ms": 463.3,
+     "wall_ms": 3898.0,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 443.5,
+       "llm_ms": 1652.6,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 19.8,
+       "llm_ms": 1055.3,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "finish": true,
+       "success": true,
+       "answer": "Local Test Shop"
+      }
+     ],
+     "check": {
+      "success": true,
+      "title_in_answer": true,
+      "expected_title": "Local Test Shop",
+      "expected_url": "http://127.0.0.1:64207/"
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1652.6,
+       "ok": true,
+       "prompt_tokens": 2087,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1055.3,
+       "ok": true,
+       "prompt_tokens": 2230,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 721.6,
+       "ok": true,
+       "prompt_tokens": 2395,
+       "completion_tokens": 11
+      }
+     ],
+     "connect_ms": [
+      308.9
+     ],
+     "resources": {
+      "samples": 14,
+      "agent_rss_mib_peak": 935.6,
+      "agent_rss_mib_mean": 565.0,
+      "agent_cpu_pct_peak": 174.1,
+      "agent_cpu_pct_mean": 22.0,
+      "lms_rss_mib_peak": 3788.7,
+      "lms_rss_mib_mean": 3775.0,
+      "lms_cpu_pct_peak": 151.0,
+      "lms_cpu_pct_mean": 55.4,
+      "sys_avail_mib_min": 6755,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w1",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    }
+   ]
+  },
+  {
+   "condition": {
+    "workflow": "w2",
+    "planner": "llm",
+    "layout": 1,
+    "fault": null,
+    "fault_at": 3,
+    "live": false
+   },
+   "summary": {
+    "n": 3,
+    "task_success": 0,
+    "task_success_rate": 0.0,
+    "tool_calls": 60,
+    "tool_call_success_rate": 0.9,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 0,
+    "actions_mean": 20.0,
+    "steps_mean": 20.0,
+    "wall_ms_median": 31794.7,
+    "wall_ms_max": 34143.8,
+    "llm_ms_median": 29840.4,
+    "tool_ms_median": 1911.7,
+    "recoveries_attempted": 3,
+    "recoveries_succeeded": 3,
+    "recovery_rate": 1.0,
+    "stop_reasons": {
+     "step_budget": 3
+    },
+    "agent_rss_mib_peak": 991.1,
+    "lms_rss_mib_peak": 3829.2,
+    "agent_cpu_pct_mean": 12.2,
+    "lms_cpu_pct_mean": 40.2
+   },
+   "runs": [
+    {
+     "task": "Go to the search page http://127.0.0.1:64207/search, search for 'solar cooker', open the top 2 results and give a short summary (one or two sentences each) that names each result's title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": false,
+     "answer": null,
+     "stop_reason": "step_budget",
+     "steps": 20,
+     "tool_calls": 20,
+     "tool_ok": 18,
+     "tool_failed": 2,
+     "error_kinds": {
+      "stale_element": 1,
+      "element_not_found": 1
+     },
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 2,
+     "skipped_needs_approval": [],
+     "llm_ms": 29726.3,
+     "tool_ms": 1911.7,
+     "wall_ms": 31723.4,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 426.3,
+       "llm_ms": 1715.8,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 19.4,
+       "llm_ms": 1021.0,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e4",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 41.4,
+       "llm_ms": 1408.5,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e5"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 227.7,
+       "llm_ms": 1291.4,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.7,
+       "llm_ms": 1210.6,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 208.8,
+       "llm_ms": 1530.9,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.9,
+       "llm_ms": 1491.5,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e1"
+       },
+       "ok": false,
+       "kind": "stale_element",
+       "ms": 31.4,
+       "llm_ms": 1373.5,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 6.5,
+       "llm_ms": 1578.7,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e14"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 214.7,
+       "llm_ms": 1629.9,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 24.0,
+       "llm_ms": 2034.1,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.2,
+       "llm_ms": 1211.9,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e20",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 32.2,
+       "llm_ms": 1655.6,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e21"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 205.0,
+       "llm_ms": 1332.5,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.2,
+       "llm_ms": 1255.2,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e27"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 214.6,
+       "llm_ms": 1585.8,
+       "recovered": null
+      },
+      {
+       "step": 17,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.2,
+       "llm_ms": 1554.9,
+       "recovered": null
+      },
+      {
+       "step": 18,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e33"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.2,
+       "llm_ms": 1500.6,
+       "recovered": null
+      },
+      {
+       "step": 19,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 6.1,
+       "llm_ms": 1645.7,
+       "recovered": null
+      },
+      {
+       "step": 20,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e30"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 209.3,
+       "llm_ms": 1698.1,
+       "recovered": null
+      }
+     ],
+     "check": {
+      "success": false,
+      "expected_titles": [
+       "Solar cookers: how they work",
+       "Solar cooker safety"
+      ],
+      "titles_found": []
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1715.8,
+       "ok": true,
+       "prompt_tokens": 2106,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1021.0,
+       "ok": true,
+       "prompt_tokens": 2215,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1408.5,
+       "ok": true,
+       "prompt_tokens": 2346,
+       "completion_tokens": 29
+      },
+      {
+       "ms": 1291.4,
+       "ok": true,
+       "prompt_tokens": 2412,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1210.6,
+       "ok": true,
+       "prompt_tokens": 2433,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1530.9,
+       "ok": true,
+       "prompt_tokens": 2691,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1491.5,
+       "ok": true,
+       "prompt_tokens": 2764,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1373.5,
+       "ok": true,
+       "prompt_tokens": 2748,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1578.7,
+       "ok": true,
+       "prompt_tokens": 2968,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1629.9,
+       "ok": true,
+       "prompt_tokens": 3030,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2034.1,
+       "ok": true,
+       "prompt_tokens": 2902,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1211.9,
+       "ok": true,
+       "prompt_tokens": 2856,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1655.6,
+       "ok": true,
+       "prompt_tokens": 2966,
+       "completion_tokens": 30
+      },
+      {
+       "ms": 1332.5,
+       "ok": true,
+       "prompt_tokens": 3045,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1255.2,
+       "ok": true,
+       "prompt_tokens": 3063,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1585.8,
+       "ok": true,
+       "prompt_tokens": 3324,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1554.9,
+       "ok": true,
+       "prompt_tokens": 3396,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1500.6,
+       "ok": true,
+       "prompt_tokens": 3376,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1645.7,
+       "ok": true,
+       "prompt_tokens": 3590,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1698.1,
+       "ok": true,
+       "prompt_tokens": 3652,
+       "completion_tokens": 22
+      }
+     ],
+     "connect_ms": [
+      294.8
+     ],
+     "resources": {
+      "samples": 115,
+      "agent_rss_mib_peak": 991.1,
+      "agent_rss_mib_mean": 922.8,
+      "agent_cpu_pct_peak": 90.7,
+      "agent_cpu_pct_mean": 12.1,
+      "lms_rss_mib_peak": 3812.5,
+      "lms_rss_mib_mean": 3773.4,
+      "lms_cpu_pct_peak": 138.7,
+      "lms_cpu_pct_mean": 38.6,
+      "sys_avail_mib_min": 5977,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w2",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "Go to the search page http://127.0.0.1:64207/search, search for 'solar cooker', open the top 2 results and give a short summary (one or two sentences each) that names each result's title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": false,
+     "answer": null,
+     "stop_reason": "step_budget",
+     "steps": 20,
+     "tool_calls": 20,
+     "tool_ok": 18,
+     "tool_failed": 2,
+     "error_kinds": {
+      "stale_element": 1,
+      "element_not_found": 1
+     },
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 2,
+     "skipped_needs_approval": [],
+     "llm_ms": 29840.4,
+     "tool_ms": 1883.7,
+     "wall_ms": 31794.7,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 438.7,
+       "llm_ms": 1708.3,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 16.7,
+       "llm_ms": 1015.4,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e4",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 39.7,
+       "llm_ms": 1399.8,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e5"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 228.2,
+       "llm_ms": 1307.6,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.3,
+       "llm_ms": 1224.6,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 211.6,
+       "llm_ms": 1532.0,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.1,
+       "llm_ms": 1501.6,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e1"
+       },
+       "ok": false,
+       "kind": "stale_element",
+       "ms": 15.5,
+       "llm_ms": 1395.5,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 5.2,
+       "llm_ms": 1610.5,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e14"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 194.1,
+       "llm_ms": 1669.4,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 23.8,
+       "llm_ms": 2048.8,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.0,
+       "llm_ms": 1230.0,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e20",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 33.4,
+       "llm_ms": 1664.3,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e21"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 201.3,
+       "llm_ms": 1337.2,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.2,
+       "llm_ms": 1264.2,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e27"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 215.4,
+       "llm_ms": 1563.3,
+       "recovered": null
+      },
+      {
+       "step": 17,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.4,
+       "llm_ms": 1562.5,
+       "recovered": null
+      },
+      {
+       "step": 18,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e33"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.0,
+       "llm_ms": 1482.7,
+       "recovered": null
+      },
+      {
+       "step": 19,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 5.9,
+       "llm_ms": 1635.6,
+       "recovered": null
+      },
+      {
+       "step": 20,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e30"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 213.2,
+       "llm_ms": 1687.0,
+       "recovered": null
+      }
+     ],
+     "check": {
+      "success": false,
+      "expected_titles": [
+       "Solar cookers: how they work",
+       "Solar cooker safety"
+      ],
+      "titles_found": []
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1708.3,
+       "ok": true,
+       "prompt_tokens": 2106,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1015.4,
+       "ok": true,
+       "prompt_tokens": 2215,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1399.8,
+       "ok": true,
+       "prompt_tokens": 2346,
+       "completion_tokens": 29
+      },
+      {
+       "ms": 1307.6,
+       "ok": true,
+       "prompt_tokens": 2412,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1224.6,
+       "ok": true,
+       "prompt_tokens": 2433,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1532.0,
+       "ok": true,
+       "prompt_tokens": 2691,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1501.6,
+       "ok": true,
+       "prompt_tokens": 2764,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1395.5,
+       "ok": true,
+       "prompt_tokens": 2748,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1610.5,
+       "ok": true,
+       "prompt_tokens": 2968,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1669.4,
+       "ok": true,
+       "prompt_tokens": 3030,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2048.8,
+       "ok": true,
+       "prompt_tokens": 2902,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1230.0,
+       "ok": true,
+       "prompt_tokens": 2856,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1664.3,
+       "ok": true,
+       "prompt_tokens": 2966,
+       "completion_tokens": 30
+      },
+      {
+       "ms": 1337.2,
+       "ok": true,
+       "prompt_tokens": 3045,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1264.2,
+       "ok": true,
+       "prompt_tokens": 3063,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1563.3,
+       "ok": true,
+       "prompt_tokens": 3324,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1562.5,
+       "ok": true,
+       "prompt_tokens": 3396,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1482.7,
+       "ok": true,
+       "prompt_tokens": 3376,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1635.6,
+       "ok": true,
+       "prompt_tokens": 3590,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1687.0,
+       "ok": true,
+       "prompt_tokens": 3652,
+       "completion_tokens": 22
+      }
+     ],
+     "connect_ms": [
+      332.1
+     ],
+     "resources": {
+      "samples": 115,
+      "agent_rss_mib_peak": 988.9,
+      "agent_rss_mib_mean": 919.8,
+      "agent_cpu_pct_peak": 97.9,
+      "agent_cpu_pct_mean": 12.6,
+      "lms_rss_mib_peak": 3818.9,
+      "lms_rss_mib_mean": 3777.4,
+      "lms_cpu_pct_peak": 152.2,
+      "lms_cpu_pct_mean": 41.3,
+      "sys_avail_mib_min": 6082,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w2",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "Go to the search page http://127.0.0.1:64207/search, search for 'solar cooker', open the top 2 results and give a short summary (one or two sentences each) that names each result's title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": false,
+     "answer": null,
+     "stop_reason": "step_budget",
+     "steps": 20,
+     "tool_calls": 20,
+     "tool_ok": 18,
+     "tool_failed": 2,
+     "error_kinds": {
+      "stale_element": 1,
+      "element_not_found": 1
+     },
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 2,
+     "skipped_needs_approval": [],
+     "llm_ms": 32083.7,
+     "tool_ms": 1982.6,
+     "wall_ms": 34143.8,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 479.7,
+       "llm_ms": 1775.3,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 16.3,
+       "llm_ms": 1037.7,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e4",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 39.3,
+       "llm_ms": 1405.2,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e5"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 227.4,
+       "llm_ms": 1319.5,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.3,
+       "llm_ms": 1227.9,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 225.9,
+       "llm_ms": 1550.6,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.6,
+       "llm_ms": 1522.6,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e1"
+       },
+       "ok": false,
+       "kind": "stale_element",
+       "ms": 15.9,
+       "llm_ms": 1415.3,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 6.1,
+       "llm_ms": 1646.4,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e14"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 213.7,
+       "llm_ms": 1736.7,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 26.0,
+       "llm_ms": 2117.2,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 5.2,
+       "llm_ms": 1298.9,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e20",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 33.8,
+       "llm_ms": 1840.2,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e21"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 210.1,
+       "llm_ms": 1560.8,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.8,
+       "llm_ms": 1378.0,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e27"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 221.7,
+       "llm_ms": 1824.0,
+       "recovered": null
+      },
+      {
+       "step": 17,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.8,
+       "llm_ms": 1683.3,
+       "recovered": null
+      },
+      {
+       "step": 18,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e33"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.2,
+       "llm_ms": 1637.7,
+       "recovered": null
+      },
+      {
+       "step": 19,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 5.8,
+       "llm_ms": 2080.8,
+       "recovered": null
+      },
+      {
+       "step": 20,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e30"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 220.0,
+       "llm_ms": 2025.6,
+       "recovered": null
+      }
+     ],
+     "check": {
+      "success": false,
+      "expected_titles": [
+       "Solar cookers: how they work",
+       "Solar cooker safety"
+      ],
+      "titles_found": []
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1775.3,
+       "ok": true,
+       "prompt_tokens": 2106,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1037.7,
+       "ok": true,
+       "prompt_tokens": 2215,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1405.2,
+       "ok": true,
+       "prompt_tokens": 2346,
+       "completion_tokens": 29
+      },
+      {
+       "ms": 1319.5,
+       "ok": true,
+       "prompt_tokens": 2412,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1227.9,
+       "ok": true,
+       "prompt_tokens": 2433,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1550.6,
+       "ok": true,
+       "prompt_tokens": 2691,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1522.6,
+       "ok": true,
+       "prompt_tokens": 2764,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1415.3,
+       "ok": true,
+       "prompt_tokens": 2748,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1646.4,
+       "ok": true,
+       "prompt_tokens": 2968,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1736.7,
+       "ok": true,
+       "prompt_tokens": 3030,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2117.2,
+       "ok": true,
+       "prompt_tokens": 2902,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1298.9,
+       "ok": true,
+       "prompt_tokens": 2856,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1840.2,
+       "ok": true,
+       "prompt_tokens": 2966,
+       "completion_tokens": 30
+      },
+      {
+       "ms": 1560.8,
+       "ok": true,
+       "prompt_tokens": 3045,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1378.0,
+       "ok": true,
+       "prompt_tokens": 3063,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1824.0,
+       "ok": true,
+       "prompt_tokens": 3324,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1683.3,
+       "ok": true,
+       "prompt_tokens": 3396,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1637.7,
+       "ok": true,
+       "prompt_tokens": 3376,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2080.8,
+       "ok": true,
+       "prompt_tokens": 3590,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2025.6,
+       "ok": true,
+       "prompt_tokens": 3652,
+       "completion_tokens": 22
+      }
+     ],
+     "connect_ms": [
+      320.5
+     ],
+     "resources": {
+      "samples": 123,
+      "agent_rss_mib_peak": 988.9,
+      "agent_rss_mib_mean": 924.4,
+      "agent_cpu_pct_peak": 97.4,
+      "agent_cpu_pct_mean": 11.9,
+      "lms_rss_mib_peak": 3829.2,
+      "lms_rss_mib_mean": 3788.4,
+      "lms_cpu_pct_peak": 142.5,
+      "lms_cpu_pct_mean": 40.8,
+      "sys_avail_mib_min": 6196,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w2",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    }
+   ]
+  },
+  {
+   "condition": {
+    "workflow": "w3",
+    "planner": "llm",
+    "layout": 1,
+    "fault": null,
+    "fault_at": 3,
+    "live": false
+   },
+   "summary": {
+    "n": 3,
+    "task_success": 3,
+    "task_success_rate": 1.0,
+    "tool_calls": 18,
+    "tool_call_success_rate": 1.0,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 3,
+    "actions_mean": 6.0,
+    "steps_mean": 7.0,
+    "wall_ms_median": 12741.0,
+    "wall_ms_max": 14112.4,
+    "llm_ms_median": 11670.8,
+    "tool_ms_median": 1051.1,
+    "recoveries_attempted": 0,
+    "recoveries_succeeded": 0,
+    "recovery_rate": null,
+    "stop_reasons": {
+     "finished": 3
+    },
+    "agent_rss_mib_peak": 963.5,
+    "lms_rss_mib_peak": 3817.6,
+    "agent_cpu_pct_mean": 14.9,
+    "lms_cpu_pct_mean": 36.3
+   },
+   "runs": [
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 11649.4,
+     "tool_ms": 1051.1,
+     "wall_ms": 12719.2,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 539.3,
+       "llm_ms": 1686.0,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 36.7,
+       "llm_ms": 1057.6,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 254.4,
+       "llm_ms": 1461.0,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 11.7,
+       "llm_ms": 1675.8,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e24"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 201.2,
+       "llm_ms": 1705.2,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.8,
+       "llm_ms": 1674.1,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1686.0,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1057.6,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1461.0,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1675.8,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1705.2,
+       "ok": true,
+       "prompt_tokens": 2755,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1674.1,
+       "ok": true,
+       "prompt_tokens": 2822,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2389.7,
+       "ok": true,
+       "prompt_tokens": 2710,
+       "completion_tokens": 45
+      }
+     ],
+     "connect_ms": [
+      372.6
+     ],
+     "resources": {
+      "samples": 47,
+      "agent_rss_mib_peak": 963.5,
+      "agent_rss_mib_mean": 821.5,
+      "agent_cpu_pct_peak": 140.6,
+      "agent_cpu_pct_mean": 15.6,
+      "lms_rss_mib_peak": 3778.1,
+      "lms_rss_mib_mean": 3769.3,
+      "lms_cpu_pct_peak": 148.5,
+      "lms_cpu_pct_mean": 37.3,
+      "sys_avail_mib_min": 6447,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 11670.8,
+     "tool_ms": 1046.3,
+     "wall_ms": 12741.0,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 557.9,
+       "llm_ms": 1669.4,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 21.6,
+       "llm_ms": 1042.4,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 228.4,
+       "llm_ms": 1452.0,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.8,
+       "llm_ms": 1665.7,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e24"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 220.2,
+       "llm_ms": 1708.5,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.4,
+       "llm_ms": 1700.8,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1669.4,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1042.4,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1452.0,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1665.7,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1708.5,
+       "ok": true,
+       "prompt_tokens": 2755,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1700.8,
+       "ok": true,
+       "prompt_tokens": 2822,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2432.0,
+       "ok": true,
+       "prompt_tokens": 2710,
+       "completion_tokens": 45
+      }
+     ],
+     "connect_ms": [
+      332.4
+     ],
+     "resources": {
+      "samples": 46,
+      "agent_rss_mib_peak": 963.3,
+      "agent_rss_mib_mean": 834.5,
+      "agent_cpu_pct_peak": 148.1,
+      "agent_cpu_pct_mean": 14.8,
+      "lms_rss_mib_peak": 3817.6,
+      "lms_rss_mib_mean": 3777.5,
+      "lms_cpu_pct_peak": 114.0,
+      "lms_cpu_pct_mean": 35.5,
+      "sys_avail_mib_min": 6141,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 13036.1,
+     "tool_ms": 1060.0,
+     "wall_ms": 14112.4,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 569.4,
+       "llm_ms": 1685.0,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 21.7,
+       "llm_ms": 1059.9,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 230.0,
+       "llm_ms": 1606.7,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 12.2,
+       "llm_ms": 2002.9,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e24"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 219.9,
+       "llm_ms": 2055.3,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 6.8,
+       "llm_ms": 1983.2,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1685.0,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1059.9,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1606.7,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2002.9,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2055.3,
+       "ok": true,
+       "prompt_tokens": 2755,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1983.2,
+       "ok": true,
+       "prompt_tokens": 2822,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2643.1,
+       "ok": true,
+       "prompt_tokens": 2710,
+       "completion_tokens": 45
+      }
+     ],
+     "connect_ms": [
+      386.7
+     ],
+     "resources": {
+      "samples": 51,
+      "agent_rss_mib_peak": 962.7,
+      "agent_rss_mib_mean": 836.9,
+      "agent_cpu_pct_peak": 167.0,
+      "agent_cpu_pct_mean": 14.3,
+      "lms_rss_mib_peak": 3798.2,
+      "lms_rss_mib_mean": 3785.3,
+      "lms_cpu_pct_peak": 153.8,
+      "lms_cpu_pct_mean": 36.1,
+      "sys_avail_mib_min": 6228,
+      "swap_used_mib_max": 2129
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    }
+   ]
+  },
+  {
+   "condition": {
+    "workflow": "w3",
+    "planner": "llm",
+    "layout": 2,
+    "fault": null,
+    "fault_at": 3,
+    "live": false
+   },
+   "summary": {
+    "n": 3,
+    "task_success": 3,
+    "task_success_rate": 1.0,
+    "tool_calls": 45,
+    "tool_call_success_rate": 1.0,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 0,
+    "actions_mean": 15.0,
+    "steps_mean": 16.0,
+    "wall_ms_median": 31620.0,
+    "wall_ms_max": 37077.7,
+    "llm_ms_median": 30141.0,
+    "tool_ms_median": 1437.1,
+    "recoveries_attempted": 0,
+    "recoveries_succeeded": 0,
+    "recovery_rate": null,
+    "stop_reasons": {
+     "finished": 3
+    },
+    "agent_rss_mib_peak": 983.0,
+    "lms_rss_mib_peak": 3856.1,
+    "agent_cpu_pct_mean": 11.8,
+    "lms_cpu_pct_mean": 32.5
+   },
+   "runs": [
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog?layout=2, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600\nPrice: $58.75\nStock status: In stock (4)\nRating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 16,
+     "tool_calls": 15,
+     "tool_ok": 15,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 29718.2,
+     "tool_ms": 1437.1,
+     "wall_ms": 31198.5,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog?layout=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 420.7,
+       "llm_ms": 1758.5,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 23.1,
+       "llm_ms": 1062.5,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.5,
+       "llm_ms": 1321.4,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 228.3,
+       "llm_ms": 3637.4,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 23.8,
+       "llm_ms": 1580.7,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e25"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 221.8,
+       "llm_ms": 1619.1,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.1,
+       "llm_ms": 1579.8,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 20.4,
+       "llm_ms": 2076.7,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.3,
+       "llm_ms": 1375.1,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e43"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 214.8,
+       "llm_ms": 1724.6,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.0,
+       "llm_ms": 1716.9,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog?page=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 24.7,
+       "llm_ms": 2260.6,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 6.6,
+       "llm_ms": 1420.4,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e60"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 210.8,
+       "llm_ms": 1756.9,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.2,
+       "llm_ms": 1727.5,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600\nPrice: $58.75\nStock status: In stock (4)\nRating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1758.5,
+       "ok": true,
+       "prompt_tokens": 2107,
+       "completion_tokens": 41
+      },
+      {
+       "ms": 1062.5,
+       "ok": true,
+       "prompt_tokens": 2266,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1321.4,
+       "ok": true,
+       "prompt_tokens": 2603,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 3637.4,
+       "ok": true,
+       "prompt_tokens": 2865,
+       "completion_tokens": 62
+      },
+      {
+       "ms": 1580.7,
+       "ok": true,
+       "prompt_tokens": 2691,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1619.1,
+       "ok": true,
+       "prompt_tokens": 2764,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1579.8,
+       "ok": true,
+       "prompt_tokens": 2828,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2076.7,
+       "ok": true,
+       "prompt_tokens": 2747,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1375.1,
+       "ok": true,
+       "prompt_tokens": 2820,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1724.6,
+       "ok": true,
+       "prompt_tokens": 3090,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1716.9,
+       "ok": true,
+       "prompt_tokens": 3160,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2260.6,
+       "ok": true,
+       "prompt_tokens": 3056,
+       "completion_tokens": 41
+      },
+      {
+       "ms": 1420.4,
+       "ok": true,
+       "prompt_tokens": 3132,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1756.9,
+       "ok": true,
+       "prompt_tokens": 3374,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1727.5,
+       "ok": true,
+       "prompt_tokens": 3445,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 3100.1,
+       "ok": true,
+       "prompt_tokens": 3333,
+       "completion_tokens": 60
+      }
+     ],
+     "connect_ms": [
+      282.4
+     ],
+     "resources": {
+      "samples": 113,
+      "agent_rss_mib_peak": 975.9,
+      "agent_rss_mib_mean": 905.9,
+      "agent_cpu_pct_peak": 110.8,
+      "agent_cpu_pct_mean": 11.6,
+      "lms_rss_mib_peak": 3813.3,
+      "lms_rss_mib_mean": 3772.9,
+      "lms_cpu_pct_peak": 130.6,
+      "lms_cpu_pct_mean": 35.7,
+      "sys_avail_mib_min": 6099,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 2,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog?layout=2, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600\nPrice: $58.75\nStock status: In stock (4)\nRating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 16,
+     "tool_calls": 15,
+     "tool_ok": 15,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 30141.0,
+     "tool_ms": 1433.3,
+     "wall_ms": 31620.0,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog?layout=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 454.9,
+       "llm_ms": 1760.0,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.7,
+       "llm_ms": 1063.0,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.5,
+       "llm_ms": 1337.7,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 224.0,
+       "llm_ms": 3672.1,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.9,
+       "llm_ms": 1588.1,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e25"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 199.3,
+       "llm_ms": 1633.1,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.9,
+       "llm_ms": 1605.1,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 23.9,
+       "llm_ms": 2091.8,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.9,
+       "llm_ms": 1401.2,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e43"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 217.2,
+       "llm_ms": 1794.1,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.3,
+       "llm_ms": 1747.2,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog?page=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 25.1,
+       "llm_ms": 2295.4,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 10.5,
+       "llm_ms": 1455.4,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e60"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 203.9,
+       "llm_ms": 1816.1,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.5,
+       "llm_ms": 1761.6,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600\nPrice: $58.75\nStock status: In stock (4)\nRating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1760.0,
+       "ok": true,
+       "prompt_tokens": 2107,
+       "completion_tokens": 41
+      },
+      {
+       "ms": 1063.0,
+       "ok": true,
+       "prompt_tokens": 2266,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1337.7,
+       "ok": true,
+       "prompt_tokens": 2603,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 3672.1,
+       "ok": true,
+       "prompt_tokens": 2865,
+       "completion_tokens": 62
+      },
+      {
+       "ms": 1588.1,
+       "ok": true,
+       "prompt_tokens": 2691,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1633.1,
+       "ok": true,
+       "prompt_tokens": 2764,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1605.1,
+       "ok": true,
+       "prompt_tokens": 2828,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2091.8,
+       "ok": true,
+       "prompt_tokens": 2747,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1401.2,
+       "ok": true,
+       "prompt_tokens": 2820,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1794.1,
+       "ok": true,
+       "prompt_tokens": 3090,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1747.2,
+       "ok": true,
+       "prompt_tokens": 3160,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2295.4,
+       "ok": true,
+       "prompt_tokens": 3056,
+       "completion_tokens": 41
+      },
+      {
+       "ms": 1455.4,
+       "ok": true,
+       "prompt_tokens": 3132,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1816.1,
+       "ok": true,
+       "prompt_tokens": 3374,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1761.6,
+       "ok": true,
+       "prompt_tokens": 3445,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 3119.1,
+       "ok": true,
+       "prompt_tokens": 3333,
+       "completion_tokens": 60
+      }
+     ],
+     "connect_ms": [
+      311.4
+     ],
+     "resources": {
+      "samples": 114,
+      "agent_rss_mib_peak": 981.7,
+      "agent_rss_mib_mean": 909.5,
+      "agent_cpu_pct_peak": 174.9,
+      "agent_cpu_pct_mean": 12.2,
+      "lms_rss_mib_peak": 3841.4,
+      "lms_rss_mib_mean": 3783.3,
+      "lms_cpu_pct_peak": 168.4,
+      "lms_cpu_pct_mean": 32.8,
+      "sys_avail_mib_min": 6132,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 2,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog?layout=2, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600\nPrice: $58.75\nStock status: In stock (4)\nRating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 16,
+     "tool_calls": 15,
+     "tool_ok": 15,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 0,
+     "recoveries_succeeded": 0,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 35590.4,
+     "tool_ms": 1439.2,
+     "wall_ms": 37077.7,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog?layout=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 438.5,
+       "llm_ms": 1931.1,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.0,
+       "llm_ms": 1242.2,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.3,
+       "llm_ms": 1620.6,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 214.6,
+       "llm_ms": 4219.9,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 25.1,
+       "llm_ms": 2046.8,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e25"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 218.6,
+       "llm_ms": 1870.3,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.7,
+       "llm_ms": 1913.8,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 18.6,
+       "llm_ms": 2344.6,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 10.5,
+       "llm_ms": 1876.9,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e43"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 216.0,
+       "llm_ms": 2170.1,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.9,
+       "llm_ms": 1993.4,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog?page=2"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 21.1,
+       "llm_ms": 2565.1,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 10.5,
+       "llm_ms": 1941.9,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e60"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 211.9,
+       "llm_ms": 2243.0,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.9,
+       "llm_ms": 2035.9,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600\nPrice: $58.75\nStock status: In stock (4)\nRating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1931.1,
+       "ok": true,
+       "prompt_tokens": 2107,
+       "completion_tokens": 41
+      },
+      {
+       "ms": 1242.2,
+       "ok": true,
+       "prompt_tokens": 2266,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1620.6,
+       "ok": true,
+       "prompt_tokens": 2603,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 4219.9,
+       "ok": true,
+       "prompt_tokens": 2865,
+       "completion_tokens": 62
+      },
+      {
+       "ms": 2046.8,
+       "ok": true,
+       "prompt_tokens": 2691,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1870.3,
+       "ok": true,
+       "prompt_tokens": 2764,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1913.8,
+       "ok": true,
+       "prompt_tokens": 2828,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2344.6,
+       "ok": true,
+       "prompt_tokens": 2747,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1876.9,
+       "ok": true,
+       "prompt_tokens": 2820,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2170.1,
+       "ok": true,
+       "prompt_tokens": 3090,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1993.4,
+       "ok": true,
+       "prompt_tokens": 3160,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2565.1,
+       "ok": true,
+       "prompt_tokens": 3056,
+       "completion_tokens": 41
+      },
+      {
+       "ms": 1941.9,
+       "ok": true,
+       "prompt_tokens": 3132,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2243.0,
+       "ok": true,
+       "prompt_tokens": 3374,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2035.9,
+       "ok": true,
+       "prompt_tokens": 3445,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 3574.9,
+       "ok": true,
+       "prompt_tokens": 3333,
+       "completion_tokens": 60
+      }
+     ],
+     "connect_ms": [
+      348.2
+     ],
+     "resources": {
+      "samples": 134,
+      "agent_rss_mib_peak": 983.0,
+      "agent_rss_mib_mean": 914.3,
+      "agent_cpu_pct_peak": 168.8,
+      "agent_cpu_pct_mean": 11.5,
+      "lms_rss_mib_peak": 3856.1,
+      "lms_rss_mib_mean": 3788.7,
+      "lms_cpu_pct_peak": 143.8,
+      "lms_cpu_pct_mean": 28.9,
+      "sys_avail_mib_min": 6370,
+      "swap_used_mib_max": 2129
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 2,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    }
+   ]
+  },
+  {
+   "condition": {
+    "workflow": "w3",
+    "planner": "llm",
+    "layout": 1,
+    "fault": "chrome_killed",
+    "fault_at": 4,
+    "live": false
+   },
+   "summary": {
+    "n": 3,
+    "task_success": 3,
+    "task_success_rate": 1.0,
+    "tool_calls": 18,
+    "tool_call_success_rate": 1.0,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 3,
+    "actions_mean": 6.0,
+    "steps_mean": 7.0,
+    "wall_ms_median": 14058.1,
+    "wall_ms_max": 15431.0,
+    "llm_ms_median": 11722.4,
+    "tool_ms_median": 1502.2,
+    "recoveries_attempted": 3,
+    "recoveries_succeeded": 3,
+    "recovery_rate": 1.0,
+    "stop_reasons": {
+     "finished": 3
+    },
+    "agent_rss_mib_peak": 961.2,
+    "lms_rss_mib_peak": 3827.0,
+    "agent_cpu_pct_mean": 17.0,
+    "lms_cpu_pct_mean": 34.8
+   },
+   "runs": [
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b+fault@4",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 11601.7,
+     "tool_ms": 1463.1,
+     "wall_ms": 13890.9,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 547.6,
+       "llm_ms": 1593.5,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 17.1,
+       "llm_ms": 1056.3,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 225.1,
+       "llm_ms": 1474.5,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 430.3,
+       "llm_ms": 1664.1,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 234.9,
+       "llm_ms": 1722.5,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.0,
+       "llm_ms": 1701.7,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1593.5,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1056.3,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1474.5,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1664.1,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1722.5,
+       "ok": true,
+       "prompt_tokens": 2757,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1701.7,
+       "ok": true,
+       "prompt_tokens": 2824,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2389.2,
+       "ok": true,
+       "prompt_tokens": 2710,
+       "completion_tokens": 45
+      }
+     ],
+     "connect_ms": [
+      304.2
+     ],
+     "resources": {
+      "samples": 50,
+      "agent_rss_mib_peak": 956.9,
+      "agent_rss_mib_mean": 709.2,
+      "agent_cpu_pct_peak": 167.1,
+      "agent_cpu_pct_mean": 18.2,
+      "lms_rss_mib_peak": 3813.7,
+      "lms_rss_mib_mean": 3771.8,
+      "lms_cpu_pct_peak": 125.2,
+      "lms_cpu_pct_mean": 37.6,
+      "sys_avail_mib_min": 6423,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": "chrome_killed",
+      "fault_at": 4,
+      "live": false
+     },
+     "fault_fired": true,
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b+fault@4",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 11722.4,
+     "tool_ms": 1505.5,
+     "wall_ms": 14058.1,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 570.2,
+       "llm_ms": 1607.1,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 20.4,
+       "llm_ms": 1053.1,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 227.9,
+       "llm_ms": 1500.2,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 452.0,
+       "llm_ms": 1686.6,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 227.2,
+       "llm_ms": 1741.9,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.9,
+       "llm_ms": 1719.2,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1607.1,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1053.1,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1500.2,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1686.6,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1741.9,
+       "ok": true,
+       "prompt_tokens": 2757,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1719.2,
+       "ok": true,
+       "prompt_tokens": 2824,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2414.2,
+       "ok": true,
+       "prompt_tokens": 2710,
+       "completion_tokens": 45
+      }
+     ],
+     "connect_ms": [
+      329.8
+     ],
+     "resources": {
+      "samples": 51,
+      "agent_rss_mib_peak": 957.0,
+      "agent_rss_mib_mean": 701.7,
+      "agent_cpu_pct_peak": 112.9,
+      "agent_cpu_pct_mean": 17.1,
+      "lms_rss_mib_peak": 3790.2,
+      "lms_rss_mib_mean": 3776.6,
+      "lms_cpu_pct_peak": 137.6,
+      "lms_cpu_pct_mean": 37.3,
+      "sys_avail_mib_min": 6518,
+      "swap_used_mib_max": 2137
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": "chrome_killed",
+      "fault_at": 4,
+      "live": false
+     },
+     "fault_fired": true,
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:64207/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b+fault@4",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 1,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 13087.5,
+     "tool_ms": 1502.2,
+     "wall_ms": 15431.0,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:64207/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 570.4,
+       "llm_ms": 1620.3,
+       "recovered": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 21.8,
+       "llm_ms": 1234.6,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 223.6,
+       "llm_ms": 1817.8,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 426.5,
+       "llm_ms": 1695.2,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 252.1,
+       "llm_ms": 2004.6,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.9,
+       "llm_ms": 2043.2,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1620.3,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37
+      },
+      {
+       "ms": 1234.6,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1817.8,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1695.2,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2004.6,
+       "ok": true,
+       "prompt_tokens": 2757,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2043.2,
+       "ok": true,
+       "prompt_tokens": 2824,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2671.7,
+       "ok": true,
+       "prompt_tokens": 2710,
+       "completion_tokens": 45
+      }
+     ],
+     "connect_ms": [
+      363.1
+     ],
+     "resources": {
+      "samples": 56,
+      "agent_rss_mib_peak": 961.2,
+      "agent_rss_mib_mean": 730.0,
+      "agent_cpu_pct_peak": 119.8,
+      "agent_cpu_pct_mean": 15.7,
+      "lms_rss_mib_peak": 3827.0,
+      "lms_rss_mib_mean": 3780.4,
+      "lms_cpu_pct_peak": 133.9,
+      "lms_cpu_pct_mean": 29.6,
+      "sys_avail_mib_min": 6149,
+      "swap_used_mib_max": 2129
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": "chrome_killed",
+      "fault_at": 4,
+      "live": false
+     },
+     "fault_fired": true,
+     "trial_order": 0
+    }
+   ]
+  }
+ ]
+}

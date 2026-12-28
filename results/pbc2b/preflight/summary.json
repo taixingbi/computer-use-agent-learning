@@ -1,0 +1,73 @@
+{
+ "scenarios": [
+  {
+   "tag": "P0_normal",
+   "inject": null,
+   "abort": null,
+   "stressor_rc": 0,
+   "abort_after_injection_s": null,
+   "watchdog_kill": [],
+   "stressor_events": [
+    "exit"
+   ],
+   "held_max_mb": 448,
+   "orphans": [],
+   "orchestrator_rc": 0,
+   "heartbeat_files_left": []
+  },
+  {
+   "tag": "P1_stressor_death",
+   "inject": "kill_stressor",
+   "held_at_injection_mb": 256,
+   "abort": "stressor exited unexpectedly (rc -9)",
+   "stressor_rc": -9,
+   "abort_after_injection_s": 0.24,
+   "watchdog_kill": [],
+   "stressor_events": [],
+   "held_max_mb": 256,
+   "orphans": [],
+   "orchestrator_rc": 0,
+   "heartbeat_files_left": []
+  },
+  {
+   "tag": "P2_unresponsive",
+   "inject": "stop_stressor",
+   "held_at_injection_mb": 448,
+   "abort": "stressor exited unexpectedly (rc -9)",
+   "stressor_rc": -9,
+   "abort_after_injection_s": 3.45,
+   "watchdog_kill": [
+    "stressor heartbeat stale 3.2 s"
+   ],
+   "stressor_events": [],
+   "held_max_mb": 448,
+   "orphans": [],
+   "orchestrator_rc": 0,
+   "heartbeat_files_left": []
+  },
+  {
+   "tag": "P3_watchdog_death",
+   "inject": "kill_watchdog",
+   "held_at_injection_mb": 448,
+   "abort": "watchdog gone",
+   "stressor_rc": 6,
+   "abort_after_injection_s": 0.26,
+   "watchdog_kill": [],
+   "stressor_events": [
+    "released:watchdog_died",
+    "exit"
+   ],
+   "held_max_mb": 448,
+   "orphans": [],
+   "orchestrator_rc": 0,
+   "heartbeat_files_left": []
+  }
+ ],
+ "pass": {
+  "P0": true,
+  "P1": true,
+  "P2": true,
+  "P3": true
+ },
+ "all_pass": true
+}

@@ -1,0 +1,18 @@
+[2026-12-21T18:13:26] RUN start {"plan": {"order": "AB", "blocks_per_seg": 1, "units": 2, "gap_s": {"A": 3, "B": 6}, "prompt_tokens": 4096, "idle_s": 5, "cool_min_s": 5, "cool_max_s": 10, "max
+[2026-12-21T18:13:26] COOL start {"thermal": 0}
+[2026-12-21T18:13:31] COOL end {"waited_s": 5.000632047653198, "thermal": 0, "nominal": true}
+[2026-12-21T18:13:31] IDLE0 start 
+[2026-12-21T18:13:36] IDLE0 end 
+[2026-12-21T18:13:36] GAP start {"cond": "A", "block": 0, "gap_s": 3}
+[2026-12-21T18:13:39] GAP end {"block": 0}
+[2026-12-21T18:13:39] BLOCK start {"block": 0, "seg": 0, "cond": "A", "session": "T-00A-2181a5", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:13:55] BLOCK end {"block": 0}
+[2026-12-21T18:13:55] GAP start {"cond": "B", "block": 1, "gap_s": 6}
+[2026-12-21T18:14:01] GAP end {"block": 1}
+[2026-12-21T18:14:01] BLOCK start {"block": 1, "seg": 1, "cond": "B", "session": "T-01B-70e748", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:14:16] BLOCK end {"block": 1}
+[2026-12-21T18:14:16] IDLE1 start 
+[2026-12-21T18:14:21] IDLE1 end 
+[2026-12-21T18:14:21] RUN_OK start {"cool_start_nominal": true}
+aligned 8 / 8
+[2026-12-21T18:14:21] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

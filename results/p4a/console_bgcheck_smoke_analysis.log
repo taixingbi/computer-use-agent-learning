@@ -1,0 +1,43 @@
+{
+ "n_rows": 24,
+ "errors": 0,
+ "skipped": 0,
+ "decision": "no practical effect",
+ "primary_probe_ttft": {
+  "n_pairs": 5,
+  "gm_ratio": 1.0051959363139755,
+  "ci95_stratified": [
+   1.0007764635305372,
+   1.0093153546636198
+  ],
+  "ci95_cluster_users_descriptive": null,
+  "per_user": {
+   "k-04": {
+    "n": 5,
+    "gm_ratio": 1.0051959363139755
+   }
+  }
+ },
+ "validity": {
+  "display_asleep_samples": 0,
+  "display_state_unknown_samples": 1,
+  "n_samples": 515,
+  "pressure_max": 1,
+  "swap_growth_mb": 0.0,
+  "alloc_safety_events": [],
+  "alloc_rc": 0,
+  "B_targets_mb": [
+   512,
+   512
+  ],
+  "B_target_clipped_below_1800": true,
+  "power_sources": [
+   "AC Power"
+  ],
+  "power_change": false,
+  "thermal_states": {
+   "0": 514,
+   "None": 1
+  }
+ }
+}

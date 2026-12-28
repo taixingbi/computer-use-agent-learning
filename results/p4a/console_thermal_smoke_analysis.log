@@ -1,0 +1,64 @@
+{
+ "exclusions": {
+  "n_probes": 4,
+  "after_errors": 4,
+  "after_alignment": 4,
+  "after_cached_ge_256": 4,
+  "display_or_power_flagged": 0,
+  "primary_set": 4,
+  "run_valid": true,
+  "cached_probe_examples": []
+ },
+ "completed": true,
+ "stopped": [],
+ "Q1_drift": null,
+ "Q2a_cooling_level": null,
+ "Q2b_gap_recovery": {
+  "G_B_vs_A": null,
+  "ci95": null,
+  "decision": "insufficient data",
+  "recovery_gm_A": null,
+  "recovery_gm_B": 1.0012440008855699,
+  "n_A": 0,
+  "n_B": 1
+ },
+ "Q3_first_of_block": {
+  "F_both": 1.026338971453102,
+  "ci95": [
+   1.0244936999304883,
+   1.028187566594975
+  ],
+  "decision": "absent",
+  "n_blocks": 2,
+  "F_A": 1.028187566594975,
+  "ci95_A": null,
+  "F_B": 1.0244936999304883,
+  "ci95_B": null,
+  "F_switch_blocks": 1.0244936999304883,
+  "F_same_cond_blocks": 1.028187566594975,
+  "F_by_segment": {
+   "0": 1.028187566594975,
+   "1": 1.0244936999304883
+  }
+ },
+ "cache": {
+  "n_aligned": 8,
+  "rt_cached_max": 0,
+  "n_rt_cached_gt0": 0,
+  "p2g_exact": 1.0
+ },
+ "validity": {
+  "display_asleep_samples": 0,
+  "n_samples": 216,
+  "pressure_max": 1,
+  "swap_growth_mb": 0.0,
+  "power_sources": [
+   "AC Power"
+  ],
+  "errors": 0,
+  "skipped": 0,
+  "retries": 0,
+  "bg_footprint_mb_mean": 8366.659659274788,
+  "bg_cpu_pct_mean": null
+ }
+}

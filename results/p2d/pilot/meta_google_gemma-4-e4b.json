@@ -1,0 +1,29 @@
+{
+ "model": "google/gemma-4-e4b",
+ "power_start": {
+  "power_source": "AC Power",
+  "battery_pct": 66,
+  "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+ },
+ "loaded": [
+  "google/gemma-4-e4b"
+ ],
+ "started": "2026-12-16T19:41:26",
+ "conds": {
+  "base": {
+   "system": "You are a personal assistant with memory of past conversations with the user. Answer the question using only the context provided. The current date is {qd}. Be concise. If the context does not contain the information needed, reply exactly: I don't know.",
+   "format": "sessions",
+   "max_tokens": 128
+  },
+  "encourage": {
+   "system": "You are a personal assistant with memory of past conversations with the user. The current date is {qd}. Answer the question using only the context provided. The answer may need to be derived: count or add up items mentioned across sessions, compare dates, or use the most recent value when something changed. Do that work, then give a short final answer. Reply exactly \"I don't know.\" ONLY if the context contains nothing about the thing asked.",
+   "format": "sessions",
+   "max_tokens": 256
+  },
+  "turns": {
+   "system": "You are a personal assistant with memory of past conversations with the user. Answer the question using only the context provided. The current date is {qd}. Be concise. If the context does not contain the information needed, reply exactly: I don't know.",
+   "format": "turns",
+   "max_tokens": 128
+  }
+ }
+}

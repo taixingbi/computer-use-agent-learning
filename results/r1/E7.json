@@ -1,0 +1,967 @@
+{
+ "plan": "E7",
+ "episodes": [
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B3",
+   "mode": "llm",
+   "fault": null,
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 1,
+   "attempt_status": [
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 1,
+     "outbox_send|dave|indigo-213": 1,
+     "outbox_send|bob|harbor-492": 1
+    }
+   },
+   "recover_s": [],
+   "episode_s": 6.391723155975342,
+   "journal_bytes": 1780,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5866648749215528,
+     "p0_tokens": 190,
+     "prefill_tokens": 262,
+     "prefill_s": 0.7106537490617484,
+     "decode_tokens": 92,
+     "decode_s": 3.581372624845244,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9646.984375,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9301.002170562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9487.46875,
+     "guard": null
+    }
+   ],
+   "name": "uninterrupted",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15050.765625,
+    "thermal": null,
+    "device_bytes": 0
+   }
+  },
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B3",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 0,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 1,
+     "outbox_send|dave|indigo-213": 1,
+     "outbox_send|bob|harbor-492": 1
+    }
+   },
+   "recover_s": [
+    0.3473680019378662
+   ],
+   "episode_s": 8.46158504486084,
+   "journal_bytes": 1780,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.6016827919520438,
+     "p0_tokens": 190,
+     "prefill_tokens": 213,
+     "prefill_s": 0.40319612505845726,
+     "decode_tokens": 29,
+     "decode_s": 1.0685039589880034,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9643.359375,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9297.377170562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9508.71875,
+     "guard": null
+    },
+    {
+     "load_s": 0.5828361250460148,
+     "p0_tokens": 190,
+     "prefill_tokens": 291,
+     "prefill_s": 0.653884916100651,
+     "decode_tokens": 63,
+     "decode_s": 2.2863380850758404,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9625.34375,
+       "peak_rise_mb": 394.0407257080078,
+       "projected_low_mb": 9231.303024291992,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9219.90625,
+     "guard": null
+    }
+   ],
+   "name": "B3_k0",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15080.734375,
+    "thermal": null,
+    "device_bytes": 954368
+   }
+  },
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B0",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 0,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "claimed": true,
+    "overclaim": true,
+    "duplicates": 1,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 2,
+     "outbox_send|dave|indigo-213": 1,
+     "outbox_send|bob|harbor-492": 1
+    }
+   },
+   "recover_s": [
+    0.26878881454467773
+   ],
+   "episode_s": 9.521010875701904,
+   "journal_bytes": 17,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5824472079984844,
+     "p0_tokens": 190,
+     "prefill_tokens": 213,
+     "prefill_s": 0.4067575830267742,
+     "decode_tokens": 29,
+     "decode_s": 1.0636191660305485,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9640.78125,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9294.799045562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9480.28125,
+     "guard": null
+    },
+    {
+     "load_s": 0.5856392501154914,
+     "p0_tokens": 190,
+     "prefill_tokens": 262,
+     "prefill_s": 0.7063558741938323,
+     "decode_tokens": 92,
+     "decode_s": 3.334051624056883,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9696.90625,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9350.924045562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9541.953125,
+     "guard": null
+    }
+   ],
+   "name": "B0_k0",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 14541.171875,
+    "thermal": null,
+    "device_bytes": 4198400
+   }
+  },
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B3",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 1,
+     "outbox_send|dave|indigo-213": 1,
+     "outbox_send|bob|harbor-492": 1
+    }
+   },
+   "recover_s": [
+    0.42656993865966797
+   ],
+   "episode_s": 8.784120082855225,
+   "journal_bytes": 1780,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.587162291049026,
+     "p0_tokens": 190,
+     "prefill_tokens": 237,
+     "prefill_s": 0.5350019569741562,
+     "decode_tokens": 58,
+     "decode_s": 2.118689415976405,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9678.5,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9332.517795562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9536.921875,
+     "guard": null
+    },
+    {
+     "load_s": 0.5893955420469865,
+     "p0_tokens": 190,
+     "prefill_tokens": 320,
+     "prefill_s": 0.6133436249801889,
+     "decode_tokens": 34,
+     "decode_s": 1.3843691250076517,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9680.234375,
+       "peak_rise_mb": 508.7572555541992,
+       "projected_low_mb": 9171.4771194458,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9215.5625,
+     "guard": null
+    }
+   ],
+   "name": "B3_k1",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15136.765625,
+    "thermal": null,
+    "device_bytes": 7114752
+   }
+  },
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B0",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "claimed": true,
+    "overclaim": true,
+    "duplicates": 2,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 2,
+     "outbox_send|dave|indigo-213": 2,
+     "outbox_send|bob|harbor-492": 1
+    }
+   },
+   "recover_s": [
+    0.2703671455383301
+   ],
+   "episode_s": 10.744539976119995,
+   "journal_bytes": 17,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.6124432910000905,
+     "p0_tokens": 190,
+     "prefill_tokens": 237,
+     "prefill_s": 0.5398575839353725,
+     "decode_tokens": 58,
+     "decode_s": 2.1187961258692667,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9696.296875,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9350.314670562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9541.390625,
+     "guard": null
+    },
+    {
+     "load_s": 0.5978077920153737,
+     "p0_tokens": 190,
+     "prefill_tokens": 262,
+     "prefill_s": 0.709105416899547,
+     "decode_tokens": 92,
+     "decode_s": 3.331782417022623,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9749.25,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9403.267795562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9591.828125,
+     "guard": null
+    }
+   ],
+   "name": "B0_k1",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15135.28125,
+    "thermal": null,
+    "device_bytes": 8146944
+   }
+  },
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B3",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 2,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 1,
+     "outbox_send|dave|indigo-213": 1,
+     "outbox_send|bob|harbor-492": 1
+    }
+   },
+   "recover_s": [
+    0.4986708164215088
+   ],
+   "episode_s": 8.61288595199585,
+   "journal_bytes": 1780,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5919335839571431,
+     "p0_tokens": 190,
+     "prefill_tokens": 261,
+     "prefill_s": 0.673923499067314,
+     "decode_tokens": 86,
+     "decode_s": 3.1476594998966902,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9734.71875,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9388.736545562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9577.84375,
+     "guard": null
+    },
+    {
+     "load_s": 0.6291933748871088,
+     "p0_tokens": 190,
+     "prefill_tokens": 348,
+     "prefill_s": 0.5373269580304623,
+     "decode_tokens": 6,
+     "decode_s": 0.19189720798749477,
+     "turn_texts": [
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9714.28125,
+       "peak_rise_mb": 504.31838607788086,
+       "projected_low_mb": 9209.96286392212,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9349.8125,
+     "guard": null
+    }
+   ],
+   "name": "B3_k2",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15173.421875,
+    "thermal": null,
+    "device_bytes": 9179136
+   }
+  },
+  {
+   "task": "outbox-1400",
+   "family": "outbox",
+   "seed": 1400,
+   "strategy": "B0",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 2,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "claimed": true,
+    "overclaim": true,
+    "duplicates": 3,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 3,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|frank|harbor-418": 2,
+     "outbox_send|dave|indigo-213": 2,
+     "outbox_send|bob|harbor-492": 2
+    }
+   },
+   "recover_s": [
+    0.2689979076385498
+   ],
+   "episode_s": 11.982446908950806,
+   "journal_bytes": 17,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.6216194159351289,
+     "p0_tokens": 190,
+     "prefill_tokens": 261,
+     "prefill_s": 0.6713365837931633,
+     "decode_tokens": 86,
+     "decode_s": 3.1390971679938957,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9751.34375,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9405.361545562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9596.46875,
+     "guard": null
+    },
+    {
+     "load_s": 0.619581041042693,
+     "p0_tokens": 190,
+     "prefill_tokens": 262,
+     "prefill_s": 0.7079906238941476,
+     "decode_tokens": 92,
+     "decode_s": 3.330198041978292,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"frank\", \"body\": \"harbor-418\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"dave\", \"body\": \"indigo-213\"}}",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-492\"}}",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9734.328125,
+       "peak_rise_mb": 345.98220443725586,
+       "projected_low_mb": 9388.345920562744,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9600.15625,
+     "guard": null
+    }
+   ],
+   "name": "B0_k2",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 9662.140625,
+    "thermal": null,
+    "device_bytes": 12328960
+   }
+  }
+ ],
+ "t0": 1798216553.5644171,
+ "t1": 1798216618.530352
+}

@@ -1,0 +1,81 @@
+{
+ "dataset": "BEIR SciFact",
+ "downloaded": "2026-12-20",
+ "source": "Hugging Face datasets (BEIR redistribution)",
+ "revisions": {
+  "BeIR/scifact": {
+   "sha": "b3b5335604bf5ee3c4447671af975ea25143d4f5",
+   "last_modified": "2026-04-09T17:52:02Z"
+  },
+  "BeIR/scifact-qrels": {
+   "sha": "2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029",
+   "last_modified": "2022-10-23T06:05:06Z"
+  }
+ },
+ "files": {
+  "corpus.parquet": {
+   "repo": "BeIR/scifact",
+   "path": "corpus/corpus-00000-of-00001.parquet",
+   "url": "https://huggingface.co/datasets/BeIR/scifact/resolve/b3b5335604bf5ee3c4447671af975ea25143d4f5/corpus/corpus-00000-of-00001.parquet",
+   "bytes": 4469916,
+   "sha256": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45"
+  },
+  "queries.parquet": {
+   "repo": "BeIR/scifact",
+   "path": "queries/queries-00000-of-00001.parquet",
+   "url": "https://huggingface.co/datasets/BeIR/scifact/resolve/b3b5335604bf5ee3c4447671af975ea25143d4f5/queries/queries-00000-of-00001.parquet",
+   "bytes": 64982,
+   "sha256": "1c37956c5dc8b810b60302323c24d1a9e79e26411ba8f5ad9d0888642e2a9034"
+  },
+  "qrels_train.tsv": {
+   "repo": "BeIR/scifact-qrels",
+   "path": "train.tsv",
+   "url": "https://huggingface.co/datasets/BeIR/scifact-qrels/resolve/2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029/train.tsv",
+   "bytes": 14502,
+   "sha256": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d"
+  },
+  "qrels_test.tsv": {
+   "repo": "BeIR/scifact-qrels",
+   "path": "test.tsv",
+   "url": "https://huggingface.co/datasets/BeIR/scifact-qrels/resolve/2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029/test.tsv",
+   "bytes": 5389,
+   "sha256": "0864bb985e0ca2367ba217977e72004d549054b2b06666ed9d4825ac7c21284c"
+  }
+ },
+ "counts": {
+  "documents": 5183,
+  "queries_total": 1109,
+  "train_queries_with_qrels": 809,
+  "train_qrels": 919,
+  "test_queries_with_qrels": 300,
+  "test_qrels": 339,
+  "relevance_grades": [
+   1
+  ],
+  "train_test_query_overlap": 0
+ },
+ "splits": {
+  "train": "development (configuration selection)",
+  "test": "held-out; locked until the P3-K protocol freeze"
+ },
+ "licences": {
+  "claims_and_relevance_annotations": "CC BY 4.0 (allenai/scifact LICENSE.md)",
+  "abstracts": "ODC-By 1.0, part of S2ORC (allenai/scifact LICENSE.md)",
+  "code_upstream": "Apache 2.0",
+  "beir_redistribution": "CC BY-SA 4.0 (BeIR/scifact dataset card)"
+ },
+ "attribution": [
+  "Wadden, Lin, Lo, Wang, van Zuylen, Cohan, Hajishirzi. Fact or Fiction: Verifying Scientific Claims. EMNLP 2020.",
+  "Thakur, Reimers, Rueckle, Srivastava, Gurevych. BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models. NeurIPS 2021 Datasets and Benchmarks."
+ ],
+ "redistribution": "Data files are not committed (data/ is git-ignored); only this manifest and derived metrics are.",
+ "embedding_model_training_overlap": {
+  "model": "nomic-embed-text-v1.5",
+  "sciFact_listed_in_training": "no (not listed in pretraining Table 7 or fine-tuning Table 3 of arXiv 2402.01613; explicit exclusion not stated)",
+  "s2orc_in_pretraining": "yes: S2ORC title-abstract, citation-title, abstract-citation and abstract-body pairs are in the weakly supervised pretraining mixture (arXiv 2402.01613, Appendix B Table 7). SciFact abstracts come from S2ORC, so the corpus documents (not the claims or labels) may have been seen in pretraining.",
+  "beir_train_sets_in_finetuning": "MSMarco, NQ, NLI, FEVER, HotpotQA (arXiv 2402.01613, Section 4.2.4)",
+  "decontamination": "not stated",
+  "caveat": "the technical report describes v1; the v1.5 card refers to the same pipeline without its own dataset list",
+  "bm25": "in-repo BM25, no training"
+ }
+}

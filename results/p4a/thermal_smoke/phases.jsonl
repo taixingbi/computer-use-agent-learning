@@ -1,0 +1,17 @@
+{"t": 1797894806.59852, "time": "2026-12-21T18:13:26", "phase": "RUN", "kind": "start", "plan": {"order": "AB", "blocks_per_seg": 1, "units": 2, "gap_s": {"A": 3, "B": 6}, "prompt_tokens": 4096, "idle_s": 5, "cool_min_s": 5, "cool_max_s": 10, "max_elapsed_s": 600, "out": "thermal_smoke"}, "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}, "display_asleep": false}
+{"t": 1797894806.611546, "time": "2026-12-21T18:13:26", "phase": "COOL", "kind": "start", "thermal": 0}
+{"t": 1797894811.612211, "time": "2026-12-21T18:13:31", "phase": "COOL", "kind": "end", "waited_s": 5.000632047653198, "thermal": 0, "nominal": true}
+{"t": 1797894811.6123579, "time": "2026-12-21T18:13:31", "phase": "IDLE0", "kind": "start"}
+{"t": 1797894816.622414, "time": "2026-12-21T18:13:36", "phase": "IDLE0", "kind": "end"}
+{"t": 1797894816.6225579, "time": "2026-12-21T18:13:36", "phase": "GAP", "kind": "start", "cond": "A", "block": 0, "gap_s": 3}
+{"t": 1797894819.63264, "time": "2026-12-21T18:13:39", "phase": "GAP", "kind": "end", "block": 0}
+{"t": 1797894819.633237, "time": "2026-12-21T18:13:39", "phase": "BLOCK", "kind": "start", "block": 0, "seg": 0, "cond": "A", "session": "T-00A-2181a5", "thermal": 0, "display_asleep": false}
+{"t": 1797894835.072056, "time": "2026-12-21T18:13:55", "phase": "BLOCK", "kind": "end", "block": 0}
+{"t": 1797894835.0725372, "time": "2026-12-21T18:13:55", "phase": "GAP", "kind": "start", "cond": "B", "block": 1, "gap_s": 6}
+{"t": 1797894841.0789602, "time": "2026-12-21T18:14:01", "phase": "GAP", "kind": "end", "block": 1}
+{"t": 1797894841.0794592, "time": "2026-12-21T18:14:01", "phase": "BLOCK", "kind": "start", "block": 1, "seg": 1, "cond": "B", "session": "T-01B-70e748", "thermal": 0, "display_asleep": false}
+{"t": 1797894856.611648, "time": "2026-12-21T18:14:16", "phase": "BLOCK", "kind": "end", "block": 1}
+{"t": 1797894856.614927, "time": "2026-12-21T18:14:16", "phase": "IDLE1", "kind": "start"}
+{"t": 1797894861.6240482, "time": "2026-12-21T18:14:21", "phase": "IDLE1", "kind": "end"}
+{"t": 1797894861.624249, "time": "2026-12-21T18:14:21", "phase": "RUN_OK", "kind": "start", "cool_start_nominal": true}
+{"t": 1797894861.7152488, "time": "2026-12-21T18:14:21", "phase": "RUN", "kind": "end", "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

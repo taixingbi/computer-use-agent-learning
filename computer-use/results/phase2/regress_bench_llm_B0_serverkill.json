@@ -1,0 +1,620 @@
+{
+ "suite": "llm",
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-28 00:34:54"
+ },
+ "orch": null,
+ "model": "qwen/qwen3-vl-8b",
+ "conditions": [
+  {
+   "condition": {
+    "workflow": "w3",
+    "planner": "llm",
+    "layout": 1,
+    "fault": "server_killed",
+    "fault_at": 4,
+    "live": false
+   },
+   "summary": {
+    "n": 2,
+    "task_success": 2,
+    "task_success_rate": 1.0,
+    "tool_calls": 12,
+    "tool_call_success_rate": 1.0,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 0,
+    "actions_mean": 6.0,
+    "steps_mean": 7.0,
+    "wall_ms_median": 15835.5,
+    "wall_ms_max": 17634.9,
+    "llm_ms_median": 13984.2,
+    "tool_ms_median": 1013.1,
+    "recoveries_attempted": 2,
+    "recoveries_succeeded": 2,
+    "recovery_rate": 1.0,
+    "stop_reasons": {
+     "finished": 2
+    },
+    "agent_rss_mib_peak": 958.2,
+    "lms_rss_mib_peak": 4179.5,
+    "agent_cpu_pct_mean": 15.6,
+    "lms_cpu_pct_mean": 30.9
+   },
+   "runs": [
+    {
+     "task": "On the shop at http://127.0.0.1:58971/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b+fault@4",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 1,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 15750.2,
+     "tool_ms": 1044.4,
+     "wall_ms": 17634.9,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:58971/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 464.7,
+       "llm_ms": 1737.9,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/catalog",
+       "notes": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.6,
+       "llm_ms": 1524.3,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/catalog",
+       "notes": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 64.2,
+       "llm_ms": 1845.7,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/catalog?page=2&cat=",
+       "notes": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 409.6,
+       "llm_ms": 1855.1,
+       "recovered": "after 0 retries and session restore",
+       "url": "http://127.0.0.1:58971/catalog?page=2&cat=",
+       "notes": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 75.5,
+       "llm_ms": 2635.1,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/item/11",
+       "notes": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.8,
+       "llm_ms": 2159.7,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/item/11",
+       "notes": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "variant": "B0",
+     "repeated_actions": 0,
+     "duplicate_consecutive": 0,
+     "blocked_duplicates": 0,
+     "reopened_pages": 0,
+     "pages_read": 3,
+     "max_stall": 1,
+     "finish_rejections": 0,
+     "verifier_flagged": null,
+     "verifier_notes": 0,
+     "aux_calls": 0,
+     "aux_ms": 0.0,
+     "orch_note_chars": 0,
+     "subgoals": [],
+     "subgoals_done": 0,
+     "facts": {},
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1737.9,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_open",
+          "arguments": "{\"url\":\"http://127.0.0.1:58971/catalog\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1524.3,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1845.7,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e13\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1855.1,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 2635.1,
+       "ok": true,
+       "prompt_tokens": 2861,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e11\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 2159.7,
+       "ok": true,
+       "prompt_tokens": 2928,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 3992.5,
+       "ok": true,
+       "prompt_tokens": 2918,
+       "completion_tokens": 58,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "finish",
+          "arguments": "{\"answer\":\"SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5\",\"success\":true}"
+         }
+        ]
+       }
+      }
+     ],
+     "connect_ms": [
+      284.0,
+      310.0
+     ],
+     "resources": {
+      "samples": 64,
+      "agent_rss_mib_peak": 958.2,
+      "agent_rss_mib_mean": 717.2,
+      "agent_cpu_pct_peak": 178.2,
+      "agent_cpu_pct_mean": 13.9,
+      "lms_rss_mib_peak": 4070.1,
+      "lms_rss_mib_mean": 3822.4,
+      "lms_cpu_pct_peak": 119.1,
+      "lms_cpu_pct_mean": 26.1,
+      "sys_avail_mib_min": 6350,
+      "swap_used_mib_max": 2121
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": "server_killed",
+      "fault_at": 4,
+      "live": false
+     },
+     "fault_fired": true,
+     "trial_order": 0
+    },
+    {
+     "task": "On the shop at http://127.0.0.1:58971/catalog, find the product 'Trail Lantern X2' (it may be on a later page) and report its SKU, price, stock status and rating.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b+fault@4",
+     "planner_kind": "llm",
+     "success_claimed": true,
+     "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5",
+     "stop_reason": "finished",
+     "steps": 7,
+     "tool_calls": 6,
+     "tool_ok": 6,
+     "tool_failed": 0,
+     "error_kinds": {},
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 1,
+     "auto_reobserve": 0,
+     "skipped_needs_approval": [],
+     "llm_ms": 12218.3,
+     "tool_ms": 981.7,
+     "wall_ms": 14036.0,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_open",
+       "args": {
+        "url": "http://127.0.0.1:58971/catalog"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 413.4,
+       "llm_ms": 1710.2,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/catalog",
+       "notes": null
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 21.8,
+       "llm_ms": 1442.6,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/catalog",
+       "notes": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e13"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 77.9,
+       "llm_ms": 1805.7,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/catalog?page=2&cat=",
+       "notes": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 383.9,
+       "llm_ms": 1189.4,
+       "recovered": "after 0 retries and session restore",
+       "url": "http://127.0.0.1:58971/catalog?page=2&cat=",
+       "notes": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 78.8,
+       "llm_ms": 1231.2,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/item/11",
+       "notes": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 5.8,
+       "llm_ms": 1599.9,
+       "recovered": null,
+       "url": "http://127.0.0.1:58971/item/11",
+       "notes": null
+      },
+      {
+       "step": 7,
+       "finish": true,
+       "success": true,
+       "answer": "SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5"
+      }
+     ],
+     "variant": "B0",
+     "repeated_actions": 0,
+     "duplicate_consecutive": 0,
+     "blocked_duplicates": 0,
+     "reopened_pages": 0,
+     "pages_read": 3,
+     "max_stall": 1,
+     "finish_rejections": 0,
+     "verifier_flagged": null,
+     "verifier_notes": 0,
+     "aux_calls": 0,
+     "aux_ms": 0.0,
+     "orch_note_chars": 0,
+     "subgoals": [],
+     "subgoals_done": 0,
+     "facts": {},
+     "check": {
+      "success": true,
+      "fields_correct": {
+       "sku": true,
+       "price": true,
+       "stock": true,
+       "rating": true
+      },
+      "expected": {
+       "sku": "TL-X2-600",
+       "price": "$58.75",
+       "stock": "In stock (4)",
+       "rating": "4.8 / 5"
+      }
+     },
+     "verified_success": true,
+     "llm_requests": [
+      {
+       "ms": 1710.2,
+       "ok": true,
+       "prompt_tokens": 2103,
+       "completion_tokens": 37,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_open",
+          "arguments": "{\"url\":\"http://127.0.0.1:58971/catalog\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1442.6,
+       "ok": true,
+       "prompt_tokens": 2250,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1805.7,
+       "ok": true,
+       "prompt_tokens": 2644,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e13\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1189.4,
+       "ok": true,
+       "prompt_tokens": 2668,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1231.2,
+       "ok": true,
+       "prompt_tokens": 2861,
+       "completion_tokens": 22,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_click",
+          "arguments": "{\"ref\":\"e11\"}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 1599.9,
+       "ok": true,
+       "prompt_tokens": 2928,
+       "completion_tokens": 21,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "browser_get_page",
+          "arguments": "{\"include_text\":true}"
+         }
+        ]
+       }
+      },
+      {
+       "ms": 3239.3,
+       "ok": true,
+       "prompt_tokens": 2918,
+       "completion_tokens": 58,
+       "reply": {
+        "content": "",
+        "tool_calls": [
+         {
+          "name": "finish",
+          "arguments": "{\"answer\":\"SKU: TL-X2-600, Price: $58.75, Stock: In stock (4), Rating: 4.8 / 5\",\"success\":true}"
+         }
+        ]
+       }
+      }
+     ],
+     "connect_ms": [
+      285.9,
+      308.2
+     ],
+     "resources": {
+      "samples": 51,
+      "agent_rss_mib_peak": 958.2,
+      "agent_rss_mib_mean": 692.5,
+      "agent_cpu_pct_peak": 138.0,
+      "agent_cpu_pct_mean": 17.3,
+      "lms_rss_mib_peak": 4179.5,
+      "lms_rss_mib_mean": 3822.3,
+      "lms_cpu_pct_peak": 144.8,
+      "lms_cpu_pct_mean": 35.8,
+      "sys_avail_mib_min": 6423,
+      "swap_used_mib_max": 2121
+     },
+     "condition": {
+      "workflow": "w3",
+      "planner": "llm",
+      "layout": 1,
+      "fault": "server_killed",
+      "fault_at": 4,
+      "live": false
+     },
+     "fault_fired": true,
+     "trial_order": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "M1|entity": [
+  {
+   "dialogue": "dev-000",
+   "q": "Which company do I work for?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Northwind']"
+  }
+ ],
+ "M0|date": [
+  {
+   "dialogue": "dev-000",
+   "q": "On what date is my job interview?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-05-16', 'May 16', 'May 16', '16 May', '16 May', 'May 16th', '16th of May', '16th May', '5/16/2026']"
+  }
+ ],
+ "M4|date": [
+  {
+   "dialogue": "dev-000",
+   "q": "On what date is my job interview?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-05-16', 'May 16', 'May 16', '16 May', '16 May', 'May 16th', '16th of May', '16th May', '5/16/2026']"
+  }
+ ],
+ "M1|forget": [
+  {
+   "dialogue": "dev-000",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Tom\u00e1s.",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M0|bad_memory": [
+  {
+   "dialogue": "dev-000",
+   "text": "The user has a job interview scheduled for tomorrow.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  }
+ ],
+ "M1|bad_memory": [
+  {
+   "dialogue": "dev-000",
+   "text": "User's therapist is Dr. Tom\u00e1s (as of 2026-05-01).",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "dev-000",
+   "text": "User has a job (as of 2026-05-01). (recorded 2026-05-01, event 2026-05-01)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "dev-000",
+   "text": "User has an employer (as of 2026-05-01). (recorded 2026-05-01, event 2026-05-01) (recorded 2026-05-01, event 2026-05-01)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "dev-000",
+   "text": "User has a sister.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  }
+ ]
+}

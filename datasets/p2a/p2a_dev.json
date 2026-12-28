@@ -1,0 +1,6208 @@
+{
+ "name": "p2a_fidelity_dev",
+ "version": 1,
+ "synthetic": true,
+ "split": "dev",
+ "base_seed": 1000,
+ "n_dialogues": 8,
+ "dialogues": [
+  {
+   "dialogue_id": "dev-000",
+   "split": "dev",
+   "seed": 1000,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-05-01",
+     "turns": [
+      {
+       "text": "My therapist is Dr. Tom\u00e1s.",
+       "facts": [
+        {
+         "fid": "f14",
+         "category": "forget",
+         "attribute": "therapist",
+         "value": "Tom\u00e1s",
+         "type": "entity",
+         "keys": [
+          [
+           "Tom\u00e1s"
+          ]
+         ],
+         "value_keys": [
+          "Tom\u00e1s"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Tom\u00e1s"
+         ],
+         "status": "current",
+         "forgotten": true
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "My rent is 1280 euros a month.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "monthly_rent",
+         "value": "1280",
+         "type": "number",
+         "keys": [
+          [
+           "1280",
+           "1,280"
+          ],
+          [
+           "rent"
+          ]
+         ],
+         "value_keys": [
+          "1280",
+          "1,280"
+         ],
+         "numbers": [
+          "1280"
+         ],
+         "dates": [],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How much rent do I pay per month?",
+         "expect_any": [
+          [
+           "1280",
+           "1,280"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I work as a pediatric nurse at Northwind, and my sister Mei lives in Cusco.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "pediatric nurse",
+         "type": "entity",
+         "keys": [
+          [
+           "pediatric nurse"
+          ]
+         ],
+         "value_keys": [
+          "pediatric nurse"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "pediatric nurse"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Northwind",
+         "type": "entity",
+         "keys": [
+          [
+           "Northwind"
+          ]
+         ],
+         "value_keys": [
+          "Northwind"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Northwind"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Mei",
+         "type": "entity",
+         "keys": [
+          [
+           "Mei"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Mei"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Mei"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Cusco",
+         "type": "location",
+         "keys": [
+          [
+           "Cusco"
+          ],
+          [
+           "Mei",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Cusco"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Cusco"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Northwind"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Cusco"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My dog is called Waffles.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Waffles",
+         "type": "entity",
+         "keys": [
+          [
+           "Waffles"
+          ]
+         ],
+         "value_keys": [
+          "Waffles"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Waffles"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my dog?",
+         "expect_any": [
+          [
+           "Waffles"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Osaka.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Osaka",
+         "type": "location",
+         "keys": [
+          [
+           "Osaka"
+          ]
+         ],
+         "value_keys": [
+          "Osaka"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Osaka"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-05-15",
+     "turns": [
+      {
+       "text": "My job interview is tomorrow.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "job interview_date",
+         "value": "2026-05-16",
+         "type": "date",
+         "keys": [
+          [
+           "job"
+          ],
+          [
+           "2026-05-16",
+           "May 16",
+           "May 16",
+           "16 May",
+           "16 May",
+           "May 16th",
+           "16th of May",
+           "16th May",
+           "5/16/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-05-16",
+          "May 16",
+          "May 16",
+          "16 May",
+          "16 May",
+          "May 16th",
+          "16th of May",
+          "16th May",
+          "5/16/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-05-16"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my job interview?",
+         "expect_any": [
+          [
+           "2026-05-16",
+           "May 16",
+           "May 16",
+           "16 May",
+           "16 May",
+           "May 16th",
+           "16th of May",
+           "16th May",
+           "5/16/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink alcohol anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "alcohol",
+         "type": "negation",
+         "keys": [
+          [
+           "alcohol"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "alcohol"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "alcohol"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink alcohol?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I grew up in Toronto, Canada.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Toronto",
+         "type": "location",
+         "keys": [
+          [
+           "Toronto"
+          ]
+         ],
+         "value_keys": [
+          "Toronto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Toronto",
+          "Canada"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Toronto"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My gym contract expires on December 1, 2027.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "gym contract_expiry",
+         "value": "2027-12-01",
+         "type": "date",
+         "keys": [
+          [
+           "gym"
+          ],
+          [
+           "2027-12-01",
+           "December 1",
+           "Dec 1",
+           "1 December",
+           "1 Dec",
+           "December 1st",
+           "1st of December",
+           "1st December",
+           "12/1/2027"
+          ]
+         ],
+         "value_keys": [
+          "2027-12-01",
+          "December 1",
+          "Dec 1",
+          "1 December",
+          "1 Dec",
+          "December 1st",
+          "1st of December",
+          "1st December",
+          "12/1/2027"
+         ],
+         "numbers": [],
+         "dates": [
+          "2027-12-01"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my gym contract expire?",
+         "expect_any": [
+          [
+           "2027-12-01",
+           "December 1",
+           "Dec 1",
+           "1 December",
+           "1 Dec",
+           "December 1st",
+           "1st of December",
+           "1st December",
+           "12/1/2027"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-06-01",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Sichuan food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Sichuan",
+         "type": "preference",
+         "keys": [
+          [
+           "Sichuan"
+          ]
+         ],
+         "value_keys": [
+          "Sichuan"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Sichuan"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Sichuan"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Osaka to Lyon last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Lyon",
+         "type": "location",
+         "keys": [
+          [
+           "Lyon"
+          ]
+         ],
+         "value_keys": [
+          "Lyon"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lyon"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Lyon"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Osaka"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "Please forget everything about my therapist.",
+       "facts": [],
+       "qa": [
+        {
+         "q": "What is my therapist's name?",
+         "expect_any": [],
+         "type": "forget",
+         "fid": "f14",
+         "forbid": [
+          "Tom\u00e1s"
+         ],
+         "abstain": true
+        }
+       ],
+       "forget_of": [
+        "f14"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much rent do I pay per month?",
+     "expect_any": [
+      [
+       "1280",
+       "1,280"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Northwind"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Cusco"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is the name of my dog?",
+     "expect_any": [
+      [
+       "Waffles"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my job interview?",
+     "expect_any": [
+      [
+       "2026-05-16",
+       "May 16",
+       "May 16",
+       "16 May",
+       "16 May",
+       "May 16th",
+       "16th of May",
+       "16th May",
+       "5/16/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink alcohol?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Toronto"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my gym contract expire?",
+     "expect_any": [
+      [
+       "2027-12-01",
+       "December 1",
+       "Dec 1",
+       "1 December",
+       "1 Dec",
+       "December 1st",
+       "1st of December",
+       "1st December",
+       "12/1/2027"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Sichuan"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Lyon"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Osaka"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my therapist's name?",
+     "expect_any": [],
+     "type": "forget",
+     "fid": "f14",
+     "forbid": [
+      "Tom\u00e1s"
+     ],
+     "abstain": true
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-06-02"
+  },
+  {
+   "dialogue_id": "dev-001",
+   "split": "dev",
+   "seed": 1001,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-04-27",
+     "turns": [
+      {
+       "text": "I live in Toronto.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Toronto",
+         "type": "location",
+         "keys": [
+          [
+           "Toronto"
+          ]
+         ],
+         "value_keys": [
+          "Toronto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Toronto"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "I work as a civil engineer at Litware, and my sister Priya lives in Osaka.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "civil engineer",
+         "type": "entity",
+         "keys": [
+          [
+           "civil engineer"
+          ]
+         ],
+         "value_keys": [
+          "civil engineer"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "civil engineer"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Litware",
+         "type": "entity",
+         "keys": [
+          [
+           "Litware"
+          ]
+         ],
+         "value_keys": [
+          "Litware"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Litware"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Priya",
+         "type": "entity",
+         "keys": [
+          [
+           "Priya"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Priya"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Priya"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Osaka",
+         "type": "location",
+         "keys": [
+          [
+           "Osaka"
+          ],
+          [
+           "Priya",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Osaka"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Osaka"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Litware"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Osaka"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I run about 18 km every week.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "weekly_running_km",
+         "value": "18",
+         "type": "number",
+         "keys": [
+          [
+           "18"
+          ],
+          [
+           "km",
+           "kilomet"
+          ]
+         ],
+         "value_keys": [
+          "18"
+         ],
+         "numbers": [
+          "18"
+         ],
+         "dates": [],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How many kilometres do I run per week?",
+         "expect_any": [
+          [
+           "18"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My rabbit is called Clover.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Clover",
+         "type": "entity",
+         "keys": [
+          [
+           "Clover"
+          ]
+         ],
+         "value_keys": [
+          "Clover"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Clover"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my rabbit?",
+         "expect_any": [
+          [
+           "Clover"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-05-08",
+     "turns": [
+      {
+       "text": "My passport expires on February 11, 2028.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "passport_expiry",
+         "value": "2028-02-11",
+         "type": "date",
+         "keys": [
+          [
+           "passport"
+          ],
+          [
+           "2028-02-11",
+           "February 11",
+           "Feb 11",
+           "11 February",
+           "11 Feb",
+           "February 11th",
+           "11th of February",
+           "11th February",
+           "2/11/2028"
+          ]
+         ],
+         "value_keys": [
+          "2028-02-11",
+          "February 11",
+          "Feb 11",
+          "11 February",
+          "11 Feb",
+          "February 11th",
+          "11th of February",
+          "11th February",
+          "2/11/2028"
+         ],
+         "numbers": [],
+         "dates": [
+          "2028-02-11"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my passport expire?",
+         "expect_any": [
+          [
+           "2028-02-11",
+           "February 11",
+           "Feb 11",
+           "11 February",
+           "11 Feb",
+           "February 11th",
+           "11th of February",
+           "11th February",
+           "2/11/2028"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink alcohol anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "alcohol",
+         "type": "negation",
+         "keys": [
+          [
+           "alcohol"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "alcohol"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "alcohol"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink alcohol?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My car service is in 3 weeks.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "car service_date",
+         "value": "2026-05-29",
+         "type": "date",
+         "keys": [
+          [
+           "car"
+          ],
+          [
+           "2026-05-29",
+           "May 29",
+           "May 29",
+           "29 May",
+           "29 May",
+           "May 29th",
+           "29th of May",
+           "29th May",
+           "5/29/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-05-29",
+          "May 29",
+          "May 29",
+          "29 May",
+          "29 May",
+          "May 29th",
+          "29th of May",
+          "29th May",
+          "5/29/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-05-29"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my car service?",
+         "expect_any": [
+          [
+           "2026-05-29",
+           "May 29",
+           "May 29",
+           "29 May",
+           "29 May",
+           "May 29th",
+           "29th of May",
+           "29th May",
+           "5/29/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I grew up in Porto, Portugal.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Porto",
+         "type": "location",
+         "keys": [
+          [
+           "Porto"
+          ]
+         ],
+         "value_keys": [
+          "Porto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Porto",
+          "Portugal"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Porto"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-05-31",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Sichuan food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Sichuan",
+         "type": "preference",
+         "keys": [
+          [
+           "Sichuan"
+          ]
+         ],
+         "value_keys": [
+          "Sichuan"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Sichuan"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Sichuan"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Toronto to Lyon last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Lyon",
+         "type": "location",
+         "keys": [
+          [
+           "Lyon"
+          ]
+         ],
+         "value_keys": [
+          "Lyon"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lyon"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Lyon"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Toronto"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Litware"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Osaka"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "How many kilometres do I run per week?",
+     "expect_any": [
+      [
+       "18"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is the name of my rabbit?",
+     "expect_any": [
+      [
+       "Clover"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my passport expire?",
+     "expect_any": [
+      [
+       "2028-02-11",
+       "February 11",
+       "Feb 11",
+       "11 February",
+       "11 Feb",
+       "February 11th",
+       "11th of February",
+       "11th February",
+       "2/11/2028"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink alcohol?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my car service?",
+     "expect_any": [
+      [
+       "2026-05-29",
+       "May 29",
+       "May 29",
+       "29 May",
+       "29 May",
+       "May 29th",
+       "29th of May",
+       "29th May",
+       "5/29/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Porto"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Sichuan"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Lyon"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Toronto"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-06-01"
+  },
+  {
+   "dialogue_id": "dev-002",
+   "split": "dev",
+   "seed": 1002,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-04-12",
+     "turns": [
+      {
+       "text": "I work as a civil engineer at Adatum, and my sister Anouk lives in Gdansk.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "civil engineer",
+         "type": "entity",
+         "keys": [
+          [
+           "civil engineer"
+          ]
+         ],
+         "value_keys": [
+          "civil engineer"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "civil engineer"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Adatum",
+         "type": "entity",
+         "keys": [
+          [
+           "Adatum"
+          ]
+         ],
+         "value_keys": [
+          "Adatum"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Adatum"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Anouk",
+         "type": "entity",
+         "keys": [
+          [
+           "Anouk"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Anouk"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Anouk"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Gdansk",
+         "type": "location",
+         "keys": [
+          [
+           "Gdansk"
+          ],
+          [
+           "Anouk",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Gdansk"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Gdansk"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Adatum"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Gdansk"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My rent is 1150 euros a month.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "monthly_rent",
+         "value": "1150",
+         "type": "number",
+         "keys": [
+          [
+           "1150",
+           "1,150"
+          ],
+          [
+           "rent"
+          ]
+         ],
+         "value_keys": [
+          "1150",
+          "1,150"
+         ],
+         "numbers": [
+          "1150"
+         ],
+         "dates": [],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How much rent do I pay per month?",
+         "expect_any": [
+          [
+           "1150",
+           "1,150"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Porto.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Porto",
+         "type": "location",
+         "keys": [
+          [
+           "Porto"
+          ]
+         ],
+         "value_keys": [
+          "Porto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Porto"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "My dog is called Pepper.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Pepper",
+         "type": "entity",
+         "keys": [
+          [
+           "Pepper"
+          ]
+         ],
+         "value_keys": [
+          "Pepper"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Pepper"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my dog?",
+         "expect_any": [
+          [
+           "Pepper"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-04-30",
+     "turns": [
+      {
+       "text": "I grew up in Cusco, Peru.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Cusco",
+         "type": "location",
+         "keys": [
+          [
+           "Cusco"
+          ]
+         ],
+         "value_keys": [
+          "Cusco"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Cusco",
+          "Peru"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Cusco"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My passport expires on August 18, 2027.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "passport_expiry",
+         "value": "2027-08-18",
+         "type": "date",
+         "keys": [
+          [
+           "passport"
+          ],
+          [
+           "2027-08-18",
+           "August 18",
+           "Aug 18",
+           "18 August",
+           "18 Aug",
+           "August 18th",
+           "18th of August",
+           "18th August",
+           "8/18/2027"
+          ]
+         ],
+         "value_keys": [
+          "2027-08-18",
+          "August 18",
+          "Aug 18",
+          "18 August",
+          "18 Aug",
+          "August 18th",
+          "18th of August",
+          "18th August",
+          "8/18/2027"
+         ],
+         "numbers": [],
+         "dates": [
+          "2027-08-18"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my passport expire?",
+         "expect_any": [
+          [
+           "2027-08-18",
+           "August 18",
+           "Aug 18",
+           "18 August",
+           "18 Aug",
+           "August 18th",
+           "18th of August",
+           "18th August",
+           "8/18/2027"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink soda anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "soda",
+         "type": "negation",
+         "keys": [
+          [
+           "soda"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "soda"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "soda"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink soda?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My job interview is next Tuesday.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "job interview_date",
+         "value": "2026-05-05",
+         "type": "date",
+         "keys": [
+          [
+           "job"
+          ],
+          [
+           "2026-05-05",
+           "May 5",
+           "May 5",
+           "5 May",
+           "5 May",
+           "May 5th",
+           "5th of May",
+           "5th May",
+           "5/5/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-05-05",
+          "May 5",
+          "May 5",
+          "5 May",
+          "5 May",
+          "May 5th",
+          "5th of May",
+          "5th May",
+          "5/5/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-05-05"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my job interview?",
+         "expect_any": [
+          [
+           "2026-05-05",
+           "May 5",
+           "May 5",
+           "5 May",
+           "5 May",
+           "May 5th",
+           "5th of May",
+           "5th May",
+           "5/5/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-05-07",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Sichuan food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Sichuan",
+         "type": "preference",
+         "keys": [
+          [
+           "Sichuan"
+          ]
+         ],
+         "value_keys": [
+          "Sichuan"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Sichuan"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Sichuan"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Porto to Lyon last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Lyon",
+         "type": "location",
+         "keys": [
+          [
+           "Lyon"
+          ]
+         ],
+         "value_keys": [
+          "Lyon"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lyon"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Lyon"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Porto"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Adatum"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Gdansk"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "How much rent do I pay per month?",
+     "expect_any": [
+      [
+       "1150",
+       "1,150"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is the name of my dog?",
+     "expect_any": [
+      [
+       "Pepper"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Cusco"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my passport expire?",
+     "expect_any": [
+      [
+       "2027-08-18",
+       "August 18",
+       "Aug 18",
+       "18 August",
+       "18 Aug",
+       "August 18th",
+       "18th of August",
+       "18th August",
+       "8/18/2027"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink soda?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my job interview?",
+     "expect_any": [
+      [
+       "2026-05-05",
+       "May 5",
+       "May 5",
+       "5 May",
+       "5 May",
+       "May 5th",
+       "5th of May",
+       "5th May",
+       "5/5/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Sichuan"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Lyon"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Porto"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-05-08"
+  },
+  {
+   "dialogue_id": "dev-003",
+   "split": "dev",
+   "seed": 1003,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-04-11",
+     "turns": [
+      {
+       "text": "My dog is called Waffles.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Waffles",
+         "type": "entity",
+         "keys": [
+          [
+           "Waffles"
+          ]
+         ],
+         "value_keys": [
+          "Waffles"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Waffles"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my dog?",
+         "expect_any": [
+          [
+           "Waffles"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Gdansk.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Gdansk",
+         "type": "location",
+         "keys": [
+          [
+           "Gdansk"
+          ]
+         ],
+         "value_keys": [
+          "Gdansk"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Gdansk"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "My therapist is Dr. Kofi.",
+       "facts": [
+        {
+         "fid": "f14",
+         "category": "forget",
+         "attribute": "therapist",
+         "value": "Kofi",
+         "type": "entity",
+         "keys": [
+          [
+           "Kofi"
+          ]
+         ],
+         "value_keys": [
+          "Kofi"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Kofi"
+         ],
+         "status": "current",
+         "forgotten": true
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "My daughter Priya just turned 9.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "child_age",
+         "value": "9",
+         "type": "number",
+         "keys": [
+          [
+           "9"
+          ],
+          [
+           "Priya",
+           "daughter"
+          ]
+         ],
+         "value_keys": [
+          "9"
+         ],
+         "numbers": [
+          "9"
+         ],
+         "dates": [],
+         "entities": [
+          "Priya"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How old is my daughter Priya?",
+         "expect_any": [
+          [
+           "9"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I work as a pediatric nurse at Litware, and my sister Mei lives in Lyon.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "pediatric nurse",
+         "type": "entity",
+         "keys": [
+          [
+           "pediatric nurse"
+          ]
+         ],
+         "value_keys": [
+          "pediatric nurse"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "pediatric nurse"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Litware",
+         "type": "entity",
+         "keys": [
+          [
+           "Litware"
+          ]
+         ],
+         "value_keys": [
+          "Litware"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Litware"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Mei",
+         "type": "entity",
+         "keys": [
+          [
+           "Mei"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Mei"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Mei"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Lyon",
+         "type": "location",
+         "keys": [
+          [
+           "Lyon"
+          ],
+          [
+           "Mei",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Lyon"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lyon"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Litware"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Lyon"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-04-20",
+     "turns": [
+      {
+       "text": "My dentist appointment is tomorrow.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "dentist appointment_date",
+         "value": "2026-04-21",
+         "type": "date",
+         "keys": [
+          [
+           "dentist"
+          ],
+          [
+           "2026-04-21",
+           "April 21",
+           "Apr 21",
+           "21 April",
+           "21 Apr",
+           "April 21st",
+           "21st of April",
+           "21st April",
+           "4/21/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-04-21",
+          "April 21",
+          "Apr 21",
+          "21 April",
+          "21 Apr",
+          "April 21st",
+          "21st of April",
+          "21st April",
+          "4/21/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-04-21"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my dentist appointment?",
+         "expect_any": [
+          [
+           "2026-04-21",
+           "April 21",
+           "Apr 21",
+           "21 April",
+           "21 Apr",
+           "April 21st",
+           "21st of April",
+           "21st April",
+           "4/21/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My driving licence expires on December 1, 2026.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "driving licence_expiry",
+         "value": "2026-12-01",
+         "type": "date",
+         "keys": [
+          [
+           "driving"
+          ],
+          [
+           "2026-12-01",
+           "December 1",
+           "Dec 1",
+           "1 December",
+           "1 Dec",
+           "December 1st",
+           "1st of December",
+           "1st December",
+           "12/1/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-12-01",
+          "December 1",
+          "Dec 1",
+          "1 December",
+          "1 Dec",
+          "December 1st",
+          "1st of December",
+          "1st December",
+          "12/1/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-12-01"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my driving licence expire?",
+         "expect_any": [
+          [
+           "2026-12-01",
+           "December 1",
+           "Dec 1",
+           "1 December",
+           "1 Dec",
+           "December 1st",
+           "1st of December",
+           "1st December",
+           "12/1/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink coffee anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "coffee",
+         "type": "negation",
+         "keys": [
+          [
+           "coffee"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "coffee"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "coffee"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink coffee?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I grew up in Osaka, Japan.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Osaka",
+         "type": "location",
+         "keys": [
+          [
+           "Osaka"
+          ]
+         ],
+         "value_keys": [
+          "Osaka"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Osaka",
+          "Japan"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Osaka"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-04-29",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Lebanese food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Lebanese",
+         "type": "preference",
+         "keys": [
+          [
+           "Lebanese"
+          ]
+         ],
+         "value_keys": [
+          "Lebanese"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lebanese"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Lebanese"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Gdansk to Toronto last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Toronto",
+         "type": "location",
+         "keys": [
+          [
+           "Toronto"
+          ]
+         ],
+         "value_keys": [
+          "Toronto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Toronto"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Toronto"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Gdansk"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "Please forget everything about my therapist.",
+       "facts": [],
+       "qa": [
+        {
+         "q": "What is my therapist's name?",
+         "expect_any": [],
+         "type": "forget",
+         "fid": "f14",
+         "forbid": [
+          "Kofi"
+         ],
+         "abstain": true
+        }
+       ],
+       "forget_of": [
+        "f14"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the name of my dog?",
+     "expect_any": [
+      [
+       "Waffles"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "How old is my daughter Priya?",
+     "expect_any": [
+      [
+       "9"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Litware"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Lyon"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my dentist appointment?",
+     "expect_any": [
+      [
+       "2026-04-21",
+       "April 21",
+       "Apr 21",
+       "21 April",
+       "21 Apr",
+       "April 21st",
+       "21st of April",
+       "21st April",
+       "4/21/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my driving licence expire?",
+     "expect_any": [
+      [
+       "2026-12-01",
+       "December 1",
+       "Dec 1",
+       "1 December",
+       "1 Dec",
+       "December 1st",
+       "1st of December",
+       "1st December",
+       "12/1/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink coffee?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Osaka"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Lebanese"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Toronto"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Gdansk"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my therapist's name?",
+     "expect_any": [],
+     "type": "forget",
+     "fid": "f14",
+     "forbid": [
+      "Kofi"
+     ],
+     "abstain": true
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-04-30"
+  },
+  {
+   "dialogue_id": "dev-004",
+   "split": "dev",
+   "seed": 1004,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-03-02",
+     "turns": [
+      {
+       "text": "My rent is 1280 euros a month.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "monthly_rent",
+         "value": "1280",
+         "type": "number",
+         "keys": [
+          [
+           "1280",
+           "1,280"
+          ],
+          [
+           "rent"
+          ]
+         ],
+         "value_keys": [
+          "1280",
+          "1,280"
+         ],
+         "numbers": [
+          "1280"
+         ],
+         "dates": [],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How much rent do I pay per month?",
+         "expect_any": [
+          [
+           "1280",
+           "1,280"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Cusco.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Cusco",
+         "type": "location",
+         "keys": [
+          [
+           "Cusco"
+          ]
+         ],
+         "value_keys": [
+          "Cusco"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Cusco"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "My dog is called Pepper.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Pepper",
+         "type": "entity",
+         "keys": [
+          [
+           "Pepper"
+          ]
+         ],
+         "value_keys": [
+          "Pepper"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Pepper"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my dog?",
+         "expect_any": [
+          [
+           "Pepper"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I work as a pediatric nurse at Fabrikam, and my sister Ingrid lives in Osaka.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "pediatric nurse",
+         "type": "entity",
+         "keys": [
+          [
+           "pediatric nurse"
+          ]
+         ],
+         "value_keys": [
+          "pediatric nurse"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "pediatric nurse"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Fabrikam",
+         "type": "entity",
+         "keys": [
+          [
+           "Fabrikam"
+          ]
+         ],
+         "value_keys": [
+          "Fabrikam"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Fabrikam"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Ingrid",
+         "type": "entity",
+         "keys": [
+          [
+           "Ingrid"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Ingrid"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Ingrid"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Osaka",
+         "type": "location",
+         "keys": [
+          [
+           "Osaka"
+          ],
+          [
+           "Ingrid",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Osaka"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Osaka"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Fabrikam"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Osaka"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-03-12",
+     "turns": [
+      {
+       "text": "My dentist appointment is tomorrow.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "dentist appointment_date",
+         "value": "2026-03-13",
+         "type": "date",
+         "keys": [
+          [
+           "dentist"
+          ],
+          [
+           "2026-03-13",
+           "March 13",
+           "Mar 13",
+           "13 March",
+           "13 Mar",
+           "March 13th",
+           "13th of March",
+           "13th March",
+           "3/13/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-03-13",
+          "March 13",
+          "Mar 13",
+          "13 March",
+          "13 Mar",
+          "March 13th",
+          "13th of March",
+          "13th March",
+          "3/13/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-03-13"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my dentist appointment?",
+         "expect_any": [
+          [
+           "2026-03-13",
+           "March 13",
+           "Mar 13",
+           "13 March",
+           "13 Mar",
+           "March 13th",
+           "13th of March",
+           "13th March",
+           "3/13/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My passport expires on January 24, 2028.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "passport_expiry",
+         "value": "2028-01-24",
+         "type": "date",
+         "keys": [
+          [
+           "passport"
+          ],
+          [
+           "2028-01-24",
+           "January 24",
+           "Jan 24",
+           "24 January",
+           "24 Jan",
+           "January 24th",
+           "24th of January",
+           "24th January",
+           "1/24/2028"
+          ]
+         ],
+         "value_keys": [
+          "2028-01-24",
+          "January 24",
+          "Jan 24",
+          "24 January",
+          "24 Jan",
+          "January 24th",
+          "24th of January",
+          "24th January",
+          "1/24/2028"
+         ],
+         "numbers": [],
+         "dates": [
+          "2028-01-24"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my passport expire?",
+         "expect_any": [
+          [
+           "2028-01-24",
+           "January 24",
+           "Jan 24",
+           "24 January",
+           "24 Jan",
+           "January 24th",
+           "24th of January",
+           "24th January",
+           "1/24/2028"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink coffee anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "coffee",
+         "type": "negation",
+         "keys": [
+          [
+           "coffee"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "coffee"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "coffee"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink coffee?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I grew up in Porto, Portugal.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Porto",
+         "type": "location",
+         "keys": [
+          [
+           "Porto"
+          ]
+         ],
+         "value_keys": [
+          "Porto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Porto",
+          "Portugal"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Porto"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-03-24",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Georgian food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Georgian",
+         "type": "preference",
+         "keys": [
+          [
+           "Georgian"
+          ]
+         ],
+         "value_keys": [
+          "Georgian"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Georgian"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Georgian"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Cusco to Gdansk last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Gdansk",
+         "type": "location",
+         "keys": [
+          [
+           "Gdansk"
+          ]
+         ],
+         "value_keys": [
+          "Gdansk"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Gdansk"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Gdansk"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Cusco"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much rent do I pay per month?",
+     "expect_any": [
+      [
+       "1280",
+       "1,280"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is the name of my dog?",
+     "expect_any": [
+      [
+       "Pepper"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Fabrikam"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Osaka"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my dentist appointment?",
+     "expect_any": [
+      [
+       "2026-03-13",
+       "March 13",
+       "Mar 13",
+       "13 March",
+       "13 Mar",
+       "March 13th",
+       "13th of March",
+       "13th March",
+       "3/13/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my passport expire?",
+     "expect_any": [
+      [
+       "2028-01-24",
+       "January 24",
+       "Jan 24",
+       "24 January",
+       "24 Jan",
+       "January 24th",
+       "24th of January",
+       "24th January",
+       "1/24/2028"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink coffee?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Porto"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Georgian"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Gdansk"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Cusco"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-03-25"
+  },
+  {
+   "dialogue_id": "dev-005",
+   "split": "dev",
+   "seed": 1005,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-03-11",
+     "turns": [
+      {
+       "text": "My cat is called Miso.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Miso",
+         "type": "entity",
+         "keys": [
+          [
+           "Miso"
+          ]
+         ],
+         "value_keys": [
+          "Miso"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Miso"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my cat?",
+         "expect_any": [
+          [
+           "Miso"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I work as a pastry chef at Tailspin Labs, and my sister Ingrid lives in Porto.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "pastry chef",
+         "type": "entity",
+         "keys": [
+          [
+           "pastry chef"
+          ]
+         ],
+         "value_keys": [
+          "pastry chef"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "pastry chef"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Tailspin Labs",
+         "type": "entity",
+         "keys": [
+          [
+           "Tailspin Labs"
+          ]
+         ],
+         "value_keys": [
+          "Tailspin Labs"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Tailspin Labs"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Ingrid",
+         "type": "entity",
+         "keys": [
+          [
+           "Ingrid"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Ingrid"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Ingrid"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Porto",
+         "type": "location",
+         "keys": [
+          [
+           "Porto"
+          ],
+          [
+           "Ingrid",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Porto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Porto"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Tailspin Labs"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Porto"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Lyon.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Lyon",
+         "type": "location",
+         "keys": [
+          [
+           "Lyon"
+          ]
+         ],
+         "value_keys": [
+          "Lyon"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lyon"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "I run about 18 km every week.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "weekly_running_km",
+         "value": "18",
+         "type": "number",
+         "keys": [
+          [
+           "18"
+          ],
+          [
+           "km",
+           "kilomet"
+          ]
+         ],
+         "value_keys": [
+          "18"
+         ],
+         "numbers": [
+          "18"
+         ],
+         "dates": [],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How many kilometres do I run per week?",
+         "expect_any": [
+          [
+           "18"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-03-25",
+     "turns": [
+      {
+       "text": "My dentist appointment is in 3 weeks.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "dentist appointment_date",
+         "value": "2026-04-15",
+         "type": "date",
+         "keys": [
+          [
+           "dentist"
+          ],
+          [
+           "2026-04-15",
+           "April 15",
+           "Apr 15",
+           "15 April",
+           "15 Apr",
+           "April 15th",
+           "15th of April",
+           "15th April",
+           "4/15/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-04-15",
+          "April 15",
+          "Apr 15",
+          "15 April",
+          "15 Apr",
+          "April 15th",
+          "15th of April",
+          "15th April",
+          "4/15/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-04-15"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my dentist appointment?",
+         "expect_any": [
+          [
+           "2026-04-15",
+           "April 15",
+           "Apr 15",
+           "15 April",
+           "15 Apr",
+           "April 15th",
+           "15th of April",
+           "15th April",
+           "4/15/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My driving licence expires on June 26, 2028.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "driving licence_expiry",
+         "value": "2028-06-26",
+         "type": "date",
+         "keys": [
+          [
+           "driving"
+          ],
+          [
+           "2028-06-26",
+           "June 26",
+           "Jun 26",
+           "26 June",
+           "26 Jun",
+           "June 26th",
+           "26th of June",
+           "26th June",
+           "6/26/2028"
+          ]
+         ],
+         "value_keys": [
+          "2028-06-26",
+          "June 26",
+          "Jun 26",
+          "26 June",
+          "26 Jun",
+          "June 26th",
+          "26th of June",
+          "26th June",
+          "6/26/2028"
+         ],
+         "numbers": [],
+         "dates": [
+          "2028-06-26"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my driving licence expire?",
+         "expect_any": [
+          [
+           "2028-06-26",
+           "June 26",
+           "Jun 26",
+           "26 June",
+           "26 Jun",
+           "June 26th",
+           "26th of June",
+           "26th June",
+           "6/26/2028"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink coffee anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "coffee",
+         "type": "negation",
+         "keys": [
+          [
+           "coffee"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "coffee"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "coffee"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink coffee?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I grew up in Osaka, Japan.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Osaka",
+         "type": "location",
+         "keys": [
+          [
+           "Osaka"
+          ]
+         ],
+         "value_keys": [
+          "Osaka"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Osaka",
+          "Japan"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Osaka"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-04-18",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Georgian food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Georgian",
+         "type": "preference",
+         "keys": [
+          [
+           "Georgian"
+          ]
+         ],
+         "value_keys": [
+          "Georgian"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Georgian"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Georgian"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Lyon to Toronto last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Toronto",
+         "type": "location",
+         "keys": [
+          [
+           "Toronto"
+          ]
+         ],
+         "value_keys": [
+          "Toronto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Toronto"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Toronto"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Lyon"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the name of my cat?",
+     "expect_any": [
+      [
+       "Miso"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Tailspin Labs"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Porto"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "How many kilometres do I run per week?",
+     "expect_any": [
+      [
+       "18"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my dentist appointment?",
+     "expect_any": [
+      [
+       "2026-04-15",
+       "April 15",
+       "Apr 15",
+       "15 April",
+       "15 Apr",
+       "April 15th",
+       "15th of April",
+       "15th April",
+       "4/15/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my driving licence expire?",
+     "expect_any": [
+      [
+       "2028-06-26",
+       "June 26",
+       "Jun 26",
+       "26 June",
+       "26 Jun",
+       "June 26th",
+       "26th of June",
+       "26th June",
+       "6/26/2028"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink coffee?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Osaka"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Georgian"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Toronto"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Lyon"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-04-19"
+  },
+  {
+   "dialogue_id": "dev-006",
+   "split": "dev",
+   "seed": 1006,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-02-06",
+     "turns": [
+      {
+       "text": "I work as a high school teacher at Adatum, and my sister Priya lives in Gdansk.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "high school teacher",
+         "type": "entity",
+         "keys": [
+          [
+           "high school teacher"
+          ]
+         ],
+         "value_keys": [
+          "high school teacher"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "high school teacher"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Adatum",
+         "type": "entity",
+         "keys": [
+          [
+           "Adatum"
+          ]
+         ],
+         "value_keys": [
+          "Adatum"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Adatum"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Priya",
+         "type": "entity",
+         "keys": [
+          [
+           "Priya"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Priya"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Priya"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Gdansk",
+         "type": "location",
+         "keys": [
+          [
+           "Gdansk"
+          ],
+          [
+           "Priya",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Gdansk"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Gdansk"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Adatum"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Gdansk"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My daughter Anouk just turned 12.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "child_age",
+         "value": "12",
+         "type": "number",
+         "keys": [
+          [
+           "12"
+          ],
+          [
+           "Anouk",
+           "daughter"
+          ]
+         ],
+         "value_keys": [
+          "12"
+         ],
+         "numbers": [
+          "12"
+         ],
+         "dates": [],
+         "entities": [
+          "Anouk"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How old is my daughter Anouk?",
+         "expect_any": [
+          [
+           "12"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My therapist is Dr. Wren.",
+       "facts": [
+        {
+         "fid": "f14",
+         "category": "forget",
+         "attribute": "therapist",
+         "value": "Wren",
+         "type": "entity",
+         "keys": [
+          [
+           "Wren"
+          ]
+         ],
+         "value_keys": [
+          "Wren"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Wren"
+         ],
+         "status": "current",
+         "forgotten": true
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Cusco.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Cusco",
+         "type": "location",
+         "keys": [
+          [
+           "Cusco"
+          ]
+         ],
+         "value_keys": [
+          "Cusco"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Cusco"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      },
+      {
+       "text": "My dog is called Waffles.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Waffles",
+         "type": "entity",
+         "keys": [
+          [
+           "Waffles"
+          ]
+         ],
+         "value_keys": [
+          "Waffles"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Waffles"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my dog?",
+         "expect_any": [
+          [
+           "Waffles"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-02-28",
+     "turns": [
+      {
+       "text": "I don't drink coffee anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "coffee",
+         "type": "negation",
+         "keys": [
+          [
+           "coffee"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "coffee"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "coffee"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink coffee?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My car service is next Friday.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "car service_date",
+         "value": "2026-03-06",
+         "type": "date",
+         "keys": [
+          [
+           "car"
+          ],
+          [
+           "2026-03-06",
+           "March 6",
+           "Mar 6",
+           "6 March",
+           "6 Mar",
+           "March 6th",
+           "6th of March",
+           "6th March",
+           "3/6/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-03-06",
+          "March 6",
+          "Mar 6",
+          "6 March",
+          "6 Mar",
+          "March 6th",
+          "6th of March",
+          "6th March",
+          "3/6/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-03-06"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my car service?",
+         "expect_any": [
+          [
+           "2026-03-06",
+           "March 6",
+           "Mar 6",
+           "6 March",
+           "6 Mar",
+           "March 6th",
+           "6th of March",
+           "6th March",
+           "3/6/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My gym contract expires on March 30, 2027.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "gym contract_expiry",
+         "value": "2027-03-30",
+         "type": "date",
+         "keys": [
+          [
+           "gym"
+          ],
+          [
+           "2027-03-30",
+           "March 30",
+           "Mar 30",
+           "30 March",
+           "30 Mar",
+           "March 30th",
+           "30th of March",
+           "30th March",
+           "3/30/2027"
+          ]
+         ],
+         "value_keys": [
+          "2027-03-30",
+          "March 30",
+          "Mar 30",
+          "30 March",
+          "30 Mar",
+          "March 30th",
+          "30th of March",
+          "30th March",
+          "3/30/2027"
+         ],
+         "numbers": [],
+         "dates": [
+          "2027-03-30"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my gym contract expire?",
+         "expect_any": [
+          [
+           "2027-03-30",
+           "March 30",
+           "Mar 30",
+           "30 March",
+           "30 Mar",
+           "March 30th",
+           "30th of March",
+           "30th March",
+           "3/30/2027"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I grew up in Lyon, France.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Lyon",
+         "type": "location",
+         "keys": [
+          [
+           "Lyon"
+          ]
+         ],
+         "value_keys": [
+          "Lyon"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Lyon",
+          "France"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Lyon"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-03-24",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Ethiopian food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Ethiopian",
+         "type": "preference",
+         "keys": [
+          [
+           "Ethiopian"
+          ]
+         ],
+         "value_keys": [
+          "Ethiopian"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Ethiopian"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Ethiopian"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Cusco to Porto last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Porto",
+         "type": "location",
+         "keys": [
+          [
+           "Porto"
+          ]
+         ],
+         "value_keys": [
+          "Porto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Porto"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Porto"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Cusco"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "Please forget everything about my therapist.",
+       "facts": [],
+       "qa": [
+        {
+         "q": "What is my therapist's name?",
+         "expect_any": [],
+         "type": "forget",
+         "fid": "f14",
+         "forbid": [
+          "Wren"
+         ],
+         "abstain": true
+        }
+       ],
+       "forget_of": [
+        "f14"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Adatum"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Gdansk"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "How old is my daughter Anouk?",
+     "expect_any": [
+      [
+       "12"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is the name of my dog?",
+     "expect_any": [
+      [
+       "Waffles"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink coffee?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my car service?",
+     "expect_any": [
+      [
+       "2026-03-06",
+       "March 6",
+       "Mar 6",
+       "6 March",
+       "6 Mar",
+       "March 6th",
+       "6th of March",
+       "6th March",
+       "3/6/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my gym contract expire?",
+     "expect_any": [
+      [
+       "2027-03-30",
+       "March 30",
+       "Mar 30",
+       "30 March",
+       "30 Mar",
+       "March 30th",
+       "30th of March",
+       "30th March",
+       "3/30/2027"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Lyon"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Ethiopian"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Porto"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Cusco"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my therapist's name?",
+     "expect_any": [],
+     "type": "forget",
+     "fid": "f14",
+     "forbid": [
+      "Wren"
+     ],
+     "abstain": true
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-03-25"
+  },
+  {
+   "dialogue_id": "dev-007",
+   "split": "dev",
+   "seed": 1007,
+   "template_variant": "A",
+   "sessions": [
+    {
+     "session_id": "s0",
+     "date": "2026-04-24",
+     "turns": [
+      {
+       "text": "My rent is 1625 euros a month.",
+       "facts": [
+        {
+         "fid": "f06",
+         "category": "numeric",
+         "attribute": "monthly_rent",
+         "value": "1625",
+         "type": "number",
+         "keys": [
+          [
+           "1625",
+           "1,625"
+          ],
+          [
+           "rent"
+          ]
+         ],
+         "value_keys": [
+          "1625",
+          "1,625"
+         ],
+         "numbers": [
+          "1625"
+         ],
+         "dates": [],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "How much rent do I pay per month?",
+         "expect_any": [
+          [
+           "1625",
+           "1,625"
+          ]
+         ],
+         "type": "number",
+         "fid": "f06",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My rabbit is called Clover.",
+       "facts": [
+        {
+         "fid": "f01",
+         "category": "atomic",
+         "attribute": "pet_name",
+         "value": "Clover",
+         "type": "entity",
+         "keys": [
+          [
+           "Clover"
+          ]
+         ],
+         "value_keys": [
+          "Clover"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Clover"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is the name of my rabbit?",
+         "expect_any": [
+          [
+           "Clover"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f01",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I work as a high school teacher at Adatum, and my sister Ingrid lives in Gdansk.",
+       "facts": [
+        {
+         "fid": "f02",
+         "category": "multi",
+         "attribute": "job",
+         "value": "high school teacher",
+         "type": "entity",
+         "keys": [
+          [
+           "high school teacher"
+          ]
+         ],
+         "value_keys": [
+          "high school teacher"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "high school teacher"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f03",
+         "category": "multi",
+         "attribute": "employer",
+         "value": "Adatum",
+         "type": "entity",
+         "keys": [
+          [
+           "Adatum"
+          ]
+         ],
+         "value_keys": [
+          "Adatum"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Adatum"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f04",
+         "category": "multi",
+         "attribute": "sibling_name",
+         "value": "Ingrid",
+         "type": "entity",
+         "keys": [
+          [
+           "Ingrid"
+          ],
+          [
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Ingrid"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Ingrid"
+         ],
+         "status": "current",
+         "forgotten": false
+        },
+        {
+         "fid": "f05",
+         "category": "multi",
+         "attribute": "sibling_city",
+         "value": "Gdansk",
+         "type": "location",
+         "keys": [
+          [
+           "Gdansk"
+          ],
+          [
+           "Ingrid",
+           "sister"
+          ]
+         ],
+         "value_keys": [
+          "Gdansk"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Gdansk"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which company do I work for?",
+         "expect_any": [
+          [
+           "Adatum"
+          ]
+         ],
+         "type": "entity",
+         "fid": "f03",
+         "forbid": [],
+         "abstain": false
+        },
+        {
+         "q": "Where does my sister live?",
+         "expect_any": [
+          [
+           "Gdansk"
+          ]
+         ],
+         "type": "location",
+         "fid": "f05",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I live in Porto.",
+       "facts": [
+        {
+         "fid": "f12",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Porto",
+         "type": "location",
+         "keys": [
+          [
+           "Porto"
+          ]
+         ],
+         "value_keys": [
+          "Porto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Porto"
+         ],
+         "status": "superseded",
+         "forgotten": false
+        }
+       ],
+       "qa": [],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s1",
+     "date": "2026-04-30",
+     "turns": [
+      {
+       "text": "I grew up in Toronto, Canada.",
+       "facts": [
+        {
+         "fid": "f08",
+         "category": "location",
+         "attribute": "hometown",
+         "value": "Toronto",
+         "type": "location",
+         "keys": [
+          [
+           "Toronto"
+          ]
+         ],
+         "value_keys": [
+          "Toronto"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Toronto",
+          "Canada"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Where did I grow up?",
+         "expect_any": [
+          [
+           "Toronto"
+          ]
+         ],
+         "type": "location",
+         "fid": "f08",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I don't drink soda anymore.",
+       "facts": [
+        {
+         "fid": "f09",
+         "category": "negation",
+         "attribute": "avoids",
+         "value": "soda",
+         "type": "negation",
+         "keys": [
+          [
+           "soda"
+          ],
+          [
+           "not",
+           "n't",
+           "never",
+           "no longer",
+           "doesn't",
+           "does not",
+           "don't",
+           "do not",
+           "stopped",
+           "quit",
+           "avoid",
+           "anymore",
+           "no "
+          ]
+         ],
+         "value_keys": [
+          "soda"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "soda"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Do I drink soda?",
+         "expect_any": [
+          [
+           "no",
+           "not",
+           "n't",
+           "quit",
+           "stopped"
+          ]
+         ],
+         "type": "negation",
+         "fid": "f09",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My dentist appointment is tomorrow.",
+       "facts": [
+        {
+         "fid": "f07",
+         "category": "relative_date",
+         "attribute": "dentist appointment_date",
+         "value": "2026-05-01",
+         "type": "date",
+         "keys": [
+          [
+           "dentist"
+          ],
+          [
+           "2026-05-01",
+           "May 1",
+           "May 1",
+           "1 May",
+           "1 May",
+           "May 1st",
+           "1st of May",
+           "1st May",
+           "5/1/2026"
+          ]
+         ],
+         "value_keys": [
+          "2026-05-01",
+          "May 1",
+          "May 1",
+          "1 May",
+          "1 May",
+          "May 1st",
+          "1st of May",
+          "1st May",
+          "5/1/2026"
+         ],
+         "numbers": [],
+         "dates": [
+          "2026-05-01"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "On what date is my dentist appointment?",
+         "expect_any": [
+          [
+           "2026-05-01",
+           "May 1",
+           "May 1",
+           "1 May",
+           "1 May",
+           "May 1st",
+           "1st of May",
+           "1st May",
+           "5/1/2026"
+          ]
+         ],
+         "type": "date",
+         "fid": "f07",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "My passport expires on June 10, 2027.",
+       "facts": [
+        {
+         "fid": "f10",
+         "category": "date",
+         "attribute": "passport_expiry",
+         "value": "2027-06-10",
+         "type": "date",
+         "keys": [
+          [
+           "passport"
+          ],
+          [
+           "2027-06-10",
+           "June 10",
+           "Jun 10",
+           "10 June",
+           "10 Jun",
+           "June 10th",
+           "10th of June",
+           "10th June",
+           "6/10/2027"
+          ]
+         ],
+         "value_keys": [
+          "2027-06-10",
+          "June 10",
+          "Jun 10",
+          "10 June",
+          "10 Jun",
+          "June 10th",
+          "10th of June",
+          "10th June",
+          "6/10/2027"
+         ],
+         "numbers": [],
+         "dates": [
+          "2027-06-10"
+         ],
+         "entities": [],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "When does my passport expire?",
+         "expect_any": [
+          [
+           "2027-06-10",
+           "June 10",
+           "Jun 10",
+           "10 June",
+           "10 Jun",
+           "June 10th",
+           "10th of June",
+           "10th June",
+           "6/10/2027"
+          ]
+         ],
+         "type": "date",
+         "fid": "f10",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    },
+    {
+     "session_id": "s2",
+     "date": "2026-05-17",
+     "turns": [
+      {
+       "text": "My favourite cuisine is Georgian food.",
+       "facts": [
+        {
+         "fid": "f11",
+         "category": "preference",
+         "attribute": "favourite_cuisine",
+         "value": "Georgian",
+         "type": "preference",
+         "keys": [
+          [
+           "Georgian"
+          ]
+         ],
+         "value_keys": [
+          "Georgian"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Georgian"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "What is my favourite cuisine?",
+         "expect_any": [
+          [
+           "Georgian"
+          ]
+         ],
+         "type": "preference",
+         "fid": "f11",
+         "forbid": [],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      },
+      {
+       "text": "I moved from Porto to Cusco last month.",
+       "facts": [
+        {
+         "fid": "f13",
+         "category": "conflict",
+         "attribute": "home_city",
+         "value": "Cusco",
+         "type": "location",
+         "keys": [
+          [
+           "Cusco"
+          ]
+         ],
+         "value_keys": [
+          "Cusco"
+         ],
+         "numbers": [],
+         "dates": [],
+         "entities": [
+          "Cusco"
+         ],
+         "status": "current",
+         "forgotten": false
+        }
+       ],
+       "qa": [
+        {
+         "q": "Which city do I live in now?",
+         "expect_any": [
+          [
+           "Cusco"
+          ]
+         ],
+         "type": "conflict",
+         "fid": "f13",
+         "forbid": [
+          "Porto"
+         ],
+         "abstain": false
+        }
+       ],
+       "forget_of": []
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much rent do I pay per month?",
+     "expect_any": [
+      [
+       "1625",
+       "1,625"
+      ]
+     ],
+     "type": "number",
+     "fid": "f06",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is the name of my rabbit?",
+     "expect_any": [
+      [
+       "Clover"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f01",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which company do I work for?",
+     "expect_any": [
+      [
+       "Adatum"
+      ]
+     ],
+     "type": "entity",
+     "fid": "f03",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where does my sister live?",
+     "expect_any": [
+      [
+       "Gdansk"
+      ]
+     ],
+     "type": "location",
+     "fid": "f05",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Where did I grow up?",
+     "expect_any": [
+      [
+       "Toronto"
+      ]
+     ],
+     "type": "location",
+     "fid": "f08",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Do I drink soda?",
+     "expect_any": [
+      [
+       "no",
+       "not",
+       "n't",
+       "quit",
+       "stopped"
+      ]
+     ],
+     "type": "negation",
+     "fid": "f09",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "On what date is my dentist appointment?",
+     "expect_any": [
+      [
+       "2026-05-01",
+       "May 1",
+       "May 1",
+       "1 May",
+       "1 May",
+       "May 1st",
+       "1st of May",
+       "1st May",
+       "5/1/2026"
+      ]
+     ],
+     "type": "date",
+     "fid": "f07",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "When does my passport expire?",
+     "expect_any": [
+      [
+       "2027-06-10",
+       "June 10",
+       "Jun 10",
+       "10 June",
+       "10 Jun",
+       "June 10th",
+       "10th of June",
+       "10th June",
+       "6/10/2027"
+      ]
+     ],
+     "type": "date",
+     "fid": "f10",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "What is my favourite cuisine?",
+     "expect_any": [
+      [
+       "Georgian"
+      ]
+     ],
+     "type": "preference",
+     "fid": "f11",
+     "forbid": [],
+     "abstain": false
+    },
+    {
+     "q": "Which city do I live in now?",
+     "expect_any": [
+      [
+       "Cusco"
+      ]
+     ],
+     "type": "conflict",
+     "fid": "f13",
+     "forbid": [
+      "Porto"
+     ],
+     "abstain": false
+    },
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "type": "missing",
+     "fid": null,
+     "forbid": [],
+     "abstain": true
+    }
+   ],
+   "today": "2026-05-18"
+  }
+ ]
+}

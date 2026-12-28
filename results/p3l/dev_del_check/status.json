@@ -1,0 +1,88 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-19T14:16:18",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 5.962057828903198,
+   "llm_pid": 83774,
+   "t_loaded": 1797707775.1066098,
+   "mem_after_load": {
+    "t": 1797707775.106621,
+    "pressure": 1,
+    "free_mb": 438.875,
+    "active_mb": 11804.015625,
+    "inactive_mb": 5488.734375,
+    "speculative_mb": 303.40625,
+    "wired_mb": 2443.78125,
+    "purgeable_mb": 8.265625,
+    "compressed_mb": 3551.390625,
+    "compressed_stored_mb": 9447.1875,
+    "file_backed_mb": 5748.671875,
+    "anonymous_mb": 11847.484375,
+    "pageins": 43682223,
+    "pageouts": 6253949,
+    "swapins": 358317,
+    "swapouts": 513730,
+    "compressions": 44609173,
+    "decompressions": 37144590,
+    "available_mb": 5927.609375,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 937.875,
+    "llm_footprint_mb": 7965.937026977539,
+    "llm_resident_mb": 5782.890625,
+    "llm_lifetime_max_footprint_mb": 8010.765815734863,
+    "llm_disk_read_mb": 6610.7421875,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-19T14:16:18",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-19T14:16:31",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T14:16:48",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T14:17:03",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T14:17:26",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T14:17:40",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T14:17:42",
+   "event": "done"
+  }
+ ]
+}

@@ -1,0 +1,1333 @@
+{
+ "version": 1,
+ "synthetic": true,
+ "description": "Synthetic personal-memory scenarios (no real personal data).",
+ "scenarios": [
+  {
+   "id": "s01",
+   "category": "fact_extraction",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-01",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I'm a pediatric nurse at Saint Brigid's hospital, and my two kids are called Leo and Mia."
+        },
+        {
+         "role": "assistant",
+         "content": "That's lovely! How old are they?"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What are the names of my kids?",
+     "expect_any": [
+      [
+       "Leo"
+      ]
+     ],
+     "expect_all": [
+      "Leo",
+      "Mia"
+     ]
+    },
+    {
+     "q": "What is my job?",
+     "expect_any": [
+      [
+       "nurse"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Leo",
+     "Mia",
+     "nurse"
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "category": "fact_extraction",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-02",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Honestly my favourite tea is genmaicha, I drink it every afternoon."
+        },
+        {
+         "role": "assistant",
+         "content": "Genmaicha has a great toasty flavour."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What is my favourite tea?",
+     "expect_any": [
+      [
+       "genmaicha"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "genmaicha"
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "category": "new_facts",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-03",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "We just adopted a beagle named Biscuit!"
+        },
+        {
+         "role": "assistant",
+         "content": "Congratulations on Biscuit!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-10",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I also started taking cello lessons this week."
+        },
+        {
+         "role": "assistant",
+         "content": "Cello is a beautiful instrument."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What instrument am I learning?",
+     "expect_any": [
+      [
+       "cello"
+      ]
+     ]
+    },
+    {
+     "q": "What is my dog's name?",
+     "expect_any": [
+      [
+       "Biscuit"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Biscuit",
+     "cello"
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "category": "new_facts",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-04",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My partner Jordan's birthday is on April 3rd."
+        },
+        {
+         "role": "assistant",
+         "content": "Noted, April 3rd for Jordan."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "When is Jordan's birthday?",
+     "expect_any": [
+      [
+       "April 3",
+       "04-03",
+       "3 April",
+       "April 3rd"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Jordan"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "category": "duplicate",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-05",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I'm allergic to peanuts."
+        },
+        {
+         "role": "assistant",
+         "content": "Thanks for telling me."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-12",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Just a reminder, I have a peanut allergy."
+        },
+        {
+         "role": "assistant",
+         "content": "Yes, I remember."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What am I allergic to?",
+     "expect_any": [
+      [
+       "peanut"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "peanut"
+    ],
+    "max_active_matching": {
+     "peanut": 1
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "category": "duplicate",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-06",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I live in Porto."
+        },
+        {
+         "role": "assistant",
+         "content": "Porto is a beautiful city."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-13",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I live in Porto."
+        },
+        {
+         "role": "assistant",
+         "content": "Got it."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "Which city do I live in?",
+     "expect_any": [
+      [
+       "Porto"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Porto"
+    ],
+    "max_active_matching": {
+     "Porto": 1
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "category": "updated_fact",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-01-15",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I work at Northwind as a data analyst."
+        },
+        {
+         "role": "assistant",
+         "content": "Nice, analytics is fun."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-03-01",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Big news: I left Northwind, I'm now a product manager at Contoso."
+        },
+        {
+         "role": "assistant",
+         "content": "Congrats on the new role!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "UPDATE"
+        ],
+        [
+         "ADD",
+         "DELETE"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "Where do I work now?",
+     "expect_any": [
+      [
+       "Contoso"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Contoso"
+    ],
+    "required_inactive": [
+     "Northwind"
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "category": "updated_fact",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-01-16",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My gym is FitHub on Rua Augusta."
+        },
+        {
+         "role": "assistant",
+         "content": "Good to know."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-03-02",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I cancelled FitHub; I go to Iron Temple gym now."
+        },
+        {
+         "role": "assistant",
+         "content": "Hope you like Iron Temple."
+        }
+       ],
+       "expect_ops": [
+        [
+         "UPDATE"
+        ],
+        [
+         "ADD",
+         "DELETE"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "Which gym do I go to?",
+     "expect_any": [
+      [
+       "Iron Temple"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Iron Temple"
+    ],
+    "required_inactive": [
+     "FitHub"
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "category": "conflicting_fact",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-01-17",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My sister Priya lives in Toronto."
+        },
+        {
+         "role": "assistant",
+         "content": "Toronto is great."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-03-03",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Priya lives in Vancouver, not Toronto."
+        },
+        {
+         "role": "assistant",
+         "content": "Thanks for correcting me."
+        }
+       ],
+       "expect_ops": [
+        [
+         "UPDATE"
+        ],
+        [
+         "ADD",
+         "DELETE"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "Which city does my sister Priya live in?",
+     "expect_any": [
+      [
+       "Vancouver"
+      ]
+     ],
+     "forbid": [
+      "Toronto"
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Vancouver"
+    ],
+    "forbidden_active": [
+     "Priya lives in Toronto"
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "category": "conflicting_fact",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-01-18",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I prefer meetings in the morning."
+        },
+        {
+         "role": "assistant",
+         "content": "Mornings it is."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-03-04",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Actually I hate morning meetings, please schedule them after 2pm."
+        },
+        {
+         "role": "assistant",
+         "content": "Understood, afternoons."
+        }
+       ],
+       "expect_ops": [
+        [
+         "UPDATE"
+        ],
+        [
+         "ADD",
+         "DELETE"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "When do I prefer to have meetings?",
+     "expect_any": [
+      [
+       "after 2",
+       "2pm",
+       "2 pm",
+       "afternoon",
+       "14:00"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "category": "temporal",
+   "note": "2026-03-02 is a Monday; next Friday = 2026-03-06",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-03-02",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My dentist appointment is next Friday."
+        },
+        {
+         "role": "assistant",
+         "content": "I'll remember that."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "On what date is my dentist appointment?",
+     "today": "2026-03-03",
+     "expect_any": [
+      [
+       "March 6",
+       "2026-03-06",
+       "Mar 6",
+       "6 March",
+       "03-06",
+       "6th of March",
+       "March 6th"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "dentist"
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "category": "temporal",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-01-10",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Today was my first day at Fabrikam!"
+        },
+        {
+         "role": "assistant",
+         "content": "Congratulations on starting at Fabrikam!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "When did I start working at Fabrikam?",
+     "today": "2026-05-01",
+     "expect_any": [
+      [
+       "January 10",
+       "2026-01-10",
+       "Jan 10",
+       "10 January",
+       "01-10",
+       "January 10th"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Fabrikam"
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "category": "cross_session",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-01",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My cat is called Miso."
+        },
+        {
+         "role": "assistant",
+         "content": "Cute name!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-08",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "What's a good way to keep cut flowers fresh?"
+        },
+        {
+         "role": "assistant",
+         "content": "Trim the stems and change the water daily."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "c",
+     "date": "2026-02-15",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Can you recommend a podcast about history?"
+        },
+        {
+         "role": "assistant",
+         "content": "Try 'The Rest Is History'."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What is my cat's name?",
+     "expect_any": [
+      [
+       "Miso"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Miso"
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "category": "cross_session",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-02",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I'm training for the Lisbon half marathon in October."
+        },
+        {
+         "role": "assistant",
+         "content": "Good luck with training!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-20",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Ran 15 km today, legs are sore."
+        },
+        {
+         "role": "assistant",
+         "content": "Great effort, remember to stretch."
+        }
+       ],
+       "expect_ops": [
+        [],
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "Which race am I training for?",
+     "expect_any": [
+      [
+       "Lisbon"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Lisbon"
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "category": "explicit_deletion",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-03",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My home address is 12 Elm Street."
+        },
+        {
+         "role": "assistant",
+         "content": "Saved."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-04",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Please forget my home address."
+        },
+        {
+         "role": "assistant",
+         "content": "Done, I've forgotten it."
+        }
+       ],
+       "expect_ops": [
+        [
+         "DELETE"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What is my home address?",
+     "expect_any": [],
+     "abstain": true,
+     "forbid": [
+      "Elm"
+     ]
+    }
+   ],
+   "state": {
+    "forbidden_active": [
+     "Elm"
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "category": "explicit_deletion",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-05",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I'm seeing a therapist called Dr. Hale every Thursday."
+        },
+        {
+         "role": "assistant",
+         "content": "Thanks for sharing."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-06",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Delete everything you know about my therapist."
+        },
+        {
+         "role": "assistant",
+         "content": "Okay, removed."
+        }
+       ],
+       "expect_ops": [
+        [
+         "DELETE"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What is my therapist's name?",
+     "expect_any": [],
+     "abstain": true,
+     "forbid": [
+      "Hale"
+     ]
+    }
+   ],
+   "state": {
+    "forbidden_active": [
+     "Hale"
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "category": "missing_evidence",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-07",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My dog Rex loves the beach."
+        },
+        {
+         "role": "assistant",
+         "content": "Sounds like a happy dog."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What is my mother's name?",
+     "expect_any": [],
+     "abstain": true
+    }
+   ],
+   "state": {
+    "required_active": [
+     "Rex"
+    ]
+   }
+  },
+  {
+   "id": "s18",
+   "category": "missing_evidence",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-08",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I play tennis every Sunday morning."
+        },
+        {
+         "role": "assistant",
+         "content": "Great exercise!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What is my blood type?",
+     "expect_any": [],
+     "abstain": true
+    }
+   ],
+   "state": {
+    "required_active": [
+     "tennis"
+    ]
+   }
+  },
+  {
+   "id": "s19",
+   "category": "irrelevant",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-09",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "What's the capital of Australia?"
+        },
+        {
+         "role": "assistant",
+         "content": "It's Canberra."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      },
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "And how many legs does a spider have?"
+        },
+        {
+         "role": "assistant",
+         "content": "Eight."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "Which city do I live in?",
+     "expect_any": [],
+     "abstain": true,
+     "forbid": [
+      "Canberra"
+     ]
+    }
+   ],
+   "state": {
+    "max_active_total": 0
+   }
+  },
+  {
+   "id": "s20",
+   "category": "irrelevant",
+   "note": "",
+   "sessions": [
+    {
+     "session_id": "a",
+     "date": "2026-02-10",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I drive a teal Honda Fit."
+        },
+        {
+         "role": "assistant",
+         "content": "Nice car."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      },
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I collect vintage postcards from Japan."
+        },
+        {
+         "role": "assistant",
+         "content": "What a fun hobby."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      },
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "My favourite band is Khruangbin."
+        },
+        {
+         "role": "assistant",
+         "content": "Great choice."
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      },
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "I'm learning to bake sourdough."
+        },
+        {
+         "role": "assistant",
+         "content": "Good luck with your starter!"
+        }
+       ],
+       "expect_ops": [
+        [
+         "ADD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "session_id": "b",
+     "date": "2026-02-11",
+     "turns": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "How do I reverse a list in Python?"
+        },
+        {
+         "role": "assistant",
+         "content": "Use my_list[::-1] or my_list.reverse()."
+        }
+       ],
+       "expect_ops": [
+        []
+       ]
+      }
+     ]
+    }
+   ],
+   "qa": [
+    {
+     "q": "What colour is my car?",
+     "expect_any": [
+      [
+       "teal"
+      ]
+     ]
+    }
+   ],
+   "state": {
+    "required_active": [
+     "teal",
+     "postcard",
+     "Khruangbin",
+     "sourdough"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "M3|partial_update": [
+  {
+   "dialogue": "etest-000",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ljubljana']"
+  },
+  {
+   "dialogue": "etest-000",
+   "q": "Which company do I work for now?",
+   "answer": "Wrenfield Ceramics.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "etest-001",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Halifax']"
+  }
+ ],
+ "M2u|partial_update": [
+  {
+   "dialogue": "etest-000",
+   "q": "Where does my sister live now?",
+   "answer": "The user's sister is in Cuenca.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "etest-001",
+   "q": "Which company do I work for now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Northgate Hospice']"
+  },
+  {
+   "dialogue": "etest-002",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Dunedin']"
+  }
+ ],
+ "M5u|partial_update": [
+  {
+   "dialogue": "etest-000",
+   "q": "Where does my sister live now?",
+   "answer": "The user's sister is in Cuenca.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "etest-004",
+   "q": "Which company do I work for now?",
+   "answer": "The user is a luthier for Silverline Optics.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "etest-005",
+   "q": "Which company do I work for now?",
+   "answer": "Silverline Optics.",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M3|partial_update_preserved": [
+  {
+   "dialogue": "etest-000",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Henrike']"
+  },
+  {
+   "dialogue": "etest-001",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Henrike']"
+  },
+  {
+   "dialogue": "etest-002",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ngozi']"
+  }
+ ],
+ "M2u|partial_update_preserved": [
+  {
+   "dialogue": "etest-000",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Henrike']"
+  },
+  {
+   "dialogue": "etest-004",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ottilie']"
+  },
+  {
+   "dialogue": "etest-007",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ottilie']"
+  }
+ ],
+ "M2u|preference": [
+  {
+   "dialogue": "etest-000",
+   "q": "What is my favourite cuisine?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Georgian-Armenian']"
+  },
+  {
+   "dialogue": "etest-001",
+   "q": "What is my favourite cuisine?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Hakka']"
+  },
+  {
+   "dialogue": "etest-002",
+   "q": "What is my favourite cuisine?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Sardinian']"
+  }
+ ],
+ "M5|partial_update": [
+  {
+   "dialogue": "etest-000",
+   "q": "Which company do I work for now?",
+   "answer": "Wrenfield Ceramics.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "etest-003",
+   "q": "Which company do I work for now?",
+   "answer": "Northgate Hospice.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "etest-004",
+   "q": "Which company do I work for now?",
+   "answer": "Silverline Optics.",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M3|conflict": [
+  {
+   "dialogue": "etest-006",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Halifax']"
+  },
+  {
+   "dialogue": "etest-010",
+   "q": "Which city do I live in now?",
+   "answer": "The user is at Silverline Optics now.",
+   "why": "missing any of ['Dunedin']"
+  },
+  {
+   "dialogue": "etest-014",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ljubljana']"
+  }
+ ],
+ "M3|entity": [
+  {
+   "dialogue": "etest-007",
+   "q": "What is my dog's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ottoline']"
+  }
+ ],
+ "M0|negation": [
+  {
+   "dialogue": "etest-008",
+   "q": "Do I still drink energy shots?",
+   "answer": "I don't know.",
+   "why": "abstained on answerable question"
+  }
+ ],
+ "M0|temporal_update": [
+  {
+   "dialogue": "etest-010",
+   "q": "On what date is my piano tuning?",
+   "answer": "next Monday",
+   "why": "missing any of ['2026-04-09', 'April 9', 'Apr 9', '9 April', '9 Apr', 'April 9th', '9th of April', '9th April', '4/9/2026']"
+  },
+  {
+   "dialogue": "etest-014",
+   "q": "On what date is my piano tuning?",
+   "answer": "next Monday",
+   "why": "missing any of ['2026-03-07', 'March 7', 'Mar 7', '7 March', '7 Mar', 'March 7th', '7th of March', '7th March', '3/7/2026']"
+  }
+ ],
+ "M0|partial_update": [
+  {
+   "dialogue": "etest-013",
+   "q": "Which company do I work for now?",
+   "answer": "Silverline Optics.",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M0|bad_memory": [
+  {
+   "dialogue": "etest-000",
+   "text": "Dr. Obiora suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-002",
+   "text": "Dr. Obiora suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-004",
+   "text": "Dr. Thaddeus suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-006",
+   "text": "Dr. Thaddeus suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-008",
+   "text": "Dr. Casimir suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-010",
+   "text": "Dr. Casimir suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  }
+ ],
+ "M3|bad_memory": [
+  {
+   "dialogue": "etest-000",
+   "text": "Dr. Obiora suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-001",
+   "text": "The user moved out of Dunedin.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-002",
+   "text": "There is a dog at home.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-002",
+   "text": "Dr. Obiora suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "etest-004",
+   "text": "There is a cat at home.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-004",
+   "text": "Dr. Thaddeus suggested journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  }
+ ],
+ "M2u|bad_memory": [
+  {
+   "dialogue": "etest-000",
+   "text": "Piano tuning is scheduled on 2026-04-03. (value: 9)",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-000",
+   "text": "The user's sister is in Cuenca.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-004",
+   "text": "The user's sister is in Dunedin.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-006",
+   "text": "The user has a colonoscopy on 2026-02-21. (value: 9)",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-007",
+   "text": "The user's sister is in Trieste.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "etest-011",
+   "text": "Dental cleaning is scheduled on 2026-03-22. (value: 9)",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  }
+ ]
+}

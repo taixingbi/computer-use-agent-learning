@@ -1,0 +1,123 @@
+{
+ "model_dir": "~/.lmstudio/models/lmstudio-community/gemma-4-E4B-it-MLX-4bit",
+ "load_s": 4.271824500057846,
+ "mlx": "0.32.5",
+ "python": "3.11.9",
+ "page_bytes": 16384,
+ "step": 2048,
+ "suffix": 128,
+ "decode": 16,
+ "runs": [
+  {
+   "L": 1024,
+   "rep": 0,
+   "recompute_prefill_s": 0.9312553339404985,
+   "kv_mb_in_memory_delta": 56.0,
+   "serialize_write_s": 0.02969241701066494,
+   "fsync_s": 0.00029091595206409693,
+   "export_total_s": 0.029983332962729037,
+   "file_bytes": 58725445,
+   "state_bytes": 58720256,
+   "resident_after_export": 1.0,
+   "reclaimed_mb": 56.0,
+   "read_warm_s": 0.012574166990816593,
+   "resident_after_warm_read": 1.0,
+   "write_nocache_fsync_s": 0.009620959055610001,
+   "cold_raw": {
+    "resident_before_drop": 0.0,
+    "drop_steps": {},
+    "resident_final": 0.0
+   },
+   "read_nocache_s": 0.023526791017502546,
+   "read_cold_verified": true,
+   "resident_after_nocache_read": 0.9821478382147838,
+   "cold_restore": {
+    "resident_before_drop": 0.9821478382147838,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "restore_s": 0.009137250017374754,
+   "restore_cold_verified": true,
+   "resident_after_restore": 1.0,
+   "suffix_prefill_restored_s": 0.1186111249262467,
+   "greedy_restored": [
+    236761,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "recompute_prefill_again_s": 0.9110747909871861,
+   "max_abs_logit_delta": 0.0,
+   "greedy_reference": [
+    236761,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106
+   ],
+   "greedy_identical": true,
+   "recompute_s": 0.9110747909871861
+  }
+ ],
+ "repeat_restore": {
+  "1024": {
+   "s": [
+    0.00283924990799278,
+    0.0024059999268501997,
+    0.0023308750241994858,
+    0.0022892080014571548,
+    0.002266207942739129
+   ],
+   "mean_s": 0.0024263081606477497,
+   "cv": 0.08732679918511035,
+   "resident_during": 1.0
+  }
+ },
+ "small_reads": {
+  "1024": {
+   "cold": {
+    "resident_before_drop": 1.0,
+    "drop_steps": {
+     "invalidate": {
+      "rc": 0,
+      "resident_after": 0.0
+     }
+    },
+    "resident_final": 0.0
+   },
+   "n": 64,
+   "bytes": 16384,
+   "p50_ms": 0.0779579859226942,
+   "p95_ms": 0.08629192598164082,
+   "max_ms": 2.650124952197075
+  }
+ }
+}

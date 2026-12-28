@@ -1,0 +1,5618 @@
+{
+ "seeds": {
+  "corpus": 8541,
+  "stress": 8561
+ },
+ "embedder": "HashEmbedder(128)",
+ "modes": [
+  "dense",
+  "lexical",
+  "hybrid"
+ ],
+ "scenarios_faiss": {
+  "initial": {
+   "events": {
+    "added": 40
+   },
+   "embedded": 437,
+   "s": 0.14326949999667704,
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "duplicate_add": {
+   "info": {
+    "events": {
+     "duplicate": 1,
+     "unchanged": 40
+    },
+    "embedded": 0,
+    "dup_status": "duplicate"
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "duplicate_promote_on_original_removal": {
+   "info": {
+    "events": {
+     "unchanged": 40,
+     "removed": 1
+    },
+    "dup_status": "active",
+    "top_source_is_copy": true
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "incremental_update": {
+   "info": {
+    "events": {
+     "unchanged": 39,
+     "updated": 1
+    },
+    "embedded": 1,
+    "reused": 11,
+    "new_value_found": true,
+    "old_value_returned": false
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12030,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "superseded_versions": {
+   "info": {
+    "version": 4,
+    "old_values_returned": 0
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "removal": {
+   "info": {
+    "events": {
+     "unchanged": 39,
+     "removed": 1
+    },
+    "hits_from_removed": 0
+   },
+   "verify": {
+    "live": 427,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12030,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "noop_sync": {
+   "info": {
+    "events": {
+     "unchanged": 39
+    },
+    "embedded": 0
+   },
+   "verify": {
+    "live": 427,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "reopen": {
+   "load_s": 0.012928416021168232,
+   "repair_on_open": {
+    "orphans_removed": 0,
+    "missing_vectors": 0,
+    "re_embedded": 0
+   },
+   "verify": {
+    "live": 427,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   },
+   "disk": {
+    "files": 39,
+    "tracked": 39,
+    "match": true
+   }
+  },
+  "residue_before_compact": {
+   "chunks.jsonl": 3
+  },
+  "compact": {
+   "chunks_bytes_before": 672005,
+   "chunks_bytes_after": 581802,
+   "vectors": {
+    "note": "flat index file is rewritten without removed vectors on every save"
+   }
+  },
+  "residue_after_compact": {},
+  "manifest_history_note": "manifest keeps per-version history (hash, chunk ids, dates) but no text; removed docs keep their source path and hashes in the manifest",
+  "verify_after_compact": {
+   "live": 427,
+   "chunks_missing_text": 0,
+   "vectors_missing": 0,
+   "vector_orphans": 0,
+   "bm25_missing": 0,
+   "bm25_orphans": 0,
+   "superseded_or_removed_in_vectors": 0,
+   "superseded_or_removed_in_bm25": 0,
+   "ok": true
+  },
+  "probe_after_compact": {
+   "hits": 12000,
+   "removed_returned": 0,
+   "superseded_returned": 0,
+   "dangling": 0,
+   "citation_bad": 0,
+   "stale_vs_disk": 0,
+   "source_missing": 0,
+   "errors": 0
+  }
+ },
+ "crash_faiss": [
+  {
+   "backend": "faiss",
+   "op": "add",
+   "point": "after_append",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "add",
+   "point": "after_vec_add",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "add",
+   "point": "faiss_mid_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "add",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 1,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 1,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "add",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 1,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 1,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "add",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 13
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "update",
+   "point": "after_append",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "update",
+   "point": "after_vec_add",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "update",
+   "point": "faiss_mid_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "update",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "update",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "update",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 10,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "remove",
+   "point": "faiss_mid_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "removed": 1
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "remove",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "removed": 1
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "remove",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "removed": 1
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "remove",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 13,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 13,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 13,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "sync",
+   "point": "after_append",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "sync",
+   "point": "after_vec_add",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "sync",
+   "point": "faiss_mid_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "sync",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 11,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 11,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "sync",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 11,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 11,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "faiss",
+   "op": "sync",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 23,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 23,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 23,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  }
+ ],
+ "stress_faiss": {
+  "events": {
+   "readd": 21,
+   "add": 27,
+   "dup": 36,
+   "edit": 46,
+   "remove": 27,
+   "reopen": 25,
+   "batch": 18
+  },
+  "n_events": 200,
+  "verify_failures": 0,
+  "probe_totals": {
+   "hits": 44400,
+   "removed_returned": 0,
+   "superseded_returned": 0,
+   "dangling": 0,
+   "citation_bad": 0,
+   "stale_vs_disk": 0,
+   "source_missing": 0,
+   "errors": 0
+  },
+  "gate_failures": [],
+  "n_gate_failures": 0,
+  "final_sync_events": {
+   "unchanged": 60
+  },
+  "final_verify": {
+   "live": 502,
+   "chunks_missing_text": 0,
+   "vectors_missing": 0,
+   "vector_orphans": 0,
+   "bm25_missing": 0,
+   "bm25_orphans": 0,
+   "superseded_or_removed_in_vectors": 0,
+   "superseded_or_removed_in_bm25": 0,
+   "ok": true
+  },
+  "disk": {
+   "files": 60,
+   "tracked": 60,
+   "match": true
+  },
+  "tracked_removed_texts": 163,
+  "tracked_superseded_texts": 87,
+  "s": 5.800636416999623
+ },
+ "scenarios_lance": {
+  "initial": {
+   "events": {
+    "added": 40
+   },
+   "embedded": 437,
+   "s": 0.7129642919753678,
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "duplicate_add": {
+   "info": {
+    "events": {
+     "duplicate": 1,
+     "unchanged": 40
+    },
+    "embedded": 0,
+    "dup_status": "duplicate"
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "duplicate_promote_on_original_removal": {
+   "info": {
+    "events": {
+     "unchanged": 40,
+     "removed": 1
+    },
+    "dup_status": "active",
+    "top_source_is_copy": true
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "incremental_update": {
+   "info": {
+    "events": {
+     "unchanged": 39,
+     "updated": 1
+    },
+    "embedded": 1,
+    "reused": 11,
+    "new_value_found": true,
+    "old_value_returned": false
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12030,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "superseded_versions": {
+   "info": {
+    "version": 4,
+    "old_values_returned": 0
+   },
+   "verify": {
+    "live": 437,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "removal": {
+   "info": {
+    "events": {
+     "unchanged": 39,
+     "removed": 1
+    },
+    "hits_from_removed": 0
+   },
+   "verify": {
+    "live": 427,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12030,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "noop_sync": {
+   "info": {
+    "events": {
+     "unchanged": 39
+    },
+    "embedded": 0
+   },
+   "verify": {
+    "live": 427,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   }
+  },
+  "reopen": {
+   "load_s": 0.0158575419918634,
+   "repair_on_open": {
+    "orphans_removed": 0,
+    "missing_vectors": 0,
+    "re_embedded": 0
+   },
+   "verify": {
+    "live": 427,
+    "chunks_missing_text": 0,
+    "vectors_missing": 0,
+    "vector_orphans": 0,
+    "bm25_missing": 0,
+    "bm25_orphans": 0,
+    "superseded_or_removed_in_vectors": 0,
+    "superseded_or_removed_in_bm25": 0,
+    "ok": true
+   },
+   "probe": {
+    "hits": 12000,
+    "removed_returned": 0,
+    "superseded_returned": 0,
+    "dangling": 0,
+    "citation_bad": 0,
+    "stale_vs_disk": 0,
+    "source_missing": 0,
+    "errors": 0
+   },
+   "disk": {
+    "files": 39,
+    "tracked": 39,
+    "match": true
+   }
+  },
+  "residue_before_compact": {
+   "chunks.jsonl": 3
+  },
+  "compact": {
+   "chunks_bytes_before": 672005,
+   "chunks_bytes_after": 581802,
+   "vectors": {
+    "bytes_before": 418535,
+    "bytes_after": 238463,
+    "versions_before": 52,
+    "versions_after": 1
+   }
+  },
+  "residue_after_compact": {},
+  "manifest_history_note": "manifest keeps per-version history (hash, chunk ids, dates) but no text; removed docs keep their source path and hashes in the manifest",
+  "verify_after_compact": {
+   "live": 427,
+   "chunks_missing_text": 0,
+   "vectors_missing": 0,
+   "vector_orphans": 0,
+   "bm25_missing": 0,
+   "bm25_orphans": 0,
+   "superseded_or_removed_in_vectors": 0,
+   "superseded_or_removed_in_bm25": 0,
+   "ok": true
+  },
+  "probe_after_compact": {
+   "hits": 12000,
+   "removed_returned": 0,
+   "superseded_returned": 0,
+   "dangling": 0,
+   "citation_bad": 0,
+   "stale_vs_disk": 0,
+   "source_missing": 0,
+   "errors": 0
+  }
+ },
+ "crash_lance": [
+  {
+   "backend": "lance",
+   "op": "add",
+   "point": "after_append",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "add",
+   "point": "after_vec_add",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 1,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 1,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "add",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 1,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 1,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "add",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 1,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 1,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12,
+     "added": 1
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "add",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 13
+    },
+    "verify": {
+     "live": 129,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 13,
+     "tracked": 13,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "update",
+   "point": "after_append",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "update",
+   "point": "after_vec_add",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "update",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "update",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "updated": 1
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "update",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 10,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 10,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 10,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "remove",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "removed": 1
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "remove",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11,
+     "removed": 1
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "remove",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 13,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 13,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 13,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 11
+    },
+    "verify": {
+     "live": 115,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 11,
+     "tracked": 11,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "sync",
+   "point": "after_append",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 0,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "sync",
+   "point": "after_vec_add",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 11,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 11,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "sync",
+   "point": "after_vec_save",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 11,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 11,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "sync",
+   "point": "mid_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 11,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    },
+    "tmp_files": [
+     "manifest.json.tmp"
+    ]
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 11,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 128,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 495,
+     "source_missing": 692,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 10,
+     "updated": 1,
+     "added": 1,
+     "removed": 1
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  },
+  {
+   "backend": "lance",
+   "op": "sync",
+   "point": "after_manifest",
+   "child_rc": 77,
+   "child_tail": "",
+   "open_norepair": {
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 23,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 23,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": false
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "tmp_files": []
+   },
+   "open_repair": {
+    "repair": {
+     "orphans_removed": 23,
+     "missing_vectors": 0,
+     "re_embedded": 0
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    }
+   },
+   "after_sync": {
+    "events": {
+     "unchanged": 12
+    },
+    "verify": {
+     "live": 116,
+     "chunks_missing_text": 0,
+     "vectors_missing": 0,
+     "vector_orphans": 0,
+     "bm25_missing": 0,
+     "bm25_orphans": 0,
+     "superseded_or_removed_in_vectors": 0,
+     "superseded_or_removed_in_bm25": 0,
+     "ok": true
+    },
+    "probe": {
+     "hits": 7260,
+     "removed_returned": 0,
+     "superseded_returned": 0,
+     "dangling": 0,
+     "citation_bad": 0,
+     "stale_vs_disk": 0,
+     "source_missing": 0,
+     "errors": 0
+    },
+    "disk": {
+     "files": 12,
+     "tracked": 12,
+     "match": true
+    }
+   }
+  }
+ ],
+ "stress_lance": {
+  "events": {
+   "readd": 21,
+   "add": 27,
+   "dup": 36,
+   "edit": 46,
+   "remove": 27,
+   "reopen": 25,
+   "batch": 18
+  },
+  "n_events": 200,
+  "verify_failures": 0,
+  "probe_totals": {
+   "hits": 44400,
+   "removed_returned": 0,
+   "superseded_returned": 0,
+   "dangling": 0,
+   "citation_bad": 0,
+   "stale_vs_disk": 0,
+   "source_missing": 0,
+   "errors": 0
+  },
+  "gate_failures": [],
+  "n_gate_failures": 0,
+  "final_sync_events": {
+   "unchanged": 60
+  },
+  "final_verify": {
+   "live": 502,
+   "chunks_missing_text": 0,
+   "vectors_missing": 0,
+   "vector_orphans": 0,
+   "bm25_missing": 0,
+   "bm25_orphans": 0,
+   "superseded_or_removed_in_vectors": 0,
+   "superseded_or_removed_in_bm25": 0,
+   "ok": true
+  },
+  "disk": {
+   "files": 60,
+   "tracked": 60,
+   "match": true
+  },
+  "tracked_removed_texts": 163,
+  "tracked_superseded_texts": 87,
+  "s": 13.488110958016478
+ },
+ "working_contexts": [
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 10,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-00",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 9,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-01",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-02",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-03",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-04",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 7,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": true,
+   "user": "k-05",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 11,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": true,
+   "user": "k-06",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": true,
+   "user": "k-07",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 10,
+   "nonlive_in_block_after_rule": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-00",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 9,
+   "nonlive_in_block_after_rule": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-01",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-02",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-03",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-04",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 7,
+   "nonlive_in_block_after_rule": 7
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 7
+  },
+  {
+   "rebuild": false,
+   "user": "k-05",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 11,
+   "nonlive_in_block_after_rule": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-06",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 11
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "doc_update",
+   "kind": "event",
+   "nonlive_resident_at_event": 8,
+   "nonlive_in_block_after_rule": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD1u",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD3",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 10
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "D1",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "doc_remove",
+   "kind": "event",
+   "nonlive_resident_at_event": 0,
+   "nonlive_in_block_after_rule": 0
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD3r",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 9
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD8",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  },
+  {
+   "rebuild": false,
+   "user": "k-07",
+   "step": "MD1u2",
+   "kind": "prompt",
+   "nonlive_in_prompt": 0,
+   "n_docs": 8
+  }
+ ],
+ "total_s": 135.71804737497587
+}

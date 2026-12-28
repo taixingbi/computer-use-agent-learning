@@ -1,0 +1,1865 @@
+{
+ "trials": [
+  {
+   "tag": "N1",
+   "llm": false,
+   "cap_mb": 9216.0,
+   "ramp_end": "band",
+   "abort": null,
+   "stressor_rc": 0,
+   "l1_drops": 0,
+   "thermal_start": 0,
+   "thermal_end": 0,
+   "ac_power": [
+    true,
+    true
+   ],
+   "duration_s": 336,
+   "baseline_headroom_mb": 13441,
+   "ramp_curve": [
+    {
+     "held_mb": 256.0,
+     "headroom_mb": 13149,
+     "reduction_mb": 292,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3439,
+     "n": 12
+    },
+    {
+     "held_mb": 512.0,
+     "headroom_mb": 13001,
+     "reduction_mb": 440,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3440,
+     "n": 12
+    },
+    {
+     "held_mb": 768.0,
+     "headroom_mb": 12767,
+     "reduction_mb": 674,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3440,
+     "n": 12
+    },
+    {
+     "held_mb": 1024.0,
+     "headroom_mb": 12527,
+     "reduction_mb": 914,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 12
+    },
+    {
+     "held_mb": 1280.0,
+     "headroom_mb": 12272,
+     "reduction_mb": 1170,
+     "kernel_level_max": 1,
+     "mslevel_med": 84,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 11
+    },
+    {
+     "held_mb": 1536.0,
+     "headroom_mb": 12004,
+     "reduction_mb": 1438,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 12
+    },
+    {
+     "held_mb": 1792.0,
+     "headroom_mb": 11738,
+     "reduction_mb": 1703,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 12
+    },
+    {
+     "held_mb": 2048.0,
+     "headroom_mb": 11505,
+     "reduction_mb": 1936,
+     "kernel_level_max": 1,
+     "mslevel_med": 84,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 13
+    },
+    {
+     "held_mb": 2304.0,
+     "headroom_mb": 11203,
+     "reduction_mb": 2239,
+     "kernel_level_max": 1,
+     "mslevel_med": 84,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 11
+    },
+    {
+     "held_mb": 2560.0,
+     "headroom_mb": 10948,
+     "reduction_mb": 2493,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3441,
+     "n": 12
+    },
+    {
+     "held_mb": 2816.0,
+     "headroom_mb": 10664,
+     "reduction_mb": 2777,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 12
+    },
+    {
+     "held_mb": 3072.0,
+     "headroom_mb": 10398,
+     "reduction_mb": 3043,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 12
+    },
+    {
+     "held_mb": 3328.0,
+     "headroom_mb": 10154,
+     "reduction_mb": 3287,
+     "kernel_level_max": 1,
+     "mslevel_med": 84,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 13
+    },
+    {
+     "held_mb": 3584.0,
+     "headroom_mb": 9958,
+     "reduction_mb": 3483,
+     "kernel_level_max": 1,
+     "mslevel_med": 84,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 11
+    },
+    {
+     "held_mb": 3840.0,
+     "headroom_mb": 9688,
+     "reduction_mb": 3753,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 12
+    },
+    {
+     "held_mb": 4096.0,
+     "headroom_mb": 9453,
+     "reduction_mb": 3988,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 12
+    },
+    {
+     "held_mb": 4352.0,
+     "headroom_mb": 9197,
+     "reduction_mb": 4245,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 12
+    },
+    {
+     "held_mb": 4608.0,
+     "headroom_mb": 8941,
+     "reduction_mb": 4500,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3442,
+     "n": 12
+    },
+    {
+     "held_mb": 4864.0,
+     "headroom_mb": 8667,
+     "reduction_mb": 4774,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3443,
+     "n": 12
+    },
+    {
+     "held_mb": 5120.0,
+     "headroom_mb": 8429,
+     "reduction_mb": 5013,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3443,
+     "n": 12
+    },
+    {
+     "held_mb": 5376.0,
+     "headroom_mb": 8176,
+     "reduction_mb": 5266,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3443,
+     "n": 12
+    },
+    {
+     "held_mb": 5632.0,
+     "headroom_mb": 7923,
+     "reduction_mb": 5518,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3443,
+     "n": 12
+    },
+    {
+     "held_mb": 5888.0,
+     "headroom_mb": 7665,
+     "reduction_mb": 5776,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3444,
+     "n": 12
+    },
+    {
+     "held_mb": 6144.0,
+     "headroom_mb": 7341,
+     "reduction_mb": 6100,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3458,
+     "n": 12
+    },
+    {
+     "held_mb": 6400.0,
+     "headroom_mb": 7037,
+     "reduction_mb": 6405,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3468,
+     "n": 12
+    },
+    {
+     "held_mb": 6656.0,
+     "headroom_mb": 6782,
+     "reduction_mb": 6660,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1200,
+     "file_mb": 3468,
+     "n": 12
+    },
+    {
+     "held_mb": 6912.0,
+     "headroom_mb": 6100,
+     "reduction_mb": 7342,
+     "kernel_level_max": 1,
+     "mslevel_med": 82.0,
+     "comp_mb": 1199,
+     "file_mb": 3445,
+     "n": 12
+    },
+    {
+     "held_mb": 7168.0,
+     "headroom_mb": 5881,
+     "reduction_mb": 7560,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1199,
+     "file_mb": 3470,
+     "n": 12
+    },
+    {
+     "held_mb": 7424.0,
+     "headroom_mb": 5671,
+     "reduction_mb": 7770,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1199,
+     "file_mb": 3481,
+     "n": 12
+    },
+    {
+     "held_mb": 7680.0,
+     "headroom_mb": 5511,
+     "reduction_mb": 7930,
+     "kernel_level_max": 1,
+     "mslevel_med": 84,
+     "comp_mb": 1199,
+     "file_mb": 3577,
+     "n": 245
+    }
+   ],
+   "band_entry": {
+    "held_mb": 7680.0,
+    "headroom_mb": 5512,
+    "ramp_s": 123.7
+   },
+   "passive": {
+    "held_mean_mb": 7680,
+    "headroom_med_mb": 5511,
+    "first15_mb": 5512,
+    "last15_mb": 5495,
+    "drift_mb": -17,
+    "displacement_ratio": 1.033,
+    "headroom_min_mb": 5403
+   },
+   "maintained": {
+    "headroom_med_mb": 5500,
+    "in_band_frac": 1.0,
+    "headroom_min_mb": 5493,
+    "held_min_mb": 7680.0,
+    "held_max_mb": 7680.0,
+    "corrections": {
+     "up": 0,
+     "down": 0
+    }
+   },
+   "reclaim": {
+    "anon_mb": 8005,
+    "comp_mb": -1,
+    "comp_stored_mb": -3,
+    "file_mb": 142,
+    "purg_mb": 0,
+    "free_mb": -8029,
+    "wired_mb": -47,
+    "available_mb": -4050,
+    "mslevel_base": 84,
+    "mslevel_hold": 84,
+    "compressions_per_s_base": 0,
+    "compressions_per_s_ramp": 0,
+    "compressions_per_s_hold": 0,
+    "pageouts_trial": 0,
+    "pageins_trial": 9014
+   },
+   "swap": {
+    "start_mb": 2225,
+    "max_growth_mb": 0.0,
+    "end_growth_mb": 0.0,
+    "swapouts": 0,
+    "swapins": 0,
+    "swap_total_mb": [
+     3072,
+     3072
+    ]
+   },
+   "release": {
+    "recover_to_base_minus_512_s": 0.26,
+    "headroom_30s_mb": 13394,
+    "headroom_end_mb": 13398,
+    "kernel_level_max": 1
+   },
+   "stressor_mem": {
+    "fp_med_hold_mb": 7767,
+    "rss_med_hold_mb": 7773,
+    "touch_ms_max": 25.9
+   },
+   "safety": {
+    "headroom_min_mb": 5403,
+    "headroom_min_phase": "hold_passive",
+    "samples_below_guard": 0,
+    "kernel_level_max": 1,
+    "samples_kernel_ge2": 0,
+    "mslevel_min": 82,
+    "l2_events": [],
+    "l3_kills": [],
+    "l1_drop_events": 0,
+    "abort": null
+   }
+  },
+  {
+   "tag": "N2",
+   "llm": false,
+   "cap_mb": 9216.0,
+   "ramp_end": "band",
+   "abort": null,
+   "stressor_rc": 0,
+   "l1_drops": 0,
+   "thermal_start": 0,
+   "thermal_end": 0,
+   "ac_power": [
+    true,
+    true
+   ],
+   "duration_s": 328,
+   "baseline_headroom_mb": 13374,
+   "ramp_curve": [
+    {
+     "held_mb": 256.0,
+     "headroom_mb": 12955,
+     "reduction_mb": 419,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3596,
+     "n": 12
+    },
+    {
+     "held_mb": 512.0,
+     "headroom_mb": 12699,
+     "reduction_mb": 675,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3596,
+     "n": 12
+    },
+    {
+     "held_mb": 768.0,
+     "headroom_mb": 12442,
+     "reduction_mb": 932,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3596,
+     "n": 12
+    },
+    {
+     "held_mb": 1024.0,
+     "headroom_mb": 12186,
+     "reduction_mb": 1188,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3596,
+     "n": 12
+    },
+    {
+     "held_mb": 1280.0,
+     "headroom_mb": 11930,
+     "reduction_mb": 1444,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3596,
+     "n": 12
+    },
+    {
+     "held_mb": 1536.0,
+     "headroom_mb": 11672,
+     "reduction_mb": 1702,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3596,
+     "n": 12
+    },
+    {
+     "held_mb": 1792.0,
+     "headroom_mb": 11416,
+     "reduction_mb": 1958,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3597,
+     "n": 12
+    },
+    {
+     "held_mb": 2048.0,
+     "headroom_mb": 11152,
+     "reduction_mb": 2222,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3598,
+     "n": 12
+    },
+    {
+     "held_mb": 2304.0,
+     "headroom_mb": 10900,
+     "reduction_mb": 2474,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3598,
+     "n": 12
+    },
+    {
+     "held_mb": 2560.0,
+     "headroom_mb": 10647,
+     "reduction_mb": 2727,
+     "kernel_level_max": 1,
+     "mslevel_med": 84.0,
+     "comp_mb": 1196,
+     "file_mb": 3598,
+     "n": 12
+    },
+    {
+     "held_mb": 2816.0,
+     "headroom_mb": 9785,
+     "reduction_mb": 3589,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1188,
+     "file_mb": 3620,
+     "n": 12
+    },
+    {
+     "held_mb": 3072.0,
+     "headroom_mb": 9606,
+     "reduction_mb": 3768,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1186,
+     "file_mb": 3655,
+     "n": 12
+    },
+    {
+     "held_mb": 3328.0,
+     "headroom_mb": 9331,
+     "reduction_mb": 4043,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1186,
+     "file_mb": 3691,
+     "n": 12
+    },
+    {
+     "held_mb": 3584.0,
+     "headroom_mb": 9081,
+     "reduction_mb": 4293,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1186,
+     "file_mb": 3708,
+     "n": 12
+    },
+    {
+     "held_mb": 3840.0,
+     "headroom_mb": 8834,
+     "reduction_mb": 4540,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3709,
+     "n": 12
+    },
+    {
+     "held_mb": 4096.0,
+     "headroom_mb": 8598,
+     "reduction_mb": 4776,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3710,
+     "n": 12
+    },
+    {
+     "held_mb": 4352.0,
+     "headroom_mb": 8344,
+     "reduction_mb": 5030,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3710,
+     "n": 12
+    },
+    {
+     "held_mb": 4608.0,
+     "headroom_mb": 8084,
+     "reduction_mb": 5290,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3710,
+     "n": 12
+    },
+    {
+     "held_mb": 4864.0,
+     "headroom_mb": 7766,
+     "reduction_mb": 5608,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3711,
+     "n": 12
+    },
+    {
+     "held_mb": 5120.0,
+     "headroom_mb": 7516,
+     "reduction_mb": 5858,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3711,
+     "n": 12
+    },
+    {
+     "held_mb": 5376.0,
+     "headroom_mb": 7261,
+     "reduction_mb": 6113,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3711,
+     "n": 12
+    },
+    {
+     "held_mb": 5632.0,
+     "headroom_mb": 7031,
+     "reduction_mb": 6343,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3706,
+     "n": 12
+    },
+    {
+     "held_mb": 5888.0,
+     "headroom_mb": 6715,
+     "reduction_mb": 6659,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3708,
+     "n": 12
+    },
+    {
+     "held_mb": 6144.0,
+     "headroom_mb": 6453,
+     "reduction_mb": 6921,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3709,
+     "n": 12
+    },
+    {
+     "held_mb": 6400.0,
+     "headroom_mb": 6202,
+     "reduction_mb": 7172,
+     "kernel_level_max": 1,
+     "mslevel_med": 83,
+     "comp_mb": 1185,
+     "file_mb": 3709,
+     "n": 11
+    },
+    {
+     "held_mb": 6656.0,
+     "headroom_mb": 5943,
+     "reduction_mb": 7431,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3709,
+     "n": 12
+    },
+    {
+     "held_mb": 6912.0,
+     "headroom_mb": 5689,
+     "reduction_mb": 7685,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1185,
+     "file_mb": 3709,
+     "n": 12
+    },
+    {
+     "held_mb": 7168.0,
+     "headroom_mb": 5523,
+     "reduction_mb": 7851,
+     "kernel_level_max": 1,
+     "mslevel_med": 83,
+     "comp_mb": 1185,
+     "file_mb": 3710,
+     "n": 245
+    }
+   ],
+   "band_entry": {
+    "held_mb": 7168.0,
+    "headroom_mb": 5434,
+    "ramp_s": 115.4
+   },
+   "passive": {
+    "held_mean_mb": 7168,
+    "headroom_med_mb": 5523,
+    "first15_mb": 5440,
+    "last15_mb": 5575,
+    "drift_mb": 134,
+    "displacement_ratio": 1.095,
+    "headroom_min_mb": 5427
+   },
+   "maintained": {
+    "headroom_med_mb": 5574,
+    "in_band_frac": 1.0,
+    "headroom_min_mb": 5561,
+    "held_min_mb": 7168.0,
+    "held_max_mb": 7168.0,
+    "corrections": {
+     "up": 0,
+     "down": 0
+    }
+   },
+   "reclaim": {
+    "anon_mb": 7677,
+    "comp_mb": -12,
+    "comp_stored_mb": -37,
+    "file_mb": 126,
+    "purg_mb": 82,
+    "free_mb": -7974,
+    "wired_mb": 269,
+    "available_mb": -4209,
+    "mslevel_base": 84,
+    "mslevel_hold": 83,
+    "compressions_per_s_base": 0,
+    "compressions_per_s_ramp": 0,
+    "compressions_per_s_hold": 0,
+    "pageouts_trial": 0,
+    "pageins_trial": 6158
+   },
+   "swap": {
+    "start_mb": 2225,
+    "max_growth_mb": 0.0,
+    "end_growth_mb": 0.0,
+    "swapouts": 0,
+    "swapins": 0,
+    "swap_total_mb": [
+     3072,
+     3072
+    ]
+   },
+   "release": {
+    "recover_to_base_minus_512_s": null,
+    "headroom_30s_mb": 12854,
+    "headroom_end_mb": 12841,
+    "kernel_level_max": 1
+   },
+   "stressor_mem": {
+    "fp_med_hold_mb": 7255,
+    "rss_med_hold_mb": 7261,
+    "touch_ms_max": 19.1
+   },
+   "safety": {
+    "headroom_min_mb": 5427,
+    "headroom_min_phase": "hold_passive",
+    "samples_below_guard": 0,
+    "kernel_level_max": 1,
+    "samples_kernel_ge2": 0,
+    "mslevel_min": 81,
+    "l2_events": [],
+    "l3_kills": [],
+    "l1_drop_events": 0,
+    "abort": null
+   }
+  },
+  {
+   "tag": "N3",
+   "llm": false,
+   "cap_mb": 9216.0,
+   "ramp_end": "band",
+   "abort": null,
+   "stressor_rc": 0,
+   "l1_drops": 0,
+   "thermal_start": 0,
+   "thermal_end": 0,
+   "ac_power": [
+    true,
+    true
+   ],
+   "duration_s": 327,
+   "baseline_headroom_mb": 12765,
+   "ramp_curve": [
+    {
+     "held_mb": 256.0,
+     "headroom_mb": 12400,
+     "reduction_mb": 365,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3739,
+     "n": 12
+    },
+    {
+     "held_mb": 512.0,
+     "headroom_mb": 12137,
+     "reduction_mb": 628,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3739,
+     "n": 12
+    },
+    {
+     "held_mb": 768.0,
+     "headroom_mb": 11881,
+     "reduction_mb": 884,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3740,
+     "n": 12
+    },
+    {
+     "held_mb": 1024.0,
+     "headroom_mb": 11626,
+     "reduction_mb": 1139,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3740,
+     "n": 12
+    },
+    {
+     "held_mb": 1280.0,
+     "headroom_mb": 11369,
+     "reduction_mb": 1396,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3740,
+     "n": 12
+    },
+    {
+     "held_mb": 1536.0,
+     "headroom_mb": 11052,
+     "reduction_mb": 1713,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3740,
+     "n": 12
+    },
+    {
+     "held_mb": 1792.0,
+     "headroom_mb": 10798,
+     "reduction_mb": 1968,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3740,
+     "n": 12
+    },
+    {
+     "held_mb": 2048.0,
+     "headroom_mb": 10472,
+     "reduction_mb": 2293,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3743,
+     "n": 12
+    },
+    {
+     "held_mb": 2304.0,
+     "headroom_mb": 10268,
+     "reduction_mb": 2497,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3743,
+     "n": 12
+    },
+    {
+     "held_mb": 2560.0,
+     "headroom_mb": 10013,
+     "reduction_mb": 2752,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3744,
+     "n": 12
+    },
+    {
+     "held_mb": 2816.0,
+     "headroom_mb": 9764,
+     "reduction_mb": 3001,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3744,
+     "n": 12
+    },
+    {
+     "held_mb": 3072.0,
+     "headroom_mb": 9518,
+     "reduction_mb": 3247,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1175,
+     "file_mb": 3744,
+     "n": 12
+    },
+    {
+     "held_mb": 3328.0,
+     "headroom_mb": 9292,
+     "reduction_mb": 3473,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3743,
+     "n": 12
+    },
+    {
+     "held_mb": 3584.0,
+     "headroom_mb": 9060,
+     "reduction_mb": 3705,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3749,
+     "n": 12
+    },
+    {
+     "held_mb": 3840.0,
+     "headroom_mb": 8805,
+     "reduction_mb": 3961,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3750,
+     "n": 12
+    },
+    {
+     "held_mb": 4096.0,
+     "headroom_mb": 8560,
+     "reduction_mb": 4205,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3750,
+     "n": 12
+    },
+    {
+     "held_mb": 4352.0,
+     "headroom_mb": 8298,
+     "reduction_mb": 4468,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 4608.0,
+     "headroom_mb": 8042,
+     "reduction_mb": 4723,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 4864.0,
+     "headroom_mb": 7786,
+     "reduction_mb": 4979,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 5120.0,
+     "headroom_mb": 7587,
+     "reduction_mb": 5178,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3750,
+     "n": 12
+    },
+    {
+     "held_mb": 5376.0,
+     "headroom_mb": 7331,
+     "reduction_mb": 5435,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3750,
+     "n": 12
+    },
+    {
+     "held_mb": 5632.0,
+     "headroom_mb": 7075,
+     "reduction_mb": 5690,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3750,
+     "n": 12
+    },
+    {
+     "held_mb": 5888.0,
+     "headroom_mb": 6819,
+     "reduction_mb": 5947,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 6144.0,
+     "headroom_mb": 6563,
+     "reduction_mb": 6203,
+     "kernel_level_max": 1,
+     "mslevel_med": 83,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 11
+    },
+    {
+     "held_mb": 6400.0,
+     "headroom_mb": 6306,
+     "reduction_mb": 6459,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 6656.0,
+     "headroom_mb": 6048,
+     "reduction_mb": 6717,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 6912.0,
+     "headroom_mb": 5792,
+     "reduction_mb": 6973,
+     "kernel_level_max": 1,
+     "mslevel_med": 83.0,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 12
+    },
+    {
+     "held_mb": 7168.0,
+     "headroom_mb": 5538,
+     "reduction_mb": 7227,
+     "kernel_level_max": 1,
+     "mslevel_med": 83,
+     "comp_mb": 1172,
+     "file_mb": 3751,
+     "n": 245
+    }
+   ],
+   "band_entry": {
+    "held_mb": 7168.0,
+    "headroom_mb": 5538,
+    "ramp_s": 115.4
+   },
+   "passive": {
+    "held_mean_mb": 7168,
+    "headroom_med_mb": 5538,
+    "first15_mb": 5538,
+    "last15_mb": 5536,
+    "drift_mb": -3,
+    "displacement_ratio": 1.008,
+    "headroom_min_mb": 4843
+   },
+   "maintained": {
+    "headroom_med_mb": 5595,
+    "in_band_frac": 0.85,
+    "headroom_min_mb": 4920,
+    "held_min_mb": 7168.0,
+    "held_max_mb": 7552.0,
+    "corrections": {
+     "up": 3,
+     "down": 0
+    }
+   },
+   "reclaim": {
+    "anon_mb": 7230,
+    "comp_mb": -5,
+    "comp_stored_mb": -11,
+    "file_mb": 9,
+    "purg_mb": 1,
+    "free_mb": -7229,
+    "wired_mb": 3,
+    "available_mb": -4254,
+    "mslevel_base": 83,
+    "mslevel_hold": 83,
+    "compressions_per_s_base": 0,
+    "compressions_per_s_ramp": 0,
+    "compressions_per_s_hold": 0,
+    "pageouts_trial": 1,
+    "pageins_trial": 4059
+   },
+   "swap": {
+    "start_mb": 2225,
+    "max_growth_mb": 0.0,
+    "end_growth_mb": 0.0,
+    "swapouts": 0,
+    "swapins": 0,
+    "swap_total_mb": [
+     3072,
+     3072
+    ]
+   },
+   "release": {
+    "recover_to_base_minus_512_s": 0.31,
+    "headroom_30s_mb": 13204,
+    "headroom_end_mb": 13247,
+    "kernel_level_max": 1
+   },
+   "stressor_mem": {
+    "fp_med_hold_mb": 7255,
+    "rss_med_hold_mb": 7261,
+    "touch_ms_max": 21.0
+   },
+   "safety": {
+    "headroom_min_mb": 4843,
+    "headroom_min_phase": "hold_passive",
+    "samples_below_guard": 0,
+    "kernel_level_max": 1,
+    "samples_kernel_ge2": 0,
+    "mslevel_min": 79,
+    "l2_events": [],
+    "l3_kills": [],
+    "l1_drop_events": 0,
+    "abort": null
+   }
+  },
+  {
+   "tag": "Q1",
+   "llm": true,
+   "cap_mb": 4096.0,
+   "ramp_end": "band",
+   "abort": null,
+   "stressor_rc": 0,
+   "l1_drops": 0,
+   "thermal_start": 0,
+   "thermal_end": 1,
+   "ac_power": [
+    true,
+    true
+   ],
+   "duration_s": 280,
+   "baseline_headroom_mb": 6406,
+   "ramp_curve": [
+    {
+     "held_mb": 256.0,
+     "headroom_mb": 5458,
+     "reduction_mb": 949,
+     "kernel_level_max": 1,
+     "mslevel_med": 60.0,
+     "comp_mb": 1408,
+     "file_mb": 4249,
+     "n": 12
+    },
+    {
+     "held_mb": 512.0,
+     "headroom_mb": 5597,
+     "reduction_mb": 810,
+     "kernel_level_max": 1,
+     "mslevel_med": 60,
+     "comp_mb": 1402,
+     "file_mb": 3778,
+     "n": 247
+    }
+   ],
+   "band_entry": {
+    "held_mb": 512.0,
+    "headroom_mb": 5120,
+    "ramp_s": 8.1
+   },
+   "passive": {
+    "held_mean_mb": 512,
+    "headroom_med_mb": 5605,
+    "first15_mb": 5809,
+    "last15_mb": 5531,
+    "drift_mb": -278,
+    "displacement_ratio": 1.565,
+    "headroom_min_mb": 4624
+   },
+   "maintained": {
+    "headroom_med_mb": 5288,
+    "in_band_frac": 0.483,
+    "headroom_min_mb": 4817,
+    "held_min_mb": 384.0,
+    "held_max_mb": 640.0,
+    "corrections": {
+     "up": 5,
+     "down": 4
+    }
+   },
+   "reclaim": {
+    "anon_mb": 858,
+    "comp_mb": -9,
+    "comp_stored_mb": -45,
+    "file_mb": -788,
+    "purg_mb": 4,
+    "free_mb": 206,
+    "wired_mb": -7,
+    "available_mb": -3,
+    "mslevel_base": 60.0,
+    "mslevel_hold": 60,
+    "compressions_per_s_base": 0,
+    "compressions_per_s_ramp": 0,
+    "compressions_per_s_hold": 0,
+    "pageouts_trial": 329,
+    "pageins_trial": 17332
+   },
+   "swap": {
+    "start_mb": 2225,
+    "max_growth_mb": 0.0,
+    "end_growth_mb": 0.0,
+    "swapouts": 0,
+    "swapins": 24,
+    "swap_total_mb": [
+     3072,
+     3072
+    ]
+   },
+   "release": {
+    "recover_to_base_minus_512_s": 0.71,
+    "headroom_30s_mb": 6296,
+    "headroom_end_mb": 6889,
+    "kernel_level_max": 1
+   },
+   "stressor_mem": {
+    "fp_med_hold_mb": 596,
+    "rss_med_hold_mb": 605,
+    "touch_ms_max": 13.4
+   },
+   "llm_mem": {
+    "warmup": {
+     "fp_med_mb": 8345,
+     "rss_med_mb": 7775
+    },
+    "baseline": {
+     "fp_med_mb": 8607,
+     "rss_med_mb": 8322
+    },
+    "ramp": {
+     "fp_med_mb": 9276,
+     "rss_med_mb": 8308
+    },
+    "hold_passive": {
+     "fp_med_mb": 8599,
+     "rss_med_mb": 8308
+    },
+    "hold_maint": {
+     "fp_med_mb": 8581,
+     "rss_med_mb": 8300
+    },
+    "release": {
+     "fp_med_mb": 8582,
+     "rss_med_mb": 8304
+    }
+   },
+   "llm_latency": {
+    "warmup": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.01,
+     "e2e_med_s": 3.94,
+     "e2e_p90_s": 4.18,
+     "prompt_tokens": [
+      2238,
+      2247
+     ]
+    },
+    "baseline": {
+     "n": 5,
+     "ok": 5,
+     "ttft_med_s": 3.04,
+     "e2e_med_s": 4.11,
+     "e2e_p90_s": 5.32,
+     "prompt_tokens": [
+      2238,
+      2245
+     ]
+    },
+    "ramp": {
+     "n": 1,
+     "ok": 1,
+     "ttft_med_s": 3.05,
+     "e2e_med_s": 3.98,
+     "e2e_p90_s": 3.98,
+     "prompt_tokens": [
+      2245,
+      2245
+     ]
+    },
+    "hold_passive": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.05,
+     "e2e_med_s": 3.97,
+     "e2e_p90_s": 4.22,
+     "prompt_tokens": [
+      2237,
+      2246
+     ]
+    },
+    "hold_maint": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.06,
+     "e2e_med_s": 3.99,
+     "e2e_p90_s": 4.25,
+     "prompt_tokens": [
+      2238,
+      2244
+     ]
+    },
+    "release": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.07,
+     "e2e_med_s": 3.99,
+     "e2e_p90_s": 4.01,
+     "prompt_tokens": [
+      2242,
+      2246
+     ]
+    }
+   },
+   "llm_requests": {
+    "n": 47,
+    "ok": 47,
+    "errors": []
+   },
+   "safety": {
+    "headroom_min_mb": 4624,
+    "headroom_min_phase": "hold_passive",
+    "samples_below_guard": 0,
+    "kernel_level_max": 1,
+    "samples_kernel_ge2": 0,
+    "mslevel_min": 55,
+    "l2_events": [],
+    "l3_kills": [],
+    "l1_drop_events": 0,
+    "abort": null
+   }
+  },
+  {
+   "tag": "Q2",
+   "llm": true,
+   "cap_mb": 4096.0,
+   "ramp_end": "band",
+   "abort": null,
+   "stressor_rc": 0,
+   "l1_drops": 0,
+   "thermal_start": 0,
+   "thermal_end": 2,
+   "ac_power": [
+    true,
+    true
+   ],
+   "duration_s": 293,
+   "baseline_headroom_mb": 7414,
+   "ramp_curve": [
+    {
+     "held_mb": 256.0,
+     "headroom_mb": 6515,
+     "reduction_mb": 899,
+     "kernel_level_max": 1,
+     "mslevel_med": 59.0,
+     "comp_mb": 1336,
+     "file_mb": 4312,
+     "n": 12
+    },
+    {
+     "held_mb": 512.0,
+     "headroom_mb": 6052,
+     "reduction_mb": 1362,
+     "kernel_level_max": 1,
+     "mslevel_med": 57.0,
+     "comp_mb": 1336,
+     "file_mb": 4313,
+     "n": 12
+    },
+    {
+     "held_mb": 768.0,
+     "headroom_mb": 6488,
+     "reduction_mb": 926,
+     "kernel_level_max": 1,
+     "mslevel_med": 60.0,
+     "comp_mb": 1336,
+     "file_mb": 4313,
+     "n": 12
+    },
+    {
+     "held_mb": 1024.0,
+     "headroom_mb": 6226,
+     "reduction_mb": 1188,
+     "kernel_level_max": 1,
+     "mslevel_med": 60.0,
+     "comp_mb": 1336,
+     "file_mb": 4162,
+     "n": 12
+    },
+    {
+     "held_mb": 1280.0,
+     "headroom_mb": 5287,
+     "reduction_mb": 2128,
+     "kernel_level_max": 1,
+     "mslevel_med": 60,
+     "comp_mb": 1335,
+     "file_mb": 3777,
+     "n": 245
+    }
+   ],
+   "band_entry": {
+    "held_mb": 1280.0,
+    "headroom_mb": 5283,
+    "ramp_s": 20.6
+   },
+   "passive": {
+    "held_mean_mb": 1280,
+    "headroom_med_mb": 5831,
+    "first15_mb": 5832,
+    "last15_mb": 5274,
+    "drift_mb": -558,
+    "displacement_ratio": 1.237,
+    "headroom_min_mb": 4908
+   },
+   "maintained": {
+    "headroom_med_mb": 5222,
+    "in_band_frac": 0.683,
+    "headroom_min_mb": 4616,
+    "held_min_mb": 1280.0,
+    "held_max_mb": 1792.0,
+    "corrections": {
+     "up": 6,
+     "down": 2
+    }
+   },
+   "reclaim": {
+    "anon_mb": 1607,
+    "comp_mb": -2,
+    "comp_stored_mb": -8,
+    "file_mb": -525,
+    "purg_mb": -19,
+    "free_mb": -1240,
+    "wired_mb": 8,
+    "available_mb": -543,
+    "mslevel_base": 60,
+    "mslevel_hold": 60.0,
+    "compressions_per_s_base": 0,
+    "compressions_per_s_ramp": 0,
+    "compressions_per_s_hold": 0,
+    "pageouts_trial": 117,
+    "pageins_trial": 12624
+   },
+   "swap": {
+    "start_mb": 2225,
+    "max_growth_mb": 0.0,
+    "end_growth_mb": -8.0,
+    "swapouts": 0,
+    "swapins": 304,
+    "swap_total_mb": [
+     3072,
+     3072
+    ]
+   },
+   "release": {
+    "recover_to_base_minus_512_s": 1.27,
+    "headroom_30s_mb": 6940,
+    "headroom_end_mb": 6752,
+    "kernel_level_max": 1
+   },
+   "stressor_mem": {
+    "fp_med_hold_mb": 1364,
+    "rss_med_hold_mb": 1373,
+    "touch_ms_max": 10.8
+   },
+   "llm_mem": {
+    "warmup": {
+     "fp_med_mb": 7404,
+     "rss_med_mb": 7144
+    },
+    "baseline": {
+     "fp_med_mb": 7404,
+     "rss_med_mb": 7144
+    },
+    "ramp": {
+     "fp_med_mb": 8011,
+     "rss_med_mb": 7144
+    },
+    "hold_passive": {
+     "fp_med_mb": 7404,
+     "rss_med_mb": 7144
+    },
+    "hold_maint": {
+     "fp_med_mb": 7791,
+     "rss_med_mb": 7145
+    },
+    "release": {
+     "fp_med_mb": 8094,
+     "rss_med_mb": 7008
+    }
+   },
+   "llm_latency": {
+    "warmup": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.0,
+     "e2e_med_s": 3.95,
+     "e2e_p90_s": 5.25,
+     "prompt_tokens": [
+      2239,
+      2245
+     ]
+    },
+    "baseline": {
+     "n": 6,
+     "ok": 6,
+     "ttft_med_s": 3.07,
+     "e2e_med_s": 3.99,
+     "e2e_p90_s": 4.3,
+     "prompt_tokens": [
+      2241,
+      2245
+     ]
+    },
+    "ramp": {
+     "n": 3,
+     "ok": 3,
+     "ttft_med_s": 3.09,
+     "e2e_med_s": 4.02,
+     "e2e_p90_s": 4.29,
+     "prompt_tokens": [
+      2240,
+      2242
+     ]
+    },
+    "hold_passive": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.11,
+     "e2e_med_s": 4.03,
+     "e2e_p90_s": 4.31,
+     "prompt_tokens": [
+      2240,
+      2246
+     ]
+    },
+    "hold_maint": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.25,
+     "e2e_med_s": 4.35,
+     "e2e_p90_s": 4.63,
+     "prompt_tokens": [
+      2236,
+      2245
+     ]
+    },
+    "release": {
+     "n": 9,
+     "ok": 9,
+     "ttft_med_s": 4.03,
+     "e2e_med_s": 4.96,
+     "e2e_p90_s": 5.4,
+     "prompt_tokens": [
+      2241,
+      2244
+     ]
+    }
+   },
+   "llm_requests": {
+    "n": 48,
+    "ok": 48,
+    "errors": []
+   },
+   "safety": {
+    "headroom_min_mb": 4616,
+    "headroom_min_phase": "hold_maint",
+    "samples_below_guard": 0,
+    "kernel_level_max": 1,
+    "samples_kernel_ge2": 0,
+    "mslevel_min": 55,
+    "l2_events": [],
+    "l3_kills": [],
+    "l1_drop_events": 0,
+    "abort": null
+   }
+  },
+  {
+   "tag": "Q3",
+   "llm": true,
+   "cap_mb": 4096.0,
+   "ramp_end": "band",
+   "abort": null,
+   "stressor_rc": 0,
+   "l1_drops": 0,
+   "thermal_start": 0,
+   "thermal_end": 2,
+   "ac_power": [
+    true,
+    true
+   ],
+   "duration_s": 293,
+   "baseline_headroom_mb": 7291,
+   "ramp_curve": [
+    {
+     "held_mb": 256.0,
+     "headroom_mb": 6320,
+     "reduction_mb": 972,
+     "kernel_level_max": 1,
+     "mslevel_med": 58.5,
+     "comp_mb": 1373,
+     "file_mb": 3781,
+     "n": 12
+    },
+    {
+     "held_mb": 512.0,
+     "headroom_mb": 5980,
+     "reduction_mb": 1312,
+     "kernel_level_max": 1,
+     "mslevel_med": 57.0,
+     "comp_mb": 1373,
+     "file_mb": 3782,
+     "n": 12
+    },
+    {
+     "held_mb": 768.0,
+     "headroom_mb": 6414,
+     "reduction_mb": 877,
+     "kernel_level_max": 1,
+     "mslevel_med": 60.0,
+     "comp_mb": 1373,
+     "file_mb": 3782,
+     "n": 12
+    },
+    {
+     "held_mb": 1024.0,
+     "headroom_mb": 6159,
+     "reduction_mb": 1133,
+     "kernel_level_max": 1,
+     "mslevel_med": 60.0,
+     "comp_mb": 1373,
+     "file_mb": 3746,
+     "n": 12
+    },
+    {
+     "held_mb": 1280.0,
+     "headroom_mb": 5350,
+     "reduction_mb": 1942,
+     "kernel_level_max": 1,
+     "mslevel_med": 57.0,
+     "comp_mb": 1349,
+     "file_mb": 3793,
+     "n": 244
+    }
+   ],
+   "band_entry": {
+    "held_mb": 1280.0,
+    "headroom_mb": 5215,
+    "ramp_s": 20.6
+   },
+   "passive": {
+    "held_mean_mb": 1280,
+    "headroom_med_mb": 5353,
+    "first15_mb": 5902,
+    "last15_mb": 5279,
+    "drift_mb": -623,
+    "displacement_ratio": 1.515,
+    "headroom_min_mb": 4883
+   },
+   "maintained": {
+    "headroom_med_mb": 5282,
+    "in_band_frac": 0.82,
+    "headroom_min_mb": 5009,
+    "held_min_mb": 1280.0,
+    "held_max_mb": 1536.0,
+    "corrections": {
+     "up": 2,
+     "down": 0
+    }
+   },
+   "reclaim": {
+    "anon_mb": 1300,
+    "comp_mb": -24,
+    "comp_stored_mb": -57,
+    "file_mb": 25,
+    "purg_mb": -55,
+    "free_mb": -1886,
+    "wired_mb": 603,
+    "available_mb": -1235,
+    "mslevel_base": 60.0,
+    "mslevel_hold": 57.0,
+    "compressions_per_s_base": 0,
+    "compressions_per_s_ramp": 0,
+    "compressions_per_s_hold": 0,
+    "pageouts_trial": 38,
+    "pageins_trial": 5814
+   },
+   "swap": {
+    "start_mb": 2217,
+    "max_growth_mb": 0.0,
+    "end_growth_mb": 0.0,
+    "swapouts": 0,
+    "swapins": 8,
+    "swap_total_mb": [
+     3072,
+     3072
+    ]
+   },
+   "release": {
+    "recover_to_base_minus_512_s": 2.3,
+    "headroom_30s_mb": 6622,
+    "headroom_end_mb": 6623,
+    "kernel_level_max": 1
+   },
+   "stressor_mem": {
+    "fp_med_hold_mb": 1364,
+    "rss_med_hold_mb": 1373,
+    "touch_ms_max": 9.3
+   },
+   "llm_mem": {
+    "warmup": {
+     "fp_med_mb": 7403,
+     "rss_med_mb": 7009
+    },
+    "baseline": {
+     "fp_med_mb": 7403,
+     "rss_med_mb": 7009
+    },
+    "ramp": {
+     "fp_med_mb": 8011,
+     "rss_med_mb": 7009
+    },
+    "hold_passive": {
+     "fp_med_mb": 8056,
+     "rss_med_mb": 7009
+    },
+    "hold_maint": {
+     "fp_med_mb": 8094,
+     "rss_med_mb": 7010
+    },
+    "release": {
+     "fp_med_mb": 8095,
+     "rss_med_mb": 7010
+    }
+   },
+   "llm_latency": {
+    "warmup": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.05,
+     "e2e_med_s": 3.98,
+     "e2e_p90_s": 4.23,
+     "prompt_tokens": [
+      2241,
+      2245
+     ]
+    },
+    "baseline": {
+     "n": 5,
+     "ok": 5,
+     "ttft_med_s": 3.09,
+     "e2e_med_s": 4.22,
+     "e2e_p90_s": 4.32,
+     "prompt_tokens": [
+      2243,
+      2246
+     ]
+    },
+    "ramp": {
+     "n": 3,
+     "ok": 3,
+     "ttft_med_s": 3.12,
+     "e2e_med_s": 4.04,
+     "e2e_p90_s": 4.04,
+     "prompt_tokens": [
+      2244,
+      2245
+     ]
+    },
+    "hold_passive": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 3.89,
+     "e2e_med_s": 4.95,
+     "e2e_p90_s": 5.58,
+     "prompt_tokens": [
+      2241,
+      2244
+     ]
+    },
+    "hold_maint": {
+     "n": 10,
+     "ok": 10,
+     "ttft_med_s": 4.94,
+     "e2e_med_s": 5.93,
+     "e2e_p90_s": 6.21,
+     "prompt_tokens": [
+      2240,
+      2246
+     ]
+    },
+    "release": {
+     "n": 9,
+     "ok": 9,
+     "ttft_med_s": 4.99,
+     "e2e_med_s": 5.97,
+     "e2e_p90_s": 6.13,
+     "prompt_tokens": [
+      2238,
+      2246
+     ]
+    }
+   },
+   "llm_requests": {
+    "n": 48,
+    "ok": 48,
+    "errors": []
+   },
+   "safety": {
+    "headroom_min_mb": 4883,
+    "headroom_min_phase": "hold_passive",
+    "samples_below_guard": 0,
+    "kernel_level_max": 1,
+    "samples_kernel_ge2": 0,
+    "mslevel_min": 55,
+    "l2_events": [],
+    "l3_kills": [],
+    "l1_drop_events": 0,
+    "abort": null
+   }
+  }
+ ],
+ "criteria": {
+  "C1_increase": true,
+  "C2_displacement_Q": true,
+  "C2_displacement_N": true,
+  "C3_passive_stability": false,
+  "C4_maintained": false,
+  "C5_swap": true,
+  "C6_release": false,
+  "C7_reproducibility": true,
+  "C8_safety": true,
+  "C9_llm_functional": true
+ },
+ "decision": "NO-GO",
+ "note": "decision rule: protocol section 6; N trials are descriptive except C2_N, C5, C6, C8"
+}

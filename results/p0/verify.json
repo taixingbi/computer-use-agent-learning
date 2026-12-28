@@ -1,0 +1,106 @@
+{
+  "discovery": {
+    "ok": true,
+    "ids": [
+      "text-embedding-nomic-embed-text-v1.5",
+      "qwen/qwen3-vl-8b",
+      "google/gemma-4-e4b"
+    ]
+  },
+  "generation_primary": {
+    "ok": true,
+    "content": "READY",
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 2,
+      "total_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "e2e_s": 0.2771312500044587
+  },
+  "generation_secondary": {
+    "ok": true,
+    "content": "READY",
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 2,
+      "total_tokens": 15,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "e2e_s": 0.2495476249969215
+  },
+  "streaming_primary": {
+    "ok": true,
+    "content": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+    "reasoning_content": "",
+    "finish_reason": "stop",
+    "prompt_tokens": 18,
+    "completion_tokens": 31,
+    "reasoning_tokens": 0,
+    "e2e_s": 1.2072347919965978,
+    "ttft_s": 0.7235216249973746,
+    "ttfc_s": 0.7235216249973746,
+    "tpot_s": 0.016116098599983766,
+    "n_chunks": 30,
+    "streamed": true,
+    "raw_usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 31,
+      "total_tokens": 49,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "extra": {}
+  },
+  "thinking_default_without_reasoning_effort": {
+    "prompt_tokens": 24,
+    "reasoning_tokens": 30
+  },
+  "embeddings": {
+    "ok": true,
+    "dim": 768,
+    "single_latency_s": [
+      0.015776708998600952,
+      0.010877332999370992,
+      0.009448834003705997,
+      0.008144042003550567,
+      0.007921875003376044,
+      0.007845207997888792,
+      0.007449290998920333,
+      0.008344833004230168,
+      0.007757833998766728,
+      0.007910499996796716
+    ],
+    "batch32_latency_s": 0.16056991699588252,
+    "batch32_n": 32
+  },
+  "template_overhead": {
+    "probes": [
+      {
+        "text": "x",
+        "local_tokens": 1,
+        "server_prompt_tokens": 10,
+        "overhead": 9
+      },
+      {
+        "text": "Hello there.",
+        "local_tokens": 3,
+        "server_prompt_tokens": 12,
+        "overhead": 9
+      },
+      {
+        "text": "Maintenance log: the courier delivered seven crates.",
+        "local_tokens": 9,
+        "server_prompt_tokens": 18,
+        "overhead": 9
+      }
+    ],
+    "template_overhead": 9,
+    "consistent": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "cfg": "P2",
+ "wall_s": 180.0487949848175,
+ "cpu_s": 0.576199,
+ "cpu_pct_one_core": 0.3200238024634309,
+ "maxrss_mb": 25.875,
+ "sampler_overhead": {
+  "fast": {
+   "n": 179,
+   "wall_s": 0.9547864516498521,
+   "thread_cpu_s": 0.465621875,
+   "max_wall_s": 0.056795625016093254
+  },
+  "slow": {
+   "n": 36,
+   "wall_s": 0.07939108577556908,
+   "thread_cpu_s": 0.083506541,
+   "max_wall_s": 0.03795766597613692,
+   "gpu_fail": 0
+  }
+ },
+ "scheduled": 180,
+ "delivered": 179,
+ "delivered_share": 0.9944444444444445,
+ "signal_presence": {
+  "available_mb": 1.0,
+  "pressure": 1.0,
+  "swap_used_mb": 1.0,
+  "swap_growth_mb": 1.0,
+  "llm_footprint_mb": 1.0,
+  "gpu_device_util_pct": 1.0,
+  "thermal_state": 1.0,
+  "disk_written_mb": 1.0,
+  "llm_disk_written_mb": 1.0
+ },
+ "bg_present_share": 0.0,
+ "sample_cost_ms_mean": 5.183447588120676
+}

@@ -1,0 +1,39 @@
+{
+ "frozen_at": "2026-12-26T21:39:22-0500",
+ "note": "Paper B R3 frozen before any preflight, pilot or confirmatory data.",
+ "sha256": {
+  "docs/PAPER_B_R3_EVENT_TRIGGERED_RECOVERY_PROTOCOL.md": "778b195580a688578937adf40f6b690d302b7de6748f600e29b465687532267a",
+  "experiments/r3/agent3.py": "e70ed66119736ebf95dab77f0447fb4a51a3089c06b3e41b7a3644cdabf36425",
+  "experiments/r3/r3_run.py": "25674a45b90f26f57b4da0b4d063644d9443377e09496ced814cb16884353272",
+  "experiments/r3/analyze_r3.py": "ca088aeed9579a16c462a0d865d1b3679f8e59cc3e0c41c5160ceea443b06e92",
+  "experiments/r3/run_r3.sh": "3985ca8178481b13adbf49fe371c26c6bb923b97450a08e7a0d3e8e6eee9a3d1",
+  "results/r3/schedule.json": "ac3e190b04285c8d23aa2ebf1f0e1677405667b6304ff68a76c1e5f4c003237a",
+  "tests/test_r3_harness.py": "1b878f8a46e9fbd75df0df8e2f9bdadec0003c81b517590fd2888b13fa4e197f"
+ },
+ "reused_unchanged_sha256": {
+  "experiments/r1/agent.py": "32aefac2f7b5f72f0f9994c7ce2990074ab9bc45578a9c108a41e79272a071bd",
+  "experiments/r1/driver.py": "8e66867edc2e2037ddcd7a45dfab0865b7e10f8cb1763e62457eab76973e7ced",
+  "experiments/r1/kvckpt.py": "d165e9a9eab3438542409636ac0c186ed57d4c7d0abb965cedc36d459e890be6",
+  "experiments/r1/llm_policy.py": "1dfb5a23cdb437db7080a5a86b829eba9dc91638460d52e3582e3a8a5274577d",
+  "experiments/r1/oracle.py": "29f185bb42f231d9b0b6f1156cc8ef646cd92b0f564bb1071df6b350a1fe559b",
+  "experiments/r1/tasks.py": "da0e096443069f3642ef9f8cef5e06b2d3fd57abcfc102c9d857c472293f135e",
+  "experiments/r1/toolserver.py": "d92161cb1e10c54eccf3f81de90988c1ac5b1356ab56aafba68c9a237f99d8e1",
+  "experiments/pbc2/stressor2.py": "447ecf8a6961d563fb3ba3f338f6f792d5c7ff68ab4b70bc921fb98409eaf1c7",
+  "experiments/pbc2/watchdog2.py": "761f21e3ab70648da14410007f28c92915a2460e9b1f272f1997ca68c8a9ac66",
+  "experiments/pbc1/metrics.py": "ee35a84d2073449d7c89bc82719ebd03f5db0fe3fd46769741019c6047925e6f",
+  "experiments/p4d2/sensors.py": "69d177abe02ce092ae03137e7545ff19285b7e083c37a3f2d6ab97a8f188afd0",
+  "experiments/p4d6/env6.py": "714b2ad9653d4a3589d020dda85ecb960b8c8d2bdb0d3093b107b96a1f31e341"
+ },
+ "reused_check": "experiments/r1/* identical to results/r2/prerun_hashes.json (the code R2 ran); pbc2/pbc1 as in the PB-C2b freeze",
+ "amendments": {
+  "1": {
+   "docs/PAPER_B_R3_EVENT_TRIGGERED_RECOVERY_PROTOCOL.md": "4d6bfc864715aa7c12f041b258959a8f0bd6ee4c7fd808e85cb46efe64197f8d",
+   "experiments/r3/r3_run.py": "e9b4a8c6043f257c99b6dab6c8c3a28413f95136fed3b140cca252f8a75740fa",
+   "experiments/r3/analyze_r3.py": "15cc7df2e01ee827de4979b27ba15606b316691ef0093dce8039c9ec086d52bb"
+  },
+  "2": {
+   "docs/PAPER_B_R3_EVENT_TRIGGERED_RECOVERY_PROTOCOL.md": "015d187b731956cac85649cbb43c95fea12327d7e160145536d88653493709bb",
+   "experiments/r3/analyze_r3.py": "7f2e3c8503389a6aac96a590eb84c27c56a1a25818c67fe4a1f4876f30cc7142"
+  }
+ }
+}

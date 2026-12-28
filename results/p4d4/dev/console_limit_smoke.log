@@ -1,0 +1,18 @@
+~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+Traceback (most recent call last):
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d4/limit.py", line 309, in <module>
+    main()
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d4/limit.py", line 279, in main
+    if one(wname, cfg) is None and out["session_stop"]:
+       ^^^^^^^^^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d4/limit.py", line 254, in one
+    res = r.run()
+          ^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d4/limit.py", line 184, in run
+    trk = {k: v for k, v in self.tr.max.items() if k.startswith(f"{self.wname}:{self.cfg}:")}
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4d4/limit.py", line 184, in <dictcomp>
+    trk = {k: v for k, v in self.tr.max.items() if k.startswith(f"{self.wname}:{self.cfg}:")}
+                                                   ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'startswith'

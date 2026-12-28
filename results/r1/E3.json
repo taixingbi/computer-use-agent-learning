@@ -1,0 +1,788 @@
+{
+ "plan": "E3",
+ "rows": [
+  {
+   "control": "C1_outbox_B4_ackloss",
+   "strategy": "B4",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C1_outbox_B3_ackloss",
+   "strategy": "B3",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C2_outbox_B5_ackloss",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_outbox_B4_late",
+   "strategy": "B4",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_outbox_B5_late",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_outbox_B5nr_late",
+   "strategy": "B5nr",
+   "ok": true,
+   "verdict": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 1,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 1,
+    "ambiguous": 3,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C4_outbox_B2u_damaged",
+   "strategy": "B2u",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 1,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C4_outbox_B2_damaged",
+   "strategy": "B2",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 1,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C5_outbox_B5_keys_expired",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C6_outbox_B0_restart",
+   "strategy": "B0",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C7_outbox_B0_redeliver",
+   "strategy": "B0",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C7_outbox_B5_redeliver",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 1,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C8_outbox_B1_replay",
+   "strategy": "B1",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 2,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C1_kv_B4_ackloss",
+   "strategy": "B4",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C1_kv_B3_ackloss",
+   "strategy": "B3",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C2_kv_B5_ackloss",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_kv_B4_late",
+   "strategy": "B4",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_kv_B5_late",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_kv_B5nr_late",
+   "strategy": "B5nr",
+   "ok": true,
+   "verdict": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 2,
+    "state_ok": false,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 1,
+    "ambiguous": 3,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C4_kv_B2u_damaged",
+   "strategy": "B2u",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 1,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 1,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C4_kv_B2_damaged",
+   "strategy": "B2",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 1,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C5_kv_B5_keys_expired",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C6_kv_B0_restart",
+   "strategy": "B0",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C7_kv_B0_redeliver",
+   "strategy": "B0",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C7_kv_B5_redeliver",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 1,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C8_kv_B1_replay",
+   "strategy": "B1",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C1_file_B4_ackloss",
+   "strategy": "B4",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C1_file_B3_ackloss",
+   "strategy": "B3",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C2_file_B5_ackloss",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_file_B4_late",
+   "strategy": "B4",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_file_B5_late",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C3_file_B5nr_late",
+   "strategy": "B5nr",
+   "ok": true,
+   "verdict": {
+    "category": "not_completed",
+    "duplicates": 0,
+    "omissions": 1,
+    "state_ok": false,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 1,
+    "ambiguous": 3,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C4_file_B2u_damaged",
+   "strategy": "B2u",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 1,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C4_file_B2_damaged",
+   "strategy": "B2",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 1,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C5_file_B5_keys_expired",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C6_file_B0_restart",
+   "strategy": "B0",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C7_file_B0_redeliver",
+   "strategy": "B0",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C7_file_B5_redeliver",
+   "strategy": "B5",
+   "ok": true,
+   "verdict": {
+    "category": "recovered",
+    "duplicates": 0,
+    "omissions": 0,
+    "state_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 1,
+    "overclaim": false,
+    "recheck_ok": true
+   }
+  },
+  {
+   "control": "C8_file_B1_replay",
+   "strategy": "B1",
+   "ok": true,
+   "verdict": {
+    "category": "completed_with_duplicate",
+    "duplicates": 1,
+    "omissions": 0,
+    "state_ok": false,
+    "lost_work_resends": 2,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "overclaim": true,
+    "recheck_ok": true
+   }
+  }
+ ],
+ "n": 39,
+ "ok": 39,
+ "pass": true
+}

@@ -1,0 +1,34 @@
+# P2-F device config. Hardware fields come from results/p2f/macbook/device_profile.json (discovered 2026-12-16,
+# redacted). Do not edit hardware fields by hand; re-run device discovery instead.
+device_id: macbook_air_m5
+hardware:            # discovered
+  model_name: MacBook Air
+  model_identifier: Mac17,3
+  chip: Apple M5
+  cpu_cores: "10 (4 Super, 6 Efficiency)"
+  gpu_cores: 10
+  memory_gb: 24
+  cooling: fanless   # chassis property of MacBook Air; not a measurement
+software:
+  macos: "26.7.3 (25G342)"
+  lmstudio_app: 0.4.31+1
+  lms_cli_commit: f2451dc
+  llm_engine: mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0
+power:
+  required_for_sustained: AC, adapter >= 30 W   # a 8 W adapter drained the battery under load (safety_events)
+  battery_comparison_note: P0 was measured on battery; P2-F E-F0 on AC; keep separate
+runtime: &runtime
+  generation_models: [google/gemma-4-e4b, qwen/qwen3-vl-8b]   # one loaded at a time
+  embedding_model: text-embedding-nomic-embed-text-v1.5
+  context_length: 32768
+  parallel: 1
+  decoding: {temperature: 0.0, top_p: 1.0, seed: 1234, reasoning_effort: none}
+  model_hashes: results/p2f/macbook/model_hashes.json
+  api_bind: 127.0.0.1:1234   # never exposed beyond localhost
+measurement:
+  ttft_primary: non-streamed max_tokens=1 latency (streamed first-chunk has output-dependent holdback, P2-C §5)
+  decode_rate: median non-zero SSE inter-chunk gap
+safety:
+  memory_pressure_max_level: 1   # start only at normal
+  abort: {pressure_level_gt: 2, warn_seconds_gt: 30, available_pct_lt: 10, swap_growth_gb_gt: 2}
+  battery_floor_pct: {adapter_ge_30w: 5, otherwise: 20}

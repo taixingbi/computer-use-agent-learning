@@ -1,0 +1,146 @@
+{
+ "tag": "P0_normal",
+ "seed": 1,
+ "mode": "feedback",
+ "run": {
+  "period_s": 12.0,
+  "W": 12.0,
+  "mode": "feedback",
+  "llm": false,
+  "preflight": true
+ },
+ "out": "preflight",
+ "params": {
+  "L": 4864.0,
+  "H": 5632.0,
+  "W": 12.0,
+  "DEAD_LO": 5184.0,
+  "DEAD_HI": 5440.0,
+  "SETPOINT": 5312.0,
+  "RAMP_MARGIN": 512.0,
+  "UP_PERSIST": 3.0,
+  "UP_MIN": 64,
+  "UP_MAX": 256,
+  "UP_INTERVAL": 2.0,
+  "DOWN_MIN": 64,
+  "DOWN_MAX": 256,
+  "DOWN_INTERVAL": 2.0,
+  "EMERG_INTERVAL": 1.0,
+  "cap_mb": 4096,
+  "COMPENSATE": true
+ },
+ "stressor_cfg": {
+  "tick_s": 0.1,
+  "touch_period_s": 1.0,
+  "grow_floor_mb": 4608.0,
+  "release_floor_mb": 4352.0,
+  "max_swap_growth_mb": 64.0,
+  "max_life_s": 420.0,
+  "max_blocks_per_tick": 4,
+  "cap_mb": 4096.0
+ },
+ "watchdog": {
+  "period_s": 0.25,
+  "kill_headroom_mb": 4096.0,
+  "kill_swap_growth_mb": 128.0,
+  "kill_after_s": 440.0,
+  "sleep_jump_s": 10.0,
+  "kill_fp_mb": 4352.0,
+  "heartbeat_stale_s": 3.0,
+  "kill_thermal": 2,
+  "thermal_every_s": 5.0
+ },
+ "ac_power": true,
+ "thermal_start": 0,
+ "llm_pid_found": true,
+ "start": 1798333311.7073238,
+ "baseline_headroom_mb": 5898.296875,
+ "band_entry_s": 15.6,
+ "window_start": 1798333343.3295202,
+ "window_end": 1798333383.3535428,
+ "held_at_release_mb": 320.0,
+ "release_t": 1798333383.353639,
+ "end": 1798333389.64903,
+ "thermal_end": 0,
+ "ac_power_end": true,
+ "stressor_rc": 0,
+ "stressor_alive_after": false,
+ "thermal_samples": [
+  [
+   1798333311.7074392,
+   "baseline",
+   0
+  ],
+  [
+   1798333316.805206,
+   "baseline",
+   0
+  ],
+  [
+   1798333321.899036,
+   "baseline",
+   0
+  ],
+  [
+   1798333327.004638,
+   "control",
+   0
+  ],
+  [
+   1798333332.108415,
+   "control",
+   0
+  ],
+  [
+   1798333337.1992698,
+   "control",
+   0
+  ],
+  [
+   1798333342.304342,
+   "settle",
+   0
+  ],
+  [
+   1798333347.4094641,
+   "window",
+   0
+  ],
+  [
+   1798333352.505515,
+   "window",
+   0
+  ],
+  [
+   1798333357.642622,
+   "window",
+   0
+  ],
+  [
+   1798333362.7892969,
+   "window",
+   0
+  ],
+  [
+   1798333367.970751,
+   "window",
+   0
+  ],
+  [
+   1798333373.140794,
+   "window",
+   0
+  ],
+  [
+   1798333378.308925,
+   "window",
+   0
+  ],
+  [
+   1798333383.4764721,
+   "release",
+   0
+  ]
+ ],
+ "n_requests": 0
+}

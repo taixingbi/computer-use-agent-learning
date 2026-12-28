@@ -1,0 +1,46 @@
+{
+ "dev": {
+  "file": "p2a_dev.json",
+  "base_seed": 1000,
+  "dialogues": 8,
+  "utterances": 86,
+  "gold_facts": 107,
+  "questions": 91,
+  "facts_by_category": {
+   "atomic": 8,
+   "conflict": 16,
+   "date": 8,
+   "forget": 3,
+   "location": 8,
+   "multi": 32,
+   "negation": 8,
+   "numeric": 8,
+   "preference": 8,
+   "relative_date": 8
+  },
+  "sha256": "b477bb12d6a74dc61b64161e1312a6b2c15e2122ee5746358349d04790cdb578"
+ },
+ "test": {
+  "file": "p2a_test.json",
+  "base_seed": 9000,
+  "dialogues": 16,
+  "utterances": 172,
+  "gold_facts": 214,
+  "questions": 182,
+  "facts_by_category": {
+   "atomic": 16,
+   "conflict": 32,
+   "date": 16,
+   "forget": 6,
+   "location": 16,
+   "multi": 64,
+   "negation": 16,
+   "numeric": 16,
+   "preference": 16,
+   "relative_date": 16
+  },
+  "sha256": "6c3fa752f8b68cb0e0371da9364dfdb56bdb09dd4696345851e76ff2c0dd9742"
+ },
+ "generator": "src/adaptive_memory/datasets/synth_fidelity.py",
+ "note": "dev/test use disjoint value pools and template variants A (dev) / B (test); values drawn without replacement within a dialogue; P1 scenarios are NOT used for tuning"
+}

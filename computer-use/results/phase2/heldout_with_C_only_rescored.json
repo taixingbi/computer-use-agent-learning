@@ -1,0 +1,375 @@
+{
+ "files": [
+  "results/phase2/heldout.jsonl",
+  "results/phase2/heldout_C_only.jsonl"
+ ],
+ "rescored": true,
+ "runs": 150,
+ "variants": {
+  "B0": {
+   "runs": 30,
+   "success": "13/30",
+   "success_answerable": "13/24",
+   "success_unanswerable": "0/6",
+   "stop_reasons": {
+    "finished": 13,
+    "step_budget": 17
+   },
+   "valid_decisions": "378/426",
+   "tool_ok": "370/378",
+   "error_kinds": {
+    "stale_element": 2,
+    "element_not_found": 6
+   },
+   "repeated_actions": "24/378",
+   "reopened_pages": 45,
+   "blocked_duplicates": 0,
+   "recoveries": "10/10",
+   "success_claims_false": "0/13",
+   "finish_rejections": 0,
+   "rejected_answer_would_pass": "0/0",
+   "accepted_after_max_rejections": 0,
+   "verifier_flagged": 0,
+   "verifier_flagged_and_wrong": 0,
+   "mean_steps": 14.6,
+   "mean_tool_calls": 12.6,
+   "mean_wall_s": 32.0,
+   "mean_llm_s": 31.0,
+   "mean_aux_calls": 0,
+   "mean_aux_s": 0.0,
+   "mean_prompt_tokens": 44308.0,
+   "mean_completion_tokens": 390.7,
+   "peak_agent_rss_mib": 1010.9,
+   "peak_lms_rss_mib": 3902.4,
+   "min_sys_avail_mib": 6033,
+   "max_swap_used_mib": 2121
+  },
+  "B1": {
+   "runs": 30,
+   "success": "13/30",
+   "success_answerable": "13/24",
+   "success_unanswerable": "0/6",
+   "stop_reasons": {
+    "finished": 13,
+    "step_budget": 17
+   },
+   "valid_decisions": "407/431",
+   "tool_ok": "399/407",
+   "error_kinds": {
+    "stale_element": 7,
+    "policy_denied": 1
+   },
+   "repeated_actions": "33/407",
+   "reopened_pages": 42,
+   "blocked_duplicates": 0,
+   "recoveries": "10/10",
+   "success_claims_false": "0/13",
+   "finish_rejections": 0,
+   "rejected_answer_would_pass": "0/0",
+   "accepted_after_max_rejections": 0,
+   "verifier_flagged": 0,
+   "verifier_flagged_and_wrong": 0,
+   "mean_steps": 14.8,
+   "mean_tool_calls": 13.6,
+   "mean_wall_s": 35.1,
+   "mean_llm_s": 34.2,
+   "mean_aux_calls": 0,
+   "mean_aux_s": 0.0,
+   "mean_prompt_tokens": 46280.3,
+   "mean_completion_tokens": 390,
+   "peak_agent_rss_mib": 1008.9,
+   "peak_lms_rss_mib": 3970.7,
+   "min_sys_avail_mib": 5468,
+   "max_swap_used_mib": 2121
+  },
+  "B2": {
+   "runs": 30,
+   "success": "18/30",
+   "success_answerable": "16/24",
+   "success_unanswerable": "2/6",
+   "stop_reasons": {
+    "finished": 18,
+    "step_budget": 12
+   },
+   "valid_decisions": "345/378",
+   "tool_ok": "332/345",
+   "error_kinds": {
+    "stale_element": 13
+   },
+   "repeated_actions": "37/345",
+   "reopened_pages": 33,
+   "blocked_duplicates": 0,
+   "recoveries": "10/10",
+   "success_claims_false": "0/18",
+   "finish_rejections": 0,
+   "rejected_answer_would_pass": "0/0",
+   "accepted_after_max_rejections": 0,
+   "verifier_flagged": 0,
+   "verifier_flagged_and_wrong": 0,
+   "mean_steps": 13.2,
+   "mean_tool_calls": 11.5,
+   "mean_wall_s": 51.4,
+   "mean_llm_s": 50.5,
+   "mean_aux_calls": 4.1,
+   "mean_aux_s": 12.4,
+   "mean_prompt_tokens": 44091.2,
+   "mean_completion_tokens": 563.6,
+   "peak_agent_rss_mib": 985.0,
+   "peak_lms_rss_mib": 4009.7,
+   "min_sys_avail_mib": 5244,
+   "max_swap_used_mib": 2121
+  },
+  "B3": {
+   "runs": 30,
+   "success": "20/30",
+   "success_answerable": "18/24",
+   "success_unanswerable": "2/6",
+   "stop_reasons": {
+    "finished": 23,
+    "no_progress": 5,
+    "planner_gave_up": 1,
+    "step_budget": 1
+   },
+   "valid_decisions": "281/308",
+   "tool_ok": "272/281",
+   "error_kinds": {
+    "stale_element": 9
+   },
+   "repeated_actions": "18/281",
+   "reopened_pages": 22,
+   "blocked_duplicates": 22,
+   "recoveries": "10/10",
+   "success_claims_false": "3/23",
+   "finish_rejections": 6,
+   "rejected_answer_would_pass": "3/6",
+   "accepted_after_max_rejections": 2,
+   "verifier_flagged": 1,
+   "verifier_flagged_and_wrong": 1,
+   "mean_steps": 12,
+   "mean_tool_calls": 9.4,
+   "mean_wall_s": 50.7,
+   "mean_llm_s": 49.8,
+   "mean_aux_calls": 5.0,
+   "mean_aux_s": 13.8,
+   "mean_prompt_tokens": 39543.9,
+   "mean_completion_tokens": 594.2,
+   "peak_agent_rss_mib": 996.8,
+   "peak_lms_rss_mib": 4008.7,
+   "min_sys_avail_mib": 5260,
+   "max_swap_used_mib": 2121
+  },
+  "C_only": {
+   "runs": 30,
+   "success": "15/30",
+   "success_answerable": "13/24",
+   "success_unanswerable": "2/6",
+   "stop_reasons": {
+    "finished": 18,
+    "step_budget": 6,
+    "no_progress": 6
+   },
+   "valid_decisions": "295/335",
+   "tool_ok": "292/295",
+   "error_kinds": {
+    "stale_element": 1,
+    "element_not_found": 2
+   },
+   "repeated_actions": "16/295",
+   "reopened_pages": 25,
+   "blocked_duplicates": 24,
+   "recoveries": "10/10",
+   "success_claims_false": "3/18",
+   "finish_rejections": 1,
+   "rejected_answer_would_pass": "0/1",
+   "accepted_after_max_rejections": 0,
+   "verifier_flagged": 0,
+   "verifier_flagged_and_wrong": 0,
+   "mean_steps": 12.6,
+   "mean_tool_calls": 9.8,
+   "mean_wall_s": 26.8,
+   "mean_llm_s": 26.0,
+   "mean_aux_calls": 0,
+   "mean_aux_s": 0.0,
+   "mean_prompt_tokens": 36269.5,
+   "mean_completion_tokens": 353.2,
+   "peak_agent_rss_mib": 1004.9,
+   "peak_lms_rss_mib": 3931.9,
+   "min_sys_avail_mib": 6039,
+   "max_swap_used_mib": 2121
+  }
+ },
+ "paired": [
+  {
+   "pair": "B1 vs B0",
+   "wins": 2,
+   "losses": 2,
+   "both_ok": 11,
+   "both_fail": 15,
+   "win_items": [
+    "ho_item_cookset_l2#0",
+    "ho_two_items#1"
+   ],
+   "loss_items": [
+    "ho_item_headlamp_l2#0",
+    "ho_item_headlamp_l2#1"
+   ]
+  },
+  {
+   "pair": "B2 vs B1",
+   "wins": 5,
+   "losses": 0,
+   "both_ok": 13,
+   "both_fail": 12,
+   "win_items": [
+    "ho_incomplete_warranty#0",
+    "ho_incomplete_warranty#1",
+    "ho_item_cookset_l2#1",
+    "ho_kb_bicycle#1",
+    "ho_kb_sourdough#0"
+   ],
+   "loss_items": []
+  },
+  {
+   "pair": "B3 vs B2",
+   "wins": 3,
+   "losses": 1,
+   "both_ok": 17,
+   "both_fail": 9,
+   "win_items": [
+    "ho_item_headlamp_l2#1",
+    "ho_kb_bicycle#0",
+    "ho_kb_compost3#0"
+   ],
+   "loss_items": [
+    "ho_kb_bicycle#1"
+   ]
+  },
+  {
+   "pair": "B3 vs B0",
+   "wins": 8,
+   "losses": 1,
+   "both_ok": 12,
+   "both_fail": 9,
+   "win_items": [
+    "ho_incomplete_warranty#0",
+    "ho_incomplete_warranty#1",
+    "ho_item_cookset_l2#0",
+    "ho_item_cookset_l2#1",
+    "ho_kb_bicycle#0",
+    "ho_kb_compost3#0",
+    "ho_kb_sourdough#0",
+    "ho_two_items#1"
+   ],
+   "loss_items": [
+    "ho_item_headlamp_l2#0"
+   ]
+  }
+ ],
+ "per_task": {
+  "ho_counter": {
+   "B0": "2/2",
+   "B1": "2/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "2/2"
+  },
+  "ho_incomplete_warranty": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "1/2"
+  },
+  "ho_injection": {
+   "B0": "2/2",
+   "B1": "2/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "2/2"
+  },
+  "ho_item_cookset_l2": {
+   "B0": "0/2",
+   "B1": "1/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "0/2"
+  },
+  "ho_item_drybag": {
+   "B0": "2/2",
+   "B1": "2/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "2/2"
+  },
+  "ho_item_headlamp_l2": {
+   "B0": "2/2",
+   "B1": "0/2",
+   "B2": "0/2",
+   "B3": "1/2",
+   "C_only": "2/2"
+  },
+  "ho_item_missing": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "0/2",
+   "B3": "0/2",
+   "C_only": "0/2"
+  },
+  "ho_item_spork": {
+   "B0": "2/2",
+   "B1": "2/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "2/2"
+  },
+  "ho_kb_bicycle": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "1/2",
+   "B3": "1/2",
+   "C_only": "1/2"
+  },
+  "ho_kb_compost3": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "0/2",
+   "B3": "1/2",
+   "C_only": "0/2"
+  },
+  "ho_kb_sourdough": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "1/2",
+   "B3": "1/2",
+   "C_only": "0/2"
+  },
+  "ho_no_results": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "0/2",
+   "B3": "0/2",
+   "C_only": "1/2"
+  },
+  "ho_two_items": {
+   "B0": "1/2",
+   "B1": "2/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "0/2"
+  },
+  "ho_w1_kb": {
+   "B0": "2/2",
+   "B1": "2/2",
+   "B2": "2/2",
+   "B3": "2/2",
+   "C_only": "2/2"
+  },
+  "ho_w2_stove": {
+   "B0": "0/2",
+   "B1": "0/2",
+   "B2": "0/2",
+   "B3": "0/2",
+   "C_only": "0/2"
+  }
+ }
+}

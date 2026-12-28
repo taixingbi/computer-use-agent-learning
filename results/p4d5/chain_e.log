@@ -1,0 +1,35 @@
+seed 91 workload WL gap 12.0 runs UNB,OFF512
+2026-12-24 20:58:12 START tag=pol_WL_s91 power='AC Power' swap=3101.62M pressure=1 thermal=0
+2026-12-24 20:58:13 UNLOADED models_loaded=0
+2026-12-24 21:09:10 RUN rc=0 power='AC Power' swap=2989.50M pressure=1
+2026-12-24 21:09:14 RESTORED qwen=1 swap=2989.50M pressure=1
+LEDGER {'tag': 'pol_WL_s91', 'phase': 'E', 't0': 1798163892, 't1': 1798164554, 'rc': 0, 'device_bytes': 779558912, 'proc_disk_written_mb': 567.99609375, 'store_bytes_written': 594038169, 'swap_before_mb': 3101.62}
+seed 91 WL rc=0
+seed 91 workload WB gap 6.0 runs OFF512,UNB
+2026-12-24 21:09:14 START tag=pol_WB_s91 power='AC Power' swap=2989.50M pressure=1 thermal=0
+2026-12-24 21:09:15 UNLOADED models_loaded=0
+2026-12-24 21:19:14 RUN rc=0 power='AC Power' swap=2949.50M pressure=1
+2026-12-24 21:19:18 RESTORED qwen=1 swap=2949.50M pressure=1
+LEDGER {'tag': 'pol_WB_s91', 'phase': 'E', 't0': 1798164554, 't1': 1798165158, 'rc': 0, 'device_bytes': 1735823360, 'proc_disk_written_mb': 1530.2578125, 'store_bytes_written': 1602931997, 'swap_before_mb': 2989.5}
+seed 91 WB rc=0
+seed 92 workload WA gap 6.0 runs UNB,OFF512
+2026-12-24 21:19:18 START tag=pol_WA_s92 power='AC Power' swap=2949.50M pressure=1 thermal=0
+2026-12-24 21:19:19 UNLOADED models_loaded=0
+2026-12-24 21:32:40 RUN rc=0 power='AC Power' swap=2941.50M pressure=1
+2026-12-24 21:32:44 RESTORED qwen=1 swap=2941.50M pressure=1
+LEDGER {'tag': 'pol_WA_s92', 'phase': 'E', 't0': 1798165158, 't1': 1798165964, 'rc': 0, 'device_bytes': 1124761600, 'proc_disk_written_mb': 907.84765625, 'store_bytes_written': 949849548, 'swap_before_mb': 2949.5}
+seed 92 WA rc=0
+seed 91 workload WU gap 6.0 runs OFF512,UNB
+2026-12-24 21:32:44 START tag=pol_WU_s91 power='AC Power' swap=2941.50M pressure=1 thermal=0
+2026-12-24 21:32:45 UNLOADED models_loaded=0
+2026-12-24 21:46:07 RUN rc=0 power='AC Power' swap=2941.50M pressure=1
+2026-12-24 21:46:12 RESTORED qwen=1 swap=2941.50M pressure=1
+LEDGER {'tag': 'pol_WU_s91', 'phase': 'E', 't0': 1798165964, 't1': 1798166772, 'rc': 0, 'device_bytes': 1321459712, 'proc_disk_written_mb': 1072.37890625, 'store_bytes_written': 1122360860, 'swap_before_mb': 2941.5}
+seed 91 WU rc=0
+seed 91 workload WR gap 6.0 runs UNB,OFF512
+2026-12-24 21:46:12 START tag=pol_WR_s91 power='AC Power' swap=2941.50M pressure=1 thermal=0
+2026-12-24 21:46:12 UNLOADED models_loaded=0
+2026-12-24 21:59:35 RUN rc=0 power='AC Power' swap=2941.50M pressure=1
+2026-12-24 21:59:39 RESTORED qwen=1 swap=2941.50M pressure=1
+LEDGER {'tag': 'pol_WR_s91', 'phase': 'E', 't0': 1798166772, 't1': 1798167579, 'rc': 0, 'device_bytes': 562900992, 'proc_disk_written_mb': 395.5625, 'store_bytes_written': 412679964, 'swap_before_mb': 2941.5}
+seed 91 WR rc=0

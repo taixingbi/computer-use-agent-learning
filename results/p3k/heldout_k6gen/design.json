@@ -1,0 +1,26 @@
+{
+ "session": "user['k6_session']: MD1, MD8, document UPDATE (port changed), MD1u, MD3, D1, document REMOVAL, MD3r, MD8, MD1u2",
+ "common": {
+  "policy": "retrieve",
+  "budget": 4096,
+  "mem_frac": 0.5,
+  "rebuild": true,
+  "doc_query": "expand"
+ },
+ "arms": {
+  "R": {
+   "history_rule": null,
+   "role": "baseline: document block rebuilt, conversation history not invalidated"
+  },
+  "RI": {
+   "history_rule": "remove",
+   "role": "frozen rule: history invalidation (citation + unsupported-content dependencies) at every document event"
+  },
+  "RF": {
+   "history_rule": "forget_on_remove",
+   "role": "the removal event is an explicit request to forget (stricter invalidation); updates as RI"
+  }
+ },
+ "ground_truth_logging": "entries carrying a changed value (whole-word; update: old port; removal: values unique to the removed document) and entries whose question asks for the changed fact; logged only, never used by a rule",
+ "note": "all arms in the same run with seeded LTM ids, per-user corpus copies"
+}

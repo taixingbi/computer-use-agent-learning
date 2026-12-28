@@ -1,0 +1,4718 @@
+{
+ "preregistration": "docs/AGENT_RECOVERY_R2_PREREGISTRATION.md @ 055b330",
+ "instances": [
+  [
+   "outbox",
+   0,
+   3000
+  ],
+  [
+   "outbox",
+   1,
+   3001
+  ],
+  [
+   "outbox",
+   2,
+   3002
+  ],
+  [
+   "kv",
+   0,
+   3100
+  ],
+  [
+   "kv",
+   1,
+   3101
+  ],
+  [
+   "kv",
+   2,
+   3102
+  ],
+  [
+   "file",
+   0,
+   3200
+  ],
+  [
+   "file",
+   1,
+   3201
+  ],
+  [
+   "file",
+   2,
+   3202
+  ]
+ ],
+ "sessions": {
+  "ELIG": [
+   {
+    "kind": "elig",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-outbox-0"
+   },
+   {
+    "kind": "elig",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-outbox-1"
+   },
+   {
+    "kind": "elig",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-outbox-2"
+   },
+   {
+    "kind": "elig",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-kv-0"
+   },
+   {
+    "kind": "elig",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-kv-1"
+   },
+   {
+    "kind": "elig",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-kv-2"
+   },
+   {
+    "kind": "elig",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-file-0"
+   },
+   {
+    "kind": "elig",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-file-1"
+   },
+   {
+    "kind": "elig",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "order": [
+     "B5"
+    ],
+    "cell": "elig-file-2"
+   }
+  ],
+  "K1": [
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 0,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "inflight",
+    "step": 2,
+    "cell": 6,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 12,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 18,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 24,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 30,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 36,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 42,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 48,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 54,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 60,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 66,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "inflight",
+    "step": 1,
+    "cell": 72,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 78,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 84,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 90,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 96,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 102,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 108,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 114,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 120,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 126,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 132,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 138,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 144,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 150,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "inflight",
+    "step": 1,
+    "cell": 156,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 162,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 168,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 174,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 180,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 186,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 192,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "inflight",
+    "step": 2,
+    "cell": 198,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 204,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 210,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   }
+  ],
+  "K2": [
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "inflight",
+    "step": 2,
+    "cell": 1,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 7,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 13,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 19,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 25,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "inflight",
+    "step": 0,
+    "cell": 31,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 37,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 43,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 49,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 55,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 61,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 67,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 73,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 79,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 85,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "inflight",
+    "step": 1,
+    "cell": 91,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 97,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 103,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "inflight",
+    "step": 1,
+    "cell": 109,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "inflight",
+    "step": 2,
+    "cell": 115,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 121,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 127,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 133,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 139,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 145,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 151,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 157,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 163,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 169,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "inflight",
+    "step": 0,
+    "cell": 175,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "inflight",
+    "step": 1,
+    "cell": 181,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 187,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 193,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 199,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 205,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 211,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   }
+  ],
+  "K3": [
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 2,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 8,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 14,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 20,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 26,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 32,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 38,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 44,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 50,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 56,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 62,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 68,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 74,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 80,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 86,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 92,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 98,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "inflight",
+    "step": 1,
+    "cell": 104,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "inflight",
+    "step": 0,
+    "cell": 110,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 116,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 122,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 128,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 134,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "inflight",
+    "step": 2,
+    "cell": 140,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 146,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 152,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 158,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "inflight",
+    "step": 1,
+    "cell": 164,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 170,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 176,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 182,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 188,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 194,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 200,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 206,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 212,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   }
+  ],
+  "K4": [
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 3,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 9,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 15,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 21,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 27,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 33,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 39,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 45,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 51,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 57,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 63,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 69,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 75,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 81,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 87,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 93,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 99,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "inflight",
+    "step": 2,
+    "cell": 105,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 111,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 117,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 123,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 129,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "inflight",
+    "step": 0,
+    "cell": 135,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "inflight",
+    "step": 1,
+    "cell": 141,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 147,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 153,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 159,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 165,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 171,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 177,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 183,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 189,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "inflight",
+    "step": 0,
+    "cell": 195,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 201,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 207,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 213,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   }
+  ],
+  "K5": [
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 4,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 10,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 16,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 22,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 28,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 34,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 40,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 46,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 52,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 58,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 64,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 70,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 76,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 82,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 88,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 94,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 100,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 106,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "inflight",
+    "step": 2,
+    "cell": 112,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 118,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "mid_decode",
+    "step": 1,
+    "cell": 124,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 130,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 136,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "mid_prefill",
+    "step": 2,
+    "cell": 142,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 148,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 154,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 160,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 166,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 172,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 178,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "pre_intent",
+    "step": 1,
+    "cell": 184,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "pre_dispatch",
+    "step": 0,
+    "cell": 190,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 196,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 202,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 208,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 214,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   }
+  ],
+  "K6": [
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 5,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "pre_intent",
+    "step": 2,
+    "cell": 11,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_ack_pre_durable",
+    "step": 2,
+    "cell": 17,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "mid_decode",
+    "step": 0,
+    "cell": 23,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_effect_pre_ack",
+    "step": 0,
+    "cell": 29,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "inflight",
+    "step": 2,
+    "cell": 35,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 41,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "inflight",
+    "step": 0,
+    "cell": 47,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 53,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 59,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 65,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 71,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 77,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 83,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 89,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 95,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "inflight",
+    "step": 0,
+    "cell": 101,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_effect_pre_ack",
+    "step": 1,
+    "cell": 107,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "point": "inflight",
+    "step": 0,
+    "cell": 113,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "mid_prefill",
+    "step": 1,
+    "cell": 119,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 125,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "mid_prefill",
+    "step": 0,
+    "cell": 131,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_ack_pre_durable",
+    "step": 0,
+    "cell": 137,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "pre_intent",
+    "step": 0,
+    "cell": 143,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "inflight",
+    "step": 2,
+    "cell": 149,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_durable",
+    "step": 0,
+    "cell": 155,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "point": "pre_dispatch",
+    "step": 2,
+    "cell": 161,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "post_ack_pre_durable",
+    "step": 1,
+    "cell": 167,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 173,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "point": "inflight",
+    "step": 1,
+    "cell": 179,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "post_durable",
+    "step": 1,
+    "cell": 185,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "point": "post_effect_pre_ack",
+    "step": 2,
+    "cell": 191,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "point": "mid_decode",
+    "step": 2,
+    "cell": 197,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "point": "post_durable",
+    "step": 2,
+    "cell": 203,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "point": "inflight",
+    "step": 0,
+    "cell": 209,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "kill",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "point": "pre_dispatch",
+    "step": 1,
+    "cell": 215,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   }
+  ],
+  "M1": [
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "mem": "e",
+    "cell": 216,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "mem": "f",
+    "cell": 219,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "mem": "d",
+    "cell": 222,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "mem": "f",
+    "cell": 225,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "mem": "f",
+    "cell": 228,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "mem": "f",
+    "cell": 231,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "mem": "d",
+    "cell": 234,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "mem": "e",
+    "cell": 237,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "mem": "d",
+    "cell": 240,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   }
+  ],
+  "M2": [
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "mem": "e",
+    "cell": 217,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "mem": "e",
+    "cell": 220,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "mem": "f",
+    "cell": 223,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "mem": "e",
+    "cell": 226,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "mem": "d",
+    "cell": 229,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "mem": "f",
+    "cell": 232,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "mem": "d",
+    "cell": 235,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "mem": "e",
+    "cell": 238,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "mem": "d",
+    "cell": 241,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   }
+  ],
+  "M3": [
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "mem": "f",
+    "cell": 218,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "mem": "e",
+    "cell": 221,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "mem": "f",
+    "cell": 224,
+    "order": [
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "mem": "d",
+    "cell": 227,
+    "order": [
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "mem": "e",
+    "cell": 230,
+    "order": [
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "mem": "f",
+    "cell": 233,
+    "order": [
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "mem": "e",
+    "cell": 236,
+    "order": [
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "mem": "d",
+    "cell": 239,
+    "order": [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "B6",
+     "B0"
+    ]
+   },
+   {
+    "kind": "mem",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "mem": "d",
+    "cell": 242,
+    "order": [
+     "B4",
+     "B5",
+     "B6",
+     "B0",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   }
+  ],
+  "CTRL": [
+   {
+    "kind": "ctrl",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-outbox-0"
+   },
+   {
+    "kind": "ctrl",
+    "family": "outbox",
+    "inst": 0,
+    "seed": 3000,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-outbox-0"
+   },
+   {
+    "kind": "ctrl",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-outbox-1"
+   },
+   {
+    "kind": "ctrl",
+    "family": "outbox",
+    "inst": 1,
+    "seed": 3001,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-outbox-1"
+   },
+   {
+    "kind": "ctrl",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-outbox-2"
+   },
+   {
+    "kind": "ctrl",
+    "family": "outbox",
+    "inst": 2,
+    "seed": 3002,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-outbox-2"
+   },
+   {
+    "kind": "ctrl",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-kv-0"
+   },
+   {
+    "kind": "ctrl",
+    "family": "kv",
+    "inst": 0,
+    "seed": 3100,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-kv-0"
+   },
+   {
+    "kind": "ctrl",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-kv-1"
+   },
+   {
+    "kind": "ctrl",
+    "family": "kv",
+    "inst": 1,
+    "seed": 3101,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-kv-1"
+   },
+   {
+    "kind": "ctrl",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-kv-2"
+   },
+   {
+    "kind": "ctrl",
+    "family": "kv",
+    "inst": 2,
+    "seed": 3102,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-kv-2"
+   },
+   {
+    "kind": "ctrl",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-file-0"
+   },
+   {
+    "kind": "ctrl",
+    "family": "file",
+    "inst": 0,
+    "seed": 3200,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-file-0"
+   },
+   {
+    "kind": "ctrl",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-file-1"
+   },
+   {
+    "kind": "ctrl",
+    "family": "file",
+    "inst": 1,
+    "seed": 3201,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-file-1"
+   },
+   {
+    "kind": "ctrl",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "ctrl": "damaged",
+    "order": [
+     "B2u"
+    ],
+    "cell": "ctrl-damaged-file-2"
+   },
+   {
+    "kind": "ctrl",
+    "family": "file",
+    "inst": 2,
+    "seed": 3202,
+    "ctrl": "late",
+    "order": [
+     "B5nr"
+    ],
+    "cell": "ctrl-late-file-2"
+   }
+  ]
+ },
+ "n_episodes": 1728,
+ "n_registered": 1710,
+ "constants": {
+  "H_INT": 6144.0,
+  "PAD_WORDS": 3000,
+  "LATE_S": 3.0,
+  "MAX_ATTEMPTS": 4,
+  "ATTEMPT_TIMEOUT_S": 300
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "split": "dev",
+  "tag": "smoke",
+  "n_dialogues": 1,
+  "power_start": {
+    "power_source": "Battery Power",
+    "battery_pct": 57,
+    "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+  },
+  "dataset_sha_manifest": "b477bb12d6a74dc61b64161e1312a6b2c15e2122ee5746358349d04790cdb578",
+  "memory_cfg": {
+    "llm_model": "google/gemma-4-e4b",
+    "embedding_model": "text-embedding-nomic-embed-text-v1.5",
+    "embedding_dim": 768,
+    "temperature": 0.0,
+    "seed": 1234,
+    "reasoning_effort": "none",
+    "max_tokens_extract": 512,
+    "max_tokens_decide": 768,
+    "max_tokens_answer": 256,
+    "recent_messages_m": 10,
+    "candidate_top_s": 10,
+    "duplicate_cosine_threshold": null,
+    "conflict_cosine_threshold": 0.75,
+    "llm_retries": 1,
+    "context_top_k": 8,
+    "context_token_budget": 1024,
+    "delete_mode": "tombstone"
+  },
+  "raw_k": 8,
+  "raw_budget": 1024,
+  "started": "2026-12-15T22:22:07",
+  "wall_s": 379.00199733399495,
+  "power_end": {
+    "power_source": "Battery Power",
+    "battery_pct": 53,
+    "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+  }
+}

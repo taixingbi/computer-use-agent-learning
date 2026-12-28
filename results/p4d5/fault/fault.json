@@ -1,0 +1,291 @@
+{
+ "limit_readback_bytes": 536870912,
+ "cases": [
+  {
+   "case": "delete_newest",
+   "rep": 0,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "missing"
+   },
+   "recover_s": 0.5813576669897884,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "delete_newest",
+   "rep": 1,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "missing"
+   },
+   "recover_s": 0.5820614169351757,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "delete_newest",
+   "rep": 2,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "missing"
+   },
+   "recover_s": 0.5838966669980437,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "truncate_newest",
+   "rep": 0,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "corrupt"
+   },
+   "recover_s": 0.5935077080503106,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "truncate_newest",
+   "rep": 1,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "corrupt"
+   },
+   "recover_s": 0.5913919169688597,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "truncate_newest",
+   "rep": 2,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "corrupt"
+   },
+   "recover_s": 0.5922160000773147,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "corrupt_delta",
+   "rep": 0,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "corrupt"
+   },
+   "recover_s": 0.5979836250189692,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "corrupt_delta",
+   "rep": 1,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "corrupt"
+   },
+   "recover_s": 0.5983738750219345,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "corrupt_delta",
+   "rep": 2,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "partial_restore",
+   "info": {
+    "partial": true,
+    "recomputed": 516,
+    "error": "corrupt"
+   },
+   "recover_s": 0.5993401249870658,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "corrupt_base",
+   "rep": 0,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "corrupt"
+   },
+   "recover_s": 3.2093679170357063,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "corrupt_base",
+   "rep": 1,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "corrupt"
+   },
+   "recover_s": 3.2670278750592843,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "corrupt_base",
+   "rep": 2,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "corrupt"
+   },
+   "recover_s": 3.346503540989943,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "missing_all",
+   "rep": 0,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "missing"
+   },
+   "recover_s": 3.324790708022192,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "missing_all",
+   "rep": 1,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "missing"
+   },
+   "recover_s": 3.4564766250550747,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "missing_all",
+   "rep": 2,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "missing"
+   },
+   "recover_s": 3.5088320419890806,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "io_fail",
+   "rep": 0,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "OSError"
+   },
+   "recover_s": 3.5806612920714542,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "io_fail",
+   "rep": 1,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "OSError"
+   },
+   "recover_s": 3.8452897920506075,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  },
+  {
+   "case": "io_fail",
+   "rep": 2,
+   "n_chunks": 3,
+   "detected": true,
+   "path": "recompute",
+   "info": {
+    "error": "OSError"
+   },
+   "recover_s": 4.158421750064008,
+   "fp_equal_offload": false,
+   "continuation_equal_reference": true
+  }
+ ],
+ "control": [
+  {
+   "rep": 0,
+   "restore_ok": true,
+   "info": {},
+   "fp_equal_offload": false,
+   "continuation_equal_reference": false
+  },
+  {
+   "rep": 1,
+   "restore_ok": true,
+   "info": {},
+   "fp_equal_offload": false,
+   "continuation_equal_reference": false
+  },
+  {
+   "rep": 2,
+   "restore_ok": true,
+   "info": {},
+   "fp_equal_offload": false,
+   "continuation_equal_reference": false
+  }
+ ],
+ "reference": {
+  "chunks": [
+   "base",
+   "delta",
+   "delta"
+  ],
+  "restore_s": 0.05008995905518532
+ },
+ "store_bytes_written": 2496196836,
+ "weights_ok": true,
+ "proc_disk_written_mb": 2412.8125
+}

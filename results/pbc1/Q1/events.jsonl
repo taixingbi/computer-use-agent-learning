@@ -1,0 +1,31 @@
+{"t": 1798318517.974543, "phase": "warmup", "src": "controller", "event": "phase"}
+{"t": 1798318578.086297, "phase": "baseline", "src": "controller", "event": "phase"}
+{"t": 1798318608.563794, "phase": "baseline", "src": "stressor", "event": "ready", "pid": 49653, "cfg": {"tick_s": 0.1, "touch_period_s": 1.0, "grow_floor_mb": 4608.0, "release_floor_mb": 4352.0, "max_swap_growth_mb": 128.0, "max_life_s": 560.0, "max_blocks_per_tick": 4, "cap_mb": 4096.0}, "swap0_mb": 2224.8125}
+{"t": 1798318608.589256, "phase": "ramp", "src": "controller", "event": "phase"}
+{"t": 1798318608.5894191, "phase": "ramp", "src": "controller", "event": "set_target", "target_mb": 256.0, "why": "ramp step"}
+{"t": 1798318608.609618, "phase": "ramp", "src": "stressor", "event": "reached", "held_mb": 256, "target_mb": 256.0, "holding": false}
+{"t": 1798318612.648758, "phase": "ramp", "src": "controller", "event": "set_target", "target_mb": 512.0, "why": "ramp step"}
+{"t": 1798318612.691776, "phase": "ramp", "src": "stressor", "event": "reached", "held_mb": 512, "target_mb": 512.0, "holding": false}
+{"t": 1798318616.707956, "phase": "hold_passive", "src": "controller", "event": "phase"}
+{"t": 1798318676.7978659, "phase": "hold_maint", "src": "controller", "event": "phase"}
+{"t": 1798318682.995271, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 384.0, "why": "maint down"}
+{"t": 1798318683.001288, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 384, "target_mb": 384.0, "holding": false}
+{"t": 1798318686.076328, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 512.0, "why": "maint up"}
+{"t": 1798318686.098763, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 512, "target_mb": 512.0, "holding": false}
+{"t": 1798318689.167373, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 384.0, "why": "maint down"}
+{"t": 1798318689.172844, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 384, "target_mb": 384.0, "holding": false}
+{"t": 1798318692.273034, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 512.0, "why": "maint up"}
+{"t": 1798318692.2918038, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 512, "target_mb": 512.0, "holding": false}
+{"t": 1798318695.349429, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 384.0, "why": "maint down"}
+{"t": 1798318695.354132, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 384, "target_mb": 384.0, "holding": false}
+{"t": 1798318698.444844, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 512.0, "why": "maint up"}
+{"t": 1798318698.463839, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 512, "target_mb": 512.0, "holding": false}
+{"t": 1798318723.074789, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 640.0, "why": "maint up"}
+{"t": 1798318723.093639, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 640, "target_mb": 640.0, "holding": false}
+{"t": 1798318726.1433759, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 512.0, "why": "maint down"}
+{"t": 1798318726.148275, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 512, "target_mb": 512.0, "holding": false}
+{"t": 1798318735.3954828, "phase": "hold_maint", "src": "controller", "event": "set_target", "target_mb": 640.0, "why": "maint up"}
+{"t": 1798318735.41368, "phase": "hold_maint", "src": "stressor", "event": "reached", "held_mb": 640, "target_mb": 640.0, "holding": false}
+{"t": 1798318736.9388008, "phase": "release", "src": "controller", "event": "phase"}
+{"t": 1798318736.960348, "phase": "release", "src": "stressor", "event": "exit", "code": 0, "held_mb": 0, "touch_ms_max": 13.4}
+{"t": 1798318736.9866319, "phase": "release", "src": "controller", "event": "stressor_stopped", "rc": 0}

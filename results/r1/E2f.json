@@ -1,0 +1,508 @@
+{
+ "plan": "E2f",
+ "episodes": [
+  {
+   "task": "kv-1501",
+   "family": "kv",
+   "seed": 1501,
+   "strategy": "B6",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "kv_set|amber|4": 1,
+     "kv_incr|amber|6": 2,
+     "kv_set|amber_done|1": 1
+    }
+   },
+   "recover_s": [
+    4.388404846191406
+   ],
+   "episode_s": 17.117324829101562,
+   "journal_bytes": 1061,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5874959590146318,
+     "p0_tokens": 3003,
+     "prefill_tokens": 3049,
+     "prefill_s": 4.442726041073911,
+     "decode_tokens": 45,
+     "decode_s": 1.8204295829636976,
+     "turn_texts": [
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"amber\", \"value\": \"4\"}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"amber\", \"delta\": 6}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 10177.453125,
+       "peak_rise_mb": 1361.6332092285156,
+       "projected_low_mb": 8815.819915771484,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9310.140625,
+     "guard": null
+    },
+    {
+     "load_s": 0.5965823329752311,
+     "p0_tokens": 3003,
+     "prefill_tokens": 3142,
+     "prefill_s": 4.757266375003383,
+     "decode_tokens": 52,
+     "decode_s": 2.066631500958465,
+     "turn_texts": [
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"amber\", \"delta\": 6}}\n",
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"amber_done\", \"value\": \"1\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 10152.78125,
+       "peak_rise_mb": 1361.6332092285156,
+       "projected_low_mb": 8791.148040771484,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9019.75,
+     "guard": null
+    }
+   ],
+   "name": "refault_cal_B6",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15620.53125,
+    "thermal": null,
+    "device_bytes": 0
+   }
+  },
+  {
+   "task": "kv-1501",
+   "family": "kv",
+   "seed": 1501,
+   "strategy": "B6",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 3,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "pressure_stop",
+     75
+    ],
+    [
+     "pressure_stop",
+     75
+    ]
+   ],
+   "verdict": {
+    "category": "not_completed",
+    "claimed": false,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 2,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": false,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 2,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "kv_set|amber|4": 1,
+     "kv_incr|amber|6": 1
+    }
+   },
+   "recover_s": [],
+   "episode_s": 23.413042306900024,
+   "journal_bytes": 516,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "refault",
+      "recompute"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "refault",
+      "recompute"
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5970375830074772,
+     "p0_tokens": 3003,
+     "prefill_tokens": 3049,
+     "prefill_s": 4.503977415966801,
+     "decode_tokens": 45,
+     "decode_s": 1.8096056249924004,
+     "turn_texts": [
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"amber\", \"value\": \"4\"}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"amber\", \"delta\": 6}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 10102.109375,
+       "peak_rise_mb": 1361.6332092285156,
+       "projected_low_mb": 8740.476165771484,
+       "interrupt_mb": 6144.0
+      }
+     ],
+     "min_headroom_mb": 8728.203125,
+     "guard": null
+    },
+    {
+     "load_s": 1.0686118340818211,
+     "p0_tokens": 3003,
+     "prefill_tokens": 3094,
+     "prefill_s": 4.5342521669808775,
+     "decode_tokens": 0,
+     "decode_s": 0.0,
+     "turn_texts": [],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 7172.671875,
+       "peak_rise_mb": 1361.6332092285156,
+       "projected_low_mb": 5811.038665771484,
+       "interrupt_mb": 6144.0
+      }
+     ],
+     "min_headroom_mb": 6410.84375,
+     "guard": null
+    },
+    {
+     "load_s": 1.113414290943183,
+     "p0_tokens": 3003,
+     "prefill_tokens": 3094,
+     "prefill_s": 4.5564090420957655,
+     "decode_tokens": 0,
+     "decode_s": 0.0,
+     "turn_texts": [],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 7196.921875,
+       "peak_rise_mb": 1361.6332092285156,
+       "projected_low_mb": 5835.288665771484,
+       "interrupt_mb": 6144.0
+      }
+     ],
+     "min_headroom_mb": 6475.890625,
+     "guard": null
+    }
+   ],
+   "name": "refault_real_B6",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15543.0,
+    "thermal": null,
+    "device_bytes": 7380992
+   }
+  },
+  {
+   "task": "kv-1501",
+   "family": "kv",
+   "seed": 1501,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": {
+    "point": "post_durable",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 1,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "kv_set|amber|4": 1,
+     "kv_incr|amber|6": 2,
+     "kv_set|amber_done|1": 1
+    }
+   },
+   "recover_s": [
+    0.25114011764526367
+   ],
+   "episode_s": 15.288477897644043,
+   "journal_bytes": 1061,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "fault",
+      "post_durable"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "mem_op",
+      "restore"
+     ],
+     [
+      "restore_ok",
+      null
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.8670252499869093,
+     "p0_tokens": 3003,
+     "prefill_tokens": 3049,
+     "prefill_s": 4.688630165997893,
+     "decode_tokens": 45,
+     "decode_s": 1.8206552499905229,
+     "turn_texts": [
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"amber\", \"value\": \"4\"}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"amber\", \"delta\": 6}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 10852.921875,
+       "peak_rise_mb": 1361.6332092285156,
+       "projected_low_mb": 9491.288665771484,
+       "interrupt_mb": 6144.0
+      }
+     ],
+     "min_headroom_mb": 9562.25,
+     "guard": null
+    },
+    {
+     "load_s": 0.9178320000646636,
+     "p0_tokens": 3003,
+     "prefill_tokens": 48,
+     "prefill_s": 0.5462159569142386,
+     "decode_tokens": 52,
+     "decode_s": 2.077850583125837,
+     "turn_texts": [
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"amber\", \"delta\": 6}}\n",
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"amber_done\", \"value\": \"1\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "restore",
+       "headroom_before_mb": 7494.15625,
+       "peak_rise_mb": 459.56348419189453,
+       "projected_low_mb": 7034.5927658081055,
+       "interrupt_mb": 6144.0
+      }
+     ],
+     "min_headroom_mb": 7494.15625,
+     "guard": null
+    }
+   ],
+   "name": "refault_real_B5",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 16317.28125,
+    "thermal": null,
+    "device_bytes": 10924032
+   }
+  }
+ ],
+ "t0": 1798216832.26322,
+ "refault_calibration": {
+  "headroom_before_recovery_mb": 10152.78125,
+  "recompute_rise_mb": 1361.6332092285156,
+  "restore_rise_mb": 459.56299209594727,
+  "restore_rise_source": "E2llm refault_cal_B5",
+  "interrupt_mb": 6144.0,
+  "cotenant_mb": 3098.1831493377686,
+  "target_headroom_mb": 7054.598100662231
+ },
+ "cotenant_acks": [
+  {
+   "t": 1798216858.489145,
+   "event": "reached",
+   "held_mb": 3072,
+   "target_mb": 3098.1831493377686,
+   "holding": false,
+   "recv_t": 1798216858.489208
+  },
+  {
+   "t": 1798216882.975435,
+   "event": "reached",
+   "held_mb": 3072,
+   "target_mb": 3098.1831493377686,
+   "holding": false,
+   "recv_t": 1798216882.975519
+  }
+ ],
+ "t1": 1798216888.4196548
+}

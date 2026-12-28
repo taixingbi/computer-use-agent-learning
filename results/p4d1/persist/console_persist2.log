@@ -1,0 +1,36 @@
+~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+dmg append 7001 flip_base True failed_then_recompute True True
+dmg append 7001 flip_mid True partial_restore True True
+dmg append 7001 delete_mid True partial_restore True True
+dmg append 7001 truncate_last True partial_restore True True
+dmg compact 7001 flip_base True failed_then_recompute True True
+dmg compact 7001 flip_mid True partial_restore True True
+dmg compact 7001 delete_mid True partial_restore True True
+dmg compact 7001 truncate_last True partial_restore True True
+dmg append 7002 flip_base True failed_then_recompute True False
+dmg append 7002 flip_mid True partial_restore True False
+dmg append 7002 delete_mid True partial_restore True False
+dmg append 7002 truncate_last True partial_restore True False
+dmg compact 7002 flip_base True failed_then_recompute True False
+dmg compact 7002 flip_mid True partial_restore True False
+dmg compact 7002 delete_mid True partial_restore True False
+dmg compact 7002 truncate_last True partial_restore True False
+dmg append 7003 flip_base True failed_then_recompute True True
+dmg append 7003 flip_mid True partial_restore True True
+dmg append 7003 delete_mid True partial_restore True True
+dmg append 7003 truncate_last True partial_restore True True
+dmg compact 7003 flip_base True failed_then_recompute True True
+dmg compact 7003 flip_mid True partial_restore True True
+dmg compact 7003 delete_mid True partial_restore True True
+dmg compact 7003 truncate_last True partial_restore True True
+dmg full 7001 flip_newest True failed_then_recompute True True
+dmg full 7001 delete_newest True failed_then_recompute True True
+dmg chunked 7001 flip_newest True failed_then_recompute True True
+dmg chunked 7001 delete_newest True failed_then_recompute True True
+mem [{'mode': 'full', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.25, 'active_drop_mb': 60.25}, {'mode': 'chunked', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.265647888183594, 'active_drop_mb': 60.25}, {'mode': 'append', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.25, 'active_drop_mb': 60.25}, {'mode': 'compact', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.25, 'active_drop_mb': 60.25}]
+compact 4096 7002 [(171932, 0), (6429, 0), (6429, 0), (6429, 0), (6430, 0), (97262, 0), (6429, 0), (6429, 0), (6429, 0)] True
+compact 4096 7003 [(171932, 0), (6429, 0), (6429, 0), (6429, 0), (6430, 0), (97262, 0), (6429, 0), (6429, 0), (6429, 0)] True
+dmg full 7001 flip_newest False restored_undetected False False
+dmg chunked 7001 flip_newest False restored_undetected False False
+{"written_gb": 6.472866217, "skipped": 10}

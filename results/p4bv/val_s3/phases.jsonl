@@ -1,0 +1,153 @@
+{"t": 1797948424.8997362, "time": "2026-12-22T09:07:04", "phase": "RUN", "kind": "start", "mode": "p4bv_val", "session": 3, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}], "plan": [["L4K-N1-ISO", 3], ["L8K-N4-ZIPF", 2], ["L4K-N6-RR", 2], ["L8K-N8-ZIPF", 2], ["L8K-N6-ZIPF", 2], ["L8K-N1-ISO", 3], ["L4K-N8-RR", 2], ["L4K-N6-ZIPF", 2], ["L8K-N4-RR", 2], ["L8K-N5-RR", 2]]}
+{"t": 1797948424.899916, "time": "2026-12-22T09:07:04", "phase": "COOL", "kind": "start", "thermal": 0}
+{"t": 1797948544.91027, "time": "2026-12-22T09:09:04", "phase": "COOL", "kind": "end", "waited_s": 120.01032328605652, "thermal": 0, "nominal": true}
+{"t": 1797948616.238664, "time": "2026-12-22T09:10:16", "phase": "COOL_BASELINE", "kind": "start", "pk": 0.5306568493067128, "pks": [0.5306568493067128, 0.5314630892968214, 0.5283713209579085]}
+{"t": 1797948616.241618, "time": "2026-12-22T09:10:16", "phase": "IDLE0", "kind": "start"}
+{"t": 1797948736.2438269, "time": "2026-12-22T09:12:16", "phase": "IDLE0", "kind": "end"}
+{"t": 1797948736.2444549, "time": "2026-12-22T09:12:16", "phase": "VRUN", "kind": "start", "cell": "L4K-N1-ISO", "rep": 3, "mode": "val", "order": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"t": 1797948736.244564, "time": "2026-12-22T09:12:16", "phase": "RESET", "kind": "start"}
+{"t": 1797948752.9182022, "time": "2026-12-22T09:12:32", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.737968921661377}, "load": {"rc": 0, "wall_s": 5.7797040939331055}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797948752.9185688, "time": "2026-12-22T09:12:32", "phase": "GAP", "kind": "start", "block": 0}
+{"t": 1797948812.9287949, "time": "2026-12-22T09:13:32", "phase": "GAP", "kind": "end"}
+{"t": 1797948812.929218, "time": "2026-12-22T09:13:32", "phase": "CELL", "kind": "start", "cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797948812.929522, "time": "2026-12-22T09:13:32", "phase": "BLOCK", "kind": "start", "block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797948834.979174, "time": "2026-12-22T09:13:54", "phase": "SENTINEL", "kind": "start", "block": 0, "pk": 0.5250974595205995, "ratio": 0.9895235691513707, "flag": false, "pos": "end"}
+{"t": 1797948834.982008, "time": "2026-12-22T09:13:54", "phase": "BLOCK", "kind": "end", "block": 0}
+{"t": 1797948834.982075, "time": "2026-12-22T09:13:54", "phase": "CELL", "kind": "end", "cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797948838.21503, "time": "2026-12-22T09:13:58", "phase": "VERIFY", "kind": "start", "cell": "L4K-N1-ISO", "rep": 3, "n_rows": 10, "aligned": 10, "verified": true}
+{"t": 1797948838.2151182, "time": "2026-12-22T09:13:58", "phase": "VRUN", "kind": "start", "cell": "L8K-N4-ZIPF", "rep": 2, "mode": "val", "order": [1, 1, 3, 3, 0, 3, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0]}
+{"t": 1797948838.215137, "time": "2026-12-22T09:13:58", "phase": "RESET", "kind": "start"}
+{"t": 1797948854.616056, "time": "2026-12-22T09:14:14", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.6663010120391846}, "load": {"rc": 0, "wall_s": 5.582056999206543}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797948854.616395, "time": "2026-12-22T09:14:14", "phase": "GAP", "kind": "start", "block": 1}
+{"t": 1797948914.626611, "time": "2026-12-22T09:15:14", "phase": "GAP", "kind": "end"}
+{"t": 1797948914.626956, "time": "2026-12-22T09:15:14", "phase": "CELL", "kind": "start", "cell": "L8K-N4-ZIPF", "L": 8192, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797948914.627221, "time": "2026-12-22T09:15:14", "phase": "BLOCK", "kind": "start", "block": 1, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N4-ZIPF", "L": 8192, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797948962.279052, "time": "2026-12-22T09:16:02", "phase": "SENTINEL", "kind": "start", "block": 1, "pk": 0.528203252214575, "ratio": 0.9953763018505399, "flag": false, "pos": "end"}
+{"t": 1797948962.2819571, "time": "2026-12-22T09:16:02", "phase": "BLOCK", "kind": "end", "block": 1}
+{"t": 1797948962.282012, "time": "2026-12-22T09:16:02", "phase": "CELL", "kind": "end", "cell": "L8K-N4-ZIPF", "L": 8192, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797948965.559231, "time": "2026-12-22T09:16:05", "phase": "VERIFY", "kind": "start", "cell": "L8K-N4-ZIPF", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+{"t": 1797948965.559347, "time": "2026-12-22T09:16:05", "phase": "VRUN", "kind": "start", "cell": "L4K-N6-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5]}
+{"t": 1797948965.5593688, "time": "2026-12-22T09:16:05", "phase": "RESET", "kind": "start"}
+{"t": 1797948981.9917362, "time": "2026-12-22T09:16:21", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.6824078559875488}, "load": {"rc": 0, "wall_s": 5.600923776626587}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797948981.992107, "time": "2026-12-22T09:16:21", "phase": "GAP", "kind": "start", "block": 2}
+{"t": 1797949041.99897, "time": "2026-12-22T09:17:21", "phase": "GAP", "kind": "end"}
+{"t": 1797949041.999337, "time": "2026-12-22T09:17:21", "phase": "CELL", "kind": "start", "cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949041.999609, "time": "2026-12-22T09:17:21", "phase": "BLOCK", "kind": "start", "block": 2, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949098.025861, "time": "2026-12-22T09:18:18", "phase": "SENTINEL", "kind": "start", "block": 2, "pk": 0.5271474390131671, "ratio": 0.9933866673008543, "flag": false, "pos": "end"}
+{"t": 1797949098.026336, "time": "2026-12-22T09:18:18", "phase": "BLOCK", "kind": "end", "block": 2}
+{"t": 1797949098.02638, "time": "2026-12-22T09:18:18", "phase": "GAP", "kind": "start", "block": 3}
+{"t": 1797949158.0361931, "time": "2026-12-22T09:19:18", "phase": "GAP", "kind": "end"}
+{"t": 1797949158.03665, "time": "2026-12-22T09:19:18", "phase": "BLOCK", "kind": "start", "block": 3, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949169.219569, "time": "2026-12-22T09:19:29", "phase": "SENTINEL", "kind": "start", "block": 3, "pk": 0.5235524389824671, "ratio": 0.9866120444247023, "flag": false, "pos": "end"}
+{"t": 1797949169.21962, "time": "2026-12-22T09:19:29", "phase": "BLOCK", "kind": "end", "block": 3}
+{"t": 1797949169.2196622, "time": "2026-12-22T09:19:29", "phase": "CELL", "kind": "end", "cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949172.621135, "time": "2026-12-22T09:19:32", "phase": "VERIFY", "kind": "start", "cell": "L4K-N6-RR", "rep": 2, "n_rows": 28, "aligned": 28, "verified": true}
+{"t": 1797949172.621281, "time": "2026-12-22T09:19:32", "phase": "VRUN", "kind": "start", "cell": "L8K-N8-ZIPF", "rep": 2, "mode": "val", "order": [2, 1, 0, 1, 1, 3, 2, 7, 1, 0, 0, 2, 1, 4, 0, 0, 3, 0, 5, 0, 0, 0, 0, 5, 2, 0, 1, 0, 2, 5, 6, 0]}
+{"t": 1797949172.6212962, "time": "2026-12-22T09:19:32", "phase": "RESET", "kind": "start"}
+{"t": 1797949189.091705, "time": "2026-12-22T09:19:49", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.6349010467529297}, "load": {"rc": 0, "wall_s": 5.664798974990845}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797949189.0920389, "time": "2026-12-22T09:19:49", "phase": "GAP", "kind": "start", "block": 4}
+{"t": 1797949249.101851, "time": "2026-12-22T09:20:49", "phase": "GAP", "kind": "end"}
+{"t": 1797949249.1022332, "time": "2026-12-22T09:20:49", "phase": "CELL", "kind": "start", "cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949249.102487, "time": "2026-12-22T09:20:49", "phase": "BLOCK", "kind": "start", "block": 4, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949303.939318, "time": "2026-12-22T09:21:43", "phase": "SENTINEL", "kind": "start", "block": 4, "pk": 0.5305840853578979, "ratio": 0.9998628794692654, "flag": false, "pos": "end"}
+{"t": 1797949303.9424791, "time": "2026-12-22T09:21:43", "phase": "BLOCK", "kind": "end", "block": 4}
+{"t": 1797949303.9425359, "time": "2026-12-22T09:21:43", "phase": "GAP", "kind": "start", "block": 5}
+{"t": 1797949363.9523609, "time": "2026-12-22T09:22:43", "phase": "GAP", "kind": "end"}
+{"t": 1797949363.952929, "time": "2026-12-22T09:22:43", "phase": "BLOCK", "kind": "start", "block": 5, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949414.461531, "time": "2026-12-22T09:23:34", "phase": "SENTINEL", "kind": "start", "block": 5, "pk": 0.5283349795017119, "ratio": 0.9956245362553329, "flag": false, "pos": "end"}
+{"t": 1797949414.464434, "time": "2026-12-22T09:23:34", "phase": "BLOCK", "kind": "end", "block": 5}
+{"t": 1797949414.464504, "time": "2026-12-22T09:23:34", "phase": "CELL", "kind": "end", "cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949417.911793, "time": "2026-12-22T09:23:37", "phase": "VERIFY", "kind": "start", "cell": "L8K-N8-ZIPF", "rep": 2, "n_rows": 36, "aligned": 36, "verified": true}
+{"t": 1797949417.911996, "time": "2026-12-22T09:23:37", "phase": "VRUN", "kind": "start", "cell": "L8K-N6-ZIPF", "rep": 2, "mode": "val", "order": [2, 0, 1, 2, 0, 1, 3, 3, 0, 0, 1, 3, 4, 0, 2, 3, 4, 0, 5, 3, 5, 2, 0, 1]}
+{"t": 1797949417.912014, "time": "2026-12-22T09:23:37", "phase": "RESET", "kind": "start"}
+{"t": 1797949434.47883, "time": "2026-12-22T09:23:54", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.6636230945587158}, "load": {"rc": 0, "wall_s": 5.741266965866089}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797949434.479272, "time": "2026-12-22T09:23:54", "phase": "GAP", "kind": "start", "block": 6}
+{"t": 1797949494.489089, "time": "2026-12-22T09:24:54", "phase": "GAP", "kind": "end"}
+{"t": 1797949494.489622, "time": "2026-12-22T09:24:54", "phase": "CELL", "kind": "start", "cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949494.489932, "time": "2026-12-22T09:24:54", "phase": "BLOCK", "kind": "start", "block": 6, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949549.965982, "time": "2026-12-22T09:25:49", "phase": "SENTINEL", "kind": "start", "block": 6, "pk": 0.52663508143912, "ratio": 0.99242115149772, "flag": false, "pos": "end"}
+{"t": 1797949549.9687529, "time": "2026-12-22T09:25:49", "phase": "BLOCK", "kind": "end", "block": 6}
+{"t": 1797949549.9688299, "time": "2026-12-22T09:25:49", "phase": "GAP", "kind": "start", "block": 7}
+{"t": 1797949609.978652, "time": "2026-12-22T09:26:49", "phase": "GAP", "kind": "end"}
+{"t": 1797949609.97918, "time": "2026-12-22T09:26:49", "phase": "BLOCK", "kind": "start", "block": 7, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949633.217257, "time": "2026-12-22T09:27:13", "phase": "SENTINEL", "kind": "start", "block": 7, "pk": 0.5257404473519361, "ratio": 0.9907352520537523, "flag": false, "pos": "end"}
+{"t": 1797949633.220495, "time": "2026-12-22T09:27:13", "phase": "BLOCK", "kind": "end", "block": 7}
+{"t": 1797949633.2205791, "time": "2026-12-22T09:27:13", "phase": "CELL", "kind": "end", "cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949636.7383602, "time": "2026-12-22T09:27:16", "phase": "VERIFY", "kind": "start", "cell": "L8K-N6-ZIPF", "rep": 2, "n_rows": 28, "aligned": 28, "verified": true}
+{"t": 1797949636.7385652, "time": "2026-12-22T09:27:16", "phase": "VRUN", "kind": "start", "cell": "L8K-N1-ISO", "rep": 3, "mode": "val", "order": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"t": 1797949636.73858, "time": "2026-12-22T09:27:16", "phase": "RESET", "kind": "start"}
+{"t": 1797949653.151424, "time": "2026-12-22T09:27:33", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.647122859954834}, "load": {"rc": 0, "wall_s": 5.595655918121338}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797949653.15184, "time": "2026-12-22T09:27:33", "phase": "GAP", "kind": "start", "block": 8}
+{"t": 1797949713.161651, "time": "2026-12-22T09:28:33", "phase": "GAP", "kind": "end"}
+{"t": 1797949713.162009, "time": "2026-12-22T09:28:33", "phase": "CELL", "kind": "start", "cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949713.162278, "time": "2026-12-22T09:28:33", "phase": "BLOCK", "kind": "start", "block": 8, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949736.9437802, "time": "2026-12-22T09:28:56", "phase": "SENTINEL", "kind": "start", "block": 8, "pk": 0.5238455692987617, "ratio": 0.9871644358932712, "flag": false, "pos": "end"}
+{"t": 1797949736.9470248, "time": "2026-12-22T09:28:56", "phase": "BLOCK", "kind": "end", "block": 8}
+{"t": 1797949736.947083, "time": "2026-12-22T09:28:56", "phase": "CELL", "kind": "end", "cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949740.501206, "time": "2026-12-22T09:29:00", "phase": "VERIFY", "kind": "start", "cell": "L8K-N1-ISO", "rep": 3, "n_rows": 10, "aligned": 10, "verified": true}
+{"t": 1797949740.501451, "time": "2026-12-22T09:29:00", "phase": "VRUN", "kind": "start", "cell": "L4K-N8-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7]}
+{"t": 1797949740.5014799, "time": "2026-12-22T09:29:00", "phase": "RESET", "kind": "start"}
+{"t": 1797949756.740426, "time": "2026-12-22T09:29:16", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.5811212062835693}, "load": {"rc": 0, "wall_s": 5.489708185195923}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797949756.740848, "time": "2026-12-22T09:29:16", "phase": "GAP", "kind": "start", "block": 9}
+{"t": 1797949816.7506502, "time": "2026-12-22T09:30:16", "phase": "GAP", "kind": "end"}
+{"t": 1797949816.750974, "time": "2026-12-22T09:30:16", "phase": "CELL", "kind": "start", "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949816.7512362, "time": "2026-12-22T09:30:16", "phase": "BLOCK", "kind": "start", "block": 9, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949870.460093, "time": "2026-12-22T09:31:10", "phase": "SENTINEL", "kind": "start", "block": 9, "pk": 0.5255026019337338, "ratio": 0.9902870425969007, "flag": false, "pos": "end"}
+{"t": 1797949870.460383, "time": "2026-12-22T09:31:10", "phase": "BLOCK", "kind": "end", "block": 9}
+{"t": 1797949870.460434, "time": "2026-12-22T09:31:10", "phase": "GAP", "kind": "start", "block": 10}
+{"t": 1797949930.470242, "time": "2026-12-22T09:32:10", "phase": "GAP", "kind": "end"}
+{"t": 1797949930.4707131, "time": "2026-12-22T09:32:10", "phase": "BLOCK", "kind": "start", "block": 10, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949962.342294, "time": "2026-12-22T09:32:42", "phase": "SENTINEL", "kind": "start", "block": 10, "pk": 0.5252006507433223, "ratio": 0.9897180285705937, "flag": false, "pos": "end"}
+{"t": 1797949962.342528, "time": "2026-12-22T09:32:42", "phase": "BLOCK", "kind": "end", "block": 10}
+{"t": 1797949962.34257, "time": "2026-12-22T09:32:42", "phase": "CELL", "kind": "end", "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797949965.9857018, "time": "2026-12-22T09:32:45", "phase": "VERIFY", "kind": "start", "cell": "L4K-N8-RR", "rep": 2, "n_rows": 36, "aligned": 36, "verified": true}
+{"t": 1797949965.985995, "time": "2026-12-22T09:32:45", "phase": "VRUN", "kind": "start", "cell": "L4K-N6-ZIPF", "rep": 2, "mode": "val", "order": [2, 0, 1, 2, 0, 1, 3, 3, 0, 0, 1, 3, 4, 0, 2, 3, 4, 0, 5, 3, 5, 2, 0, 1]}
+{"t": 1797949965.986012, "time": "2026-12-22T09:32:45", "phase": "RESET", "kind": "start"}
+{"t": 1797949982.2979672, "time": "2026-12-22T09:33:02", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.594865083694458}, "load": {"rc": 0, "wall_s": 5.554357051849365}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797949982.2981498, "time": "2026-12-22T09:33:02", "phase": "GAP", "kind": "start", "block": 11}
+{"t": 1797950042.307966, "time": "2026-12-22T09:34:02", "phase": "GAP", "kind": "end"}
+{"t": 1797950042.308299, "time": "2026-12-22T09:34:02", "phase": "CELL", "kind": "start", "cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950042.3085482, "time": "2026-12-22T09:34:02", "phase": "BLOCK", "kind": "start", "block": 11, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950097.495878, "time": "2026-12-22T09:34:57", "phase": "SENTINEL", "kind": "start", "block": 11, "pk": 0.5286185975504539, "ratio": 0.9961590022649821, "flag": false, "pos": "end"}
+{"t": 1797950097.4989262, "time": "2026-12-22T09:34:57", "phase": "BLOCK", "kind": "end", "block": 11}
+{"t": 1797950097.4989939, "time": "2026-12-22T09:34:57", "phase": "GAP", "kind": "start", "block": 12}
+{"t": 1797950157.5088189, "time": "2026-12-22T09:35:57", "phase": "GAP", "kind": "end"}
+{"t": 1797950157.5093682, "time": "2026-12-22T09:35:57", "phase": "BLOCK", "kind": "start", "block": 12, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950169.527814, "time": "2026-12-22T09:36:09", "phase": "SENTINEL", "kind": "start", "block": 12, "pk": 0.5256663009569776, "ratio": 0.9905955263627425, "flag": false, "pos": "end"}
+{"t": 1797950169.527903, "time": "2026-12-22T09:36:09", "phase": "BLOCK", "kind": "end", "block": 12}
+{"t": 1797950169.5279539, "time": "2026-12-22T09:36:09", "phase": "CELL", "kind": "end", "cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950173.261436, "time": "2026-12-22T09:36:13", "phase": "VERIFY", "kind": "start", "cell": "L4K-N6-ZIPF", "rep": 2, "n_rows": 28, "aligned": 28, "verified": true}
+{"t": 1797950173.261705, "time": "2026-12-22T09:36:13", "phase": "VRUN", "kind": "start", "cell": "L8K-N4-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3]}
+{"t": 1797950173.261722, "time": "2026-12-22T09:36:13", "phase": "RESET", "kind": "start"}
+{"t": 1797950189.5438862, "time": "2026-12-22T09:36:29", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.6047790050506592}, "load": {"rc": 0, "wall_s": 5.507798910140991}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797950189.544279, "time": "2026-12-22T09:36:29", "phase": "GAP", "kind": "start", "block": 13}
+{"t": 1797950249.554098, "time": "2026-12-22T09:37:29", "phase": "GAP", "kind": "end"}
+{"t": 1797950249.554532, "time": "2026-12-22T09:37:29", "phase": "CELL", "kind": "start", "cell": "L8K-N4-RR", "L": 8192, "N": 4, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950249.554822, "time": "2026-12-22T09:37:29", "phase": "BLOCK", "kind": "start", "block": 13, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N4-RR", "L": 8192, "N": 4, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950301.9375548, "time": "2026-12-22T09:38:21", "phase": "SENTINEL", "kind": "start", "block": 13, "pk": 0.5260017273447863, "ratio": 0.9912276229582108, "flag": false, "pos": "end"}
+{"t": 1797950301.937866, "time": "2026-12-22T09:38:21", "phase": "BLOCK", "kind": "end", "block": 13}
+{"t": 1797950301.937923, "time": "2026-12-22T09:38:21", "phase": "CELL", "kind": "end", "cell": "L8K-N4-RR", "L": 8192, "N": 4, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950305.6598122, "time": "2026-12-22T09:38:25", "phase": "VERIFY", "kind": "start", "cell": "L8K-N4-RR", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+{"t": 1797950305.660151, "time": "2026-12-22T09:38:25", "phase": "VRUN", "kind": "start", "cell": "L8K-N5-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4]}
+{"t": 1797950305.660167, "time": "2026-12-22T09:38:25", "phase": "RESET", "kind": "start"}
+{"t": 1797950322.0880268, "time": "2026-12-22T09:38:42", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.647907018661499}, "load": {"rc": 0, "wall_s": 5.60896897315979}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1797950322.088473, "time": "2026-12-22T09:38:42", "phase": "GAP", "kind": "start", "block": 14}
+{"t": 1797950382.09826, "time": "2026-12-22T09:39:42", "phase": "GAP", "kind": "end"}
+{"t": 1797950382.0985658, "time": "2026-12-22T09:39:42", "phase": "CELL", "kind": "start", "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950382.098716, "time": "2026-12-22T09:39:42", "phase": "BLOCK", "kind": "start", "block": 14, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950438.858542, "time": "2026-12-22T09:40:38", "phase": "SENTINEL", "kind": "start", "block": 14, "pk": 0.5242095526489543, "ratio": 0.9878503468556344, "flag": false, "pos": "end"}
+{"t": 1797950438.861631, "time": "2026-12-22T09:40:38", "phase": "BLOCK", "kind": "end", "block": 14}
+{"t": 1797950438.861689, "time": "2026-12-22T09:40:38", "phase": "GAP", "kind": "start", "block": 15}
+{"t": 1797950498.871499, "time": "2026-12-22T09:41:38", "phase": "GAP", "kind": "end"}
+{"t": 1797950498.8719969, "time": "2026-12-22T09:41:38", "phase": "BLOCK", "kind": "start", "block": 15, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950555.537199, "time": "2026-12-22T09:42:35", "phase": "SENTINEL", "kind": "start", "block": 15, "pk": 0.5333561380393803, "ratio": 1.0050866934746892, "flag": false, "pos": "end"}
+{"t": 1797950555.5424352, "time": "2026-12-22T09:42:35", "phase": "BLOCK", "kind": "end", "block": 15}
+{"t": 1797950555.54252, "time": "2026-12-22T09:42:35", "phase": "GAP", "kind": "start", "block": 16}
+{"t": 1797950615.552345, "time": "2026-12-22T09:43:35", "phase": "GAP", "kind": "end"}
+{"t": 1797950615.552866, "time": "2026-12-22T09:43:35", "phase": "BLOCK", "kind": "start", "block": 16, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950632.044281, "time": "2026-12-22T09:43:52", "phase": "SENTINEL", "kind": "start", "block": 16, "pk": 0.5334006302717437, "ratio": 1.005170537172215, "flag": false, "pos": "end"}
+{"t": 1797950632.044364, "time": "2026-12-22T09:43:52", "phase": "BLOCK", "kind": "end", "block": 16}
+{"t": 1797950632.0444329, "time": "2026-12-22T09:43:52", "phase": "CELL", "kind": "end", "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+{"t": 1797950635.8241012, "time": "2026-12-22T09:43:55", "phase": "VERIFY", "kind": "start", "cell": "L8K-N5-RR", "rep": 2, "n_rows": 26, "aligned": 26, "verified": true}
+{"t": 1797950635.824619, "time": "2026-12-22T09:43:55", "phase": "RUN_OK", "kind": "start"}
+{"t": 1797950636.458935, "time": "2026-12-22T09:43:56", "phase": "RUN", "kind": "end", "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

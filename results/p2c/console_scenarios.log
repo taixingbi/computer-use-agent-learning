@@ -1,0 +1,379 @@
+{
+ "power": {
+  "power_source": "AC Power",
+  "battery_pct": 75,
+  "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+ },
+ "adapter_watts": 100,
+ "loaded_llms": [
+  "google/gemma-4-e4b"
+ ],
+ "primary_ctx": 32768,
+ "pressure": 1,
+ "swap_mb": 1291.69,
+ "ok_power": true,
+ "ok_models": true,
+ "ok_ctx": true,
+ "ok_battery": true,
+ "battery_rule": "start if >=30%, or if adapter >=30 W and >=5% (user override 2026-12-16)"
+}
+append_only        prime    rep= 0 pt=15872 lcp=    0 ttft=13.712 ct=1 plvl=1 err=None
+append_only        measure  rep= 0 pt=16384 lcp=15844 ttft=1.103 ct=32 plvl=1 err=None
+early_mod          prime    rep= 0 pt=16384 lcp=15844 ttft=0.767 ct=1 plvl=1 err=None
+early_mod          measure  rep= 0 pt=16384 lcp=  861 ttft=14.047 ct=32 plvl=1 err=None
+late_mod           prime    rep= 0 pt=16384 lcp=  861 ttft=0.376 ct=1 plvl=1 err=None
+late_mod           measure  rep= 0 pt=16384 lcp=14699 ttft=2.026 ct=32 plvl=1 err=None
+reorder            prime    rep= 0 pt=16384 lcp=14699 ttft=0.378 ct=1 plvl=1 err=None
+reorder            measure  rep= 0 pt=16384 lcp=   26 ttft=14.590 ct=32 plvl=1 err=None
+interleaved        prime    rep= 0 pt=15872 lcp=   26 ttft=1.298 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 0 pt=15872 lcp=   37 ttft=13.732 ct=1 plvl=1 err=None
+interleaved        measure  rep= 0 pt=16384 lcp=15844 ttft=1.100 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 0 pt=16384 lcp=15844 ttft=0.839 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 0 pt=21 lcp=    4 ttft=0.158 ct=2 plvl=None err=None
+competing_chat     measure  rep= 0 pt=16384 lcp=16384 ttft=0.817 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 0 pt=16384 lcp=16384 ttft=0.366 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 0 pt=16384 lcp=16384 ttft=0.738 ct=32 plvl=1 err=None
+identical          prime    rep= 0 pt=16384 lcp=16384 ttft=0.375 ct=1 plvl=1 err=None
+identical          measure  rep= 0 pt=16384 lcp=16384 ttft=0.783 ct=32 plvl=1 err=None
+append_only        prime    rep= 1 pt=15872 lcp=   38 ttft=13.347 ct=1 plvl=1 err=None
+append_only        measure  rep= 1 pt=16384 lcp=15844 ttft=1.105 ct=32 plvl=1 err=None
+early_mod          prime    rep= 1 pt=16384 lcp=15844 ttft=0.812 ct=1 plvl=1 err=None
+early_mod          measure  rep= 1 pt=16384 lcp=  843 ttft=14.098 ct=32 plvl=1 err=None
+late_mod           prime    rep= 1 pt=16384 lcp=  843 ttft=0.403 ct=1 plvl=1 err=None
+late_mod           measure  rep= 1 pt=16384 lcp=14667 ttft=2.017 ct=32 plvl=1 err=None
+reorder            prime    rep= 1 pt=16384 lcp=14667 ttft=0.370 ct=1 plvl=1 err=None
+reorder            measure  rep= 1 pt=16384 lcp=   25 ttft=14.763 ct=32 plvl=1 err=None
+interleaved        prime    rep= 1 pt=15872 lcp=   25 ttft=1.259 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 1 pt=15872 lcp=   37 ttft=13.574 ct=1 plvl=1 err=None
+interleaved        measure  rep= 1 pt=16384 lcp=15844 ttft=1.107 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 1 pt=16384 lcp=15844 ttft=0.735 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 1 pt=21 lcp=    4 ttft=0.151 ct=2 plvl=None err=None
+competing_chat     measure  rep= 1 pt=16384 lcp=16384 ttft=0.820 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 1 pt=16384 lcp=16384 ttft=0.368 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 1 pt=16384 lcp=16384 ttft=0.784 ct=32 plvl=1 err=None
+identical          prime    rep= 1 pt=16384 lcp=16384 ttft=0.367 ct=1 plvl=1 err=None
+identical          measure  rep= 1 pt=16384 lcp=16384 ttft=0.784 ct=32 plvl=1 err=None
+append_only        prime    rep= 2 pt=15872 lcp=   37 ttft=13.002 ct=1 plvl=1 err=None
+append_only        measure  rep= 2 pt=16384 lcp=15844 ttft=1.097 ct=32 plvl=1 err=None
+early_mod          prime    rep= 2 pt=16384 lcp=15844 ttft=0.777 ct=1 plvl=1 err=None
+early_mod          measure  rep= 2 pt=16383 lcp=  840 ttft=14.138 ct=32 plvl=1 err=None
+late_mod           prime    rep= 2 pt=16384 lcp=  840 ttft=0.373 ct=1 plvl=1 err=None
+late_mod           measure  rep= 2 pt=16383 lcp=14713 ttft=2.042 ct=32 plvl=1 err=None
+reorder            prime    rep= 2 pt=16384 lcp=14713 ttft=0.389 ct=1 plvl=1 err=None
+reorder            measure  rep= 2 pt=16384 lcp=   26 ttft=14.597 ct=32 plvl=1 err=None
+interleaved        prime    rep= 2 pt=15872 lcp=   26 ttft=1.302 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 2 pt=15872 lcp=   37 ttft=13.502 ct=1 plvl=1 err=None
+interleaved        measure  rep= 2 pt=16384 lcp=15844 ttft=1.128 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 2 pt=16384 lcp=15844 ttft=0.788 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 2 pt=21 lcp=    4 ttft=0.152 ct=2 plvl=None err=None
+competing_chat     measure  rep= 2 pt=16384 lcp=16384 ttft=0.824 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 2 pt=16384 lcp=16384 ttft=0.366 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 2 pt=16384 lcp=16384 ttft=0.775 ct=32 plvl=1 err=None
+identical          prime    rep= 2 pt=16384 lcp=16384 ttft=0.367 ct=1 plvl=1 err=None
+identical          measure  rep= 2 pt=16384 lcp=16384 ttft=0.786 ct=32 plvl=1 err=None
+append_only        prime    rep= 3 pt=15872 lcp=   40 ttft=13.238 ct=1 plvl=1 err=None
+append_only        measure  rep= 3 pt=16384 lcp=15844 ttft=1.091 ct=32 plvl=1 err=None
+early_mod          prime    rep= 3 pt=16384 lcp=15844 ttft=0.778 ct=1 plvl=1 err=None
+early_mod          measure  rep= 3 pt=16384 lcp=  859 ttft=14.087 ct=32 plvl=1 err=None
+late_mod           prime    rep= 3 pt=16384 lcp=  859 ttft=0.375 ct=1 plvl=1 err=None
+late_mod           measure  rep= 3 pt=16384 lcp=14748 ttft=2.074 ct=32 plvl=1 err=None
+reorder            prime    rep= 3 pt=16384 lcp=14748 ttft=0.375 ct=1 plvl=1 err=None
+reorder            measure  rep= 3 pt=16384 lcp=   26 ttft=14.648 ct=32 plvl=1 err=None
+interleaved        prime    rep= 3 pt=15872 lcp=   26 ttft=1.358 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 3 pt=15872 lcp=   37 ttft=13.573 ct=1 plvl=1 err=None
+interleaved        measure  rep= 3 pt=16384 lcp=15844 ttft=1.107 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 3 pt=16384 lcp=15844 ttft=0.739 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 3 pt=21 lcp=    4 ttft=0.153 ct=2 plvl=None err=None
+competing_chat     measure  rep= 3 pt=16384 lcp=16384 ttft=0.811 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 3 pt=16384 lcp=16384 ttft=0.358 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 3 pt=16384 lcp=16384 ttft=0.770 ct=32 plvl=1 err=None
+identical          prime    rep= 3 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+identical          measure  rep= 3 pt=16384 lcp=16384 ttft=0.779 ct=32 plvl=1 err=None
+append_only        prime    rep= 4 pt=15872 lcp=   37 ttft=13.187 ct=1 plvl=1 err=None
+append_only        measure  rep= 4 pt=16384 lcp=15844 ttft=1.095 ct=32 plvl=1 err=None
+early_mod          prime    rep= 4 pt=16384 lcp=15844 ttft=0.751 ct=1 plvl=1 err=None
+early_mod          measure  rep= 4 pt=16384 lcp=  839 ttft=13.944 ct=32 plvl=1 err=None
+late_mod           prime    rep= 4 pt=16384 lcp=  839 ttft=0.376 ct=1 plvl=1 err=None
+late_mod           measure  rep= 4 pt=16384 lcp=14746 ttft=1.950 ct=32 plvl=1 err=None
+reorder            prime    rep= 4 pt=16384 lcp=14746 ttft=0.368 ct=1 plvl=1 err=None
+reorder            measure  rep= 4 pt=16384 lcp=   26 ttft=14.695 ct=32 plvl=1 err=None
+interleaved        prime    rep= 4 pt=15872 lcp=   26 ttft=1.330 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 4 pt=15872 lcp=   39 ttft=13.540 ct=1 plvl=1 err=None
+interleaved        measure  rep= 4 pt=16384 lcp=15844 ttft=1.106 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 4 pt=16384 lcp=15844 ttft=0.792 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 4 pt=21 lcp=    4 ttft=0.152 ct=2 plvl=None err=None
+competing_chat     measure  rep= 4 pt=16384 lcp=16384 ttft=0.812 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 4 pt=16384 lcp=16384 ttft=0.368 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 4 pt=16384 lcp=16384 ttft=0.773 ct=32 plvl=1 err=None
+identical          prime    rep= 4 pt=16384 lcp=16384 ttft=0.367 ct=1 plvl=1 err=None
+identical          measure  rep= 4 pt=16384 lcp=16384 ttft=0.780 ct=32 plvl=1 err=None
+append_only        prime    rep= 5 pt=15872 lcp=   38 ttft=13.271 ct=1 plvl=1 err=None
+append_only        measure  rep= 5 pt=16384 lcp=15844 ttft=1.104 ct=32 plvl=1 err=None
+early_mod          prime    rep= 5 pt=16384 lcp=15844 ttft=0.755 ct=1 plvl=1 err=None
+early_mod          measure  rep= 5 pt=16384 lcp=  842 ttft=14.563 ct=32 plvl=1 err=None
+late_mod           prime    rep= 5 pt=16384 lcp=  842 ttft=0.367 ct=1 plvl=1 err=None
+late_mod           measure  rep= 5 pt=16384 lcp=14649 ttft=1.999 ct=32 plvl=1 err=None
+reorder            prime    rep= 5 pt=16384 lcp=14649 ttft=0.375 ct=1 plvl=1 err=None
+reorder            measure  rep= 5 pt=16384 lcp=   25 ttft=14.606 ct=32 plvl=1 err=None
+interleaved        prime    rep= 5 pt=15872 lcp=   25 ttft=1.268 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 5 pt=15872 lcp=   38 ttft=13.670 ct=1 plvl=1 err=None
+interleaved        measure  rep= 5 pt=16384 lcp=15844 ttft=1.086 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 5 pt=16384 lcp=15844 ttft=0.732 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 5 pt=21 lcp=    4 ttft=0.151 ct=2 plvl=None err=None
+competing_chat     measure  rep= 5 pt=16384 lcp=16384 ttft=0.805 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 5 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 5 pt=16384 lcp=16384 ttft=0.751 ct=32 plvl=1 err=None
+identical          prime    rep= 5 pt=16384 lcp=16384 ttft=0.364 ct=1 plvl=1 err=None
+identical          measure  rep= 5 pt=16384 lcp=16384 ttft=0.780 ct=32 plvl=1 err=None
+append_only        prime    rep= 6 pt=15872 lcp=   38 ttft=13.197 ct=1 plvl=1 err=None
+append_only        measure  rep= 6 pt=16384 lcp=15844 ttft=1.104 ct=32 plvl=1 err=None
+early_mod          prime    rep= 6 pt=16384 lcp=15844 ttft=0.803 ct=1 plvl=1 err=None
+early_mod          measure  rep= 6 pt=16384 lcp=  850 ttft=13.980 ct=32 plvl=1 err=None
+late_mod           prime    rep= 6 pt=16384 lcp=  850 ttft=0.375 ct=1 plvl=1 err=None
+late_mod           measure  rep= 6 pt=16384 lcp=14658 ttft=2.079 ct=32 plvl=1 err=None
+reorder            prime    rep= 6 pt=16384 lcp=14658 ttft=0.371 ct=1 plvl=1 err=None
+reorder            measure  rep= 6 pt=16384 lcp=   26 ttft=14.551 ct=32 plvl=1 err=None
+interleaved        prime    rep= 6 pt=15872 lcp=   26 ttft=1.262 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 6 pt=15872 lcp=   37 ttft=13.554 ct=1 plvl=1 err=None
+interleaved        measure  rep= 6 pt=16384 lcp=15844 ttft=1.097 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 6 pt=16384 lcp=15844 ttft=0.794 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 6 pt=21 lcp=    4 ttft=0.150 ct=2 plvl=None err=None
+competing_chat     measure  rep= 6 pt=16384 lcp=16384 ttft=0.802 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 6 pt=16384 lcp=16384 ttft=0.364 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 6 pt=16384 lcp=16384 ttft=0.764 ct=32 plvl=1 err=None
+identical          prime    rep= 6 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+identical          measure  rep= 6 pt=16384 lcp=16384 ttft=0.776 ct=32 plvl=1 err=None
+append_only        prime    rep= 7 pt=15872 lcp=   37 ttft=13.253 ct=1 plvl=1 err=None
+append_only        measure  rep= 7 pt=16384 lcp=15844 ttft=1.108 ct=32 plvl=1 err=None
+early_mod          prime    rep= 7 pt=16384 lcp=15844 ttft=0.720 ct=1 plvl=1 err=None
+early_mod          measure  rep= 7 pt=16384 lcp=  832 ttft=13.826 ct=32 plvl=1 err=None
+late_mod           prime    rep= 7 pt=16384 lcp=  832 ttft=0.378 ct=1 plvl=1 err=None
+late_mod           measure  rep= 7 pt=16384 lcp=14718 ttft=2.036 ct=32 plvl=1 err=None
+reorder            prime    rep= 7 pt=16384 lcp=14718 ttft=0.377 ct=1 plvl=1 err=None
+reorder            measure  rep= 7 pt=16384 lcp=   26 ttft=14.485 ct=32 plvl=1 err=None
+interleaved        prime    rep= 7 pt=15872 lcp=   26 ttft=1.271 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 7 pt=15872 lcp=   38 ttft=13.516 ct=1 plvl=1 err=None
+interleaved        measure  rep= 7 pt=16384 lcp=15844 ttft=1.088 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 7 pt=16384 lcp=15844 ttft=0.764 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 7 pt=21 lcp=    4 ttft=0.150 ct=2 plvl=None err=None
+competing_chat     measure  rep= 7 pt=16384 lcp=16384 ttft=0.825 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 7 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 7 pt=16384 lcp=16384 ttft=0.770 ct=32 plvl=1 err=None
+identical          prime    rep= 7 pt=16384 lcp=16384 ttft=0.362 ct=1 plvl=1 err=None
+identical          measure  rep= 7 pt=16384 lcp=16384 ttft=0.776 ct=32 plvl=1 err=None
+append_only        prime    rep= 8 pt=15872 lcp=   37 ttft=13.143 ct=1 plvl=1 err=None
+append_only        measure  rep= 8 pt=16384 lcp=15844 ttft=1.117 ct=32 plvl=1 err=None
+early_mod          prime    rep= 8 pt=16384 lcp=15844 ttft=0.777 ct=1 plvl=1 err=None
+early_mod          measure  rep= 8 pt=16384 lcp=  843 ttft=13.943 ct=32 plvl=1 err=None
+late_mod           prime    rep= 8 pt=16384 lcp=  843 ttft=0.370 ct=1 plvl=1 err=None
+late_mod           measure  rep= 8 pt=16384 lcp=14710 ttft=2.034 ct=32 plvl=1 err=None
+reorder            prime    rep= 8 pt=16384 lcp=14710 ttft=0.375 ct=1 plvl=1 err=None
+reorder            measure  rep= 8 pt=16384 lcp=   25 ttft=14.649 ct=32 plvl=1 err=None
+interleaved        prime    rep= 8 pt=15872 lcp=   25 ttft=1.259 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 8 pt=15872 lcp=   37 ttft=13.521 ct=1 plvl=1 err=None
+interleaved        measure  rep= 8 pt=16384 lcp=15844 ttft=1.112 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 8 pt=16384 lcp=15844 ttft=0.779 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 8 pt=21 lcp=    4 ttft=0.149 ct=2 plvl=1 err=None
+competing_chat     measure  rep= 8 pt=16384 lcp=16384 ttft=0.818 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 8 pt=16384 lcp=16384 ttft=0.369 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 8 pt=16384 lcp=16384 ttft=0.755 ct=32 plvl=1 err=None
+identical          prime    rep= 8 pt=16384 lcp=16384 ttft=0.359 ct=1 plvl=1 err=None
+identical          measure  rep= 8 pt=16384 lcp=16384 ttft=0.779 ct=32 plvl=1 err=None
+append_only        prime    rep= 9 pt=15872 lcp=   37 ttft=13.334 ct=1 plvl=1 err=None
+append_only        measure  rep= 9 pt=16384 lcp=15844 ttft=1.097 ct=32 plvl=1 err=None
+early_mod          prime    rep= 9 pt=16384 lcp=15844 ttft=0.750 ct=1 plvl=1 err=None
+early_mod          measure  rep= 9 pt=16384 lcp=  837 ttft=14.009 ct=32 plvl=1 err=None
+late_mod           prime    rep= 9 pt=16384 lcp=  837 ttft=0.372 ct=1 plvl=1 err=None
+late_mod           measure  rep= 9 pt=16384 lcp=14747 ttft=1.975 ct=32 plvl=1 err=None
+reorder            prime    rep= 9 pt=16384 lcp=14747 ttft=0.375 ct=1 plvl=1 err=None
+reorder            measure  rep= 9 pt=16384 lcp=   25 ttft=14.615 ct=32 plvl=1 err=None
+interleaved        prime    rep= 9 pt=15872 lcp=   25 ttft=1.281 ct=1 plvl=1 err=None
+interleaved        prime_other rep= 9 pt=15872 lcp=   37 ttft=13.491 ct=1 plvl=1 err=None
+interleaved        measure  rep= 9 pt=16384 lcp=15844 ttft=1.096 ct=32 plvl=1 err=None
+competing_chat     prime    rep= 9 pt=16384 lcp=15844 ttft=0.775 ct=1 plvl=1 err=None
+competing_chat     competitor rep= 9 pt=21 lcp=    4 ttft=0.177 ct=2 plvl=None err=None
+competing_chat     measure  rep= 9 pt=16384 lcp=16384 ttft=0.820 ct=32 plvl=1 err=None
+competing_embed    prime    rep= 9 pt=16384 lcp=16384 ttft=0.402 ct=1 plvl=1 err=None
+competing_embed    measure  rep= 9 pt=16384 lcp=16384 ttft=0.750 ct=32 plvl=1 err=None
+identical          prime    rep= 9 pt=16384 lcp=16384 ttft=0.362 ct=1 plvl=1 err=None
+identical          measure  rep= 9 pt=16384 lcp=16384 ttft=0.778 ct=32 plvl=1 err=None
+append_only        prime    rep=10 pt=15872 lcp=   38 ttft=13.281 ct=1 plvl=1 err=None
+append_only        measure  rep=10 pt=16384 lcp=15844 ttft=1.107 ct=32 plvl=1 err=None
+early_mod          prime    rep=10 pt=16384 lcp=15844 ttft=0.822 ct=1 plvl=1 err=None
+early_mod          measure  rep=10 pt=16384 lcp=  825 ttft=13.960 ct=32 plvl=1 err=None
+late_mod           prime    rep=10 pt=16384 lcp=  825 ttft=0.373 ct=1 plvl=1 err=None
+late_mod           measure  rep=10 pt=16384 lcp=14671 ttft=2.009 ct=32 plvl=1 err=None
+reorder            prime    rep=10 pt=16384 lcp=14671 ttft=0.378 ct=1 plvl=1 err=None
+reorder            measure  rep=10 pt=16384 lcp=   25 ttft=14.557 ct=32 plvl=1 err=None
+interleaved        prime    rep=10 pt=15872 lcp=   25 ttft=1.243 ct=1 plvl=1 err=None
+interleaved        prime_other rep=10 pt=15872 lcp=   37 ttft=13.490 ct=1 plvl=1 err=None
+interleaved        measure  rep=10 pt=16384 lcp=15844 ttft=1.112 ct=32 plvl=1 err=None
+competing_chat     prime    rep=10 pt=16384 lcp=15844 ttft=0.762 ct=1 plvl=1 err=None
+competing_chat     competitor rep=10 pt=21 lcp=    4 ttft=0.148 ct=2 plvl=1 err=None
+competing_chat     measure  rep=10 pt=16384 lcp=16384 ttft=0.808 ct=32 plvl=1 err=None
+competing_embed    prime    rep=10 pt=16384 lcp=16384 ttft=0.369 ct=1 plvl=1 err=None
+competing_embed    measure  rep=10 pt=16384 lcp=16384 ttft=0.766 ct=32 plvl=1 err=None
+identical          prime    rep=10 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+identical          measure  rep=10 pt=16384 lcp=16384 ttft=0.807 ct=32 plvl=1 err=None
+append_only        prime    rep=11 pt=15872 lcp=   38 ttft=13.101 ct=1 plvl=1 err=None
+append_only        measure  rep=11 pt=16384 lcp=15844 ttft=1.099 ct=32 plvl=1 err=None
+early_mod          prime    rep=11 pt=16384 lcp=15844 ttft=0.750 ct=1 plvl=1 err=None
+early_mod          measure  rep=11 pt=16384 lcp=  820 ttft=13.974 ct=32 plvl=1 err=None
+late_mod           prime    rep=11 pt=16384 lcp=  820 ttft=0.376 ct=1 plvl=1 err=None
+late_mod           measure  rep=11 pt=16384 lcp=14652 ttft=2.001 ct=32 plvl=1 err=None
+reorder            prime    rep=11 pt=16384 lcp=14652 ttft=0.373 ct=1 plvl=1 err=None
+reorder            measure  rep=11 pt=16384 lcp=   26 ttft=14.570 ct=32 plvl=1 err=None
+interleaved        prime    rep=11 pt=15872 lcp=   26 ttft=1.261 ct=1 plvl=1 err=None
+interleaved        prime_other rep=11 pt=15872 lcp=   37 ttft=13.611 ct=1 plvl=1 err=None
+interleaved        measure  rep=11 pt=16384 lcp=15844 ttft=1.107 ct=32 plvl=1 err=None
+competing_chat     prime    rep=11 pt=16384 lcp=15844 ttft=0.785 ct=1 plvl=1 err=None
+competing_chat     competitor rep=11 pt=21 lcp=    4 ttft=0.155 ct=2 plvl=None err=None
+competing_chat     measure  rep=11 pt=16384 lcp=16384 ttft=0.825 ct=32 plvl=1 err=None
+competing_embed    prime    rep=11 pt=16384 lcp=16384 ttft=0.366 ct=1 plvl=1 err=None
+competing_embed    measure  rep=11 pt=16384 lcp=16384 ttft=0.772 ct=32 plvl=1 err=None
+identical          prime    rep=11 pt=16384 lcp=16384 ttft=0.371 ct=1 plvl=1 err=None
+identical          measure  rep=11 pt=16384 lcp=16384 ttft=0.777 ct=32 plvl=1 err=None
+append_only        prime    rep=12 pt=15872 lcp=   38 ttft=13.115 ct=1 plvl=1 err=None
+append_only        measure  rep=12 pt=16384 lcp=15844 ttft=1.115 ct=32 plvl=1 err=None
+early_mod          prime    rep=12 pt=16384 lcp=15844 ttft=0.769 ct=1 plvl=1 err=None
+early_mod          measure  rep=12 pt=16384 lcp=  845 ttft=14.022 ct=32 plvl=1 err=None
+late_mod           prime    rep=12 pt=16384 lcp=  845 ttft=0.374 ct=1 plvl=1 err=None
+late_mod           measure  rep=12 pt=16384 lcp=14700 ttft=2.005 ct=32 plvl=1 err=None
+reorder            prime    rep=12 pt=16384 lcp=14700 ttft=0.373 ct=1 plvl=1 err=None
+reorder            measure  rep=12 pt=16384 lcp=   25 ttft=14.738 ct=32 plvl=1 err=None
+interleaved        prime    rep=12 pt=15872 lcp=   25 ttft=1.264 ct=1 plvl=1 err=None
+interleaved        prime_other rep=12 pt=15872 lcp=   37 ttft=13.659 ct=1 plvl=1 err=None
+interleaved        measure  rep=12 pt=16384 lcp=15844 ttft=1.094 ct=32 plvl=1 err=None
+competing_chat     prime    rep=12 pt=16384 lcp=15844 ttft=0.774 ct=1 plvl=1 err=None
+competing_chat     competitor rep=12 pt=21 lcp=    4 ttft=0.163 ct=2 plvl=None err=None
+competing_chat     measure  rep=12 pt=16384 lcp=16384 ttft=0.833 ct=32 plvl=1 err=None
+competing_embed    prime    rep=12 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+competing_embed    measure  rep=12 pt=16384 lcp=16384 ttft=0.759 ct=32 plvl=1 err=None
+identical          prime    rep=12 pt=16384 lcp=16384 ttft=0.360 ct=1 plvl=1 err=None
+identical          measure  rep=12 pt=16384 lcp=16384 ttft=0.783 ct=32 plvl=1 err=None
+append_only        prime    rep=13 pt=15872 lcp=   37 ttft=13.220 ct=1 plvl=1 err=None
+append_only        measure  rep=13 pt=16384 lcp=15844 ttft=1.104 ct=32 plvl=1 err=None
+early_mod          prime    rep=13 pt=16384 lcp=15844 ttft=0.792 ct=1 plvl=1 err=None
+early_mod          measure  rep=13 pt=16384 lcp=  842 ttft=13.967 ct=32 plvl=1 err=None
+late_mod           prime    rep=13 pt=16384 lcp=  842 ttft=0.392 ct=1 plvl=1 err=None
+late_mod           measure  rep=13 pt=16384 lcp=14747 ttft=2.091 ct=32 plvl=1 err=None
+reorder            prime    rep=13 pt=16384 lcp=14747 ttft=0.374 ct=1 plvl=1 err=None
+reorder            measure  rep=13 pt=16384 lcp=   26 ttft=14.676 ct=32 plvl=1 err=None
+interleaved        prime    rep=13 pt=15872 lcp=   26 ttft=1.292 ct=1 plvl=1 err=None
+interleaved        prime_other rep=13 pt=15872 lcp=   37 ttft=13.668 ct=1 plvl=1 err=None
+interleaved        measure  rep=13 pt=16384 lcp=15844 ttft=1.090 ct=32 plvl=1 err=None
+competing_chat     prime    rep=13 pt=16384 lcp=15844 ttft=0.776 ct=1 plvl=1 err=None
+competing_chat     competitor rep=13 pt=21 lcp=    4 ttft=0.169 ct=2 plvl=None err=None
+competing_chat     measure  rep=13 pt=16384 lcp=16384 ttft=0.776 ct=32 plvl=1 err=None
+competing_embed    prime    rep=13 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+competing_embed    measure  rep=13 pt=16384 lcp=16384 ttft=0.762 ct=32 plvl=1 err=None
+identical          prime    rep=13 pt=16384 lcp=16384 ttft=0.361 ct=1 plvl=1 err=None
+identical          measure  rep=13 pt=16384 lcp=16384 ttft=0.834 ct=32 plvl=1 err=None
+append_only        prime    rep=14 pt=15872 lcp=   38 ttft=13.240 ct=1 plvl=1 err=None
+append_only        measure  rep=14 pt=16384 lcp=15844 ttft=1.122 ct=32 plvl=1 err=None
+early_mod          prime    rep=14 pt=16384 lcp=15844 ttft=0.756 ct=1 plvl=1 err=None
+early_mod          measure  rep=14 pt=16384 lcp=  838 ttft=14.011 ct=32 plvl=1 err=None
+late_mod           prime    rep=14 pt=16384 lcp=  838 ttft=0.381 ct=1 plvl=1 err=None
+late_mod           measure  rep=14 pt=16384 lcp=14684 ttft=2.022 ct=32 plvl=1 err=None
+reorder            prime    rep=14 pt=16384 lcp=14684 ttft=0.361 ct=1 plvl=1 err=None
+reorder            measure  rep=14 pt=16384 lcp=   27 ttft=14.119 ct=32 plvl=1 err=None
+interleaved        prime    rep=14 pt=15872 lcp=   27 ttft=1.212 ct=1 plvl=1 err=None
+interleaved        prime_other rep=14 pt=15872 lcp=   37 ttft=12.762 ct=1 plvl=1 err=None
+interleaved        measure  rep=14 pt=16384 lcp=15844 ttft=1.084 ct=32 plvl=1 err=None
+competing_chat     prime    rep=14 pt=16384 lcp=15844 ttft=0.716 ct=1 plvl=1 err=None
+competing_chat     competitor rep=14 pt=21 lcp=    4 ttft=0.156 ct=2 plvl=1 err=None
+competing_chat     measure  rep=14 pt=16384 lcp=16384 ttft=0.754 ct=32 plvl=1 err=None
+competing_embed    prime    rep=14 pt=16384 lcp=16384 ttft=0.364 ct=1 plvl=1 err=None
+competing_embed    measure  rep=14 pt=16384 lcp=16384 ttft=0.754 ct=32 plvl=1 err=None
+identical          prime    rep=14 pt=16384 lcp=16384 ttft=0.357 ct=1 plvl=1 err=None
+identical          measure  rep=14 pt=16384 lcp=16384 ttft=0.756 ct=32 plvl=1 err=None
+append_only        prime    rep=15 pt=15872 lcp=   37 ttft=11.994 ct=1 plvl=1 err=None
+append_only        measure  rep=15 pt=16384 lcp=15844 ttft=1.058 ct=32 plvl=1 err=None
+early_mod          prime    rep=15 pt=16384 lcp=15844 ttft=0.680 ct=1 plvl=1 err=None
+early_mod          measure  rep=15 pt=16384 lcp=  850 ttft=12.777 ct=32 plvl=1 err=None
+late_mod           prime    rep=15 pt=16384 lcp=  850 ttft=0.367 ct=1 plvl=1 err=None
+late_mod           measure  rep=15 pt=16384 lcp=14738 ttft=1.842 ct=32 plvl=1 err=None
+reorder            prime    rep=15 pt=16384 lcp=14738 ttft=0.365 ct=1 plvl=1 err=None
+reorder            measure  rep=15 pt=16384 lcp=   26 ttft=13.394 ct=32 plvl=1 err=None
+interleaved        prime    rep=15 pt=15872 lcp=   26 ttft=1.144 ct=1 plvl=1 err=None
+interleaved        prime_other rep=15 pt=15872 lcp=   38 ttft=12.448 ct=1 plvl=1 err=None
+interleaved        measure  rep=15 pt=16384 lcp=15844 ttft=1.062 ct=32 plvl=1 err=None
+competing_chat     prime    rep=15 pt=16384 lcp=15844 ttft=0.687 ct=1 plvl=1 err=None
+competing_chat     competitor rep=15 pt=21 lcp=    4 ttft=0.156 ct=2 plvl=1 err=None
+competing_chat     measure  rep=15 pt=16384 lcp=16384 ttft=0.752 ct=32 plvl=1 err=None
+competing_embed    prime    rep=15 pt=16384 lcp=16384 ttft=0.365 ct=1 plvl=1 err=None
+competing_embed    measure  rep=15 pt=16384 lcp=16384 ttft=0.735 ct=32 plvl=1 err=None
+identical          prime    rep=15 pt=16384 lcp=16384 ttft=0.363 ct=1 plvl=1 err=None
+identical          measure  rep=15 pt=16384 lcp=16384 ttft=0.811 ct=32 plvl=1 err=None
+append_only        prime    rep=16 pt=15872 lcp=   37 ttft=11.380 ct=1 plvl=1 err=None
+append_only        measure  rep=16 pt=16384 lcp=15844 ttft=1.068 ct=32 plvl=1 err=None
+early_mod          prime    rep=16 pt=16384 lcp=15844 ttft=0.661 ct=1 plvl=1 err=None
+early_mod          measure  rep=16 pt=16384 lcp=  838 ttft=12.764 ct=32 plvl=1 err=None
+late_mod           prime    rep=16 pt=16384 lcp=  838 ttft=0.367 ct=1 plvl=1 err=None
+late_mod           measure  rep=16 pt=16384 lcp=14750 ttft=1.824 ct=32 plvl=1 err=None
+reorder            prime    rep=16 pt=16384 lcp=14750 ttft=0.362 ct=1 plvl=1 err=None
+reorder            measure  rep=16 pt=16384 lcp=   25 ttft=13.353 ct=32 plvl=1 err=None
+interleaved        prime    rep=16 pt=15872 lcp=   25 ttft=1.132 ct=1 plvl=1 err=None
+interleaved        prime_other rep=16 pt=15872 lcp=   38 ttft=12.515 ct=1 plvl=1 err=None
+interleaved        measure  rep=16 pt=16384 lcp=15844 ttft=1.054 ct=32 plvl=1 err=None
+competing_chat     prime    rep=16 pt=16384 lcp=15844 ttft=0.667 ct=1 plvl=1 err=None
+competing_chat     competitor rep=16 pt=21 lcp=    4 ttft=0.153 ct=2 plvl=None err=None
+competing_chat     measure  rep=16 pt=16384 lcp=16384 ttft=0.744 ct=32 plvl=1 err=None
+competing_embed    prime    rep=16 pt=16384 lcp=16384 ttft=0.372 ct=1 plvl=1 err=None
+competing_embed    measure  rep=16 pt=16384 lcp=16384 ttft=0.728 ct=32 plvl=1 err=None
+identical          prime    rep=16 pt=16384 lcp=16384 ttft=0.379 ct=1 plvl=1 err=None
+identical          measure  rep=16 pt=16384 lcp=16384 ttft=0.751 ct=32 plvl=1 err=None
+append_only        prime    rep=17 pt=15872 lcp=   38 ttft=11.769 ct=1 plvl=1 err=None
+append_only        measure  rep=17 pt=16384 lcp=15844 ttft=1.049 ct=32 plvl=1 err=None
+early_mod          prime    rep=17 pt=16384 lcp=15844 ttft=0.676 ct=1 plvl=1 err=None
+early_mod          measure  rep=17 pt=16384 lcp=  836 ttft=12.720 ct=32 plvl=1 err=None
+late_mod           prime    rep=17 pt=16384 lcp=  836 ttft=0.366 ct=1 plvl=1 err=None
+late_mod           measure  rep=17 pt=16384 lcp=14678 ttft=1.816 ct=32 plvl=1 err=None
+reorder            prime    rep=17 pt=16384 lcp=14678 ttft=0.365 ct=1 plvl=1 err=None
+reorder            measure  rep=17 pt=16384 lcp=   26 ttft=13.392 ct=32 plvl=1 err=None
+interleaved        prime    rep=17 pt=15872 lcp=   26 ttft=1.154 ct=1 plvl=1 err=None
+interleaved        prime_other rep=17 pt=15872 lcp=   37 ttft=12.326 ct=1 plvl=1 err=None
+interleaved        measure  rep=17 pt=16384 lcp=15844 ttft=1.057 ct=32 plvl=1 err=None
+competing_chat     prime    rep=17 pt=16384 lcp=15844 ttft=0.688 ct=1 plvl=1 err=None
+competing_chat     competitor rep=17 pt=21 lcp=    4 ttft=0.153 ct=2 plvl=None err=None
+competing_chat     measure  rep=17 pt=16384 lcp=16384 ttft=0.757 ct=32 plvl=1 err=None
+competing_embed    prime    rep=17 pt=16384 lcp=16384 ttft=0.358 ct=1 plvl=1 err=None
+competing_embed    measure  rep=17 pt=16384 lcp=16384 ttft=0.731 ct=32 plvl=1 err=None
+identical          prime    rep=17 pt=16384 lcp=16384 ttft=0.355 ct=1 plvl=1 err=None
+identical          measure  rep=17 pt=16384 lcp=16384 ttft=0.749 ct=32 plvl=1 err=None
+append_only        prime    rep=18 pt=15872 lcp=   38 ttft=11.559 ct=1 plvl=1 err=None
+append_only        measure  rep=18 pt=16384 lcp=15844 ttft=1.071 ct=32 plvl=1 err=None
+early_mod          prime    rep=18 pt=16384 lcp=15844 ttft=0.659 ct=1 plvl=1 err=None
+early_mod          measure  rep=18 pt=16384 lcp=  850 ttft=12.645 ct=32 plvl=1 err=None
+late_mod           prime    rep=18 pt=16384 lcp=  850 ttft=0.364 ct=1 plvl=1 err=None
+late_mod           measure  rep=18 pt=16384 lcp=14694 ttft=1.812 ct=32 plvl=1 err=None
+reorder            prime    rep=18 pt=16384 lcp=14694 ttft=0.364 ct=1 plvl=1 err=None
+reorder            measure  rep=18 pt=16384 lcp=   26 ttft=13.246 ct=32 plvl=1 err=None
+interleaved        prime    rep=18 pt=15872 lcp=   26 ttft=1.100 ct=1 plvl=1 err=None
+interleaved        prime_other rep=18 pt=15872 lcp=   37 ttft=12.280 ct=1 plvl=1 err=None
+interleaved        measure  rep=18 pt=16384 lcp=15844 ttft=1.063 ct=32 plvl=1 err=None
+competing_chat     prime    rep=18 pt=16384 lcp=15844 ttft=0.661 ct=1 plvl=1 err=None
+competing_chat     competitor rep=18 pt=21 lcp=    4 ttft=0.153 ct=2 plvl=None err=None
+competing_chat     measure  rep=18 pt=16384 lcp=16384 ttft=0.754 ct=32 plvl=1 err=None
+competing_embed    prime    rep=18 pt=16384 lcp=16384 ttft=0.362 ct=1 plvl=1 err=None
+competing_embed    measure  rep=18 pt=16384 lcp=16384 ttft=0.734 ct=32 plvl=1 err=None
+identical          prime    rep=18 pt=16384 lcp=16384 ttft=0.359 ct=1 plvl=1 err=None
+identical          measure  rep=18 pt=16384 lcp=16384 ttft=0.756 ct=32 plvl=1 err=None
+append_only        prime    rep=19 pt=15872 lcp=   38 ttft=11.436 ct=1 plvl=1 err=None
+append_only        measure  rep=19 pt=16384 lcp=15844 ttft=1.051 ct=32 plvl=1 err=None
+early_mod          prime    rep=19 pt=16384 lcp=15844 ttft=0.675 ct=1 plvl=1 err=None
+early_mod          measure  rep=19 pt=16384 lcp=  839 ttft=12.552 ct=32 plvl=1 err=None
+late_mod           prime    rep=19 pt=16384 lcp=  839 ttft=0.366 ct=1 plvl=1 err=None
+late_mod           measure  rep=19 pt=16384 lcp=14749 ttft=1.830 ct=32 plvl=1 err=None
+reorder            prime    rep=19 pt=16384 lcp=14749 ttft=0.360 ct=1 plvl=1 err=None
+reorder            measure  rep=19 pt=16384 lcp=   26 ttft=13.252 ct=32 plvl=1 err=None
+interleaved        prime    rep=19 pt=15872 lcp=   26 ttft=1.097 ct=1 plvl=1 err=None
+interleaved        prime_other rep=19 pt=15872 lcp=   37 ttft=12.405 ct=1 plvl=1 err=None
+interleaved        measure  rep=19 pt=16384 lcp=15844 ttft=1.058 ct=32 plvl=1 err=None
+competing_chat     prime    rep=19 pt=16384 lcp=15844 ttft=0.684 ct=1 plvl=1 err=None
+competing_chat     competitor rep=19 pt=21 lcp=    4 ttft=0.154 ct=2 plvl=1 err=None
+competing_chat     measure  rep=19 pt=16384 lcp=16384 ttft=0.749 ct=32 plvl=1 err=None
+competing_embed    prime    rep=19 pt=16384 lcp=16384 ttft=0.371 ct=1 plvl=1 err=None
+competing_embed    measure  rep=19 pt=16384 lcp=16384 ttft=0.751 ct=32 plvl=1 err=None
+identical          prime    rep=19 pt=16384 lcp=16384 ttft=0.364 ct=1 plvl=1 err=None
+identical          measure  rep=19 pt=16384 lcp=16384 ttft=0.751 ct=32 plvl=1 err=None

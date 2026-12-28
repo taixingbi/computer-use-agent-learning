@@ -1,0 +1,513 @@
+{
+ "reps": 3,
+ "block_s": 180.0,
+ "blocks": [
+  {
+   "cfg": "B",
+   "wall_s": 180.0081570148468,
+   "cpu_s": 0.00013200000000000017,
+   "cpu_pct_one_core": 7.333001025565359e-05,
+   "maxrss_mb": 21.796875,
+   "sampler_overhead": null,
+   "rep": 0,
+   "pos": 0
+  },
+  {
+   "cfg": "P0",
+   "wall_s": 179.9741668701172,
+   "cpu_s": 1.877118,
+   "cpu_pct_one_core": 1.042993020967653,
+   "maxrss_mb": 26.03125,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.9588977977400646,
+     "thread_cpu_s": 0.45760545799999996,
+     "max_wall_s": 0.0540502080693841
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 1.3909430822823197,
+     "thread_cpu_s": 1.392400417,
+     "max_wall_s": 0.043514874996617436,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 179,
+   "delivered": 179,
+   "delivered_share": 1.0,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 1.0,
+   "sample_cost_ms_mean": 5.197654638892071,
+   "rep": 0,
+   "pos": 1
+  },
+  {
+   "cfg": "P1",
+   "wall_s": 180.04864597320557,
+   "cpu_s": 0.588322,
+   "cpu_pct_one_core": 0.3267572476427025,
+   "maxrss_mb": 25.4375,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.9456228354247287,
+     "thread_cpu_s": 0.469574333,
+     "max_wall_s": 0.053074374911375344
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 0.08770749694667757,
+     "thread_cpu_s": 0.091767625,
+     "max_wall_s": 0.0414803329622373,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 0.664804469273743,
+   "sample_cost_ms_mean": 5.1296212757266435,
+   "rep": 0,
+   "pos": 2
+  },
+  {
+   "cfg": "P2",
+   "wall_s": 180.0487949848175,
+   "cpu_s": 0.576199,
+   "cpu_pct_one_core": 0.3200238024634309,
+   "maxrss_mb": 25.875,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.9547864516498521,
+     "thread_cpu_s": 0.465621875,
+     "max_wall_s": 0.056795625016093254
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 0.07939108577556908,
+     "thread_cpu_s": 0.083506541,
+     "max_wall_s": 0.03795766597613692,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 0.0,
+   "sample_cost_ms_mean": 5.183447588120676,
+   "rep": 0,
+   "pos": 3
+  },
+  {
+   "cfg": "P0",
+   "wall_s": 180.06085681915283,
+   "cpu_s": 1.888476,
+   "cpu_pct_one_core": 1.0487987413592743,
+   "maxrss_mb": 26.421875,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.9650622941553593,
+     "thread_cpu_s": 0.471412625,
+     "max_wall_s": 0.05293308291584253
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 1.3914544569561258,
+     "thread_cpu_s": 1.3906115,
+     "max_wall_s": 0.043285541934892535,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 1.0,
+   "sample_cost_ms_mean": 5.22913413470892,
+   "rep": 1,
+   "pos": 0
+  },
+  {
+   "cfg": "P1",
+   "wall_s": 180.04811477661133,
+   "cpu_s": 0.525851,
+   "cpu_pct_one_core": 0.2920613751787582,
+   "maxrss_mb": 25.890625,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.8792672954732552,
+     "thread_cpu_s": 0.41917083400000005,
+     "max_wall_s": 0.04923670901916921
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 0.07759225030895323,
+     "thread_cpu_s": 0.08043766599999999,
+     "max_wall_s": 0.039920666022226214,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 0.664804469273743,
+   "sample_cost_ms_mean": 4.768754896713036,
+   "rep": 1,
+   "pos": 1
+  },
+  {
+   "cfg": "P2",
+   "wall_s": 180.04878115653992,
+   "cpu_s": 0.509639,
+   "cpu_pct_one_core": 0.2830560677647155,
+   "maxrss_mb": 25.453125,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.8698864225298166,
+     "thread_cpu_s": 0.40793012500000003,
+     "max_wall_s": 0.051235083024948835
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 0.07236091617960483,
+     "thread_cpu_s": 0.0751965,
+     "max_wall_s": 0.03682704200036824,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 0.0,
+   "sample_cost_ms_mean": 4.73531427228688,
+   "rep": 1,
+   "pos": 2
+  },
+  {
+   "cfg": "B",
+   "wall_s": 180.00304293632507,
+   "cpu_s": 0.0001250000000000001,
+   "cpu_pct_one_core": 6.944327049194277e-05,
+   "maxrss_mb": 21.890625,
+   "sampler_overhead": null,
+   "rep": 1,
+   "pos": 3
+  },
+  {
+   "cfg": "P1",
+   "wall_s": 180.04873394966125,
+   "cpu_s": 0.5228129999999999,
+   "cpu_pct_one_core": 0.2903730498578068,
+   "maxrss_mb": 25.40625,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.8734330849256366,
+     "thread_cpu_s": 0.41112950000000004,
+     "max_wall_s": 0.050009666942059994
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 0.08226641814690083,
+     "thread_cpu_s": 0.084980167,
+     "max_wall_s": 0.03993387508671731,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 0.664804469273743,
+   "sample_cost_ms_mean": 4.739425050786712,
+   "rep": 2,
+   "pos": 0
+  },
+  {
+   "cfg": "P2",
+   "wall_s": 180.04964780807495,
+   "cpu_s": 0.511196,
+   "cpu_pct_one_core": 0.28391946678224694,
+   "maxrss_mb": 25.890625,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.8671495431335643,
+     "thread_cpu_s": 0.407553833,
+     "max_wall_s": 0.0517836669459939
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 0.07318533444777131,
+     "thread_cpu_s": 0.076137208,
+     "max_wall_s": 0.036198167013935745,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 0.0,
+   "sample_cost_ms_mean": 4.718801947752815,
+   "rep": 2,
+   "pos": 1
+  },
+  {
+   "cfg": "B",
+   "wall_s": 180.0030391216278,
+   "cpu_s": 0.00010300000000000586,
+   "cpu_pct_one_core": 5.722125609802005e-05,
+   "maxrss_mb": 21.875,
+   "sampler_overhead": null,
+   "rep": 2,
+   "pos": 2
+  },
+  {
+   "cfg": "P0",
+   "wall_s": 180.09857511520386,
+   "cpu_s": 1.787721,
+   "cpu_pct_one_core": 0.9926347273188844,
+   "maxrss_mb": 26.53125,
+   "sampler_overhead": {
+    "fast": {
+     "n": 179,
+     "wall_s": 0.896284706890583,
+     "thread_cpu_s": 0.420322334,
+     "max_wall_s": 0.052414707955904305
+    },
+    "slow": {
+     "n": 36,
+     "wall_s": 1.3393821648787707,
+     "thread_cpu_s": 1.3402032080000001,
+     "max_wall_s": 0.04254245792981237,
+     "gpu_fail": 0
+    }
+   },
+   "scheduled": 180,
+   "delivered": 179,
+   "delivered_share": 0.9944444444444445,
+   "signal_presence": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share": 1.0,
+   "sample_cost_ms_mean": 4.8552220856365045,
+   "rep": 2,
+   "pos": 3
+  }
+ ],
+ "summary": {
+  "P0": {
+   "overhead_pct_one_core": [
+    1.0429196909573974,
+    1.0487292980887823,
+    0.9925775060627864
+   ],
+   "mean": 1.0280754983696554,
+   "upper95": 1.1047896126735852,
+   "gross_cpu_pct_mean": 1.0281421632152705,
+   "maxrss_mb_max": 26.53125,
+   "delivered_share_min": 0.9944444444444445,
+   "signal_presence_min": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share_mean": 1.0,
+   "slow_thread_cpu_s_mean": 1.3744050416666667,
+   "fast_thread_cpu_s_mean": 0.44978013899999997,
+   "gate": {
+    "cpu_le_1pct": false,
+    "rss_le_60mb": true,
+    "delivered_ge_99pct": true,
+    "signals_ge_99pct": true
+   }
+  },
+  "P1": {
+   "overhead_pct_one_core": [
+    0.3266839176324468,
+    0.2919919319082662,
+    0.2903158286017088
+   ],
+   "mean": 0.3029972260474739,
+   "upper95": 0.35400165446600546,
+   "gross_cpu_pct_mean": 0.30306389089308916,
+   "maxrss_mb_max": 25.890625,
+   "delivered_share_min": 0.9944444444444445,
+   "signal_presence_min": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share_mean": 0.664804469273743,
+   "slow_thread_cpu_s_mean": 0.08572848599999999,
+   "fast_thread_cpu_s_mean": 0.4332915556666667,
+   "gate": {
+    "cpu_le_1pct": true,
+    "rss_le_60mb": true,
+    "delivered_ge_99pct": true,
+    "signals_ge_99pct": true
+   }
+  },
+  "P2": {
+   "overhead_pct_one_core": [
+    0.3199504724531752,
+    0.2829866244942235,
+    0.2838622455261489
+   ],
+   "mean": 0.2955997808245159,
+   "upper95": 0.348001583095087,
+   "gross_cpu_pct_mean": 0.2956664456701311,
+   "maxrss_mb_max": 25.890625,
+   "delivered_share_min": 0.9944444444444445,
+   "signal_presence_min": {
+    "available_mb": 1.0,
+    "pressure": 1.0,
+    "swap_used_mb": 1.0,
+    "swap_growth_mb": 1.0,
+    "llm_footprint_mb": 1.0,
+    "gpu_device_util_pct": 1.0,
+    "thermal_state": 1.0,
+    "disk_written_mb": 1.0,
+    "llm_disk_written_mb": 1.0
+   },
+   "bg_present_share_mean": 0.0,
+   "slow_thread_cpu_s_mean": 0.078280083,
+   "fast_thread_cpu_s_mean": 0.42703527766666666,
+   "gate": {
+    "cpu_le_1pct": true,
+    "rss_le_60mb": true,
+    "delivered_ge_99pct": true,
+    "signals_ge_99pct": true
+   }
+  },
+  "B": {
+   "cpu_pct_one_core": [
+    7.333001025565359e-05,
+    6.944327049194277e-05,
+    5.722125609802005e-05
+   ]
+  }
+ },
+ "required_signals": [
+  "available_mb",
+  "pressure",
+  "swap_used_mb",
+  "swap_growth_mb",
+  "llm_footprint_mb",
+  "gpu_device_util_pct",
+  "thermal_state",
+  "disk_written_mb",
+  "llm_disk_written_mb"
+ ],
+ "condition": "LM Studio with qwen/qwen3-vl-8b loaded and idle; no other experiment running"
+}

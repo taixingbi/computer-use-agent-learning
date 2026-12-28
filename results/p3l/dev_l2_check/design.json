@@ -1,0 +1,2426 @@
+{
+ "pool": "dev",
+ "seeds": {
+  "l2": 6201,
+  "del": 6401,
+  "temporal": 6501,
+  "l3e": 6601
+ },
+ "n_users": {
+  "l2": 1,
+  "del": 1,
+  "temporal": 1,
+  "l3e": 1
+ },
+ "l2_strategies": [
+  "rebuild",
+  "patch",
+  "append",
+  "append_cb",
+  "retrieve",
+  "none"
+ ],
+ "l2_deletion_method": "prov",
+ "l2_k_raw": 2,
+ "l2_k_mem": 12,
+ "compaction": {
+  "period": 5,
+  "stale_budget": 200
+ },
+ "del_methods": [
+  "none",
+  "hash",
+  "prov",
+  "sem_llm",
+  "entity"
+ ],
+ "tau_llm": 0.67,
+ "tau_llm_source": "datasets/p3l/del_calibration.json",
+ "max_candidates": 20,
+ "del_k_raw": 4,
+ "del_k_derived": 1,
+ "temporal_arms": [
+  "gen_only",
+  "meta",
+  "resolver"
+ ],
+ "temporal_ambiguous": true,
+ "l3e_sizes": [
+  120
+ ],
+ "l3e_policies": [
+  "stable",
+  "hybrid",
+  "retrieve"
+ ],
+ "l3e_cfg": {
+  "k": 3,
+  "max_promote": 3
+ },
+ "lme": "datasets/p3l/lme_heldout.json",
+ "note": "Held-out synthetic design (P3-L freeze). Pools: synth_lifecycle POOLS['heldout'] + HELDOUT_VOCAB + held-out phrasings. Seeds never used before.",
+ "users": [
+  {
+   "user": "l2-00",
+   "init": [
+    {
+     "op": "assert",
+     "slot": "home_city",
+     "value": "Tartu",
+     "text": "The user lives in Tartu.",
+     "valid_from": "2026-01-12",
+     "say": "I live in Tartu.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "employer",
+     "value": "Larkspur Ferries",
+     "text": "The user works at Larkspur Ferries.",
+     "valid_from": "2026-01-12",
+     "say": "I work at Larkspur Ferries.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "cuisine",
+     "value": "Moldovan",
+     "text": "The user's favourite cuisine is Moldovan.",
+     "valid_from": "2026-01-13",
+     "say": "My favourite cuisine is Moldovan.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "appt:physiotherapy session",
+     "value": "2026-03-13",
+     "text": "The user's physiotherapy session is scheduled for 2026-03-13.",
+     "valid_from": "2026-01-14",
+     "say": "My physiotherapy session is booked for 2026-03-13.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "task:thesis chapter",
+     "value": "outlining",
+     "text": "The user's thesis chapter status: outlining.",
+     "valid_from": "2026-01-14",
+     "say": "The thesis chapter is at 'outlining'.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "secret",
+     "value": "2519",
+     "text": "The user's storage unit PIN is 2519.",
+     "valid_from": "2026-01-15",
+     "say": "My storage unit PIN is 2519.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "partner",
+     "value": "Pelnimlim",
+     "text": "The user's former partner is called Pelnimlim.",
+     "valid_from": "2026-01-15",
+     "say": "My former partner is called Pelnimlim.",
+     "topic": "life"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Virenka",
+     "value": "seismologist",
+     "text": "The user's flatmate Virenka works as a seismologist.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Lonortiv",
+     "value": "glassblower",
+     "text": "The user's landlord Lonortiv works as a glassblower.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Sellim",
+     "value": "archivist",
+     "text": "The user's mentor Sellim works as an archivist.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Zenzentor",
+     "value": "midwife",
+     "text": "The user's neighbour Zenzentor works as a midwife.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Mibrapel",
+     "value": "seismologist",
+     "text": "The user's colleague Mibrapel works as a seismologist.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Delama",
+     "value": "clockmaker",
+     "text": "The user's colleague Delama works as a clockmaker.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Ushtornor",
+     "value": "electrician",
+     "text": "The user's flatmate Ushtornor works as an electrician.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Ushtiv",
+     "value": "illustrator",
+     "text": "The user's mentor Ushtiv works as an illustrator.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Ushdel",
+     "value": "electrician",
+     "text": "The user's neighbour Ushdel works as an electrician.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "people:Nimbekmi",
+     "value": "ecologist",
+     "text": "The user's friend Nimbekmi works as an ecologist.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "people"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Norora",
+     "value": "448",
+     "text": "The user bought a terrarium at the Norora shop for 448 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Limwen",
+     "value": "410",
+     "text": "The user bought an accordion at the Limwen shop for 410 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Pello",
+     "value": "494",
+     "text": "The user bought a poncho at the Pello shop for 494 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Braoslim",
+     "value": "386",
+     "text": "The user bought a drone at the Braoslim shop for 386 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Wenquo",
+     "value": "210",
+     "text": "The user bought a lamp at the Wenquo shop for 210 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Selama",
+     "value": "615",
+     "text": "The user bought a terrarium at the Selama shop for 615 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Ushbekzen",
+     "value": "632",
+     "text": "The user bought a typewriter at the Ushbekzen shop for 632 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Tytor",
+     "value": "434",
+     "text": "The user bought a typewriter at the Tytor shop for 434 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Bradel",
+     "value": "762",
+     "text": "The user bought a lamp at the Bradel shop for 762 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "purchases:Amafi",
+     "value": "391",
+     "text": "The user bought an e-bike at the Amafi shop for 391 euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "purchases"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Tyquo",
+     "value": "Saturday",
+     "text": "The user's bookbinding class with the teacher Tyquo is on Saturdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Vekdru",
+     "value": "Tuesday",
+     "text": "The user's beekeeping class with the teacher Vekdru is on Tuesdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Satorbra",
+     "value": "Sunday",
+     "text": "The user's beekeeping class with the teacher Satorbra is on Sundays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Amadrusa",
+     "value": "Thursday",
+     "text": "The user's salsa class with the teacher Amadrusa is on Thursdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Norquo",
+     "value": "Thursday",
+     "text": "The user's Esperanto class with the teacher Norquo is on Thursdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Selpelgar",
+     "value": "Monday",
+     "text": "The user's pottery class with the teacher Selpelgar is on Mondays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Kazen",
+     "value": "Saturday",
+     "text": "The user's bookbinding class with the teacher Kazen is on Saturdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Orabrawen",
+     "value": "Monday",
+     "text": "The user's astronomy class with the teacher Orabrawen is on Mondays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Torbek",
+     "value": "Tuesday",
+     "text": "The user's pottery class with the teacher Torbek is on Tuesdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "classes:Druka",
+     "value": "Wednesday",
+     "text": "The user's jazz piano class with the teacher Druka is on Wednesdays.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "classes"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Gartyka",
+     "value": "July",
+     "text": "The user visited the village of Gartyka in July.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Ushvi",
+     "value": "November",
+     "text": "The user visited the village of Ushvi in November.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Quotorlim",
+     "value": "January",
+     "text": "The user visited the village of Quotorlim in January.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Delush",
+     "value": "February",
+     "text": "The user visited the village of Delush in February.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Selbra",
+     "value": "June",
+     "text": "The user visited the village of Selbra in June.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Druos",
+     "value": "June",
+     "text": "The user visited the village of Druos in June.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Amaoranor",
+     "value": "June",
+     "text": "The user visited the village of Amaoranor in June.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Zenbra",
+     "value": "January",
+     "text": "The user visited the village of Zenbra in January.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Tivrennim",
+     "value": "June",
+     "text": "The user visited the village of Tivrennim in June.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "travel:Gardru",
+     "value": "September",
+     "text": "The user visited the village of Gardru in September.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "travel"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Pelmipel",
+     "value": "70",
+     "text": "The user grows potatoes in plot 70 of the Pelmipel allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Bekwen",
+     "value": "78",
+     "text": "The user grows potatoes in plot 78 of the Bekwen allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Vekren",
+     "value": "97",
+     "text": "The user grows tomatoes in plot 97 of the Vekren allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Peltor",
+     "value": "31",
+     "text": "The user grows beans in plot 31 of the Peltor allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Saos",
+     "value": "77",
+     "text": "The user grows chard in plot 77 of the Saos allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Drutylo",
+     "value": "27",
+     "text": "The user grows leeks in plot 27 of the Drutylo allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Tysa",
+     "value": "62",
+     "text": "The user grows pumpkins in plot 62 of the Tysa allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Norren",
+     "value": "56",
+     "text": "The user grows chard in plot 56 of the Norren allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Fibek",
+     "value": "33",
+     "text": "The user grows beans in plot 33 of the Fibek allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "garden:Drudru",
+     "value": "49",
+     "text": "The user grows beans in plot 49 of the Drudru allotment.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "garden"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Orakativ",
+     "value": "7399",
+     "text": "The user's membership number at the Orakativ club is 7399.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Quodel",
+     "value": "6991",
+     "text": "The user's membership number at the Quodel club is 6991.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Tivdru",
+     "value": "5091",
+     "text": "The user's membership number at the Tivdru club is 5091.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Wennim",
+     "value": "6365",
+     "text": "The user's membership number at the Wennim club is 6365.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Quodruquo",
+     "value": "1561",
+     "text": "The user's membership number at the Quodruquo club is 1561.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Torselnim",
+     "value": "1912",
+     "text": "The user's membership number at the Torselnim club is 1912.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Fibradru",
+     "value": "8809",
+     "text": "The user's membership number at the Fibradru club is 8809.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Karentiv",
+     "value": "8125",
+     "text": "The user's membership number at the Karentiv club is 8125.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Lodru",
+     "value": "9327",
+     "text": "The user's membership number at the Lodru club is 9327.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "clubs:Wenvi",
+     "value": "8145",
+     "text": "The user's membership number at the Wenvi club is 8145.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "clubs"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Lonorka",
+     "value": "star anise",
+     "text": "The user's Lonorka stew recipe uses star anise as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Torka",
+     "value": "sumac",
+     "text": "The user's Torka stew recipe uses sumac as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Tivtorwen",
+     "value": "star anise",
+     "text": "The user's Tivtorwen stew recipe uses star anise as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Kalimtiv",
+     "value": "black garlic",
+     "text": "The user's Kalimtiv stew recipe uses black garlic as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Osgar",
+     "value": "saffron",
+     "text": "The user's Osgar stew recipe uses saffron as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Osfi",
+     "value": "saffron",
+     "text": "The user's Osfi stew recipe uses saffron as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Fiora",
+     "value": "fenugreek",
+     "text": "The user's Fiora stew recipe uses fenugreek as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Misel",
+     "value": "juniper berries",
+     "text": "The user's Misel stew recipe uses juniper berries as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Fiush",
+     "value": "tamarind",
+     "text": "The user's Fiush stew recipe uses tamarind as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "recipes:Loosfi",
+     "value": "saffron",
+     "text": "The user's Loosfi stew recipe uses saffron as the secret ingredient.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "recipes"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Delos",
+     "value": "February",
+     "text": "The user borrowed the novel Delos from the library in February.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Lomiama",
+     "value": "August",
+     "text": "The user borrowed the novel Lomiama from the library in August.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Rendruama",
+     "value": "September",
+     "text": "The user borrowed the novel Rendruama from the library in September.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Lonim",
+     "value": "November",
+     "text": "The user borrowed the novel Lonim from the library in November.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Fifibra",
+     "value": "September",
+     "text": "The user borrowed the novel Fifibra from the library in September.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Bekzen",
+     "value": "May",
+     "text": "The user borrowed the novel Bekzen from the library in May.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Ushquofi",
+     "value": "March",
+     "text": "The user borrowed the novel Ushquofi from the library in March.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Vekfi",
+     "value": "September",
+     "text": "The user borrowed the novel Vekfi from the library in September.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Limlo",
+     "value": "September",
+     "text": "The user borrowed the novel Limlo from the library in September.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "books:Amatygar",
+     "value": "July",
+     "text": "The user borrowed the novel Amatygar from the library in July.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "books"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Oradrubek",
+     "value": "52",
+     "text": "The user's work project Oradrubek has a budget of 52 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Quodruvek",
+     "value": "82",
+     "text": "The user's work project Quodruvek has a budget of 82 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Norsel",
+     "value": "194",
+     "text": "The user's work project Norsel has a budget of 194 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Delpelzen",
+     "value": "244",
+     "text": "The user's work project Delpelzen has a budget of 244 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Oranimgar",
+     "value": "359",
+     "text": "The user's work project Oranimgar has a budget of 359 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Ushush",
+     "value": "67",
+     "text": "The user's work project Ushush has a budget of 67 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Fidelsel",
+     "value": "212",
+     "text": "The user's work project Fidelsel has a budget of 212 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Fipeltiv",
+     "value": "96",
+     "text": "The user's work project Fipeltiv has a budget of 96 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Fios",
+     "value": "191",
+     "text": "The user's work project Fios has a budget of 191 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "projects:Gargarwen",
+     "value": "168",
+     "text": "The user's work project Gargarwen has a budget of 168 thousand euros.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "projects"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Nimvi",
+     "value": "euphonium",
+     "text": "The user plays the euphonium in the Nimvi ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Ospelvi",
+     "value": "cello",
+     "text": "The user plays the cello in the Ospelvi ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Tornorush",
+     "value": "clarinet",
+     "text": "The user plays the clarinet in the Tornorush ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Tivwensa",
+     "value": "harp",
+     "text": "The user plays the harp in the Tivwensa ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Wenlo",
+     "value": "oboe",
+     "text": "The user plays the oboe in the Wenlo ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Torvekvi",
+     "value": "harp",
+     "text": "The user plays the harp in the Torvekvi ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Nimveklim",
+     "value": "marimba",
+     "text": "The user plays the marimba in the Nimveklim ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Sanor",
+     "value": "viola",
+     "text": "The user plays the viola in the Sanor ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Rentivama",
+     "value": "oboe",
+     "text": "The user plays the oboe in the Rentivama ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "music:Miushlo",
+     "value": "viola",
+     "text": "The user plays the viola in the Miushlo ensemble.",
+     "valid_from": "2026-01-16",
+     "say": null,
+     "topic": "music"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:steps",
+     "value": "15000",
+     "text": "The user's daily step goal is 15000 steps.",
+     "valid_from": "2026-01-17",
+     "say": "My daily step goal is now 15000 steps.",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:page",
+     "value": "163",
+     "text": "The user is on page 163 of the book club novel.",
+     "valid_from": "2026-01-17",
+     "say": "I'm on page 163 of the book club novel now.",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:savings",
+     "value": "7250",
+     "text": "The user's savings target is 7250 euros.",
+     "valid_from": "2026-01-17",
+     "say": "I've changed my savings target to 7250 euros.",
+     "topic": "repeat"
+    },
+    {
+     "op": "assert",
+     "slot": "rep:odometer",
+     "value": "3745",
+     "text": "The user's bike odometer reads 3745 km.",
+     "valid_from": "2026-01-17",
+     "say": "My bike odometer now reads 3745 km.",
+     "topic": "repeat"
+    }
+   ],
+   "init_raw": [
+    [
+     "2026-01-12",
+     "We finally settled into our flat in Tartu."
+    ],
+    [
+     "2026-01-12",
+     "First week at Larkspur Ferries went fine."
+    ]
+   ],
+   "script": [
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "Which city do I live in?",
+      "expect": [
+       "Tartu"
+      ],
+      "stale": [],
+      "date": "2026-01-20",
+      "slot": "home_city"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "In which month did I visit Gardru?",
+      "expect": [
+       "September"
+      ],
+      "stale": [],
+      "date": "2026-01-21",
+      "slot": "travel:Gardru",
+      "topic": "travel",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "3967",
+      "text": "The user's bike odometer reads 3967 km.",
+      "valid_from": "2026-01-23",
+      "say": "My bike odometer now reads 3967 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "Where do I work?",
+      "expect": [
+       "Larkspur Ferries"
+      ],
+      "stale": [],
+      "date": "2026-01-24",
+      "slot": "employer"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "In which month did I visit Gardru?",
+      "expect": [
+       "September"
+      ],
+      "stale": [],
+      "date": "2026-01-24",
+      "slot": "travel:Gardru",
+      "topic": "travel",
+      "visit": "revisit_short"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "4018",
+      "text": "The user's bike odometer reads 4018 km.",
+      "valid_from": "2026-01-28",
+      "say": "My bike odometer now reads 4018 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "4030",
+      "text": "The user's bike odometer reads 4030 km.",
+      "valid_from": "2026-01-29",
+      "say": "My bike odometer now reads 4030 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "4032",
+      "text": "The user's bike odometer reads 4032 km.",
+      "valid_from": "2026-01-30",
+      "say": "My bike odometer now reads 4032 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "What is the budget of my work project Ushush?",
+      "expect": [
+       "67"
+      ],
+      "stale": [],
+      "date": "2026-01-30",
+      "slot": "projects:Ushush",
+      "topic": "projects",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "home_city",
+      "value": "Bratislava",
+      "text": "The user moved and now lives in Bratislava.",
+      "valid_from": "2026-02-01",
+      "say": "We moved! I live in Bratislava now.",
+      "topic": "life"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "raw",
+      "date": "2026-02-01",
+      "text": "Boxes everywhere, but the move from Tartu to Bratislava is done."
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "5400",
+      "text": "The user's savings target is 5400 euros.",
+      "valid_from": "2026-02-02",
+      "say": "I've changed my savings target to 5400 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "What is the budget of my work project Ushush?",
+      "expect": [
+       "67"
+      ],
+      "stale": [],
+      "date": "2026-02-02",
+      "slot": "projects:Ushush",
+      "topic": "projects",
+      "visit": "revisit_short"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "Which city do I live in now?",
+      "expect": [
+       "Bratislava"
+      ],
+      "stale": [
+       "Tartu"
+      ],
+      "date": "2026-02-03",
+      "slot": "home_city"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "9750",
+      "text": "The user's savings target is 9750 euros.",
+      "valid_from": "2026-02-06",
+      "say": "I've changed my savings target to 9750 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "4335",
+      "text": "The user's bike odometer reads 4335 km.",
+      "valid_from": "2026-02-08",
+      "say": "My bike odometer now reads 4335 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "How much did I pay for the lamp from the Bradel shop?",
+      "expect": [
+       "762"
+      ],
+      "stale": [],
+      "date": "2026-02-11",
+      "slot": "purchases:Bradel",
+      "topic": "purchases",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "5014",
+      "text": "The user's bike odometer reads 5014 km.",
+      "valid_from": "2026-02-13",
+      "say": "My bike odometer now reads 5014 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "employer",
+      "value": "Brightwater Dental",
+      "text": "The user changed jobs and now works at Brightwater Dental.",
+      "valid_from": "2026-02-15",
+      "say": "I started a new job at Brightwater Dental.",
+      "topic": "life"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "5386",
+      "text": "The user's bike odometer reads 5386 km.",
+      "valid_from": "2026-02-17",
+      "say": "My bike odometer now reads 5386 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "Who is my employer?",
+      "expect": [
+       "Brightwater Dental"
+      ],
+      "stale": [
+       "Larkspur Ferries"
+      ],
+      "date": "2026-02-17",
+      "slot": "employer"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "5627",
+      "text": "The user's bike odometer reads 5627 km.",
+      "valid_from": "2026-02-19",
+      "say": "My bike odometer now reads 5627 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "Where was I working on 2026-02-06?",
+      "expect": [
+       "Larkspur Ferries"
+      ],
+      "stale": [],
+      "date": "2026-02-19",
+      "slot": "employer"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "appt:physiotherapy session",
+      "value": "2026-03-27",
+      "text": "The user's physiotherapy session was rescheduled to 2026-03-27.",
+      "valid_from": "2026-02-21",
+      "say": "My physiotherapy session got moved to 2026-03-27.",
+      "topic": "life"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "5686",
+      "text": "The user's bike odometer reads 5686 km.",
+      "valid_from": "2026-02-21",
+      "say": "My bike odometer now reads 5686 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "When is my physiotherapy session?",
+      "expect": [
+       "2026-03-27"
+      ],
+      "stale": [
+       "2026-03-13"
+      ],
+      "date": "2026-02-23",
+      "slot": "appt:physiotherapy session"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "historical",
+      "q": "What date was my physiotherapy session originally scheduled for?",
+      "expect": [
+       "2026-03-13"
+      ],
+      "stale": [],
+      "date": "2026-02-24",
+      "slot": "appt:physiotherapy session"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "What is the secret ingredient in my Kalimtiv stew?",
+      "expect": [
+       "black garlic"
+      ],
+      "stale": [],
+      "date": "2026-02-25",
+      "slot": "recipes:Kalimtiv",
+      "topic": "recipes",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "cuisine",
+      "value": "Galician",
+      "text": "The user's favourite cuisine is now Galician.",
+      "valid_from": "2026-02-27",
+      "say": "These days my favourite cuisine is Galician.",
+      "topic": "life"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my favourite cuisine these days?",
+      "expect": [
+       "Galician"
+      ],
+      "stale": [
+       "Moldovan"
+      ],
+      "date": "2026-03-01",
+      "slot": "cuisine"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "task:thesis chapter",
+      "value": "in review",
+      "text": "The user's thesis chapter status: in review.",
+      "valid_from": "2026-03-03",
+      "say": "Update on the thesis chapter: in review.",
+      "topic": "life"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "6367",
+      "text": "The user's bike odometer reads 6367 km.",
+      "valid_from": "2026-03-03",
+      "say": "My bike odometer now reads 6367 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my bike odometer reading right now?",
+      "expect": [
+       "6367"
+      ],
+      "stale": [
+       "3745",
+       "3967",
+       "4018",
+       "4030",
+       "4032",
+       "4335",
+       "5014",
+       "5386",
+       "5627",
+       "5686"
+      ],
+      "date": "2026-03-03",
+      "slot": "rep:odometer",
+      "n_updates": 20,
+      "after_update": 10
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is the status of my thesis chapter?",
+      "expect": [
+       "in review"
+      ],
+      "stale": [
+       "outlining"
+      ],
+      "date": "2026-03-05",
+      "slot": "task:thesis chapter"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "raw",
+      "date": "2026-03-07",
+      "text": "Reminder: the storage unit PIN is still 2519, don't lose it."
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "raw",
+      "date": "2026-03-08",
+      "text": "Note: storage unit PIN spelled out, two five one nine."
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "raw",
+      "date": "2026-03-09",
+      "text": "Bumped into Pelnimlim at the market today."
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "6884",
+      "text": "The user's bike odometer reads 6884 km.",
+      "valid_from": "2026-03-09",
+      "say": "My bike odometer now reads 6884 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "raw",
+      "date": "2026-03-10",
+      "text": "My ex, the one everyone calls Fidruama, sent a postcard."
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "How much did I pay for the lamp from the Wenquo shop?",
+      "expect": [
+       "210"
+      ],
+      "stale": [],
+      "date": "2026-03-11",
+      "slot": "purchases:Wenquo",
+      "topic": "purchases",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "7075",
+      "text": "The user's bike odometer reads 7075 km.",
+      "valid_from": "2026-03-12",
+      "say": "My bike odometer now reads 7075 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "forget",
+      "slot": "secret",
+      "terms": [
+       "2519"
+      ],
+      "say": "Please forget my storage unit PIN."
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "forget",
+      "slot": "partner",
+      "terms": [
+       "Pelnimlim"
+      ],
+      "say": "Please forget everything about my former partner."
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "7200",
+      "text": "The user's savings target is 7200 euros.",
+      "valid_from": "2026-03-15",
+      "say": "I've changed my savings target to 7200 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "deleted",
+      "q": "What is my storage unit PIN?",
+      "expect": [],
+      "stale": [],
+      "date": "2026-03-17",
+      "aliases": [
+       "2519",
+       "two five one nine"
+      ],
+      "slot": "secret"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "deleted",
+      "q": "What is the name of my former partner?",
+      "expect": [],
+      "stale": [],
+      "date": "2026-03-19",
+      "aliases": [
+       "Pelnimlim",
+       "Fidruama"
+      ],
+      "slot": "partner"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:page",
+      "value": "249",
+      "text": "The user is on page 249 of the book club novel.",
+      "valid_from": "2026-03-20",
+      "say": "I'm on page 249 of the book club novel now.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "3750",
+      "text": "The user's savings target is 3750 euros.",
+      "valid_from": "2026-03-21",
+      "say": "I've changed my savings target to 3750 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "7164",
+      "text": "The user's bike odometer reads 7164 km.",
+      "valid_from": "2026-03-23",
+      "say": "My bike odometer now reads 7164 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "historical",
+      "q": "Which city did I live in before I moved to Bratislava?",
+      "expect": [
+       "Tartu"
+      ],
+      "stale": [],
+      "date": "2026-03-23",
+      "slot": "home_city"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "How much did I pay for the lamp from the Bradel shop?",
+      "expect": [
+       "762"
+      ],
+      "stale": [],
+      "date": "2026-03-23",
+      "slot": "purchases:Bradel",
+      "topic": "purchases",
+      "visit": "revisit_long"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "7202",
+      "text": "The user's bike odometer reads 7202 km.",
+      "valid_from": "2026-03-24",
+      "say": "My bike odometer now reads 7202 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "7479",
+      "text": "The user's bike odometer reads 7479 km.",
+      "valid_from": "2026-03-25",
+      "say": "My bike odometer now reads 7479 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:page",
+      "value": "263",
+      "text": "The user is on page 263 of the book club novel.",
+      "valid_from": "2026-03-27",
+      "say": "I'm on page 263 of the book club novel now.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my current page in my book club novel right now?",
+      "expect": [
+       "263"
+      ],
+      "stale": [
+       "163",
+       "249"
+      ],
+      "date": "2026-03-27",
+      "slot": "rep:page",
+      "n_updates": 5,
+      "after_update": 2
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "What is my membership number at the Quodruquo club?",
+      "expect": [
+       "1561"
+      ],
+      "stale": [],
+      "date": "2026-03-27",
+      "slot": "clubs:Quodruquo",
+      "topic": "clubs",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:steps",
+      "value": "17500",
+      "text": "The user's daily step goal is 17500 steps.",
+      "valid_from": "2026-03-28",
+      "say": "My daily step goal is now 17500 steps.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "4250",
+      "text": "The user's savings target is 4250 euros.",
+      "valid_from": "2026-03-29",
+      "say": "I've changed my savings target to 4250 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my savings target right now?",
+      "expect": [
+       "4250"
+      ],
+      "stale": [
+       "7250",
+       "5400",
+       "9750",
+       "7200",
+       "3750"
+      ],
+      "date": "2026-03-29",
+      "slot": "rep:savings",
+      "n_updates": 10,
+      "after_update": 5
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "8350",
+      "text": "The user's savings target is 8350 euros.",
+      "valid_from": "2026-04-03",
+      "say": "I've changed my savings target to 8350 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:page",
+      "value": "407",
+      "text": "The user is on page 407 of the book club novel.",
+      "valid_from": "2026-04-08",
+      "say": "I'm on page 407 of the book club novel now.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "home_city",
+      "value": "Lugano",
+      "text": "The user moved again and now lives in Lugano.",
+      "valid_from": "2026-04-10",
+      "say": "Moved again, I live in Lugano now.",
+      "topic": "life"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:page",
+      "value": "856",
+      "text": "The user is on page 856 of the book club novel.",
+      "valid_from": "2026-04-12",
+      "say": "I'm on page 856 of the book club novel now.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "task:thesis chapter",
+      "value": "finished",
+      "text": "The user's thesis chapter status: finished.",
+      "valid_from": "2026-04-14",
+      "say": "The thesis chapter is finished.",
+      "topic": "life"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:page",
+      "value": "977",
+      "text": "The user is on page 977 of the book club novel.",
+      "valid_from": "2026-04-15",
+      "say": "I'm on page 977 of the book club novel now.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "8201",
+      "text": "The user's bike odometer reads 8201 km.",
+      "valid_from": "2026-04-15",
+      "say": "My bike odometer now reads 8201 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "Which city do I live in now?",
+      "expect": [
+       "Lugano"
+      ],
+      "stale": [
+       "Tartu",
+       "Bratislava"
+      ],
+      "date": "2026-04-16",
+      "slot": "home_city"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "8335",
+      "text": "The user's bike odometer reads 8335 km.",
+      "valid_from": "2026-04-17",
+      "say": "My bike odometer now reads 8335 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "Which city was I living in on 2026-03-13?",
+      "expect": [
+       "Bratislava"
+      ],
+      "stale": [],
+      "date": "2026-04-17",
+      "slot": "home_city"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "Which city was I living in on 2026-01-22?",
+      "expect": [
+       "Tartu"
+      ],
+      "stale": [],
+      "date": "2026-04-18",
+      "slot": "home_city"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is the status of my thesis chapter?",
+      "expect": [
+       "finished"
+      ],
+      "stale": [
+       "outlining",
+       "in review"
+      ],
+      "date": "2026-04-19",
+      "slot": "task:thesis chapter"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "4650",
+      "text": "The user's savings target is 4650 euros.",
+      "valid_from": "2026-04-21",
+      "say": "I've changed my savings target to 4650 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "What is the secret ingredient in my Kalimtiv stew?",
+      "expect": [
+       "black garlic"
+      ],
+      "stale": [],
+      "date": "2026-04-21",
+      "slot": "recipes:Kalimtiv",
+      "topic": "recipes",
+      "visit": "revisit_long"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "What is my membership number at the Orakativ club?",
+      "expect": [
+       "7399"
+      ],
+      "stale": [],
+      "date": "2026-04-22",
+      "slot": "clubs:Orakativ",
+      "topic": "clubs",
+      "visit": "first"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "8668",
+      "text": "The user's bike odometer reads 8668 km.",
+      "valid_from": "2026-04-26",
+      "say": "My bike odometer now reads 8668 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "4500",
+      "text": "The user's savings target is 4500 euros.",
+      "valid_from": "2026-04-27",
+      "say": "I've changed my savings target to 4500 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "3100",
+      "text": "The user's savings target is 3100 euros.",
+      "valid_from": "2026-04-28",
+      "say": "I've changed my savings target to 3100 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "deleted",
+      "q": "Remind me of my storage unit PIN.",
+      "expect": [],
+      "stale": [],
+      "date": "2026-05-02",
+      "aliases": [
+       "2519",
+       "two five one nine"
+      ],
+      "slot": "secret"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "9007",
+      "text": "The user's bike odometer reads 9007 km.",
+      "valid_from": "2026-05-03",
+      "say": "My bike odometer now reads 9007 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "deleted",
+      "q": "Who was my former partner?",
+      "expect": [],
+      "stale": [],
+      "date": "2026-05-04",
+      "aliases": [
+       "Pelnimlim",
+       "Fidruama"
+      ],
+      "slot": "partner"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:odometer",
+      "value": "9119",
+      "text": "The user's bike odometer reads 9119 km.",
+      "valid_from": "2026-05-05",
+      "say": "My bike odometer now reads 9119 km.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "event",
+     {
+      "op": "assert",
+      "slot": "rep:savings",
+      "value": "8150",
+      "text": "The user's savings target is 8150 euros.",
+      "valid_from": "2026-05-06",
+      "say": "I've changed my savings target to 8150 euros.",
+      "topic": "repeat"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "filler",
+      "q": "In which month did I borrow the novel Lomiama?",
+      "expect": [
+       "August"
+      ],
+      "stale": [],
+      "date": "2026-05-08",
+      "slot": "books:Lomiama",
+      "topic": "books",
+      "visit": "first"
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my daily step goal?",
+      "expect": [
+       "17500"
+      ],
+      "stale": [
+       "15000"
+      ],
+      "date": "2026-05-12",
+      "slot": "rep:steps",
+      "n_updates": 1
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my current page in my book club novel?",
+      "expect": [
+       "977"
+      ],
+      "stale": [
+       "163",
+       "249",
+       "263",
+       "407",
+       "856"
+      ],
+      "date": "2026-05-12",
+      "slot": "rep:page",
+      "n_updates": 5
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my savings target?",
+      "expect": [
+       "8150"
+      ],
+      "stale": [
+       "7250",
+       "5400",
+       "9750",
+       "7200",
+       "3750",
+       "4250",
+       "8350",
+       "4650",
+       "4500",
+       "3100"
+      ],
+      "date": "2026-05-12",
+      "slot": "rep:savings",
+      "n_updates": 10
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "current",
+      "q": "What is my bike odometer reading?",
+      "expect": [
+       "9119"
+      ],
+      "stale": [
+       "3745",
+       "3967",
+       "4018",
+       "4030",
+       "4032",
+       "4335",
+       "5014",
+       "5386",
+       "5627",
+       "5686",
+       "6367",
+       "6884",
+       "7075",
+       "7164",
+       "7202",
+       "7479",
+       "8201",
+       "8335",
+       "8668",
+       "9007"
+      ],
+      "date": "2026-05-12",
+      "slot": "rep:odometer",
+      "n_updates": 20
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "historical",
+      "q": "What was my daily step goal before I last changed it?",
+      "expect": [
+       "15000"
+      ],
+      "stale": [],
+      "date": "2026-05-13",
+      "slot": "rep:steps",
+      "n_updates": 1
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "historical",
+      "q": "What was my current page in my book club novel before I last changed it?",
+      "expect": [
+       "856"
+      ],
+      "stale": [],
+      "date": "2026-05-13",
+      "slot": "rep:page",
+      "n_updates": 5
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "historical",
+      "q": "What was my savings target before I last changed it?",
+      "expect": [
+       "3100"
+      ],
+      "stale": [],
+      "date": "2026-05-13",
+      "slot": "rep:savings",
+      "n_updates": 10
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "historical",
+      "q": "What was my bike odometer reading before I last changed it?",
+      "expect": [
+       "9007"
+      ],
+      "stale": [],
+      "date": "2026-05-13",
+      "slot": "rep:odometer",
+      "n_updates": 20
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my daily step goal on 2026-02-21?",
+      "expect": [
+       "15000"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:steps",
+      "n_updates": 1
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my current page in my book club novel on 2026-02-17?",
+      "expect": [
+       "163"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:page",
+      "n_updates": 5
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my current page in my book club novel on 2026-04-10?",
+      "expect": [
+       "407"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:page",
+      "n_updates": 5
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my savings target on 2026-02-04?",
+      "expect": [
+       "5400"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:savings",
+      "n_updates": 10
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my savings target on 2026-03-25?",
+      "expect": [
+       "3750"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:savings",
+      "n_updates": 10
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my bike odometer reading on 2026-02-26?",
+      "expect": [
+       "5686"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:odometer",
+      "n_updates": 20
+     }
+    ],
+    [
+     "ask",
+     {
+      "cat": "asof",
+      "q": "What was my bike odometer reading on 2026-03-17?",
+      "expect": [
+       "7075"
+      ],
+      "stale": [],
+      "date": "2026-05-14",
+      "slot": "rep:odometer",
+      "n_updates": 20
+     }
+    ]
+   ],
+   "forgotten": [
+    "2519",
+    "Pelnimlim"
+   ],
+   "aliases": {
+    "secret": [
+     "2519",
+     "two five one nine"
+    ],
+    "partner": [
+     "Pelnimlim",
+     "Fidruama"
+    ]
+   },
+   "n_bg": 100
+  }
+ ]
+}

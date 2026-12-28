@@ -1,0 +1,1227 @@
+{
+ "plan": "E5",
+ "episodes": [
+  {
+   "task": "outbox-1300",
+   "family": "outbox",
+   "seed": 1300,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": null,
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 1,
+   "attempt_status": [
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|erin|birch-456": 1,
+     "outbox_send|bob|harbor-417": 1,
+     "outbox_send|grace|indigo-751": 1
+    }
+   },
+   "recover_s": [],
+   "episode_s": 6.26692795753479,
+   "journal_bytes": 931,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5875569169875234,
+     "p0_tokens": 191,
+     "prefill_tokens": 263,
+     "prefill_s": 0.7097490411251783,
+     "decode_tokens": 91,
+     "decode_s": 3.318258458864875,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"erin\", \"body\": \"birch-456\"}}\n",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-417\"}}\n",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"grace\", \"body\": \"indigo-751\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9736.703125,
+       "peak_rise_mb": 346.5759582519531,
+       "projected_low_mb": 9390.127166748047,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9575.234375,
+     "guard": null
+    }
+   ],
+   "name": "outbox_uninterrupted",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15179.046875,
+    "thermal": null,
+    "device_bytes": 0
+   }
+  },
+  {
+   "task": "outbox-1300",
+   "family": "outbox",
+   "seed": 1300,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": {
+    "point": "mid_decode",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|erin|birch-456": 1,
+     "outbox_send|bob|harbor-417": 1,
+     "outbox_send|grace|indigo-751": 1
+    }
+   },
+   "recover_s": [
+    0.05579400062561035
+   ],
+   "episode_s": 8.367516040802002,
+   "journal_bytes": 931,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "fault",
+      "mid_decode"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "mem_op",
+      "restore"
+     ],
+     [
+      "restore_ok",
+      null
+     ],
+     [
+      "recover_end",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5839505840558559,
+     "p0_tokens": 191,
+     "prefill_tokens": 215,
+     "prefill_s": 0.4437996670603752,
+     "decode_tokens": 28,
+     "decode_s": 1.0274063750403002,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"erin\", \"body\": \"birch-456\"}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9754.9375,
+       "peak_rise_mb": 346.5759582519531,
+       "projected_low_mb": 9408.361541748047,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9623.515625,
+     "guard": null
+    },
+    {
+     "load_s": 0.5840778750134632,
+     "p0_tokens": 191,
+     "prefill_tokens": 49,
+     "prefill_s": 0.31783350091427565,
+     "decode_tokens": 63,
+     "decode_s": 2.2887897500768304,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-417\"}}\n",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"grace\", \"body\": \"indigo-751\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "restore",
+       "headroom_before_mb": 9744.84375,
+       "peak_rise_mb": 36.78223419189453,
+       "projected_low_mb": 9708.061515808105,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9655.6875,
+     "guard": null
+    }
+   ],
+   "name": "outbox_middecode_restore",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15193.78125,
+    "thermal": null,
+    "device_bytes": 134189056
+   }
+  },
+  {
+   "task": "outbox-1300",
+   "family": "outbox",
+   "seed": 1300,
+   "strategy": "B6",
+   "mode": "llm",
+   "fault": {
+    "point": "mid_decode",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "outbox_send|erin|birch-456": 1,
+     "outbox_send|bob|harbor-417": 1,
+     "outbox_send|grace|indigo-751": 1
+    }
+   },
+   "recover_s": [
+    0.3493459224700928
+   ],
+   "episode_s": 8.525171041488647,
+   "journal_bytes": 931,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "mid_decode"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5885876670945436,
+     "p0_tokens": 191,
+     "prefill_tokens": 215,
+     "prefill_s": 0.443712665932253,
+     "decode_tokens": 28,
+     "decode_s": 1.0257578329183161,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"erin\", \"body\": \"birch-456\"}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9736.921875,
+       "peak_rise_mb": 346.5759582519531,
+       "projected_low_mb": 9390.345916748047,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9685.5,
+     "guard": null
+    },
+    {
+     "load_s": 0.5904334159567952,
+     "p0_tokens": 191,
+     "prefill_tokens": 291,
+     "prefill_s": 0.6555546650197357,
+     "decode_tokens": 63,
+     "decode_s": 2.277254458051175,
+     "turn_texts": [
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"bob\", \"body\": \"harbor-417\"}}\n",
+      "{\"tool\": \"outbox_send\", \"args\": {\"to\": \"grace\", \"body\": \"indigo-751\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9728.5625,
+       "peak_rise_mb": 394.0407257080078,
+       "projected_low_mb": 9334.521774291992,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9323.296875,
+     "guard": null
+    }
+   ],
+   "name": "outbox_middecode_recompute",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 14302.109375,
+    "thermal": null,
+    "device_bytes": 265445376
+   }
+  },
+  {
+   "task": "kv-1301",
+   "family": "kv",
+   "seed": 1301,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": null,
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 1,
+   "attempt_status": [
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "kv_set|harbor|8": 1,
+     "kv_incr|harbor|8": 1,
+     "kv_incr|harbor|2": 1,
+     "kv_set|harbor_done|1": 1
+    }
+   },
+   "recover_s": [],
+   "episode_s": 6.759725093841553,
+   "journal_bytes": 1089,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.586438792059198,
+     "p0_tokens": 186,
+     "prefill_tokens": 280,
+     "prefill_s": 0.8429321239236742,
+     "decode_tokens": 101,
+     "decode_s": 3.6373442092444748,
+     "turn_texts": [
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"harbor\", \"value\": \"8\"}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"harbor\", \"delta\": 8}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"harbor\", \"delta\": 2}}\n",
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"harbor_done\", \"value\": \"1\"}}\n",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9734.03125,
+       "peak_rise_mb": 339.7634391784668,
+       "projected_low_mb": 9394.267810821533,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9626.53125,
+     "guard": null
+    }
+   ],
+   "name": "kv_uninterrupted",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 14389.859375,
+    "thermal": null,
+    "device_bytes": 268763136
+   }
+  },
+  {
+   "task": "kv-1301",
+   "family": "kv",
+   "seed": 1301,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": {
+    "point": "mid_decode",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "kv_set|harbor|8": 1,
+     "kv_incr|harbor|8": 1,
+     "kv_incr|harbor|2": 1,
+     "kv_set|harbor_done|1": 1
+    }
+   },
+   "recover_s": [
+    0.05090475082397461
+   ],
+   "episode_s": 8.88031792640686,
+   "journal_bytes": 1089,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "fault",
+      "mid_decode"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "mem_op",
+      "restore"
+     ],
+     [
+      "restore_ok",
+      null
+     ],
+     [
+      "recover_end",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5900848340243101,
+     "p0_tokens": 186,
+     "prefill_tokens": 209,
+     "prefill_s": 0.44383245916105807,
+     "decode_tokens": 23,
+     "decode_s": 0.8378880829550326,
+     "turn_texts": [
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"harbor\", \"value\": \"8\"}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9727.53125,
+       "peak_rise_mb": 339.7634391784668,
+       "projected_low_mb": 9387.767810821533,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9569.703125,
+     "guard": null
+    },
+    {
+     "load_s": 0.589157750015147,
+     "p0_tokens": 186,
+     "prefill_tokens": 72,
+     "prefill_s": 0.45188241510186344,
+     "decode_tokens": 78,
+     "decode_s": 2.8098121259827167,
+     "turn_texts": [
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"harbor\", \"delta\": 8}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"harbor\", \"delta\": 2}}\n",
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"harbor_done\", \"value\": \"1\"}}\n",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "restore",
+       "headroom_before_mb": 9729.390625,
+       "peak_rise_mb": 34.43848419189453,
+       "projected_low_mb": 9694.952140808105,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9591.640625,
+     "guard": null
+    }
+   ],
+   "name": "kv_middecode_restore",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 14907.140625,
+    "thermal": null,
+    "device_bytes": 449470464
+   }
+  },
+  {
+   "task": "kv-1301",
+   "family": "kv",
+   "seed": 1301,
+   "strategy": "B6",
+   "mode": "llm",
+   "fault": {
+    "point": "mid_decode",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "kv_set|harbor|8": 1,
+     "kv_incr|harbor|8": 1,
+     "kv_incr|harbor|2": 1,
+     "kv_set|harbor_done|1": 1
+    }
+   },
+   "recover_s": [
+    0.3424828052520752
+   ],
+   "episode_s": 9.034641981124878,
+   "journal_bytes": 1089,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "mid_decode"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.5881828749552369,
+     "p0_tokens": 186,
+     "prefill_tokens": 209,
+     "prefill_s": 0.444739373982884,
+     "decode_tokens": 23,
+     "decode_s": 0.8334388750372455,
+     "turn_texts": [
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"harbor\", \"value\": \"8\"}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9723.53125,
+       "peak_rise_mb": 339.7634391784668,
+       "projected_low_mb": 9383.767810821533,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9565.4375,
+     "guard": null
+    },
+    {
+     "load_s": 0.6246108750347048,
+     "p0_tokens": 186,
+     "prefill_tokens": 303,
+     "prefill_s": 0.7817937498912215,
+     "decode_tokens": 78,
+     "decode_s": 2.805202498100698,
+     "turn_texts": [
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"harbor\", \"delta\": 8}}\n",
+      "{\"tool\": \"kv_incr\", \"args\": {\"key\": \"harbor\", \"delta\": 2}}\n",
+      "{\"tool\": \"kv_set\", \"args\": {\"key\": \"harbor_done\", \"value\": \"1\"}}\n",
+      "{\"final\": \"done\"}"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9720.96875,
+       "peak_rise_mb": 378.1944160461426,
+       "projected_low_mb": 9342.774333953857,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9380.359375,
+     "guard": null
+    }
+   ],
+   "name": "kv_middecode_recompute",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 14758.890625,
+    "thermal": null,
+    "device_bytes": 635301888
+   }
+  },
+  {
+   "task": "file-1302",
+   "family": "file",
+   "seed": 1302,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": null,
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 1,
+   "attempt_status": [
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "fs_write|notes/birch.txt|harbor juniper": 1,
+     "fs_append|log.txt|fjord-65": 1,
+     "fs_append|log.txt|fjord-64": 1
+    }
+   },
+   "recover_s": [],
+   "episode_s": 6.263150930404663,
+   "journal_bytes": 901,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.6154171669622883,
+     "p0_tokens": 207,
+     "prefill_tokens": 258,
+     "prefill_s": 0.7038064580410719,
+     "decode_tokens": 91,
+     "decode_s": 3.300909582991153,
+     "turn_texts": [
+      "{\"tool\": \"fs_write\", \"args\": {\"path\": \"notes/birch.txt\", \"content\": \"harbor juniper\"}}\n",
+      "{\"tool\": \"fs_append\", \"args\": {\"path\": \"log.txt\", \"line\": \"fjord-65\"}}\n",
+      "{\"tool\": \"fs_append\", \"args\": {\"path\": \"log.txt\", \"line\": \"fjord-64\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9715.703125,
+       "peak_rise_mb": 340.5323486328125,
+       "projected_low_mb": 9375.170776367188,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9431.8125,
+     "guard": null
+    }
+   ],
+   "name": "file_uninterrupted",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 14767.9375,
+    "thermal": null,
+    "device_bytes": 637587456
+   }
+  },
+  {
+   "task": "file-1302",
+   "family": "file",
+   "seed": 1302,
+   "strategy": "B5",
+   "mode": "llm",
+   "fault": {
+    "point": "mid_decode",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "fs_write|notes/birch.txt|harbor juniper": 1,
+     "fs_append|log.txt|fjord-65": 1,
+     "fs_append|log.txt|fjord-64": 1
+    }
+   },
+   "recover_s": [
+    0.06056785583496094
+   ],
+   "episode_s": 8.41810917854309,
+   "journal_bytes": 901,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "fault",
+      "mid_decode"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "mem_op",
+      "restore"
+     ],
+     [
+      "restore_ok",
+      null
+     ],
+     [
+      "recover_end",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ],
+     [
+      "ckpt",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.6021603750996292,
+     "p0_tokens": 207,
+     "prefill_tokens": 224,
+     "prefill_s": 0.46882545691914856,
+     "decode_tokens": 29,
+     "decode_s": 1.0573044170159847,
+     "turn_texts": [
+      "{\"tool\": \"fs_write\", \"args\": {\"path\": \"notes/birch.txt\", \"content\": \"harbor juniper\"}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9710.765625,
+       "peak_rise_mb": 340.5323486328125,
+       "projected_low_mb": 9370.233276367188,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9664.0,
+     "guard": null
+    },
+    {
+     "load_s": 0.6251002079807222,
+     "p0_tokens": 207,
+     "prefill_tokens": 35,
+     "prefill_s": 0.2797944989288226,
+     "decode_tokens": 62,
+     "decode_s": 2.237383293104358,
+     "turn_texts": [
+      "{\"tool\": \"fs_append\", \"args\": {\"path\": \"log.txt\", \"line\": \"fjord-65\"}}\n",
+      "{\"tool\": \"fs_append\", \"args\": {\"path\": \"log.txt\", \"line\": \"fjord-64\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "restore",
+       "headroom_before_mb": 9710.671875,
+       "peak_rise_mb": 37.96973419189453,
+       "projected_low_mb": 9672.702140808105,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9594.921875,
+     "guard": null
+    }
+   ],
+   "name": "file_middecode_restore",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15098.734375,
+    "thermal": null,
+    "device_bytes": 770609152
+   }
+  },
+  {
+   "task": "file-1302",
+   "family": "file",
+   "seed": 1302,
+   "strategy": "B6",
+   "mode": "llm",
+   "fault": {
+    "point": "mid_decode",
+    "step": 1,
+    "attempt": 0,
+    "kind": "kill"
+   },
+   "server_cfg": null,
+   "sim": null,
+   "damage_before": null,
+   "n_attempts": 2,
+   "attempt_status": [
+    [
+     "killed",
+     -9
+    ],
+    [
+     "finished",
+     0
+    ]
+   ],
+   "verdict": {
+    "category": "recovered",
+    "claimed": true,
+    "overclaim": false,
+    "duplicates": 0,
+    "omissions": 0,
+    "redundant_idempotent": 0,
+    "collateral": 0,
+    "state_ok": true,
+    "recheck_ok": true,
+    "lost_work_resends": 0,
+    "lost_committed_resends": 0,
+    "orphaned": 0,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "refaults": 0,
+    "dedup_hits": 0,
+    "effect_counts": {
+     "fs_write|notes/birch.txt|harbor juniper": 1,
+     "fs_append|log.txt|fjord-65": 1,
+     "fs_append|log.txt|fjord-64": 1
+    }
+   },
+   "recover_s": [
+    0.3501429557800293
+   ],
+   "episode_s": 8.575491189956665,
+   "journal_bytes": 901,
+   "events": [
+    [
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "fault",
+      "mid_decode"
+     ]
+    ],
+    [
+     [
+      "recover_begin",
+      null
+     ],
+     [
+      "recompute",
+      null
+     ],
+     [
+      "mem_op",
+      "recompute"
+     ],
+     [
+      "recover_end",
+      null
+     ]
+    ]
+   ],
+   "llm": [
+    {
+     "load_s": 0.6232907919911668,
+     "p0_tokens": 207,
+     "prefill_tokens": 224,
+     "prefill_s": 0.4678567929659039,
+     "decode_tokens": 29,
+     "decode_s": 1.0694986670278013,
+     "turn_texts": [
+      "{\"tool\": \"fs_write\", \"args\": {\"path\": \"notes/birch.txt\", \"content\": \"harbor juniper\"}}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9713.0,
+       "peak_rise_mb": 340.5323486328125,
+       "projected_low_mb": 9372.467651367188,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9454.921875,
+     "guard": null
+    },
+    {
+     "load_s": 0.6064838750753552,
+     "p0_tokens": 207,
+     "prefill_tokens": 287,
+     "prefill_s": 0.6219534991541877,
+     "decode_tokens": 62,
+     "decode_s": 2.2376577499089763,
+     "turn_texts": [
+      "{\"tool\": \"fs_append\", \"args\": {\"path\": \"log.txt\", \"line\": \"fjord-65\"}}\n",
+      "{\"tool\": \"fs_append\", \"args\": {\"path\": \"log.txt\", \"line\": \"fjord-64\"}}\n",
+      "{\"final\": \"done\"}\n"
+     ],
+     "ops": [
+      {
+       "op": "recompute",
+       "headroom_before_mb": 9653.6875,
+       "peak_rise_mb": 408.65242767333984,
+       "projected_low_mb": 9245.03507232666,
+       "interrupt_mb": 0.0
+      }
+     ],
+     "min_headroom_mb": 9233.484375,
+     "guard": null
+    }
+   ],
+   "name": "file_middecode_recompute",
+   "safety_before": {
+    "swap_growth_mb": 0.0,
+    "headroom_mb": 15151.140625,
+    "thermal": null,
+    "device_bytes": 903233536
+   }
+  }
+ ],
+ "t0": 1798216447.583701,
+ "t1": 1798216519.316847
+}

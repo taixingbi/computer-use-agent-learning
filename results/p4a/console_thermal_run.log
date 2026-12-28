@@ -1,0 +1,106 @@
+[2026-12-21T18:15:11] RUN start {"plan": {"order": "ABBABAAB", "blocks_per_seg": 3, "units": 6, "gap_s": {"A": 10, "B": 60}, "prompt_tokens": 4096, "idle_s": 120, "cool_min_s": 120, "cool_max_
+[2026-12-21T18:15:11] COOL start {"thermal": 0}
+[2026-12-21T18:17:11] COOL end {"waited_s": 120.0106110572815, "thermal": 0, "nominal": true}
+[2026-12-21T18:17:11] IDLE0 start 
+[2026-12-21T18:19:11] IDLE0 end 
+[2026-12-21T18:19:11] GAP start {"cond": "A", "block": 0, "gap_s": 10}
+[2026-12-21T18:19:21] GAP end {"block": 0}
+[2026-12-21T18:19:21] BLOCK start {"block": 0, "seg": 0, "cond": "A", "session": "T-00A-26d409", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:20:07] BLOCK end {"block": 0}
+[2026-12-21T18:20:07] GAP start {"cond": "A", "block": 1, "gap_s": 10}
+[2026-12-21T18:20:17] GAP end {"block": 1}
+[2026-12-21T18:20:17] BLOCK start {"block": 1, "seg": 0, "cond": "A", "session": "T-01A-570288", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:21:02] BLOCK end {"block": 1}
+[2026-12-21T18:21:02] GAP start {"cond": "A", "block": 2, "gap_s": 10}
+[2026-12-21T18:21:12] GAP end {"block": 2}
+[2026-12-21T18:21:12] BLOCK start {"block": 2, "seg": 0, "cond": "A", "session": "T-02A-2c40a6", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:21:58] BLOCK end {"block": 2}
+[2026-12-21T18:21:58] GAP start {"cond": "B", "block": 3, "gap_s": 60}
+[2026-12-21T18:22:58] GAP end {"block": 3}
+[2026-12-21T18:22:58] BLOCK start {"block": 3, "seg": 1, "cond": "B", "session": "T-03B-de4224", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:23:44] BLOCK end {"block": 3}
+[2026-12-21T18:23:44] GAP start {"cond": "B", "block": 4, "gap_s": 60}
+[2026-12-21T18:24:44] GAP end {"block": 4}
+[2026-12-21T18:24:44] BLOCK start {"block": 4, "seg": 1, "cond": "B", "session": "T-04B-b46fe8", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:25:29] BLOCK end {"block": 4}
+[2026-12-21T18:25:29] GAP start {"cond": "B", "block": 5, "gap_s": 60}
+[2026-12-21T18:26:29] GAP end {"block": 5}
+[2026-12-21T18:26:29] BLOCK start {"block": 5, "seg": 1, "cond": "B", "session": "T-05B-15ccbb", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:27:15] BLOCK end {"block": 5}
+[2026-12-21T18:27:15] GAP start {"cond": "B", "block": 6, "gap_s": 60}
+[2026-12-21T18:28:15] GAP end {"block": 6}
+[2026-12-21T18:28:15] BLOCK start {"block": 6, "seg": 2, "cond": "B", "session": "T-06B-af0d66", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:29:00] BLOCK end {"block": 6}
+[2026-12-21T18:29:00] GAP start {"cond": "B", "block": 7, "gap_s": 60}
+[2026-12-21T18:30:00] GAP end {"block": 7}
+[2026-12-21T18:30:00] BLOCK start {"block": 7, "seg": 2, "cond": "B", "session": "T-07B-2ead16", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:30:46] BLOCK end {"block": 7}
+[2026-12-21T18:30:46] GAP start {"cond": "B", "block": 8, "gap_s": 60}
+[2026-12-21T18:31:46] GAP end {"block": 8}
+[2026-12-21T18:31:46] BLOCK start {"block": 8, "seg": 2, "cond": "B", "session": "T-08B-aa4d55", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:32:32] BLOCK end {"block": 8}
+[2026-12-21T18:32:32] GAP start {"cond": "A", "block": 9, "gap_s": 10}
+[2026-12-21T18:32:42] GAP end {"block": 9}
+[2026-12-21T18:32:42] BLOCK start {"block": 9, "seg": 3, "cond": "A", "session": "T-09A-b4ae44", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:33:27] BLOCK end {"block": 9}
+[2026-12-21T18:33:27] GAP start {"cond": "A", "block": 10, "gap_s": 10}
+[2026-12-21T18:33:37] GAP end {"block": 10}
+[2026-12-21T18:33:37] BLOCK start {"block": 10, "seg": 3, "cond": "A", "session": "T-10A-09baa6", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:34:23] BLOCK end {"block": 10}
+[2026-12-21T18:34:23] GAP start {"cond": "A", "block": 11, "gap_s": 10}
+[2026-12-21T18:34:33] GAP end {"block": 11}
+[2026-12-21T18:34:33] BLOCK start {"block": 11, "seg": 3, "cond": "A", "session": "T-11A-10f905", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:35:19] BLOCK end {"block": 11}
+[2026-12-21T18:35:19] GAP start {"cond": "B", "block": 12, "gap_s": 60}
+[2026-12-21T18:36:19] GAP end {"block": 12}
+[2026-12-21T18:36:19] BLOCK start {"block": 12, "seg": 4, "cond": "B", "session": "T-12B-f1e9a0", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:37:05] BLOCK end {"block": 12}
+[2026-12-21T18:37:05] GAP start {"cond": "B", "block": 13, "gap_s": 60}
+[2026-12-21T18:38:05] GAP end {"block": 13}
+[2026-12-21T18:38:05] BLOCK start {"block": 13, "seg": 4, "cond": "B", "session": "T-13B-0624c1", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:38:51] BLOCK end {"block": 13}
+[2026-12-21T18:38:51] GAP start {"cond": "B", "block": 14, "gap_s": 60}
+[2026-12-21T18:39:51] GAP end {"block": 14}
+[2026-12-21T18:39:51] BLOCK start {"block": 14, "seg": 4, "cond": "B", "session": "T-14B-2e39a6", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:40:36] BLOCK end {"block": 14}
+[2026-12-21T18:40:36] GAP start {"cond": "A", "block": 15, "gap_s": 10}
+[2026-12-21T18:40:46] GAP end {"block": 15}
+[2026-12-21T18:40:46] BLOCK start {"block": 15, "seg": 5, "cond": "A", "session": "T-15A-7202d7", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:41:32] BLOCK end {"block": 15}
+[2026-12-21T18:41:32] GAP start {"cond": "A", "block": 16, "gap_s": 10}
+[2026-12-21T18:41:42] GAP end {"block": 16}
+[2026-12-21T18:41:42] BLOCK start {"block": 16, "seg": 5, "cond": "A", "session": "T-16A-67c0a6", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:42:28] BLOCK end {"block": 16}
+[2026-12-21T18:42:28] GAP start {"cond": "A", "block": 17, "gap_s": 10}
+[2026-12-21T18:42:38] GAP end {"block": 17}
+[2026-12-21T18:42:38] BLOCK start {"block": 17, "seg": 5, "cond": "A", "session": "T-17A-ee0ea9", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:43:24] BLOCK end {"block": 17}
+[2026-12-21T18:43:24] GAP start {"cond": "A", "block": 18, "gap_s": 10}
+[2026-12-21T18:43:34] GAP end {"block": 18}
+[2026-12-21T18:43:34] BLOCK start {"block": 18, "seg": 6, "cond": "A", "session": "T-18A-8309d4", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:44:23] BLOCK end {"block": 18}
+[2026-12-21T18:44:23] GAP start {"cond": "A", "block": 19, "gap_s": 10}
+[2026-12-21T18:44:33] GAP end {"block": 19}
+[2026-12-21T18:44:33] BLOCK start {"block": 19, "seg": 6, "cond": "A", "session": "T-19A-526259", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:45:22] BLOCK end {"block": 19}
+[2026-12-21T18:45:22] GAP start {"cond": "A", "block": 20, "gap_s": 10}
+[2026-12-21T18:45:32] GAP end {"block": 20}
+[2026-12-21T18:45:32] BLOCK start {"block": 20, "seg": 6, "cond": "A", "session": "T-20A-b91ee4", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:46:21] BLOCK end {"block": 20}
+[2026-12-21T18:46:21] GAP start {"cond": "B", "block": 21, "gap_s": 60}
+[2026-12-21T18:47:21] GAP end {"block": 21}
+[2026-12-21T18:47:21] BLOCK start {"block": 21, "seg": 7, "cond": "B", "session": "T-21B-10cac9", "thermal": 1, "display_asleep": false}
+[2026-12-21T18:48:07] BLOCK end {"block": 21}
+[2026-12-21T18:48:07] GAP start {"cond": "B", "block": 22, "gap_s": 60}
+[2026-12-21T18:49:07] GAP end {"block": 22}
+[2026-12-21T18:49:07] BLOCK start {"block": 22, "seg": 7, "cond": "B", "session": "T-22B-e897ef", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:49:53] BLOCK end {"block": 22}
+[2026-12-21T18:49:53] GAP start {"cond": "B", "block": 23, "gap_s": 60}
+[2026-12-21T18:50:53] GAP end {"block": 23}
+[2026-12-21T18:50:53] BLOCK start {"block": 23, "seg": 7, "cond": "B", "session": "T-23B-1f8b2f", "thermal": 0, "display_asleep": false}
+[2026-12-21T18:51:39] BLOCK end {"block": 23}
+[2026-12-21T18:51:39] IDLE1 start 
+[2026-12-21T18:53:39] IDLE1 end 
+[2026-12-21T18:53:39] RUN_OK start {"cool_start_nominal": true}
+aligned 288 / 288
+[2026-12-21T18:53:39] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

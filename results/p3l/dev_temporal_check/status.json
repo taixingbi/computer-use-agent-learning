@@ -1,0 +1,94 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-19T14:17:59",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.057924270629883,
+   "llm_pid": 85106,
+   "t_loaded": 1797707875.638121,
+   "mem_after_load": {
+    "t": 1797707875.638125,
+    "pressure": 1,
+    "free_mb": 320.484375,
+    "active_mb": 10814.65625,
+    "inactive_mb": 6408.15625,
+    "speculative_mb": 255.875,
+    "wired_mb": 2531.96875,
+    "purgeable_mb": 13.1875,
+    "compressed_mb": 3653.53125,
+    "compressed_stored_mb": 9542.578125,
+    "file_backed_mb": 5675.359375,
+    "anonymous_mb": 11803.328125,
+    "pageins": 44116126,
+    "pageouts": 6254198,
+    "swapins": 358321,
+    "swapouts": 513730,
+    "compressions": 44850269,
+    "decompressions": 37345015,
+    "available_mb": 6728.640625,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 937.875,
+    "llm_footprint_mb": 7965.405662536621,
+    "llm_resident_mb": 5264.390625,
+    "llm_lifetime_max_footprint_mb": 7995.517669677734,
+    "llm_disk_read_mb": 6609.58984375,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-19T14:17:59",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-19T14:18:36",
+   "event": "session_done",
+   "user": "tmp-00",
+   "strategy": "gen_only"
+  },
+  {
+   "time": "2026-12-19T14:19:15",
+   "event": "session_done",
+   "user": "tmp-00",
+   "strategy": "meta"
+  },
+  {
+   "time": "2026-12-19T14:19:55",
+   "event": "session_done",
+   "user": "tmp-00",
+   "strategy": "resolver"
+  },
+  {
+   "time": "2026-12-19T14:20:34",
+   "event": "session_done",
+   "user": "tmp-01",
+   "strategy": "meta"
+  },
+  {
+   "time": "2026-12-19T14:21:11",
+   "event": "session_done",
+   "user": "tmp-01",
+   "strategy": "resolver"
+  },
+  {
+   "time": "2026-12-19T14:21:52",
+   "event": "session_done",
+   "user": "tmp-01",
+   "strategy": "gen_only"
+  },
+  {
+   "time": "2026-12-19T14:21:56",
+   "event": "done"
+  }
+ ]
+}

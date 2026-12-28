@@ -1,0 +1,143 @@
+{
+ "tag": "thermal_smoke",
+ "n_rows": 8,
+ "exclusions": {
+  "n_probes": 4,
+  "after_errors": 4,
+  "after_alignment": 4,
+  "after_cached_ge_256": 4,
+  "display_or_power_flagged": 0,
+  "primary_set": 4,
+  "run_valid": true,
+  "cached_probe_examples": []
+ },
+ "stopped": [],
+ "completed": true,
+ "cool_start": [
+  {
+   "t": 1797894806.611546,
+   "time": "2026-12-21T18:13:26",
+   "phase": "COOL",
+   "kind": "start",
+   "thermal": 0
+  },
+  {
+   "t": 1797894811.612211,
+   "time": "2026-12-21T18:13:31",
+   "phase": "COOL",
+   "kind": "end",
+   "waited_s": 5.000632047653198,
+   "thermal": 0,
+   "nominal": true
+  }
+ ],
+ "n_blocks": 2,
+ "Q2b_gap_recovery": {
+  "G_B_vs_A": null,
+  "ci95": null,
+  "decision": "insufficient data",
+  "recovery_gm_A": null,
+  "recovery_gm_B": 1.0012440008855699,
+  "n_A": 0,
+  "n_B": 1
+ },
+ "Q3_first_of_block": {
+  "F_both": 1.026338971453102,
+  "ci95": [
+   1.0244936999304883,
+   1.028187566594975
+  ],
+  "decision": "absent",
+  "n_blocks": 2,
+  "F_A": 1.028187566594975,
+  "ci95_A": null,
+  "F_B": 1.0244936999304883,
+  "ci95_B": null,
+  "F_switch_blocks": 1.0244936999304883,
+  "F_same_cond_blocks": 1.028187566594975,
+  "F_by_segment": {
+   "0": 1.028187566594975,
+   "1": 1.0244936999304883
+  }
+ },
+ "by_thermal_state": {
+  "0": {
+   "n": 2,
+   "gm_pk": 0.5154523911325243
+  }
+ },
+ "thermal_transitions": [
+  {
+   "min_since_first_request": -0.2210022489229838,
+   "state": 0
+  }
+ ],
+ "streams": {
+  "ttft_stream_s": null,
+  "e2e_s": null,
+  "tpot_s": null
+ },
+ "by_condition": {
+  "A": {
+   "n_probe": 2,
+   "gm_pk": 0.5223417852620623,
+   "gpu_util_mean": 96.55555555555554,
+   "llm_fp_mean": 9055.988844977484,
+   "gpu_alloc_mean": 9764.158854166668,
+   "avail_min_p50": 4918.078125,
+   "pageins_p50": 121.0
+  },
+  "B": {
+   "n_probe": 2,
+   "gm_pk": 0.5220512838431814,
+   "gpu_util_mean": 93.77222222222221,
+   "llm_fp_mean": 9076.933283276028,
+   "gpu_alloc_mean": 9786.426996527778,
+   "avail_min_p50": 4936.2890625,
+   "pageins_p50": 35.5
+  }
+ },
+ "by_5min": {
+  "0": {
+   "n": 2,
+   "gm_pk": 0.5154523911325243,
+   "conds": "AB",
+   "thermal_fair_frac": 0.0,
+   "llm_fp_mean": 9116.828423817953,
+   "gpu_alloc_mean": 9824.247395833332,
+   "avail_min_mean": 4928.765625
+  }
+ },
+ "cache": {
+  "n_aligned": 8,
+  "rt_cached_max": 0,
+  "n_rt_cached_gt0": 0,
+  "p2g_exact": 1.0
+ },
+ "validity": {
+  "display_asleep_samples": 0,
+  "n_samples": 216,
+  "pressure_max": 1,
+  "swap_growth_mb": 0.0,
+  "power_sources": [
+   "AC Power"
+  ],
+  "errors": 0,
+  "skipped": 0,
+  "retries": 0,
+  "bg_footprint_mb_mean": 8366.659659274788,
+  "bg_n_readable_mean": 441.9441860465116
+ },
+ "idle_baseline": {
+  "IDLE0": {
+   "gpu_util_mean": 3.3,
+   "thermal_max": 0,
+   "n": 20
+  },
+  "IDLE1": {
+   "gpu_util_mean": 3.9,
+   "thermal_max": 0,
+   "n": 20
+  }
+ }
+}

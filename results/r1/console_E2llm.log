@@ -1,0 +1,36 @@
+11:37:41 mid_prefill_B5 B5 [('killed', -9), ('finished', 0)] recovered dup=0 om=0 9s
+11:37:50 ckpt_write_B5 B5 [('pressure_stop', 75), ('finished', 0)] recovered dup=0 om=0 9s
+11:38:01 restore_B5 B5 [('killed', -9), ('pressure_stop', 75), ('finished', 0)] recovered dup=0 om=0 11s
+11:38:12 damaged_B2u B2u [('killed', -9), ('finished', 0)] not_completed dup=0 om=1 11s
+11:38:21 damaged_B2 B2 [('killed', -9), ('finished', 0)] completed_with_duplicate dup=1 om=0 10s
+11:38:39 refault_cal_B6 B6 [('killed', -9), ('finished', 0)] recovered dup=0 om=0 18s
+11:38:54 refault_cal_B5 B5 [('killed', -9), ('finished', 0)] recovered dup=0 om=0 14s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/src/adaptive_memory/runtime/mem_workload.py", line 283, in <module>
+    _child(json.loads(sys.argv[2]), int(sys.argv[3]))
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/src/adaptive_memory/runtime/mem_workload.py", line 44, in _child
+    from adaptive_memory.runtime import resource_monitor as R
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/src/adaptive_memory/runtime/resource_monitor.py", line 29, in <module>
+    import psutil
+ModuleNotFoundError: No module named 'psutil'
+Traceback (most recent call last):
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/r1/r1_run.py", line 460, in <module>
+    main()
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/r1/r1_run.py", line 454, in main
+    r = fn(a.out) if fn else plan_llm(a.out, a.plan)
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/r1/r1_run.py", line 439, in plan_llm
+    llm_ep(res, safety, f"refault_real_{s}", tl, s, fault=kill("post_durable", 1), between=between,
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/r1/r1_run.py", line 363, in llm_ep
+    r = episode(task, strategy, os.path.join(RUNS, results["plan"], name), mode="llm", **kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/r1/driver.py", line 64, in episode
+    between(att, c)
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/r1/r1_run.py", line 437, in between
+    wl.start(); wl.set_target(cot, wait_s=60)
+    ^^^^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/src/adaptive_memory/runtime/mem_workload.py", line 193, in start
+    raise RuntimeError("allocator did not start")
+RuntimeError: allocator did not start

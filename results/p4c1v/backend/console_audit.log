@@ -1,0 +1,57 @@
+{
+ "binary": "LM Studio llama.cpp engine extension llama-server",
+ "version": [
+  "version: 1.1.1-dev (build 1, commit 0980447)",
+  "built with AppleClang 17.0.0.17000013 for Darwin arm64"
+ ],
+ "manifest_version": "2.87.0",
+ "flags_in_help": {
+  "--slot-save-path": true,
+  "--cache-ram": true,
+  "--cache-idle-slots": true,
+  "--kv-unified-per-slot": true,
+  "--slots": true,
+  "--parallel": true,
+  "--ctx-size": true,
+  "--cache-reuse": true,
+  "--swa-full": true,
+  "--ctx-checkpoints": true,
+  "--kv-offload": true,
+  "--cache-type-k": true
+ },
+ "probe": {
+  "slots_n": 2,
+  "slot_fields": [
+   "id",
+   "is_processing",
+   "n_ctx",
+   "speculative"
+  ],
+  "props_fields": [
+   "bos_token",
+   "build_info",
+   "chat_template",
+   "chat_template_caps",
+   "cors_proxy_enabled",
+   "default_generation_settings",
+   "endpoint_metrics",
+   "endpoint_props",
+   "endpoint_slots",
+   "eos_token",
+   "is_sleeping",
+   "media_marker",
+   "modalities",
+   "model_alias",
+   "model_ftype",
+   "model_path",
+   "total_slots",
+   "ui",
+   "ui_settings"
+  ],
+  "n_ctx_per_slot": 8192,
+  "erase_resp_fields": [
+   "id_slot",
+   "n_erased"
+  ]
+ }
+}

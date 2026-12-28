@@ -1,0 +1,142 @@
+[2026-12-22T11:45:06] RUN start {"mode": "p4bv_drift", "session": 2, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "
+[2026-12-22T11:45:06] COOL start {"thermal": 0}
+[2026-12-22T11:47:06] COOL end {"waited_s": 120.00963926315308, "thermal": 0, "nominal": true}
+[2026-12-22T11:48:17] COOL_BASELINE start {"pk": 0.5269336995168975, "pks": [0.5201530892674516, 0.5281776829236527, 0.5269336995168975]}
+[2026-12-22T11:48:17] IDLE0 start 
+[2026-12-22T11:50:17] IDLE0 end 
+[2026-12-22T11:50:17] RESET start 
+[2026-12-22T11:50:34] RESET end {"unload": {"rc": 0, "wall_s": 0.6856248378753662}, "load": {"rc": 0, "wall_s": 5.7562642097473145}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey"
+[2026-12-22T11:50:34] GAP start {"block": 0}
+[2026-12-22T11:51:34] GAP end 
+[2026-12-22T11:51:34] CYCLE start {"cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 1, "mode": "drift", "sentinel_cond": "ON", "hist": "LIGHT"}
+[2026-12-22T11:51:34] BLOCK start {"block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 1, "mode": "drift", "s
+[2026-12-22T11:52:23] SENTINEL start {"block": 0, "pk": 0.5212941668109923, "ratio": 0.9892974529602573, "flag": false, "pos": "end"}
+[2026-12-22T11:52:23] BLOCK end {"block": 0}
+[2026-12-22T11:52:23] GAP start {"block": 1}
+[2026-12-22T11:53:23] GAP end 
+[2026-12-22T11:53:23] BLOCK start {"block": 1, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 1, "mode": "drift", "s
+[2026-12-22T11:53:41] SENTINEL start {"block": 1, "pk": 0.5227770326977096, "ratio": 0.9921115942612917, "flag": false, "pos": "end"}
+[2026-12-22T11:53:41] BLOCK end {"block": 1}
+[2026-12-22T11:53:44] VERIFY start {"cell": "D-LIGHT", "rep": 1, "n_rows": 41, "aligned": 41, "verified": true}
+[2026-12-22T11:53:44] GAP start {"block": 2}
+[2026-12-22T11:54:44] GAP end 
+[2026-12-22T11:54:44] CYCLE start {"cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 2, "mode": "drift", "sentinel_cond": "ON", "hist": "THRASH"}
+[2026-12-22T11:54:44] BLOCK start {"block": 2, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 2, "mode": "drift", "
+[2026-12-22T11:55:37] SENTINEL start {"block": 2, "pk": 0.5332427438939127, "ratio": 1.0119731275164208, "flag": false, "pos": "end"}
+[2026-12-22T11:55:37] BLOCK end {"block": 2}
+[2026-12-22T11:55:37] GAP start {"block": 3}
+[2026-12-22T11:56:37] GAP end 
+[2026-12-22T11:56:37] BLOCK start {"block": 3, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 2, "mode": "drift", "
+[2026-12-22T11:56:55] SENTINEL start {"block": 3, "pk": 0.5262523980970245, "ratio": 0.9987070452686977, "flag": false, "pos": "end"}
+[2026-12-22T11:56:55] BLOCK end {"block": 3}
+[2026-12-22T11:56:58] VERIFY start {"cell": "D-THRASH", "rep": 2, "n_rows": 20, "aligned": 20, "verified": true}
+[2026-12-22T11:56:58] GAP start {"block": 4}
+[2026-12-22T11:57:58] GAP end 
+[2026-12-22T11:57:58] CYCLE start {"cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 3, "mode": "drift", "sentinel_cond": "ON", "hist": "IDLE"}
+[2026-12-22T11:57:58] HIST_IDLE start 
+[2026-12-22T11:58:43] HIST_IDLE end 
+[2026-12-22T11:58:43] GAP start {"block": 4}
+[2026-12-22T11:59:43] GAP end 
+[2026-12-22T11:59:43] BLOCK start {"block": 4, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 3, "mode": "drift", "se
+[2026-12-22T12:00:00] SENTINEL start {"block": 4, "pk": 0.5224602233913795, "ratio": 0.9915103624429045, "flag": false, "pos": "end"}
+[2026-12-22T12:00:00] BLOCK end {"block": 4}
+[2026-12-22T12:00:03] VERIFY start {"cell": "D-IDLE", "rep": 3, "n_rows": 9, "aligned": 9, "verified": true}
+[2026-12-22T12:00:03] GAP start {"block": 5}
+[2026-12-22T12:01:03] GAP end 
+[2026-12-22T12:01:03] CYCLE start {"cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 4, "mode": "drift", "sentinel_cond": "ON", "hist": "IDLE"}
+[2026-12-22T12:01:03] HIST_IDLE start 
+[2026-12-22T12:01:48] HIST_IDLE end 
+[2026-12-22T12:01:48] GAP start {"block": 5}
+[2026-12-22T12:02:48] GAP end 
+[2026-12-22T12:02:48] BLOCK start {"block": 5, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 4, "mode": "drift", "se
+[2026-12-22T12:03:05] SENTINEL start {"block": 5, "pk": 0.5224830283011059, "ratio": 0.9915536409611455, "flag": false, "pos": "end"}
+[2026-12-22T12:03:05] BLOCK end {"block": 5}
+[2026-12-22T12:03:08] VERIFY start {"cell": "D-IDLE", "rep": 4, "n_rows": 9, "aligned": 9, "verified": true}
+[2026-12-22T12:03:08] GAP start {"block": 6}
+[2026-12-22T12:04:08] GAP end 
+[2026-12-22T12:04:08] CYCLE start {"cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 5, "mode": "drift", "sentinel_cond": "ON", "hist": "THRASH"}
+[2026-12-22T12:04:08] BLOCK start {"block": 6, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 5, "mode": "drift", "
+[2026-12-22T12:05:00] SENTINEL start {"block": 6, "pk": 0.5287716868219943, "ratio": 1.0034880807714175, "flag": false, "pos": "end"}
+[2026-12-22T12:05:00] BLOCK end {"block": 6}
+[2026-12-22T12:05:00] GAP start {"block": 7}
+[2026-12-22T12:06:00] GAP end 
+[2026-12-22T12:06:00] BLOCK start {"block": 7, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 5, "mode": "drift", "
+[2026-12-22T12:06:19] SENTINEL start {"block": 7, "pk": 0.5164384956062749, "ratio": 0.9800824962984056, "flag": false, "pos": "end"}
+[2026-12-22T12:06:19] BLOCK end {"block": 7}
+[2026-12-22T12:06:22] VERIFY start {"cell": "D-THRASH", "rep": 5, "n_rows": 20, "aligned": 20, "verified": true}
+[2026-12-22T12:06:22] GAP start {"block": 8}
+[2026-12-22T12:07:22] GAP end 
+[2026-12-22T12:07:22] CYCLE start {"cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 6, "mode": "drift", "sentinel_cond": "ON", "hist": "LIGHT"}
+[2026-12-22T12:07:22] BLOCK start {"block": 8, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 6, "mode": "drift", "s
+[2026-12-22T12:08:11] SENTINEL start {"block": 8, "pk": 0.525383455110941, "ratio": 0.9970579896344116, "flag": false, "pos": "end"}
+[2026-12-22T12:08:11] BLOCK end {"block": 8}
+[2026-12-22T12:08:11] GAP start {"block": 9}
+[2026-12-22T12:09:11] GAP end 
+[2026-12-22T12:09:11] BLOCK start {"block": 9, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 6, "mode": "drift", "s
+[2026-12-22T12:09:28] SENTINEL start {"block": 9, "pk": 0.5233664024144229, "ratio": 0.993230083584054, "flag": false, "pos": "end"}
+[2026-12-22T12:09:28] BLOCK end {"block": 9}
+[2026-12-22T12:09:31] VERIFY start {"cell": "D-LIGHT", "rep": 6, "n_rows": 41, "aligned": 41, "verified": true}
+[2026-12-22T12:09:31] GAP start {"block": 10}
+[2026-12-22T12:10:32] GAP end 
+[2026-12-22T12:10:32] CYCLE start {"cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 7, "mode": "drift", "sentinel_cond": "ON", "hist": "THRASH"}
+[2026-12-22T12:10:32] BLOCK start {"block": 10, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 7, "mode": "drift", 
+[2026-12-22T12:11:24] SENTINEL start {"block": 10, "pk": 0.5350771951261998, "ratio": 1.0154544976280098, "flag": false, "pos": "end"}
+[2026-12-22T12:11:24] BLOCK end {"block": 10}
+[2026-12-22T12:11:24] GAP start {"block": 11}
+[2026-12-22T12:12:24] GAP end 
+[2026-12-22T12:12:24] BLOCK start {"block": 11, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-THRASH", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 7, "mode": "drift", 
+[2026-12-22T12:12:42] SENTINEL start {"block": 11, "pk": 0.5274838414724643, "ratio": 1.0010440439775843, "flag": false, "pos": "end"}
+[2026-12-22T12:12:42] BLOCK end {"block": 11}
+[2026-12-22T12:12:46] VERIFY start {"cell": "D-THRASH", "rep": 7, "n_rows": 20, "aligned": 20, "verified": true}
+[2026-12-22T12:12:46] GAP start {"block": 12}
+[2026-12-22T12:13:46] GAP end 
+[2026-12-22T12:13:46] CYCLE start {"cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 8, "mode": "drift", "sentinel_cond": "ON", "hist": "LIGHT"}
+[2026-12-22T12:13:46] BLOCK start {"block": 12, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 8, "mode": "drift", "
+[2026-12-22T12:14:35] SENTINEL start {"block": 12, "pk": 0.5247431502268627, "ratio": 0.9958428369792193, "flag": false, "pos": "end"}
+[2026-12-22T12:14:35] BLOCK end {"block": 12}
+[2026-12-22T12:14:35] GAP start {"block": 13}
+[2026-12-22T12:15:35] GAP end 
+[2026-12-22T12:15:35] BLOCK start {"block": 13, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 8, "mode": "drift", "
+[2026-12-22T12:15:52] SENTINEL start {"block": 13, "pk": 0.5230309551286443, "ratio": 0.9925934811308684, "flag": false, "pos": "end"}
+[2026-12-22T12:15:52] BLOCK end {"block": 13}
+[2026-12-22T12:15:55] VERIFY start {"cell": "D-LIGHT", "rep": 8, "n_rows": 41, "aligned": 41, "verified": true}
+[2026-12-22T12:15:55] GAP start {"block": 14}
+[2026-12-22T12:16:55] GAP end 
+[2026-12-22T12:16:55] CYCLE start {"cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 9, "mode": "drift", "sentinel_cond": "ON", "hist": "IDLE"}
+[2026-12-22T12:16:55] HIST_IDLE start 
+[2026-12-22T12:17:40] HIST_IDLE end 
+[2026-12-22T12:17:40] GAP start {"block": 14}
+[2026-12-22T12:18:40] GAP end 
+[2026-12-22T12:18:40] BLOCK start {"block": 14, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 9, "mode": "drift", "s
+[2026-12-22T12:18:57] SENTINEL start {"block": 14, "pk": 0.5169081097332443, "ratio": 0.9809737168208357, "flag": false, "pos": "end"}
+[2026-12-22T12:18:57] BLOCK end {"block": 14}
+[2026-12-22T12:19:01] VERIFY start {"cell": "D-IDLE", "rep": 9, "n_rows": 9, "aligned": 9, "verified": true}
+[2026-12-22T12:19:01] GAP start {"block": 15}
+[2026-12-22T12:20:01] GAP end 
+[2026-12-22T12:20:01] CYCLE start {"cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 10, "mode": "drift", "sentinel_cond": "ON", "hist": "IDLE"}
+[2026-12-22T12:20:01] HIST_IDLE start 
+[2026-12-22T12:20:46] HIST_IDLE end 
+[2026-12-22T12:20:46] GAP start {"block": 15}
+[2026-12-22T12:21:46] GAP end 
+[2026-12-22T12:21:46] BLOCK start {"block": 15, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-IDLE", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 10, "mode": "drift", "
+[2026-12-22T12:22:02] SENTINEL start {"block": 15, "pk": 0.5250947360835243, "ratio": 0.9965100667597097, "flag": false, "pos": "end"}
+[2026-12-22T12:22:02] BLOCK end {"block": 15}
+[2026-12-22T12:22:06] VERIFY start {"cell": "D-IDLE", "rep": 10, "n_rows": 9, "aligned": 9, "verified": true}
+[2026-12-22T12:22:06] GAP start {"block": 16}
+[2026-12-22T12:23:06] GAP end 
+[2026-12-22T12:23:06] CYCLE start {"cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 11, "mode": "drift", "sentinel_cond": "ON", "hist": "LIGHT"}
+[2026-12-22T12:23:06] BLOCK start {"block": 16, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 11, "mode": "drift", 
+[2026-12-22T12:23:55] SENTINEL start {"block": 16, "pk": 0.513751686880047, "ratio": 0.9749835460344708, "flag": false, "pos": "end"}
+[2026-12-22T12:23:55] BLOCK end {"block": 16}
+[2026-12-22T12:23:55] GAP start {"block": 17}
+[2026-12-22T12:24:55] GAP end 
+[2026-12-22T12:24:55] BLOCK start {"block": 17, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "D-LIGHT", "L": 4096, "N": 1, "pattern": "DRIFT", "rep": 11, "mode": "drift", 
+[2026-12-22T12:25:12] SENTINEL start {"block": 17, "pk": 0.5268671141551217, "ratio": 0.9998736361674403, "flag": false, "pos": "end"}
+[2026-12-22T12:25:12] BLOCK end {"block": 17}
+[2026-12-22T12:25:16] VERIFY start {"cell": "D-LIGHT", "rep": 11, "n_rows": 41, "aligned": 41, "verified": true}
+[2026-12-22T12:25:16] GAP start {"block": 18}
+[2026-12-22T12:26:16] GAP end 
+[2026-12-22T12:26:16] STOP_CYCLES start {"reason": "42 min limit", "done": 11}
+[2026-12-22T12:26:16] RUN_OK start 
+aligned 266 / 266
+[2026-12-22T12:26:17] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

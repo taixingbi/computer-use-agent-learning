@@ -1,0 +1,9 @@
+{
+ "k": 10,
+ "r": 5,
+ "tie_eps": 0.0,
+ "history_reserve": 1600,
+ "drift": true,
+ "chosen": "a priori, before the dev run (not tuned on dev): k = 10 as in P3-A retrieved; r = 5 as the evidence requirement and the hybrid/stable query set; no tie preference; drift scaling of uncached work on (capacity-run finding); lookahead on (added after the dev run, which showed the per-turn minimiser never builds a reusable working set; checked once on dev personas: results/p3c/dev_v2)",
+ "lookahead": true
+}

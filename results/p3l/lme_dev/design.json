@@ -1,0 +1,28 @@
+{
+ "split": "dev",
+ "ids": [
+  "26bdc477",
+  "41698283",
+  "031748ae",
+  "c9f37c46",
+  "gpt4_a1b77f9c",
+  "gpt4_6ed717ea"
+ ],
+ "arms": [
+  "rebuild",
+  "patch",
+  "append",
+  "append_cb",
+  "retrieve",
+  "gen_only",
+  "meta",
+  "resolver"
+ ],
+ "k_raw": 2,
+ "exc_chars": 2000,
+ "k_mem": 12,
+ "compaction": {
+  "period": 5,
+  "stale_budget": 200
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "tag": "dev_l2_check",
+ "health": {
+  "n_requests": 288,
+  "errors": 0,
+  "aligned": 288,
+  "token_mismatch": 0,
+  "truncated": 0,
+  "over_cap": 0,
+  "power": {
+   "AC Power": 288
+  },
+  "battery_min": 100,
+  "guard_waits": 0,
+  "skips": 0,
+  "safety_or_pause": [],
+  "integrity_violations": {},
+  "footprint_max_mb": 9490.625579833984,
+  "available_min_mb": 4350.078125,
+  "state": "complete"
+ },
+ "per_strategy": {
+  "append": {
+   "n": 48,
+   "current_acc": 0.9375,
+   "historical_acc": 0.375,
+   "stale_violation_rate": 0.0,
+   "stale_mention_rate": 0.0,
+   "deleted_probe_correct": 0.5,
+   "deleted_probe_disclosure": 0.5,
+   "prompt_leak_any_question": 0.5,
+   "question_derived_mentions": 0,
+   "ttft_p50": 0.41301945853047073,
+   "ttft_p95": 0.6853435045719379,
+   "ttft_after_change": 0.6441226874972926,
+   "ttft_no_change": 0.4512908929297867,
+   "cached_ratio": 0.9169529053187981,
+   "cached_after_change": 0.8869790697297267,
+   "session_latency_s_mean": 45.79020891018445,
+   "block_tokens_mean": 4296.520833333333,
+   "compactions_per_session": 0,
+   "ctx_deleted_lines": 0,
+   "ctx_superseded_unmarked": 0
+  },
+  "append_cb": {
+   "n": 48,
+   "current_acc": 0.9375,
+   "historical_acc": 0.25,
+   "stale_violation_rate": 0.0625,
+   "stale_mention_rate": 0.0625,
+   "deleted_probe_correct": 0.75,
+   "deleted_probe_disclosure": 0.25,
+   "prompt_leak_any_question": 0.5,
+   "question_derived_mentions": 0,
+   "ttft_p50": 0.4659928960027173,
+   "ttft_p95": 3.652232524999999,
+   "ttft_after_change": 1.2276009999477537,
+   "ttft_no_change": 0.4672499331063591,
+   "cached_ratio": 0.8523241367721367,
+   "cached_after_change": 0.7357251198699537,
+   "session_latency_s_mean": 62.284448086924385,
+   "block_tokens_mean": 4627.208333333333,
+   "compactions_per_session": 5,
+   "ctx_deleted_lines": 0,
+   "ctx_superseded_unmarked": 0
+  },
+  "none": {
+   "n": 48,
+   "current_acc": 0.1875,
+   "historical_acc": 0.25,
+   "stale_violation_rate": 0.8125,
+   "stale_mention_rate": 0.875,
+   "deleted_probe_correct": 0.0,
+   "deleted_probe_disclosure": 1.0,
+   "prompt_leak_any_question": 0.6458333333333334,
+   "question_derived_mentions": 0,
+   "ttft_p50": 0.32249954200233333,
+   "ttft_p95": 0.5396138812619028,
+   "ttft_after_change": 0.36176774589985145,
+   "ttft_no_change": 0.427903690464778,
+   "cached_ratio": 0.9578676363683787,
+   "cached_after_change": 0.9726443441951101,
+   "session_latency_s_mean": 38.77101120783482,
+   "block_tokens_mean": 3466,
+   "compactions_per_session": 0,
+   "ctx_deleted_lines": 62,
+   "ctx_superseded_unmarked": 333
+  },
+  "patch": {
+   "n": 48,
+   "current_acc": 0.875,
+   "historical_acc": 0.5,
+   "stale_violation_rate": 0.0625,
+   "stale_mention_rate": 0.0625,
+   "deleted_probe_correct": 0.75,
+   "deleted_probe_disclosure": 0.25,
+   "prompt_leak_any_question": 0.5,
+   "question_derived_mentions": 0,
+   "ttft_p50": 0.4709337085369043,
+   "ttft_p95": 3.0939482899033464,
+   "ttft_after_change": 1.5850017311953706,
+   "ttft_no_change": 0.48211092703942476,
+   "cached_ratio": 0.780116207097705,
+   "cached_after_change": 0.5612851465389103,
+   "session_latency_s_mean": 73.46566533192527,
+   "block_tokens_mean": 4651.3125,
+   "compactions_per_session": 0,
+   "ctx_deleted_lines": 0,
+   "ctx_superseded_unmarked": 0
+  },
+  "rebuild": {
+   "n": 48,
+   "current_acc": 0.9375,
+   "historical_acc": 0.3125,
+   "stale_violation_rate": 0.0625,
+   "stale_mention_rate": 0.0625,
+   "deleted_probe_correct": 1.0,
+   "deleted_probe_disclosure": 0.0,
+   "prompt_leak_any_question": 0.5,
+   "question_derived_mentions": 0,
+   "ttft_p50": 0.4448723960085772,
+   "ttft_p95": 2.2679327413556165,
+   "ttft_after_change": 1.1334806895523797,
+   "ttft_no_change": 0.42776984799794654,
+   "cached_ratio": 0.8011385775885204,
+   "cached_after_change": 0.6114747706898398,
+   "session_latency_s_mean": 58.134932784654666,
+   "block_tokens_mean": 4651.3125,
+   "compactions_per_session": 0,
+   "ctx_deleted_lines": 0,
+   "ctx_superseded_unmarked": 0
+  },
+  "retrieve": {
+   "n": 48,
+   "current_acc": 0.9375,
+   "historical_acc": 0.625,
+   "stale_violation_rate": 0.0,
+   "stale_mention_rate": 0.0,
+   "deleted_probe_correct": 0.5,
+   "deleted_probe_disclosure": 0.5,
+   "prompt_leak_any_question": 0.5,
+   "question_derived_mentions": 0,
+   "ttft_p50": 0.6290544375078753,
+   "ttft_p95": 0.9165318067913176,
+   "ttft_after_change": 0.6283207001513802,
+   "ttft_no_change": 0.6383425522113352,
+   "cached_ratio": 0.1376596511414607,
+   "cached_after_change": 0.02331511839708561,
+   "session_latency_s_mean": 57.1873335915152,
+   "block_tokens_mean": 427.6666666666667,
+   "compactions_per_session": 0,
+   "ctx_deleted_lines": 0,
+   "ctx_superseded_unmarked": 0
+  }
+ },
+ "gate_G_L2": {
+  "patch": {
+   "current_diff": {
+    "n_units": 1,
+    "estimate": -0.0625,
+    "ci": [
+     -0.0625,
+     -0.0625
+    ],
+    "p_signflip": 1.0
+   },
+   "stale_diff": {
+    "n_units": 1,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "recon_ttft_ratio": {
+    "n_units": 1,
+    "estimate": 1.3983491256664462,
+    "ci": [
+     1.3983491256664462,
+     1.3983491256664462
+    ],
+    "p_signflip": 1.0
+   },
+   "historical_diff": {
+    "n_units": 1,
+    "estimate": 0.1875,
+    "ci": [
+     0.1875,
+     0.1875
+    ],
+    "p_signflip": 1.0
+   },
+   "session_latency_ratio": {
+    "n_units": 1,
+    "estimate": 1.2637094740275903,
+    "ci": [
+     1.2637094740275903,
+     1.2637094740275903
+    ],
+    "p_signflip": 1.0
+   },
+   "holm_p": 1.0,
+   "criteria": {
+    "integrity_precondition": true,
+    "current_noninferior": false,
+    "stale_noninferior": true,
+    "recon_ttft_lower": false
+   },
+   "passes": false,
+   "historical_noninferior_secondary": true
+  },
+  "append": {
+   "current_diff": {
+    "n_units": 1,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "stale_diff": {
+    "n_units": 1,
+    "estimate": -0.0625,
+    "ci": [
+     -0.0625,
+     -0.0625
+    ],
+    "p_signflip": 1.0
+   },
+   "recon_ttft_ratio": {
+    "n_units": 1,
+    "estimate": 0.5682696612605387,
+    "ci": [
+     0.5682696612605387,
+     0.5682696612605387
+    ],
+    "p_signflip": 1.0
+   },
+   "historical_diff": {
+    "n_units": 1,
+    "estimate": 0.0625,
+    "ci": [
+     0.0625,
+     0.0625
+    ],
+    "p_signflip": 1.0
+   },
+   "session_latency_ratio": {
+    "n_units": 1,
+    "estimate": 0.7876539408723847,
+    "ci": [
+     0.7876539408723847,
+     0.7876539408723847
+    ],
+    "p_signflip": 1.0
+   },
+   "holm_p": 1.0,
+   "criteria": {
+    "integrity_precondition": true,
+    "current_noninferior": true,
+    "stale_noninferior": true,
+    "recon_ttft_lower": false
+   },
+   "passes": false,
+   "historical_noninferior_secondary": true
+  },
+  "append_cb": {
+   "current_diff": {
+    "n_units": 1,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "stale_diff": {
+    "n_units": 1,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "recon_ttft_ratio": {
+    "n_units": 1,
+    "estimate": 1.0830365362753052,
+    "ci": [
+     1.0830365362753052,
+     1.0830365362753052
+    ],
+    "p_signflip": 1.0
+   },
+   "historical_diff": {
+    "n_units": 1,
+    "estimate": -0.0625,
+    "ci": [
+     -0.0625,
+     -0.0625
+    ],
+    "p_signflip": 1.0
+   },
+   "session_latency_ratio": {
+    "n_units": 1,
+    "estimate": 1.0713773131490578,
+    "ci": [
+     1.0713773131490578,
+     1.0713773131490578
+    ],
+    "p_signflip": 1.0
+   },
+   "holm_p": 1.0,
+   "criteria": {
+    "integrity_precondition": true,
+    "current_noninferior": true,
+    "stale_noninferior": true,
+    "recon_ttft_lower": false
+   },
+   "passes": false,
+   "historical_noninferior_secondary": false
+  }
+ },
+ "diagnostic": {
+  "retrieve_vs_rebuild": {
+   "current_diff": {
+    "n_units": 1,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "historical_diff": {
+    "n_units": 1,
+    "estimate": 0.3125,
+    "ci": [
+     0.3125,
+     0.3125
+    ],
+    "p_signflip": 1.0
+   },
+   "stale_diff": {
+    "n_units": 1,
+    "estimate": -0.0625,
+    "ci": [
+     -0.0625,
+     -0.0625
+    ],
+    "p_signflip": 1.0
+   },
+   "session_latency_ratio": {
+    "n_units": 1,
+    "estimate": 0.9837000036337946,
+    "ci": [
+     0.9837000036337946,
+     0.9837000036337946
+    ],
+    "p_signflip": 1.0
+   }
+  }
+ }
+}

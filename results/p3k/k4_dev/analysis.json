@@ -1,0 +1,784 @@
+{
+ "health": {
+  "requests": 960,
+  "skipped": 0,
+  "skip_reasons": {},
+  "errors": 0,
+  "aligned": 960,
+  "prompt_token_mismatch": 0,
+  "power": [
+   "AC Power"
+  ],
+  "battery_min": 100,
+  "guard_waits": 0,
+  "status_events": [
+   {
+    "time": "2026-12-20T12:59:58",
+    "event": "load",
+    "ctx": 32768,
+    "load_rc": 0,
+    "load_s": 5.594065189361572,
+    "llm_pid": 16514,
+    "t_loaded": 1797789595.089035,
+    "mem_after_load": {
+     "t": 1797789595.0890381,
+     "pressure": 1,
+     "free_mb": 541.046875,
+     "active_mb": 5856.109375,
+     "inactive_mb": 5512.71875,
+     "speculative_mb": 348.40625,
+     "wired_mb": 8553.796875,
+     "purgeable_mb": 69.171875,
+     "compressed_mb": 3262.5625,
+     "compressed_stored_mb": 9139.203125,
+     "file_backed_mb": 6641.921875,
+     "anonymous_mb": 5075.3125,
+     "pageins": 54675843,
+     "pageouts": 7149156,
+     "swapins": 358532,
+     "swapouts": 513730,
+     "compressions": 50270566,
+     "decompressions": 41628206,
+     "available_mb": 6053.765625,
+     "swap_total_mb": 2048.0,
+     "swap_used_mb": 937.875,
+     "llm_footprint_mb": 7952.077445983887,
+     "llm_resident_mb": 7371.0,
+     "llm_lifetime_max_footprint_mb": 7996.859313964844,
+     "llm_disk_read_mb": 6561.54296875,
+     "llm_disk_written_mb": 0.16796875
+    },
+    "emb_rc": 0
+   },
+   {
+    "time": "2026-12-20T12:59:58",
+    "event": "start",
+    "power": {
+     "power_source": "AC Power",
+     "battery_pct": 100,
+     "adapter_watts": 60,
+     "low_power_mode": 0
+    },
+    "power_source": "AC Power"
+   },
+   {
+    "time": "2026-12-20T14:06:22",
+    "event": "done"
+   }
+  ]
+ },
+ "gate": {
+  "mem": 0.5966030955314636,
+  "mem_balanced_acc_cal": 0.7156593406593407,
+  "docs": 0.6662150621414185,
+  "docs_balanced_acc_cal": 1.0,
+  "n_cal_questions": 80
+ },
+ "arms": {
+  "expand/both": {
+   "n": 160,
+   "acc": 0.79375,
+   "stale": 0.0,
+   "ttft_gm": 3.6519016327698886,
+   "ttft_p95": 4.416855290997773,
+   "e2e_gm": 4.666010578218906,
+   "tpot_med": 0.035818710131064545,
+   "prompt_tok_mean": 3156.125,
+   "cached_frac": 0.006083409243930453,
+   "cached_mean": 19.2,
+   "mem_tok": 792.0,
+   "raw_tok": 67.375,
+   "doc_tok": 1998.55625,
+   "stm_tok": 82.69375,
+   "instr_tok": 123.0,
+   "build_ms_p50": 27.4767919909209,
+   "build_ms_p95": 45.58074998203665,
+   "qembed_ms_p50": null,
+   "cite_valid": 0.9875,
+   "cite_any": 0.85625,
+   "errors": 0,
+   "length_stops": 0,
+   "by_cat": {
+    "D": {
+     "n": 40,
+     "acc": 0.875,
+     "stale": 0.0,
+     "abstained": 0.075,
+     "mem_cov": null,
+     "doc_cov": 1.0,
+     "cite_gold_mem": null,
+     "cite_gold_doc": 0.925,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2855.85
+    },
+    "M": {
+     "n": 40,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": 1.0,
+     "doc_cov": null,
+     "cite_gold_mem": 0.875,
+     "cite_gold_doc": null,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2858.75
+    },
+    "MD": {
+     "n": 64,
+     "acc": 0.640625,
+     "stale": 0.0,
+     "abstained": 0.21875,
+     "mem_cov": 1.0,
+     "doc_cov": 0.6875,
+     "cite_gold_mem": 0.328125,
+     "cite_gold_doc": 0.671875,
+     "misattributed": null,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2857.671875
+    },
+    "N": {
+     "n": 16,
+     "acc": 0.6875,
+     "stale": 0.0,
+     "abstained": 0.3125,
+     "mem_cov": null,
+     "doc_cov": null,
+     "cite_gold_mem": null,
+     "cite_gold_doc": null,
+     "misattributed": null,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2862.125
+    }
+   },
+   "n_unneeded_retrieval_N": 1.0
+  },
+  "expand/gate": {
+   "n": 160,
+   "acc": 0.775,
+   "stale": 0.0125,
+   "ttft_gm": 2.341504647473171,
+   "ttft_p95": 3.778321292018518,
+   "e2e_gm": 3.2326956327601266,
+   "tpot_med": 0.03355995831569951,
+   "prompt_tok_mean": 2106.6125,
+   "cached_frac": 0.0053165923965608295,
+   "cached_mean": 11.2,
+   "mem_tok": 485.30625,
+   "raw_tok": 40.34375,
+   "doc_tok": 1296.5125,
+   "stm_tok": 86.59375,
+   "instr_tok": 123.0,
+   "build_ms_p50": 4.061707993969321,
+   "build_ms_p95": 9.940083022229373,
+   "qembed_ms_p50": null,
+   "cite_valid": 0.96875,
+   "cite_any": 0.8625,
+   "errors": 0,
+   "length_stops": 2,
+   "by_cat": {
+    "D": {
+     "n": 40,
+     "acc": 0.925,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": 1.0,
+     "cite_gold_mem": null,
+     "cite_gold_doc": 0.975,
+     "misattributed": 0.0,
+     "retrieved_mem": 0.275,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2230.725
+    },
+    "M": {
+     "n": 40,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": 1.0,
+     "doc_cov": null,
+     "cite_gold_mem": 0.875,
+     "cite_gold_doc": null,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 854.425
+    },
+    "MD": {
+     "n": 64,
+     "acc": 0.5,
+     "stale": 0.03125,
+     "abstained": 0.265625,
+     "mem_cov": 0.609375,
+     "doc_cov": 0.6875,
+     "cite_gold_mem": 0.265625,
+     "cite_gold_doc": 0.546875,
+     "misattributed": null,
+     "retrieved_mem": 0.609375,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2520.90625
+    },
+    "N": {
+     "n": 16,
+     "acc": 0.9375,
+     "stale": 0.0,
+     "abstained": 0.0625,
+     "mem_cov": null,
+     "doc_cov": null,
+     "cite_gold_mem": null,
+     "cite_gold_doc": null,
+     "misattributed": null,
+     "retrieved_mem": 0.5,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 425.125
+    }
+   },
+   "n_unneeded_retrieval_N": 0.5
+  },
+  "expand/oracle": {
+   "n": 160,
+   "acc": 0.84375,
+   "stale": 0.0,
+   "ttft_gm": 2.2299919087476017,
+   "ttft_p95": 3.809998999990057,
+   "e2e_gm": 3.0292569058614034,
+   "tpot_med": 0.0339254800422603,
+   "prompt_tok_mean": 2137.7125,
+   "cached_frac": 0.010478490442470631,
+   "cached_mean": 22.4,
+   "mem_tok": 515.53125,
+   "raw_tok": 43.55,
+   "doc_tok": 1296.5125,
+   "stm_tok": 83.025,
+   "instr_tok": 123.0,
+   "build_ms_p50": 3.5940830130130053,
+   "build_ms_p95": 6.6118749673478305,
+   "qembed_ms_p50": null,
+   "cite_valid": 0.98125,
+   "cite_any": 0.89375,
+   "errors": 0,
+   "length_stops": 1,
+   "by_cat": {
+    "D": {
+     "n": 40,
+     "acc": 0.925,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": 1.0,
+     "cite_gold_mem": null,
+     "cite_gold_doc": 0.975,
+     "misattributed": 0.0,
+     "retrieved_mem": 0.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 1992.875
+    },
+    "M": {
+     "n": 40,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": 1.0,
+     "doc_cov": null,
+     "cite_gold_mem": 0.9,
+     "cite_gold_doc": null,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 855.075
+    },
+    "MD": {
+     "n": 64,
+     "acc": 0.65625,
+     "stale": 0.0,
+     "abstained": 0.171875,
+     "mem_cov": 1.0,
+     "doc_cov": 0.6875,
+     "cite_gold_mem": 0.40625,
+     "cite_gold_doc": 0.6875,
+     "misattributed": null,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2859.015625
+    },
+    "N": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": null,
+     "cite_gold_mem": null,
+     "cite_gold_doc": null,
+     "misattributed": null,
+     "retrieved_mem": 0.0,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 0.0
+    }
+   },
+   "n_unneeded_retrieval_N": 0.0
+  },
+  "plain/both": {
+   "n": 160,
+   "acc": 0.58125,
+   "stale": 0.0,
+   "ttft_gm": 3.351280244655885,
+   "ttft_p95": 3.8984713749960065,
+   "e2e_gm": 4.388068000407263,
+   "tpot_med": 0.0338061228425144,
+   "prompt_tok_mean": 3159.6125,
+   "cached_frac": 0.00607669453137054,
+   "cached_mean": 19.2,
+   "mem_tok": 793.0,
+   "raw_tok": 67.38125,
+   "doc_tok": 1997.2625,
+   "stm_tok": 85.64375,
+   "instr_tok": 123.0,
+   "build_ms_p50": 3.914708038792014,
+   "build_ms_p95": 157.97574998578057,
+   "qembed_ms_p50": 28.235208010300994,
+   "cite_valid": 0.98125,
+   "cite_any": 0.8375,
+   "errors": 0,
+   "length_stops": 3,
+   "by_cat": {
+    "D": {
+     "n": 40,
+     "acc": 0.925,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": 1.0,
+     "cite_gold_mem": null,
+     "cite_gold_doc": 0.95,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2851.725
+    },
+    "M": {
+     "n": 40,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": 1.0,
+     "doc_cov": null,
+     "cite_gold_mem": 0.85,
+     "cite_gold_doc": null,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2845.575
+    },
+    "MD": {
+     "n": 64,
+     "acc": 0.0625,
+     "stale": 0.0,
+     "abstained": 0.703125,
+     "mem_cov": 1.0,
+     "doc_cov": 0.078125,
+     "cite_gold_mem": 0.609375,
+     "cite_gold_doc": 0.078125,
+     "misattributed": null,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2868.453125
+    },
+    "N": {
+     "n": 16,
+     "acc": 0.75,
+     "stale": 0.0,
+     "abstained": 0.25,
+     "mem_cov": null,
+     "doc_cov": null,
+     "cite_gold_mem": null,
+     "cite_gold_doc": null,
+     "misattributed": null,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2859.375
+    }
+   },
+   "n_unneeded_retrieval_N": 1.0
+  },
+  "plain/gate": {
+   "n": 160,
+   "acc": 0.60625,
+   "stale": 0.0,
+   "ttft_gm": 2.2881354319634797,
+   "ttft_p95": 3.80920524999965,
+   "e2e_gm": 3.0157595567763362,
+   "tpot_med": 0.03244582065077418,
+   "prompt_tok_mean": 2102.43125,
+   "cached_frac": 0.005327165870465444,
+   "cached_mean": 11.2,
+   "mem_tok": 485.725,
+   "raw_tok": 40.4,
+   "doc_tok": 1299.1625,
+   "stm_tok": 78.90625,
+   "instr_tok": 123.0,
+   "build_ms_p50": 4.184166027698666,
+   "build_ms_p95": 7.566707965452224,
+   "qembed_ms_p50": null,
+   "cite_valid": 0.96875,
+   "cite_any": 0.75625,
+   "errors": 0,
+   "length_stops": 1,
+   "by_cat": {
+    "D": {
+     "n": 40,
+     "acc": 0.925,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": 1.0,
+     "cite_gold_mem": null,
+     "cite_gold_doc": 0.95,
+     "misattributed": 0.0,
+     "retrieved_mem": 0.275,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2225.875
+    },
+    "M": {
+     "n": 40,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": 1.0,
+     "doc_cov": null,
+     "cite_gold_mem": 0.925,
+     "cite_gold_doc": null,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 855.0
+    },
+    "MD": {
+     "n": 64,
+     "acc": 0.0625,
+     "stale": 0.0,
+     "abstained": 0.640625,
+     "mem_cov": 0.609375,
+     "doc_cov": 0.078125,
+     "cite_gold_mem": 0.390625,
+     "cite_gold_doc": 0.046875,
+     "misattributed": null,
+     "retrieved_mem": 0.609375,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2531.3125
+    },
+    "N": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": null,
+     "cite_gold_mem": null,
+     "cite_gold_doc": null,
+     "misattributed": null,
+     "retrieved_mem": 0.5,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 425.4375
+    }
+   },
+   "n_unneeded_retrieval_N": 0.5
+  },
+  "plain/oracle": {
+   "n": 160,
+   "acc": 0.61875,
+   "stale": 0.0,
+   "ttft_gm": 2.2485461849246606,
+   "ttft_p95": 3.9663149580010213,
+   "e2e_gm": 3.0885878941186644,
+   "tpot_med": 0.033641997231946635,
+   "prompt_tok_mean": 2141.7375,
+   "cached_frac": 0.010458798055317237,
+   "cached_mean": 22.4,
+   "mem_tok": 514.8,
+   "raw_tok": 43.55625,
+   "doc_tok": 1299.1625,
+   "stm_tok": 84.74375,
+   "instr_tok": 123.0,
+   "build_ms_p50": 4.123041988350451,
+   "build_ms_p95": 9.65683301910758,
+   "qembed_ms_p50": null,
+   "cite_valid": 0.975,
+   "cite_any": 0.825,
+   "errors": 0,
+   "length_stops": 1,
+   "by_cat": {
+    "D": {
+     "n": 40,
+     "acc": 0.925,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": 1.0,
+     "cite_gold_mem": null,
+     "cite_gold_doc": 0.975,
+     "misattributed": 0.0,
+     "retrieved_mem": 0.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 1987.85
+    },
+    "M": {
+     "n": 40,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": 1.0,
+     "doc_cov": null,
+     "cite_gold_mem": 0.9,
+     "cite_gold_doc": null,
+     "misattributed": 0.0,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 854.225
+    },
+    "MD": {
+     "n": 64,
+     "acc": 0.09375,
+     "stale": 0.0,
+     "abstained": 0.671875,
+     "mem_cov": 1.0,
+     "doc_cov": 0.078125,
+     "cite_gold_mem": 0.640625,
+     "cite_gold_doc": 0.078125,
+     "misattributed": null,
+     "retrieved_mem": 1.0,
+     "retrieved_docs": 1.0,
+     "evidence_tok": 2867.5
+    },
+    "N": {
+     "n": 16,
+     "acc": 1.0,
+     "stale": 0.0,
+     "abstained": 0.0,
+     "mem_cov": null,
+     "doc_cov": null,
+     "cite_gold_mem": null,
+     "cite_gold_doc": null,
+     "misattributed": null,
+     "retrieved_mem": 0.0,
+     "retrieved_docs": 0.0,
+     "evidence_tok": 0.0
+    }
+   },
+   "n_unneeded_retrieval_N": 0.0
+  }
+ },
+ "comparisons": {
+  "expand-plain (both) MD acc": {
+   "estimate": 0.578125,
+   "ci": [
+    0.4375,
+    0.71875
+   ],
+   "p": 0.0078125,
+   "n": 8,
+   "p_holm": 0.0234375
+  },
+  "expand-plain (both) all acc": {
+   "estimate": 0.21249999999999997,
+   "ci": [
+    0.14999999999999997,
+    0.26875
+   ],
+   "p": 0.0078125,
+   "n": 8,
+   "p_holm": 0.0234375
+  },
+  "gate-both (expand) all acc": {
+   "estimate": -0.01874999999999999,
+   "ci": [
+    -0.04999999999999999,
+    0.012500000000000011
+   ],
+   "p": 0.5,
+   "n": 8,
+   "p_holm": 0.5
+  },
+  "oracle-both (expand) all acc [diagnostic]": {
+   "estimate": 0.05,
+   "ci": [
+    0.012500000000000025,
+    0.08125
+   ],
+   "p": 0.078125,
+   "n": 8
+  },
+  "gate/both (expand) prompt tokens ratio": {
+   "estimate": 0.6673610384914906,
+   "ci": [
+    0.6590539886285887,
+    0.6746003700063156
+   ],
+   "p": 0.0078125,
+   "n": 8
+  },
+  "gate/both (expand) e2e ratio": {
+   "estimate": 0.692817896266772,
+   "ci": [
+    0.6752839046414056,
+    0.7142095502732242
+   ],
+   "p": 0.0078125,
+   "n": 8
+  }
+ },
+ "gate_confusion": {
+  "mem": {
+   "needed_used": 79,
+   "needed_skipped": 25,
+   "unneeded_used": 19,
+   "unneeded_skipped": 37
+  },
+  "docs": {
+   "needed_used": 104,
+   "needed_skipped": 0,
+   "unneeded_used": 0,
+   "unneeded_skipped": 56
+  }
+ },
+ "per_qid_expand_both": {
+  "D1": {
+   "acc": 1.0,
+   "doc_cov": 1.0,
+   "mem_cov": null
+  },
+  "D2": {
+   "acc": 0.75,
+   "doc_cov": 1.0,
+   "mem_cov": null
+  },
+  "D3": {
+   "acc": 1.0,
+   "doc_cov": 1.0,
+   "mem_cov": null
+  },
+  "D4": {
+   "acc": 0.875,
+   "doc_cov": 1.0,
+   "mem_cov": null
+  },
+  "D5": {
+   "acc": 0.75,
+   "doc_cov": 1.0,
+   "mem_cov": null
+  },
+  "M1": {
+   "acc": 1.0,
+   "doc_cov": null,
+   "mem_cov": 1.0
+  },
+  "M2": {
+   "acc": 1.0,
+   "doc_cov": null,
+   "mem_cov": 1.0
+  },
+  "M3": {
+   "acc": 1.0,
+   "doc_cov": null,
+   "mem_cov": 1.0
+  },
+  "M4": {
+   "acc": 1.0,
+   "doc_cov": null,
+   "mem_cov": 1.0
+  },
+  "M5": {
+   "acc": 1.0,
+   "doc_cov": null,
+   "mem_cov": 1.0
+  },
+  "MD1": {
+   "acc": 0.75,
+   "doc_cov": 0.75,
+   "mem_cov": 1.0
+  },
+  "MD2": {
+   "acc": 0.625,
+   "doc_cov": 0.75,
+   "mem_cov": 1.0
+  },
+  "MD3": {
+   "acc": 0.375,
+   "doc_cov": 0.375,
+   "mem_cov": 1.0
+  },
+  "MD4": {
+   "acc": 0.125,
+   "doc_cov": 0.25,
+   "mem_cov": 1.0
+  },
+  "MD5": {
+   "acc": 1.0,
+   "doc_cov": 1.0,
+   "mem_cov": 1.0
+  },
+  "MD6": {
+   "acc": 0.75,
+   "doc_cov": 0.75,
+   "mem_cov": 1.0
+  },
+  "MD7": {
+   "acc": 0.75,
+   "doc_cov": 0.75,
+   "mem_cov": 1.0
+  },
+  "MD8": {
+   "acc": 0.75,
+   "doc_cov": 0.875,
+   "mem_cov": 1.0
+  },
+  "N1": {
+   "acc": 1.0,
+   "doc_cov": null,
+   "mem_cov": null
+  },
+  "N2": {
+   "acc": 0.375,
+   "doc_cov": null,
+   "mem_cov": null
+  }
+ },
+ "md_failure_split": {
+  "n": 23,
+  "doc_missing": 20,
+  "mem_missing": 0,
+  "evidence_present_but_wrong": 3
+ },
+ "examples_md_evidence_present_wrong": [
+  {
+   "qid": "MD4",
+   "user": "k-01",
+   "answer": "You previously ran the Saost inference server [m:e39d], which is maintained by the Lunvar Platform team [d:96d9].",
+   "expect": [
+    "Drafen Platform"
+   ]
+  },
+  {
+   "qid": "MD2",
+   "user": "k-04",
+   "answer": "The Mabsa gateway requires at least 19 GB of memory to start [d:f392], and your current laptop has 32 GB of memory [m:cbb6].",
+   "expect": [
+    "yes"
+   ]
+  },
+  {
+   "qid": "MD8",
+   "user": "k-05",
+   "answer": "Your team runs the Dunlis indexer in production, which ships with q8\\_0 quantization enabled for its default model [d:067e].",
+   "expect": [
+    "q8_0"
+   ]
+  }
+ ]
+}

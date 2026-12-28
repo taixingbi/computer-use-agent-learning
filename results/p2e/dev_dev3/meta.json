@@ -1,0 +1,46 @@
+{
+  "dataset": "p2e",
+  "split": "dev",
+  "tag": "dev3",
+  "n_dialogues": 8,
+  "power_start": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+  },
+  "dataset_sha_manifest": "00a09a2a80595ee3310157cbd0d89fa8409e29ff272ceb2017378936f77ade5c",
+  "memory_cfg": {
+    "llm_model": "google/gemma-4-e4b",
+    "embedding_model": "text-embedding-nomic-embed-text-v1.5",
+    "embedding_dim": 768,
+    "temperature": 0.0,
+    "seed": 1234,
+    "reasoning_effort": "none",
+    "max_tokens_extract": 512,
+    "max_tokens_decide": 768,
+    "max_tokens_answer": 256,
+    "recent_messages_m": 10,
+    "candidate_top_s": 10,
+    "duplicate_cosine_threshold": null,
+    "conflict_cosine_threshold": 0.75,
+    "llm_retries": 1,
+    "context_top_k": 8,
+    "context_token_budget": 1024,
+    "delete_mode": "tombstone"
+  },
+  "raw_k": 8,
+  "methods": [
+    "M2u",
+    "M5u"
+  ],
+  "dev_fixes": true,
+  "merge_update": true,
+  "raw_budget": 1024,
+  "started": "2026-12-16T15:23:30",
+  "wall_s": 1163.329052000001,
+  "power_end": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+  }
+}

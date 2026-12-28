@@ -1,0 +1,42 @@
+{
+ "source": "results/p3l/dev_calib_ho/calibration.json",
+ "pool": "dev",
+ "seed": 6401,
+ "users": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111
+ ],
+ "rule": {
+  "users": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111
+  ],
+  "max_fdr": 0.02,
+  "min_recall_llm": 0.95,
+  "max_candidates": 20
+ },
+ "tau_llm": 0.67,
+ "n_pos": 132,
+ "n_neg": 4068,
+ "recall_at_tau_llm": 0.9621212121212122
+}

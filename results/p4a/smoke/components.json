@@ -1,0 +1,31 @@
+[
+ {
+  "comp": "faiss",
+  "n": 1000,
+  "footprint_base_mb": 29.641151428222656,
+  "footprint_with_index_mb": 35.578651428222656,
+  "index_delta_mb": 5.9375,
+  "analytic_mb": 2.9296875,
+  "transient_vectors_delta_mb": 5.9375,
+  "add_s": 5.77080063521862e-05,
+  "search_ms_p50": 0.03791699418798089,
+  "search_ms_p95": 0.03925000783056021,
+  "disk_bytes": 3072045,
+  "footprint_after_delete_mb": 35.641151428222656,
+  "released_mb": -0.0625
+ },
+ {
+  "comp": "ltm",
+  "n": 100,
+  "n_read": 100,
+  "build_s": 0.04338912497041747,
+  "db_bytes": 122880,
+  "store_delta_mb": 0.53125,
+  "vectors_delta_mb": 1.1875,
+  "vectors_analytic_mb": 0.29296875,
+  "read_all_ms_p50": 0.6081669707782567,
+  "read_all_ms_p95": 0.644667015876621,
+  "rank_ms_p50": 0.022957974579185247,
+  "rank_ms_p95": 0.036375015042722225
+ }
+]

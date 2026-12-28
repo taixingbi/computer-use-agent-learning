@@ -1,0 +1,1334 @@
+{
+ "suite": "llm",
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-27 20:58:18"
+ },
+ "model": "qwen/qwen3-vl-8b",
+ "conditions": [
+  {
+   "condition": {
+    "workflow": "w2",
+    "planner": "llm",
+    "layout": 1,
+    "fault": null,
+    "fault_at": 3,
+    "live": false
+   },
+   "summary": {
+    "n": 3,
+    "task_success": 0,
+    "task_success_rate": 0.0,
+    "tool_calls": 60,
+    "tool_call_success_rate": 0.85,
+    "invalid_decisions": 0,
+    "invalid_decision_rate": 0.0,
+    "text_parsed_calls": 0,
+    "actions_mean": 20.0,
+    "steps_mean": 20.0,
+    "wall_ms_median": 45572.4,
+    "wall_ms_max": 50011.9,
+    "llm_ms_median": 44432.1,
+    "tool_ms_median": 1057.2,
+    "recoveries_attempted": 3,
+    "recoveries_succeeded": 3,
+    "recovery_rate": 1.0,
+    "stop_reasons": {
+     "step_budget": 3
+    },
+    "agent_rss_mib_peak": 991.4,
+    "lms_rss_mib_peak": 4216.8,
+    "agent_cpu_pct_mean": 11.5,
+    "lms_cpu_pct_mean": 26.8
+   },
+   "runs": [
+    {
+     "task": "Go to the search page http://127.0.0.1:65402/search, search for 'solar cooker', open the top 2 results and give a short summary (one or two sentences each) that names each result's title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": false,
+     "answer": null,
+     "stop_reason": "step_budget",
+     "steps": 20,
+     "tool_calls": 20,
+     "tool_ok": 17,
+     "tool_failed": 3,
+     "error_kinds": {
+      "stale_element": 1,
+      "element_not_found": 2
+     },
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 3,
+     "skipped_needs_approval": [],
+     "llm_ms": 42785.6,
+     "tool_ms": 906.8,
+     "wall_ms": 43770.3,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 413.1,
+       "llm_ms": 5427.5,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 19.1,
+       "llm_ms": 1034.0,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e4",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 38.8,
+       "llm_ms": 1564.4,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e5"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 79.5,
+       "llm_ms": 1490.8,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.3,
+       "llm_ms": 1314.9,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 56.6,
+       "llm_ms": 1843.6,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.1,
+       "llm_ms": 1784.8,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e12"
+       },
+       "ok": false,
+       "kind": "stale_element",
+       "ms": 15.6,
+       "llm_ms": 1769.1,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 22.5,
+       "llm_ms": 3002.7,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.5,
+       "llm_ms": 1899.8,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e22"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 63.5,
+       "llm_ms": 1921.2,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.2,
+       "llm_ms": 1842.3,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e28"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.4,
+       "llm_ms": 1833.7,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 25.2,
+       "llm_ms": 3020.8,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.4,
+       "llm_ms": 2022.2,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e33"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 88.2,
+       "llm_ms": 1945.0,
+       "recovered": null
+      },
+      {
+       "step": 17,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.0,
+       "llm_ms": 1972.4,
+       "recovered": null
+      },
+      {
+       "step": 18,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e39"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.0,
+       "llm_ms": 1875.1,
+       "recovered": null
+      },
+      {
+       "step": 19,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 23.7,
+       "llm_ms": 3135.5,
+       "recovered": null
+      },
+      {
+       "step": 20,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.3,
+       "llm_ms": 2085.8,
+       "recovered": null
+      }
+     ],
+     "check": {
+      "success": false,
+      "expected_titles": [
+       "Solar cookers: how they work",
+       "Solar cooker safety"
+      ],
+      "titles_found": []
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 5427.5,
+       "ok": true,
+       "prompt_tokens": 2149,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1034.0,
+       "ok": true,
+       "prompt_tokens": 2258,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1564.4,
+       "ok": true,
+       "prompt_tokens": 2438,
+       "completion_tokens": 29
+      },
+      {
+       "ms": 1490.8,
+       "ok": true,
+       "prompt_tokens": 2504,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1314.9,
+       "ok": true,
+       "prompt_tokens": 2497,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1843.6,
+       "ok": true,
+       "prompt_tokens": 2852,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1784.8,
+       "ok": true,
+       "prompt_tokens": 2925,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1769.1,
+       "ok": true,
+       "prompt_tokens": 2942,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3002.7,
+       "ok": true,
+       "prompt_tokens": 3213,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 1899.8,
+       "ok": true,
+       "prompt_tokens": 3225,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1921.2,
+       "ok": true,
+       "prompt_tokens": 3350,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1842.3,
+       "ok": true,
+       "prompt_tokens": 3425,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1833.7,
+       "ok": true,
+       "prompt_tokens": 3438,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3020.8,
+       "ok": true,
+       "prompt_tokens": 3701,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2022.2,
+       "ok": true,
+       "prompt_tokens": 3713,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1945.0,
+       "ok": true,
+       "prompt_tokens": 3846,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 1972.4,
+       "ok": true,
+       "prompt_tokens": 3921,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1875.1,
+       "ok": true,
+       "prompt_tokens": 3934,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3135.5,
+       "ok": true,
+       "prompt_tokens": 4197,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2085.8,
+       "ok": true,
+       "prompt_tokens": 4209,
+       "completion_tokens": 21
+      }
+     ],
+     "connect_ms": [
+      281.9
+     ],
+     "resources": {
+      "samples": 158,
+      "agent_rss_mib_peak": 991.4,
+      "agent_rss_mib_mean": 868.6,
+      "agent_cpu_pct_peak": 100.3,
+      "agent_cpu_pct_mean": 11.2,
+      "lms_rss_mib_peak": 3943.3,
+      "lms_rss_mib_mean": 3792.6,
+      "lms_cpu_pct_peak": 129.6,
+      "lms_cpu_pct_mean": 27.9,
+      "sys_avail_mib_min": 6226,
+      "swap_used_mib_max": 2129
+     },
+     "condition": {
+      "workflow": "w2",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "Go to the search page http://127.0.0.1:65402/search, search for 'solar cooker', open the top 2 results and give a short summary (one or two sentences each) that names each result's title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": false,
+     "answer": null,
+     "stop_reason": "step_budget",
+     "steps": 20,
+     "tool_calls": 20,
+     "tool_ok": 17,
+     "tool_failed": 3,
+     "error_kinds": {
+      "stale_element": 1,
+      "element_not_found": 2
+     },
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 3,
+     "skipped_needs_approval": [],
+     "llm_ms": 44432.1,
+     "tool_ms": 1057.2,
+     "wall_ms": 45572.4,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 551.2,
+       "llm_ms": 1603.9,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 20.4,
+       "llm_ms": 1030.5,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e4",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 37.4,
+       "llm_ms": 1515.7,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e5"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 89.6,
+       "llm_ms": 1671.0,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.3,
+       "llm_ms": 1338.3,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 67.6,
+       "llm_ms": 2101.3,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.3,
+       "llm_ms": 2034.9,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e12"
+       },
+       "ok": false,
+       "kind": "stale_element",
+       "ms": 16.5,
+       "llm_ms": 1861.2,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 25.0,
+       "llm_ms": 3282.4,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.4,
+       "llm_ms": 2174.7,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e22"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 67.7,
+       "llm_ms": 2180.2,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.2,
+       "llm_ms": 2272.5,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e28"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.4,
+       "llm_ms": 1947.5,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 24.9,
+       "llm_ms": 3586.2,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.0,
+       "llm_ms": 2325.8,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e33"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 66.5,
+       "llm_ms": 2414.6,
+       "recovered": null
+      },
+      {
+       "step": 17,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.0,
+       "llm_ms": 2432.8,
+       "recovered": null
+      },
+      {
+       "step": 18,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e39"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.2,
+       "llm_ms": 2249.3,
+       "recovered": null
+      },
+      {
+       "step": 19,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 26.9,
+       "llm_ms": 3716.2,
+       "recovered": null
+      },
+      {
+       "step": 20,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.8,
+       "llm_ms": 2693.0,
+       "recovered": null
+      }
+     ],
+     "check": {
+      "success": false,
+      "expected_titles": [
+       "Solar cookers: how they work",
+       "Solar cooker safety"
+      ],
+      "titles_found": []
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1603.9,
+       "ok": true,
+       "prompt_tokens": 2149,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1030.5,
+       "ok": true,
+       "prompt_tokens": 2258,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1515.7,
+       "ok": true,
+       "prompt_tokens": 2438,
+       "completion_tokens": 29
+      },
+      {
+       "ms": 1671.0,
+       "ok": true,
+       "prompt_tokens": 2504,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1338.3,
+       "ok": true,
+       "prompt_tokens": 2497,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2101.3,
+       "ok": true,
+       "prompt_tokens": 2852,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2034.9,
+       "ok": true,
+       "prompt_tokens": 2925,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1861.2,
+       "ok": true,
+       "prompt_tokens": 2942,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3282.4,
+       "ok": true,
+       "prompt_tokens": 3213,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2174.7,
+       "ok": true,
+       "prompt_tokens": 3225,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2180.2,
+       "ok": true,
+       "prompt_tokens": 3350,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2272.5,
+       "ok": true,
+       "prompt_tokens": 3425,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1947.5,
+       "ok": true,
+       "prompt_tokens": 3438,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3586.2,
+       "ok": true,
+       "prompt_tokens": 3701,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2325.8,
+       "ok": true,
+       "prompt_tokens": 3713,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2414.6,
+       "ok": true,
+       "prompt_tokens": 3846,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2432.8,
+       "ok": true,
+       "prompt_tokens": 3921,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2249.3,
+       "ok": true,
+       "prompt_tokens": 3934,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3716.2,
+       "ok": true,
+       "prompt_tokens": 4197,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2693.0,
+       "ok": true,
+       "prompt_tokens": 4209,
+       "completion_tokens": 21
+      }
+     ],
+     "connect_ms": [
+      370.4
+     ],
+     "resources": {
+      "samples": 165,
+      "agent_rss_mib_peak": 973.5,
+      "agent_rss_mib_mean": 882.8,
+      "agent_cpu_pct_peak": 138.5,
+      "agent_cpu_pct_mean": 11.4,
+      "lms_rss_mib_peak": 4216.8,
+      "lms_rss_mib_mean": 3821.0,
+      "lms_cpu_pct_peak": 164.3,
+      "lms_cpu_pct_mean": 28.0,
+      "sys_avail_mib_min": 5409,
+      "swap_used_mib_max": 2129
+     },
+     "condition": {
+      "workflow": "w2",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    },
+    {
+     "task": "Go to the search page http://127.0.0.1:65402/search, search for 'solar cooker', open the top 2 results and give a short summary (one or two sentences each) that names each result's title.",
+     "planner": "lmstudio:qwen/qwen3-vl-8b",
+     "planner_kind": "llm",
+     "success_claimed": false,
+     "answer": null,
+     "stop_reason": "step_budget",
+     "steps": 20,
+     "tool_calls": 20,
+     "tool_ok": 17,
+     "tool_failed": 3,
+     "error_kinds": {
+      "stale_element": 1,
+      "element_not_found": 2
+     },
+     "invalid_decisions": 0,
+     "text_parsed_calls": 0,
+     "blocked_repeats": 0,
+     "retries": 0,
+     "recoveries_attempted": 1,
+     "recoveries_succeeded": 1,
+     "reconnects": 0,
+     "auto_reobserve": 3,
+     "skipped_needs_approval": [],
+     "llm_ms": 48626.0,
+     "tool_ms": 1301.3,
+     "wall_ms": 50011.9,
+     "trace": [
+      {
+       "step": 1,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 736.4,
+       "llm_ms": 1809.0,
+       "recovered": "after 0 retries and session restore"
+      },
+      {
+       "step": 2,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 19.5,
+       "llm_ms": 1101.2,
+       "recovered": null
+      },
+      {
+       "step": 3,
+       "tool": "browser_type",
+       "args": {
+        "ref": "e4",
+        "text": "<12 chars>"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 40.4,
+       "llm_ms": 1978.6,
+       "recovered": null
+      },
+      {
+       "step": 4,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e5"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 95.2,
+       "llm_ms": 1843.8,
+       "recovered": null
+      },
+      {
+       "step": 5,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 9.0,
+       "llm_ms": 1644.2,
+       "recovered": null
+      },
+      {
+       "step": 6,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e11"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 94.4,
+       "llm_ms": 2322.6,
+       "recovered": null
+      },
+      {
+       "step": 7,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.8,
+       "llm_ms": 2317.9,
+       "recovered": null
+      },
+      {
+       "step": 8,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e12"
+       },
+       "ok": false,
+       "kind": "stale_element",
+       "ms": 35.5,
+       "llm_ms": 2461.3,
+       "recovered": null
+      },
+      {
+       "step": 9,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 28.0,
+       "llm_ms": 3712.9,
+       "recovered": null
+      },
+      {
+       "step": 10,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 10.0,
+       "llm_ms": 2387.1,
+       "recovered": null
+      },
+      {
+       "step": 11,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e22"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 65.6,
+       "llm_ms": 2529.2,
+       "recovered": null
+      },
+      {
+       "step": 12,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.6,
+       "llm_ms": 2352.6,
+       "recovered": null
+      },
+      {
+       "step": 13,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e28"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.1,
+       "llm_ms": 2152.0,
+       "recovered": null
+      },
+      {
+       "step": 14,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 26.4,
+       "llm_ms": 3748.7,
+       "recovered": null
+      },
+      {
+       "step": 15,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 11.1,
+       "llm_ms": 2392.0,
+       "recovered": null
+      },
+      {
+       "step": 16,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e33"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 64.2,
+       "llm_ms": 2436.6,
+       "recovered": null
+      },
+      {
+       "step": 17,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 7.8,
+       "llm_ms": 2426.7,
+       "recovered": null
+      },
+      {
+       "step": 18,
+       "tool": "browser_click",
+       "args": {
+        "ref": "e39"
+       },
+       "ok": false,
+       "kind": "element_not_found",
+       "ms": 2.1,
+       "llm_ms": 2374.1,
+       "recovered": null
+      },
+      {
+       "step": 19,
+       "tool": "browser_navigate",
+       "args": {
+        "url": "http://127.0.0.1:65402/search?q=solar+cooker"
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 29.3,
+       "llm_ms": 4394.7,
+       "recovered": null
+      },
+      {
+       "step": 20,
+       "tool": "browser_get_page",
+       "args": {
+        "include_text": true
+       },
+       "ok": true,
+       "kind": null,
+       "ms": 8.7,
+       "llm_ms": 2241.2,
+       "recovered": null
+      }
+     ],
+     "check": {
+      "success": false,
+      "expected_titles": [
+       "Solar cookers: how they work",
+       "Solar cooker safety"
+      ],
+      "titles_found": []
+     },
+     "verified_success": false,
+     "llm_requests": [
+      {
+       "ms": 1809.0,
+       "ok": true,
+       "prompt_tokens": 2149,
+       "completion_tokens": 38
+      },
+      {
+       "ms": 1101.2,
+       "ok": true,
+       "prompt_tokens": 2258,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1978.6,
+       "ok": true,
+       "prompt_tokens": 2438,
+       "completion_tokens": 29
+      },
+      {
+       "ms": 1843.8,
+       "ok": true,
+       "prompt_tokens": 2504,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 1644.2,
+       "ok": true,
+       "prompt_tokens": 2497,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2322.6,
+       "ok": true,
+       "prompt_tokens": 2852,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2317.9,
+       "ok": true,
+       "prompt_tokens": 2925,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2461.3,
+       "ok": true,
+       "prompt_tokens": 2942,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3712.9,
+       "ok": true,
+       "prompt_tokens": 3213,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2387.1,
+       "ok": true,
+       "prompt_tokens": 3225,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2529.2,
+       "ok": true,
+       "prompt_tokens": 3350,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2352.6,
+       "ok": true,
+       "prompt_tokens": 3425,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2152.0,
+       "ok": true,
+       "prompt_tokens": 3438,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 3748.7,
+       "ok": true,
+       "prompt_tokens": 3701,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2392.0,
+       "ok": true,
+       "prompt_tokens": 3713,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2436.6,
+       "ok": true,
+       "prompt_tokens": 3846,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 2426.7,
+       "ok": true,
+       "prompt_tokens": 3921,
+       "completion_tokens": 21
+      },
+      {
+       "ms": 2374.1,
+       "ok": true,
+       "prompt_tokens": 3934,
+       "completion_tokens": 22
+      },
+      {
+       "ms": 4394.7,
+       "ok": true,
+       "prompt_tokens": 4197,
+       "completion_tokens": 44
+      },
+      {
+       "ms": 2241.2,
+       "ok": true,
+       "prompt_tokens": 4209,
+       "completion_tokens": 21
+      }
+     ],
+     "connect_ms": [
+      365.1
+     ],
+     "resources": {
+      "samples": 182,
+      "agent_rss_mib_peak": 963.0,
+      "agent_rss_mib_mean": 910.9,
+      "agent_cpu_pct_peak": 189.4,
+      "agent_cpu_pct_mean": 12.0,
+      "lms_rss_mib_peak": 4216.6,
+      "lms_rss_mib_mean": 3825.1,
+      "lms_cpu_pct_peak": 145.1,
+      "lms_cpu_pct_mean": 24.4,
+      "sys_avail_mib_min": 5288,
+      "swap_used_mib_max": 2129
+     },
+     "condition": {
+      "workflow": "w2",
+      "planner": "llm",
+      "layout": 1,
+      "fault": null,
+      "fault_at": 3,
+      "live": false
+     },
+     "trial_order": 0
+    }
+   ]
+  }
+ ]
+}

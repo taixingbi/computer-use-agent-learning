@@ -1,0 +1,20 @@
+{"t": 1798028105.13804, "time": "2026-12-23T07:15:05", "phase": "RUN", "kind": "start", "mode": "p4c1v_smoke", "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}], "code_hash": "428b969235a48d4c"}
+{"t": 1798028105.138164, "time": "2026-12-23T07:15:05", "phase": "COOL", "kind": "start", "thermal": 0}
+{"t": 1798028125.1484952, "time": "2026-12-23T07:15:25", "phase": "COOL", "kind": "end", "waited_s": 20.0103018283844, "thermal": 0, "nominal": true}
+{"t": 1798028196.686854, "time": "2026-12-23T07:16:36", "phase": "COOL_BASELINE", "kind": "start", "pk": 0.5333355692692282, "pks": [0.5321545731389851, 0.5333355692692282, 0.5346628453968684]}
+{"t": 1798028196.690146, "time": "2026-12-23T07:16:36", "phase": "IDLE0", "kind": "start"}
+{"t": 1798028216.691978, "time": "2026-12-23T07:16:56", "phase": "IDLE0", "kind": "end"}
+{"t": 1798028216.857407, "time": "2026-12-23T07:16:56", "phase": "PRUN", "kind": "start", "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "pattern": "cyclic"}
+{"t": 1798028216.857467, "time": "2026-12-23T07:16:56", "phase": "RESET", "kind": "start"}
+{"t": 1798028233.5877209, "time": "2026-12-23T07:17:13", "phase": "RESET", "kind": "end", "unload": {"rc": 0, "wall_s": 0.6715080738067627}, "load": {"rc": 0, "wall_s": 5.888420820236206}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}]}
+{"t": 1798028233.5881422, "time": "2026-12-23T07:17:13", "phase": "GAP", "kind": "start", "block": 0}
+{"t": 1798028293.598766, "time": "2026-12-23T07:18:13", "phase": "GAP", "kind": "end"}
+{"t": 1798028293.599417, "time": "2026-12-23T07:18:13", "phase": "BLOCK", "kind": "start", "block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "pattern": "cyclic"}
+{"t": 1798028294.98666, "time": "2026-12-23T07:18:14", "phase": "TRACE_T0", "kind": "start", "t0": 1798028294.9866529, "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "pattern": "cyclic"}
+{"t": 1798028302.8469288, "time": "2026-12-23T07:18:22", "phase": "DISPATCH", "kind": "start", "rid": 0, "sid": 0, "policy": "HG", "est_store_mib_after": 448.0, "wall_start": 1798028295.060023}
+{"t": 1798028310.009579, "time": "2026-12-23T07:18:30", "phase": "DISPATCH", "kind": "start", "rid": 1, "sid": 1, "policy": "HG", "est_store_mib_after": 896.0, "wall_start": 1798028302.951376}
+{"t": 1798028317.941532, "time": "2026-12-23T07:18:37", "phase": "DISPATCH", "kind": "start", "rid": 2, "sid": 2, "policy": "HG", "est_store_mib_after": 1344.0, "wall_start": 1798028310.112567}
+{"t": 1798028325.890413, "time": "2026-12-23T07:18:45", "phase": "DISPATCH", "kind": "start", "rid": 3, "sid": 3, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028318.046826}
+{"t": 1798028333.826834, "time": "2026-12-23T07:18:53", "phase": "DISPATCH", "kind": "start", "rid": 4, "sid": 4, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028325.995679}
+{"t": 1798028341.767953, "time": "2026-12-23T07:19:01", "phase": "DISPATCH", "kind": "start", "rid": 5, "sid": 5, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028333.9301639}
+{"t": 1798028357.597975, "time": "2026-12-23T07:19:17", "phase": "RUN", "kind": "end", "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

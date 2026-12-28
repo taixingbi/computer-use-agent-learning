@@ -1,0 +1,8 @@
+~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+{"L": 1024, "rep": 0, "prefill_s": 0.9346, "state_mb": 56.0, "active_delta_mb": 56.5, "footprint_delta_mb": 56.5625, "file_mb": 56.005, "offload_write_s": 0.0776, "logical_release_active_drop_mb": 56.5, "logical_release_footprint_drop_mb": -24.1408, "allocator_cache_after_release_mb": 84.5, "os_footprint_drop_after_clear_mb": 60.4531, "active_drop_after_clear_mb": 56.5, "cold1_verified": true, "restore_cold_unverified_s": 0.0156, "cold2_verified": true, "restore_cold_verified_s": 0.0442, "footprint_after_restore_delta_mb": 63.5156, "recompute_prefill_s": 0.9118, "greedy_identical": true, "max_abs_logit_delta": 0.0, "recompute_s": 0.9118, "restore_over_recompute_verified": 0.0484}
+allocator_reuse {"first_footprint_delta_mb": 1172.1875, "after_evict_no_clear": {"active_drop_mb": 56.5, "allocator_cache_mb": 1171.3243942260742, "footprint_drop_mb": 0.0}, "second_state_footprint_delta_mb": -1.609375, "after_clear_footprint_vs_start_mb": -0.734375}
+isolation True
+amplification {"L": 1024, "rounds": 2, "naive": {"file_bytes_written_mb": 112.00993156433105, "proc_disk_written_mb": 112.015625, "state_mb": 56.0}, "skip_clean": {"file_bytes_written_mb": 56.00496578216553, "proc_disk_written_mb": 56.0078125, "state_mb": 56.0}, "naive_over_skip_ratio": 2.0}
+failures {"verified_all_detected": true, "verified_all_recovered": true, "unverified_silent_wrong": ["bitflip_verify0"]}
+done 43.2 s; file MB 919

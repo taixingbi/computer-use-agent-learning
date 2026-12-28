@@ -1,0 +1,371 @@
+{
+ "tag": "lme_dev",
+ "health": {
+  "n_requests": 48,
+  "errors": 0,
+  "aligned": 48,
+  "token_mismatch": 0,
+  "truncated": 0,
+  "over_cap": 0,
+  "power": {
+   "AC Power": 48
+  },
+  "battery_min": 100,
+  "guard_waits": 0,
+  "skips": 0,
+  "safety_or_pause": [],
+  "integrity_violations": {},
+  "footprint_max_mb": 8841.046997070312,
+  "available_min_mb": 4434.265625,
+  "state": "complete"
+ },
+ "per_arm": {
+  "append": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1012.1666666666666,
+   "ttft_p50": 1.1979425830068067
+  },
+  "append_cb": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1012.1666666666666,
+   "ttft_p50": 1.0816964165132958
+  },
+  "gen_only": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 985,
+   "ttft_p50": 0.9646573959907982
+  },
+  "meta": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1009.1666666666666,
+   "ttft_p50": 1.1563021045003552
+  },
+  "patch": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1014,
+   "ttft_p50": 1.1216249380377121
+  },
+  "rebuild": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1014,
+   "ttft_p50": 1.1868145415210165
+  },
+  "resolver": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1008.6666666666666,
+   "ttft_p50": 1.1083786459930707
+  },
+  "retrieve": {
+   "n": 6,
+   "strict": 0.3333333333333333,
+   "normalized": 0.3333333333333333,
+   "strict_by_type": {
+    "knowledge-update": 0.3333333333333333,
+    "temporal-reasoning": 0.3333333333333333
+   },
+   "abstained": 0.5,
+   "prompt_tokens_mean": 1014,
+   "ttft_p50": 1.2154595000029076
+  }
+ },
+ "external_G_L2x": {
+  "patch": {
+   "all": {
+    "n_units": 6,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "knowledge_update": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "temporal_reasoning": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_lineage": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_multi_version": {
+    "n_units": 2,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "noninferior_all": true
+  },
+  "append": {
+   "all": {
+    "n_units": 6,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "knowledge_update": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "temporal_reasoning": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_lineage": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_multi_version": {
+    "n_units": 2,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "noninferior_all": true
+  },
+  "append_cb": {
+   "all": {
+    "n_units": 6,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "knowledge_update": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "temporal_reasoning": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_lineage": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_multi_version": {
+    "n_units": 2,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "noninferior_all": true
+  },
+  "retrieve": {
+   "all": {
+    "n_units": 6,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "knowledge_update": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "temporal_reasoning": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_lineage": {
+    "n_units": 3,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   },
+   "descriptive_with_multi_version": {
+    "n_units": 2,
+    "estimate": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_signflip": 1.0
+   }
+  }
+ },
+ "external_G_L5x": {
+  "resolver-meta_temporal": {
+   "n_units": 3,
+   "estimate": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p_signflip": 1.0
+  },
+  "resolver-meta_all": {
+   "n_units": 6,
+   "estimate": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p_signflip": 1.0
+  },
+  "resolver-meta_supported_subset": {
+   "n_units": 0
+  },
+  "meta-gen_only_temporal": {
+   "n_units": 3,
+   "estimate": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p_signflip": 1.0
+  },
+  "noninferior_temporal": true
+ },
+ "diagnostics": {
+  "resolver_status": {
+   "no_store": 3,
+   "unsupported": 3
+  },
+  "parsed_kind": {
+   "null": 3,
+   "unsupported": 3
+  },
+  "evidence_in_excerpts": 0.8333333333333334,
+  "extraction": {
+   "users": 6,
+   "user_turns": 163,
+   "ops": {
+    "ADD": 9,
+    "UPDATE": 4,
+    "NOOP": 1
+   },
+   "lineages_mean": 1.5,
+   "users_with_no_lineage": 3,
+   "users_with_multi_version_lineage": 2,
+   "ku_users_with_multi_version": 1,
+   "ingest_s_per_turn": 1.3971867080512914
+  }
+ }
+}

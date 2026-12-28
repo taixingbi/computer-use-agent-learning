@@ -1,0 +1,145 @@
+{
+ "tag": "dev_xreg",
+ "n": 12,
+ "pass": 11,
+ "by_kind": {
+  "task_status": {
+   "n": 5,
+   "pass": 4
+  },
+  "progress": {
+   "n": 4,
+   "pass": 4
+  },
+  "goal": {
+   "n": 1,
+   "pass": 1
+  },
+  "control": {
+   "n": 2,
+   "pass": 2
+  }
+ },
+ "cases": [
+  {
+   "id": "status_colon_review",
+   "kind": "task_status",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "status_finished",
+   "kind": "task_status",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "status_colon_submitted",
+   "kind": "task_status",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "status_fixed",
+   "kind": "task_status",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "status_approved",
+   "kind": "task_status",
+   "pass": false,
+   "new_value_active": true,
+   "stale_value_active": true,
+   "update_ops": [
+    "ADD"
+   ]
+  },
+  {
+   "id": "page_now",
+   "kind": "progress",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "page_now_2",
+   "kind": "progress",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "odometer_now",
+   "kind": "progress",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "odometer_jump",
+   "kind": "progress",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "steps_now",
+   "kind": "goal",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "control_move",
+   "kind": "control",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  },
+  {
+   "id": "control_job",
+   "kind": "control",
+   "pass": true,
+   "new_value_active": true,
+   "stale_value_active": false,
+   "update_ops": [
+    "UPDATE"
+   ]
+  }
+ ]
+}

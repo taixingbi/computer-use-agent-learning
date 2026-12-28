@@ -1,0 +1,71 @@
+{
+ "note": "P2-E update-integrity splits. test is FROZEN: evaluate once, after dev-only development.",
+ "dev": {
+  "file": "p2e_dev.json",
+  "base_seed": 20000,
+  "dialogues": 8,
+  "utterances": 116,
+  "gold_facts": 132,
+  "questions": 100,
+  "questions_by_type": {
+   "conflict": 8,
+   "entity": 8,
+   "forget": 4,
+   "missing": 8,
+   "negation": 8,
+   "numeric_update": 8,
+   "partial_update": 16,
+   "partial_update_preserved": 16,
+   "precise_number": 8,
+   "preference": 8,
+   "temporal_update": 8
+  },
+  "facts_by_category": {
+   "atomic": 8,
+   "conflict": 16,
+   "forget": 4,
+   "multi": 16,
+   "negation": 8,
+   "numeric_update": 16,
+   "partial_update": 32,
+   "precise_number": 8,
+   "preference": 8,
+   "temporal_update": 16
+  },
+  "sha256": "00a09a2a80595ee3310157cbd0d89fa8409e29ff272ceb2017378936f77ade5c"
+ },
+ "test": {
+  "file": "p2e_test.json",
+  "base_seed": 30000,
+  "dialogues": 16,
+  "utterances": 232,
+  "gold_facts": 264,
+  "questions": 200,
+  "questions_by_type": {
+   "conflict": 16,
+   "entity": 16,
+   "forget": 8,
+   "missing": 16,
+   "negation": 16,
+   "numeric_update": 16,
+   "partial_update": 32,
+   "partial_update_preserved": 32,
+   "precise_number": 16,
+   "preference": 16,
+   "temporal_update": 16
+  },
+  "facts_by_category": {
+   "atomic": 16,
+   "conflict": 32,
+   "forget": 8,
+   "multi": 32,
+   "negation": 16,
+   "numeric_update": 32,
+   "partial_update": 64,
+   "precise_number": 16,
+   "preference": 16,
+   "temporal_update": 32
+  },
+  "sha256": "f2dca1f35d52a21bc7fbedd172a0c8c30d62fbd3c15720e01bff0fc58ae702e3"
+ }
+}

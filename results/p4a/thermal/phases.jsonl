@@ -1,0 +1,105 @@
+{"t": 1797894911.358592, "time": "2026-12-21T18:15:11", "phase": "RUN", "kind": "start", "plan": {"order": "ABBABAAB", "blocks_per_seg": 3, "units": 6, "gap_s": {"A": 10, "B": 60}, "prompt_tokens": 4096, "idle_s": 120, "cool_min_s": 120, "cool_max_s": 600, "max_elapsed_s": 3000, "out": "thermal"}, "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}, "display_asleep": false}
+{"t": 1797894911.372488, "time": "2026-12-21T18:15:11", "phase": "COOL", "kind": "start", "thermal": 0}
+{"t": 1797895031.383143, "time": "2026-12-21T18:17:11", "phase": "COOL", "kind": "end", "waited_s": 120.0106110572815, "thermal": 0, "nominal": true}
+{"t": 1797895031.38604, "time": "2026-12-21T18:17:11", "phase": "IDLE0", "kind": "start"}
+{"t": 1797895151.391708, "time": "2026-12-21T18:19:11", "phase": "IDLE0", "kind": "end"}
+{"t": 1797895151.3950348, "time": "2026-12-21T18:19:11", "phase": "GAP", "kind": "start", "cond": "A", "block": 0, "gap_s": 10}
+{"t": 1797895161.397915, "time": "2026-12-21T18:19:21", "phase": "GAP", "kind": "end", "block": 0}
+{"t": 1797895161.398389, "time": "2026-12-21T18:19:21", "phase": "BLOCK", "kind": "start", "block": 0, "seg": 0, "cond": "A", "session": "T-00A-26d409", "thermal": 0, "display_asleep": false}
+{"t": 1797895207.046756, "time": "2026-12-21T18:20:07", "phase": "BLOCK", "kind": "end", "block": 0}
+{"t": 1797895207.049742, "time": "2026-12-21T18:20:07", "phase": "GAP", "kind": "start", "cond": "A", "block": 1, "gap_s": 10}
+{"t": 1797895217.0549, "time": "2026-12-21T18:20:17", "phase": "GAP", "kind": "end", "block": 1}
+{"t": 1797895217.055399, "time": "2026-12-21T18:20:17", "phase": "BLOCK", "kind": "start", "block": 1, "seg": 0, "cond": "A", "session": "T-01A-570288", "thermal": 0, "display_asleep": false}
+{"t": 1797895262.912502, "time": "2026-12-21T18:21:02", "phase": "BLOCK", "kind": "end", "block": 1}
+{"t": 1797895262.9157178, "time": "2026-12-21T18:21:02", "phase": "GAP", "kind": "start", "cond": "A", "block": 2, "gap_s": 10}
+{"t": 1797895272.920803, "time": "2026-12-21T18:21:12", "phase": "GAP", "kind": "end", "block": 2}
+{"t": 1797895272.921228, "time": "2026-12-21T18:21:12", "phase": "BLOCK", "kind": "start", "block": 2, "seg": 0, "cond": "A", "session": "T-02A-2c40a6", "thermal": 0, "display_asleep": false}
+{"t": 1797895318.352461, "time": "2026-12-21T18:21:58", "phase": "BLOCK", "kind": "end", "block": 2}
+{"t": 1797895318.355485, "time": "2026-12-21T18:21:58", "phase": "GAP", "kind": "start", "cond": "B", "block": 3, "gap_s": 60}
+{"t": 1797895378.362446, "time": "2026-12-21T18:22:58", "phase": "GAP", "kind": "end", "block": 3}
+{"t": 1797895378.362934, "time": "2026-12-21T18:22:58", "phase": "BLOCK", "kind": "start", "block": 3, "seg": 1, "cond": "B", "session": "T-03B-de4224", "thermal": 0, "display_asleep": false}
+{"t": 1797895424.056555, "time": "2026-12-21T18:23:44", "phase": "BLOCK", "kind": "end", "block": 3}
+{"t": 1797895424.0597298, "time": "2026-12-21T18:23:44", "phase": "GAP", "kind": "start", "cond": "B", "block": 4, "gap_s": 60}
+{"t": 1797895484.0620391, "time": "2026-12-21T18:24:44", "phase": "GAP", "kind": "end", "block": 4}
+{"t": 1797895484.062451, "time": "2026-12-21T18:24:44", "phase": "BLOCK", "kind": "start", "block": 4, "seg": 1, "cond": "B", "session": "T-04B-b46fe8", "thermal": 0, "display_asleep": false}
+{"t": 1797895529.795121, "time": "2026-12-21T18:25:29", "phase": "BLOCK", "kind": "end", "block": 4}
+{"t": 1797895529.7983181, "time": "2026-12-21T18:25:29", "phase": "GAP", "kind": "start", "cond": "B", "block": 5, "gap_s": 60}
+{"t": 1797895589.8055592, "time": "2026-12-21T18:26:29", "phase": "GAP", "kind": "end", "block": 5}
+{"t": 1797895589.806145, "time": "2026-12-21T18:26:29", "phase": "BLOCK", "kind": "start", "block": 5, "seg": 1, "cond": "B", "session": "T-05B-15ccbb", "thermal": 0, "display_asleep": false}
+{"t": 1797895635.266656, "time": "2026-12-21T18:27:15", "phase": "BLOCK", "kind": "end", "block": 5}
+{"t": 1797895635.269592, "time": "2026-12-21T18:27:15", "phase": "GAP", "kind": "start", "cond": "B", "block": 6, "gap_s": 60}
+{"t": 1797895695.278839, "time": "2026-12-21T18:28:15", "phase": "GAP", "kind": "end", "block": 6}
+{"t": 1797895695.27941, "time": "2026-12-21T18:28:15", "phase": "BLOCK", "kind": "start", "block": 6, "seg": 2, "cond": "B", "session": "T-06B-af0d66", "thermal": 0, "display_asleep": false}
+{"t": 1797895740.6240482, "time": "2026-12-21T18:29:00", "phase": "BLOCK", "kind": "end", "block": 6}
+{"t": 1797895740.626977, "time": "2026-12-21T18:29:00", "phase": "GAP", "kind": "start", "cond": "B", "block": 7, "gap_s": 60}
+{"t": 1797895800.6356952, "time": "2026-12-21T18:30:00", "phase": "GAP", "kind": "end", "block": 7}
+{"t": 1797895800.63626, "time": "2026-12-21T18:30:00", "phase": "BLOCK", "kind": "start", "block": 7, "seg": 2, "cond": "B", "session": "T-07B-2ead16", "thermal": 0, "display_asleep": false}
+{"t": 1797895846.276989, "time": "2026-12-21T18:30:46", "phase": "BLOCK", "kind": "end", "block": 7}
+{"t": 1797895846.279735, "time": "2026-12-21T18:30:46", "phase": "GAP", "kind": "start", "cond": "B", "block": 8, "gap_s": 60}
+{"t": 1797895906.28553, "time": "2026-12-21T18:31:46", "phase": "GAP", "kind": "end", "block": 8}
+{"t": 1797895906.286088, "time": "2026-12-21T18:31:46", "phase": "BLOCK", "kind": "start", "block": 8, "seg": 2, "cond": "B", "session": "T-08B-aa4d55", "thermal": 0, "display_asleep": false}
+{"t": 1797895952.144604, "time": "2026-12-21T18:32:32", "phase": "BLOCK", "kind": "end", "block": 8}
+{"t": 1797895952.144973, "time": "2026-12-21T18:32:32", "phase": "GAP", "kind": "start", "cond": "A", "block": 9, "gap_s": 10}
+{"t": 1797895962.1452658, "time": "2026-12-21T18:32:42", "phase": "GAP", "kind": "end", "block": 9}
+{"t": 1797895962.1457942, "time": "2026-12-21T18:32:42", "phase": "BLOCK", "kind": "start", "block": 9, "seg": 3, "cond": "A", "session": "T-09A-b4ae44", "thermal": 0, "display_asleep": false}
+{"t": 1797896007.9400508, "time": "2026-12-21T18:33:27", "phase": "BLOCK", "kind": "end", "block": 9}
+{"t": 1797896007.942966, "time": "2026-12-21T18:33:27", "phase": "GAP", "kind": "start", "cond": "A", "block": 10, "gap_s": 10}
+{"t": 1797896017.9530811, "time": "2026-12-21T18:33:37", "phase": "GAP", "kind": "end", "block": 10}
+{"t": 1797896017.953381, "time": "2026-12-21T18:33:37", "phase": "BLOCK", "kind": "start", "block": 10, "seg": 3, "cond": "A", "session": "T-10A-09baa6", "thermal": 0, "display_asleep": false}
+{"t": 1797896063.6334028, "time": "2026-12-21T18:34:23", "phase": "BLOCK", "kind": "end", "block": 10}
+{"t": 1797896063.636341, "time": "2026-12-21T18:34:23", "phase": "GAP", "kind": "start", "cond": "A", "block": 11, "gap_s": 10}
+{"t": 1797896073.643411, "time": "2026-12-21T18:34:33", "phase": "GAP", "kind": "end", "block": 11}
+{"t": 1797896073.64392, "time": "2026-12-21T18:34:33", "phase": "BLOCK", "kind": "start", "block": 11, "seg": 3, "cond": "A", "session": "T-11A-10f905", "thermal": 1, "display_asleep": false}
+{"t": 1797896119.184737, "time": "2026-12-21T18:35:19", "phase": "BLOCK", "kind": "end", "block": 11}
+{"t": 1797896119.187683, "time": "2026-12-21T18:35:19", "phase": "GAP", "kind": "start", "cond": "B", "block": 12, "gap_s": 60}
+{"t": 1797896179.198076, "time": "2026-12-21T18:36:19", "phase": "GAP", "kind": "end", "block": 12}
+{"t": 1797896179.198664, "time": "2026-12-21T18:36:19", "phase": "BLOCK", "kind": "start", "block": 12, "seg": 4, "cond": "B", "session": "T-12B-f1e9a0", "thermal": 0, "display_asleep": false}
+{"t": 1797896225.057503, "time": "2026-12-21T18:37:05", "phase": "BLOCK", "kind": "end", "block": 12}
+{"t": 1797896225.060385, "time": "2026-12-21T18:37:05", "phase": "GAP", "kind": "start", "cond": "B", "block": 13, "gap_s": 60}
+{"t": 1797896285.070749, "time": "2026-12-21T18:38:05", "phase": "GAP", "kind": "end", "block": 13}
+{"t": 1797896285.071231, "time": "2026-12-21T18:38:05", "phase": "BLOCK", "kind": "start", "block": 13, "seg": 4, "cond": "B", "session": "T-13B-0624c1", "thermal": 0, "display_asleep": false}
+{"t": 1797896331.081633, "time": "2026-12-21T18:38:51", "phase": "BLOCK", "kind": "end", "block": 13}
+{"t": 1797896331.082113, "time": "2026-12-21T18:38:51", "phase": "GAP", "kind": "start", "cond": "B", "block": 14, "gap_s": 60}
+{"t": 1797896391.061047, "time": "2026-12-21T18:39:51", "phase": "GAP", "kind": "end", "block": 14}
+{"t": 1797896391.061493, "time": "2026-12-21T18:39:51", "phase": "BLOCK", "kind": "start", "block": 14, "seg": 4, "cond": "B", "session": "T-14B-2e39a6", "thermal": 0, "display_asleep": false}
+{"t": 1797896436.677142, "time": "2026-12-21T18:40:36", "phase": "BLOCK", "kind": "end", "block": 14}
+{"t": 1797896436.6802602, "time": "2026-12-21T18:40:36", "phase": "GAP", "kind": "start", "cond": "A", "block": 15, "gap_s": 10}
+{"t": 1797896446.690264, "time": "2026-12-21T18:40:46", "phase": "GAP", "kind": "end", "block": 15}
+{"t": 1797896446.690784, "time": "2026-12-21T18:40:46", "phase": "BLOCK", "kind": "start", "block": 15, "seg": 5, "cond": "A", "session": "T-15A-7202d7", "thermal": 0, "display_asleep": false}
+{"t": 1797896492.62137, "time": "2026-12-21T18:41:32", "phase": "BLOCK", "kind": "end", "block": 15}
+{"t": 1797896492.624544, "time": "2026-12-21T18:41:32", "phase": "GAP", "kind": "start", "cond": "A", "block": 16, "gap_s": 10}
+{"t": 1797896502.634549, "time": "2026-12-21T18:41:42", "phase": "GAP", "kind": "end", "block": 16}
+{"t": 1797896502.6350489, "time": "2026-12-21T18:41:42", "phase": "BLOCK", "kind": "start", "block": 16, "seg": 5, "cond": "A", "session": "T-16A-67c0a6", "thermal": 1, "display_asleep": false}
+{"t": 1797896548.669098, "time": "2026-12-21T18:42:28", "phase": "BLOCK", "kind": "end", "block": 16}
+{"t": 1797896548.6722329, "time": "2026-12-21T18:42:28", "phase": "GAP", "kind": "start", "cond": "A", "block": 17, "gap_s": 10}
+{"t": 1797896558.682271, "time": "2026-12-21T18:42:38", "phase": "GAP", "kind": "end", "block": 17}
+{"t": 1797896558.682813, "time": "2026-12-21T18:42:38", "phase": "BLOCK", "kind": "start", "block": 17, "seg": 5, "cond": "A", "session": "T-17A-ee0ea9", "thermal": 1, "display_asleep": false}
+{"t": 1797896604.9858098, "time": "2026-12-21T18:43:24", "phase": "BLOCK", "kind": "end", "block": 17}
+{"t": 1797896604.988609, "time": "2026-12-21T18:43:24", "phase": "GAP", "kind": "start", "cond": "A", "block": 18, "gap_s": 10}
+{"t": 1797896614.9983659, "time": "2026-12-21T18:43:34", "phase": "GAP", "kind": "end", "block": 18}
+{"t": 1797896614.998666, "time": "2026-12-21T18:43:34", "phase": "BLOCK", "kind": "start", "block": 18, "seg": 6, "cond": "A", "session": "T-18A-8309d4", "thermal": 1, "display_asleep": false}
+{"t": 1797896663.733835, "time": "2026-12-21T18:44:23", "phase": "BLOCK", "kind": "end", "block": 18}
+{"t": 1797896663.736903, "time": "2026-12-21T18:44:23", "phase": "GAP", "kind": "start", "cond": "A", "block": 19, "gap_s": 10}
+{"t": 1797896673.739111, "time": "2026-12-21T18:44:33", "phase": "GAP", "kind": "end", "block": 19}
+{"t": 1797896673.739591, "time": "2026-12-21T18:44:33", "phase": "BLOCK", "kind": "start", "block": 19, "seg": 6, "cond": "A", "session": "T-19A-526259", "thermal": 1, "display_asleep": false}
+{"t": 1797896722.758059, "time": "2026-12-21T18:45:22", "phase": "BLOCK", "kind": "end", "block": 19}
+{"t": 1797896722.761445, "time": "2026-12-21T18:45:22", "phase": "GAP", "kind": "start", "cond": "A", "block": 20, "gap_s": 10}
+{"t": 1797896732.7664928, "time": "2026-12-21T18:45:32", "phase": "GAP", "kind": "end", "block": 20}
+{"t": 1797896732.766967, "time": "2026-12-21T18:45:32", "phase": "BLOCK", "kind": "start", "block": 20, "seg": 6, "cond": "A", "session": "T-20A-b91ee4", "thermal": 1, "display_asleep": false}
+{"t": 1797896781.8332002, "time": "2026-12-21T18:46:21", "phase": "BLOCK", "kind": "end", "block": 20}
+{"t": 1797896781.833784, "time": "2026-12-21T18:46:21", "phase": "GAP", "kind": "start", "cond": "B", "block": 21, "gap_s": 60}
+{"t": 1797896841.83843, "time": "2026-12-21T18:47:21", "phase": "GAP", "kind": "end", "block": 21}
+{"t": 1797896841.8389251, "time": "2026-12-21T18:47:21", "phase": "BLOCK", "kind": "start", "block": 21, "seg": 7, "cond": "B", "session": "T-21B-10cac9", "thermal": 1, "display_asleep": false}
+{"t": 1797896887.683131, "time": "2026-12-21T18:48:07", "phase": "BLOCK", "kind": "end", "block": 21}
+{"t": 1797896887.686358, "time": "2026-12-21T18:48:07", "phase": "GAP", "kind": "start", "cond": "B", "block": 22, "gap_s": 60}
+{"t": 1797896947.690992, "time": "2026-12-21T18:49:07", "phase": "GAP", "kind": "end", "block": 22}
+{"t": 1797896947.691513, "time": "2026-12-21T18:49:07", "phase": "BLOCK", "kind": "start", "block": 22, "seg": 7, "cond": "B", "session": "T-22B-e897ef", "thermal": 0, "display_asleep": false}
+{"t": 1797896993.547725, "time": "2026-12-21T18:49:53", "phase": "BLOCK", "kind": "end", "block": 22}
+{"t": 1797896993.5508008, "time": "2026-12-21T18:49:53", "phase": "GAP", "kind": "start", "cond": "B", "block": 23, "gap_s": 60}
+{"t": 1797897053.554857, "time": "2026-12-21T18:50:53", "phase": "GAP", "kind": "end", "block": 23}
+{"t": 1797897053.555365, "time": "2026-12-21T18:50:53", "phase": "BLOCK", "kind": "start", "block": 23, "seg": 7, "cond": "B", "session": "T-23B-1f8b2f", "thermal": 0, "display_asleep": false}
+{"t": 1797897099.3113348, "time": "2026-12-21T18:51:39", "phase": "BLOCK", "kind": "end", "block": 23}
+{"t": 1797897099.3115761, "time": "2026-12-21T18:51:39", "phase": "IDLE1", "kind": "start"}
+{"t": 1797897219.320713, "time": "2026-12-21T18:53:39", "phase": "IDLE1", "kind": "end"}
+{"t": 1797897219.321056, "time": "2026-12-21T18:53:39", "phase": "RUN_OK", "kind": "start", "cool_start_nominal": true}
+{"t": 1797897219.6027899, "time": "2026-12-21T18:53:39", "phase": "RUN", "kind": "end", "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

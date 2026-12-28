@@ -1,0 +1,44 @@
+{
+ "frozen_at": "2026-12-24 ~14:30 EST, after Phase C, before any Phase E run",
+ "w2_rung": "W2r2",
+ "rule": "first ladder rung on which default completed the seed-61 schedule with no trip and min headroom >= 4608 MiB",
+ "ladder_evidence": {
+  "W2r1": {
+   "default_trip": "headroom 3399 MB < 4096 at 49 s (burst)"
+  },
+  "W2r2": {
+   "default_trip": null,
+   "default_min_headroom_mb": 5020
+  }
+ },
+ "primary_seeds": [
+  71,
+  72,
+  73
+ ],
+ "configs": [
+  "default",
+  "C256",
+  "C512",
+  "C1024",
+  "C2048"
+ ],
+ "w1_order": "[default,C256,C512,C1024,C2048] rotated by seed mod 5",
+ "w2_order": "same list rotated by k2={71:0,72:3,73:1} (Amendment 1)",
+ "eligible": {
+  "default": true,
+  "C256": true,
+  "C512": true,
+  "C1024": true,
+  "C2048": true
+ },
+ "sha256": {
+  "experiments/p4d4/limit.py": "5cc1233444ba9fc2f8b09eade78189f3f2f5b22320efe6e65de8bb3c5b7b6c0a",
+  "experiments/p4d4/wl4.py": "c6c194b165ccd279323c873574a11cf061042a7f6565430d3b8ba708cc4f85a2",
+  "experiments/p4d4/common4.py": "371756af04bdfc72ec5b43b437ba905a4b307a9ab0c3d515263fd886d34438f3",
+  "experiments/p4d4/analyze_limit.py": "6157a989a11fb568cb384fcdcdbbcea1ac29dfd6eef99923e8cf4c03d2cb5699",
+  "experiments/p4d4/analyze_char4.py": "2d6c81561302e7c5444fcadc13f2c1eba8a4a7f454d7fa5b98218b30a5e5421f",
+  "experiments/p4d4/run_chain_e.sh": "5f05e9d3fad0eb420747eac0a7fb83021a031a3eaa0953f7462d5c0fc5b3048a",
+  "experiments/p4d3/analyze_alloc.py": "a7a54490e951475d8f818841cbce108196dbcdec109f49530d360f7c7ee54984"
+ }
+}

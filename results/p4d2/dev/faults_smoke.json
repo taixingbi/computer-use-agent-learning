@@ -1,0 +1,173 @@
+{
+ "reps": 1,
+ "cases": [
+  "missing",
+  "truncated",
+  "corrupted",
+  "corrupt_base",
+  "failed_io",
+  "press_restore",
+  "press_gone_offload"
+ ],
+ "log": [
+  {
+   "case": "missing",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741291,
+   "restore_ok": false,
+   "restore_s": 1.5874975360929966e-05,
+   "info": {
+    "error": "missing"
+   },
+   "path": "recompute",
+   "serve_s": 0.5711538329487666,
+   "tokens_match": true,
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "truncated",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741295,
+   "restore_ok": true,
+   "restore_s": 0.12847329198848456,
+   "info": {
+    "partial": true,
+    "recomputed": 100,
+    "error": "corrupt"
+   },
+   "path": "partial",
+   "serve_s": 0.12847841600887477,
+   "tokens_match": true,
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "corrupted",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741295,
+   "restore_ok": true,
+   "restore_s": 0.12950545898638666,
+   "info": {
+    "partial": true,
+    "recomputed": 100,
+    "error": "corrupt"
+   },
+   "path": "partial",
+   "serve_s": 0.1295107500627637,
+   "tokens_match": true,
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "corrupt_base",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741301,
+   "restore_ok": false,
+   "restore_s": 0.010912875062786043,
+   "info": {
+    "error": "corrupt"
+   },
+   "path": "recompute",
+   "serve_s": 0.5828595840139315,
+   "tokens_match": true,
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "failed_io",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741295,
+   "restore_ok": false,
+   "restore_s": 0.013157291919924319,
+   "info": {
+    "error": "OSError"
+   },
+   "path": "recompute",
+   "serve_s": 0.5894658329198137,
+   "tokens_match": true,
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "press_restore",
+   "rep": 0,
+   "verify": true,
+   "offload_bytes": 5741303,
+   "restore_ok": true,
+   "restore_s": 0.042788958991877735,
+   "info": {},
+   "path": "restore",
+   "fp_match": true,
+   "serve_s": 0.06289570801891387,
+   "tokens_match": true,
+   "detected": true,
+   "shed_sessions": 3,
+   "fp_release_mb": 113.8437271118164,
+   "active_still_resident": true,
+   "success": true,
+   "silent_wrong": false,
+   "others_restore_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "case": "press_gone_offload",
+   "rep": 0,
+   "detected": true,
+   "offloads": [
+    {
+     "sid": "pgo_0_0",
+     "bytes": 29432144,
+     "s": 0.06441762496251613
+    },
+    {
+     "sid": "pgo_0_1",
+     "bytes": 29432144,
+     "s": 0.044393374933861196
+    },
+    {
+     "sid": "pgo_0_2",
+     "bytes": 29432144,
+     "s": 0.017218624940142035
+    }
+   ],
+   "t_off_after_release_s": 2.971334934234619,
+   "rise_after_off_s": 4.756542921066284,
+   "cooldown_respected": true,
+   "restores_verified_match": [
+    true,
+    true,
+    true
+   ],
+   "success": true,
+   "silent_wrong": false
+  },
+  {
+   "case": "corrupted",
+   "rep": 0,
+   "verify": false,
+   "offload_bytes": 5741171,
+   "restore_ok": true,
+   "restore_s": 0.005473750061355531,
+   "info": {},
+   "path": "restore",
+   "fp_match": false,
+   "serve_s": 0.016700999927707016,
+   "tokens_match": true,
+   "success": false,
+   "silent_wrong": true
+  }
+ ],
+ "cotenant_safety": [],
+ "guard": null,
+ "proc_disk_written_mb": 410.65234375,
+ "store_bytes_written": 422610279
+}

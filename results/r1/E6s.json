@@ -1,0 +1,42 @@
+{
+ "plan": "E6s",
+ "journal_add_ms": {
+  "p50": 0.062415958382189274,
+  "p95": 0.1503749517723918,
+  "n": 200
+ },
+ "journal_bytes_per_record": 89.9,
+ "journal_add_fullfsync_ms": {
+  "p50": 4.004666930995882,
+  "p95": 4.147749976255,
+  "n": 200
+ },
+ "server_call_ms": {
+  "p50": 0.3578749019652605,
+  "p95": 0.47999992966651917,
+  "n": 100
+ },
+ "failure_free": {
+  "B0": {
+   "episode_s": 0.009079694747924805,
+   "journal_bytes": 17,
+   "journal_records": 1
+  },
+  "B3": {
+   "episode_s": 0.009219169616699219,
+   "journal_bytes": 803,
+   "journal_records": 4
+  },
+  "B4": {
+   "episode_s": 0.009277105331420898,
+   "journal_bytes": 458,
+   "journal_records": 7
+  },
+  "B5": {
+   "episode_s": 0.010854959487915039,
+   "journal_bytes": 491,
+   "journal_records": 7
+  }
+ },
+ "pass": true
+}

@@ -1,0 +1,19 @@
+{
+ "lms_ps": [
+  {
+   "identifier": "google/gemma-4-e4b",
+   "modelKey": "google/gemma-4-e4b",
+   "type": "llm",
+   "contextLength": 32768,
+   "parallel": 1
+  },
+  {
+   "identifier": "text-embedding-nomic-embed-text-v1.5",
+   "modelKey": "text-embedding-nomic-embed-text-v1.5",
+   "type": "embedding",
+   "contextLength": 2048,
+   "parallel": null
+  }
+ ],
+ "lms_version": "CLI commit: f2451dc"
+}

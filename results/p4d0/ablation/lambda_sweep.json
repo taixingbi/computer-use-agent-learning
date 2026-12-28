@@ -1,0 +1,197 @@
+{
+ "label": "SIMULATION (post hoc diagnostic; not a measurement, not a gate)",
+ "cost_model": {
+  "recompute": {
+   "a": -0.2271102300146599,
+   "b": 0.0010996893457136789
+  },
+  "restore": {
+   "a": 0.0313120000064373,
+   "b": 1.265693012036146e-05
+  }
+ },
+ "mb_per_token": 0.0546875,
+ "extend_s": 0.155,
+ "rows": [
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 0.0,
+   "gb_written": 6.809714688,
+   "writes": 121,
+   "wasted_writes": 93,
+   "misses": 5,
+   "recomputed_tokens": 5792,
+   "revisit_model_mean_s": 0.29845020136707234
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 1.0,
+   "gb_written": 6.809714688,
+   "writes": 121,
+   "wasted_writes": 93,
+   "misses": 5,
+   "recomputed_tokens": 5792,
+   "revisit_model_mean_s": 0.29845020136707234
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 2.0,
+   "gb_written": 6.635388928,
+   "writes": 116,
+   "wasted_writes": 89,
+   "misses": 6,
+   "recomputed_tokens": 6400,
+   "revisit_model_mean_s": 0.30739450089284215
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 4.0,
+   "gb_written": 1.4221312,
+   "writes": 21,
+   "wasted_writes": 19,
+   "misses": 38,
+   "recomputed_tokens": 38528,
+   "revisit_model_mean_s": 0.9068232894481142
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 8.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 16.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 32.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": 64.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "rf_p300",
+   "lambda_s_per_gb": "inf",
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 0.0,
+   "gb_written": 5.838995456,
+   "writes": 101,
+   "wasted_writes": 87,
+   "misses": 1,
+   "recomputed_tokens": 1120,
+   "revisit_model_mean_s": 0.19104287681993723
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 1.0,
+   "gb_written": 0.711983104,
+   "writes": 12,
+   "wasted_writes": 1,
+   "misses": 3,
+   "recomputed_tokens": 2848,
+   "revisit_model_mean_s": 0.22028864998353315
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 2.0,
+   "gb_written": 0.711983104,
+   "writes": 12,
+   "wasted_writes": 1,
+   "misses": 3,
+   "recomputed_tokens": 2848,
+   "revisit_model_mean_s": 0.22028864998353315
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 4.0,
+   "gb_written": 0.711983104,
+   "writes": 12,
+   "wasted_writes": 1,
+   "misses": 3,
+   "recomputed_tokens": 2848,
+   "revisit_model_mean_s": 0.22028864998353315
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 8.0,
+   "gb_written": 0.711983104,
+   "writes": 12,
+   "wasted_writes": 1,
+   "misses": 3,
+   "recomputed_tokens": 2848,
+   "revisit_model_mean_s": 0.22028864998353315
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 16.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 32.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": 64.0,
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  },
+  {
+   "predictor": "oracle",
+   "lambda_s_per_gb": "inf",
+   "gb_written": 0.0,
+   "writes": 0,
+   "wasted_writes": 0,
+   "misses": 45,
+   "recomputed_tokens": 46784,
+   "revisit_model_mean_s": 1.0711756888713124
+  }
+ ]
+}

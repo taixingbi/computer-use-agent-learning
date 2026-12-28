@@ -1,0 +1,31 @@
+l2-00 extract done
+Traceback (most recent call last):
+  File "<repo>/experiments/p3l/dev.py", line 411, in run_extract
+    ingest(step["say"], step.get("valid_from") or step.get("date") or "", step, 100 + si)
+  File "<repo>/experiments/p3l/dev.py", line 384, in ingest
+    run.checks()
+  File "<repo>/experiments/p3l/dev.py", line 163, in checks
+    raise SystemExit(f"PAUSED: power source changed {self.power0} -> {ps}")
+SystemExit: PAUSED: power source changed AC Power -> Battery Power
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<repo>/experiments/p3l/dev.py", line 461, in <module>
+    main()
+  File "<repo>/experiments/p3l/dev.py", line 457, in main
+    run_extract(a.users, tag)
+  File "<repo>/experiments/p3l/dev.py", line 441, in run_extract
+    run.finish()
+  File "<repo>/experiments/p3l/dev.py", line 201, in finish
+    P3R.annotate(self.out, self.tag, self.raw_path.name)
+  File "<repo>/experiments/p3r/run.py", line 150, in annotate
+    ann, stt = LCL.annotate(rows)
+               ^^^^^^^^^^^^^^^^^^
+  File "<repo>/src/adaptive_memory/runtime/lms_cache_log.py", line 118, in annotate
+    rows = sorted(rows, key=lambda r: r["wall_start"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/src/adaptive_memory/runtime/lms_cache_log.py", line 118, in <lambda>
+    rows = sorted(rows, key=lambda r: r["wall_start"])
+                                      ~^^^^^^^^^^^^^^
+KeyError: 'wall_start'

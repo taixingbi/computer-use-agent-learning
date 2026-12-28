@@ -1,0 +1,1066 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-18T12:21:19",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.475764989852905,
+   "llm_pid": 61944,
+   "t_loaded": 1797621675.9630961,
+   "mem_after_load": {
+    "t": 1797621675.9631062,
+    "pressure": 1,
+    "free_mb": 532.796875,
+    "active_mb": 11001.375,
+    "inactive_mb": 5910.5625,
+    "speculative_mb": 412.671875,
+    "wired_mb": 2376.8125,
+    "purgeable_mb": 25.859375,
+    "compressed_mb": 3893.8125,
+    "compressed_stored_mb": 10825.28125,
+    "file_backed_mb": 5520.53125,
+    "anonymous_mb": 11804.078125,
+    "pageins": 35046416,
+    "pageouts": 5698528,
+    "swapins": 349380,
+    "swapouts": 513730,
+    "compressions": 38851195,
+    "decompressions": 32377985,
+    "available_mb": 6443.359375,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 1494.125,
+    "llm_footprint_mb": 7968.09309387207,
+    "llm_resident_mb": 5301.65625,
+    "llm_lifetime_max_footprint_mb": 7998.517601013184,
+    "llm_disk_read_mb": 6732.43359375,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-18T12:21:19",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 92,
+    "adapter_watts": 100,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-18T12:21:37",
+   "event": "session_done",
+   "user": "l3-100-00",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:21:56",
+   "event": "session_done",
+   "user": "l3-100-00",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:22:20",
+   "event": "session_done",
+   "user": "l3-100-00",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:22:43",
+   "event": "session_done",
+   "user": "l3-100-00",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:23:07",
+   "event": "session_done",
+   "user": "l3-100-00",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:23:31",
+   "event": "session_done",
+   "user": "l3-100-00",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:23:53",
+   "event": "session_done",
+   "user": "l3-100-01",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:24:17",
+   "event": "session_done",
+   "user": "l3-100-01",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:24:41",
+   "event": "session_done",
+   "user": "l3-100-01",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:25:06",
+   "event": "session_done",
+   "user": "l3-100-01",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:25:30",
+   "event": "session_done",
+   "user": "l3-100-01",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:25:53",
+   "event": "session_done",
+   "user": "l3-100-01",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:26:18",
+   "event": "session_done",
+   "user": "l3-100-02",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:26:42",
+   "event": "session_done",
+   "user": "l3-100-02",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:27:05",
+   "event": "session_done",
+   "user": "l3-100-02",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:27:29",
+   "event": "session_done",
+   "user": "l3-100-02",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:27:53",
+   "event": "session_done",
+   "user": "l3-100-02",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:28:17",
+   "event": "session_done",
+   "user": "l3-100-02",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:28:47",
+   "event": "session_done",
+   "user": "l3-100-03",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:29:16",
+   "event": "session_done",
+   "user": "l3-100-03",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:29:44",
+   "event": "session_done",
+   "user": "l3-100-03",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:30:10",
+   "event": "session_done",
+   "user": "l3-100-03",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:30:37",
+   "event": "session_done",
+   "user": "l3-100-03",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:31:06",
+   "event": "session_done",
+   "user": "l3-100-03",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:31:35",
+   "event": "session_done",
+   "user": "l3-100-04",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:32:01",
+   "event": "session_done",
+   "user": "l3-100-04",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:32:26",
+   "event": "session_done",
+   "user": "l3-100-04",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:32:48",
+   "event": "session_done",
+   "user": "l3-100-04",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:33:15",
+   "event": "session_done",
+   "user": "l3-100-04",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:33:41",
+   "event": "session_done",
+   "user": "l3-100-04",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:34:13",
+   "event": "session_done",
+   "user": "l3-100-05",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:34:40",
+   "event": "session_done",
+   "user": "l3-100-05",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:35:06",
+   "event": "session_done",
+   "user": "l3-100-05",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:35:36",
+   "event": "session_done",
+   "user": "l3-100-05",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:36:06",
+   "event": "session_done",
+   "user": "l3-100-05",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:36:37",
+   "event": "session_done",
+   "user": "l3-100-05",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:37:01",
+   "event": "session_done",
+   "user": "l3-100-06",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:37:21",
+   "event": "session_done",
+   "user": "l3-100-06",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:37:48",
+   "event": "session_done",
+   "user": "l3-100-06",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:38:14",
+   "event": "session_done",
+   "user": "l3-100-06",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:38:41",
+   "event": "session_done",
+   "user": "l3-100-06",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:39:06",
+   "event": "session_done",
+   "user": "l3-100-06",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:39:32",
+   "event": "session_done",
+   "user": "l3-100-07",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:39:59",
+   "event": "session_done",
+   "user": "l3-100-07",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:40:25",
+   "event": "session_done",
+   "user": "l3-100-07",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:40:52",
+   "event": "session_done",
+   "user": "l3-100-07",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:41:19",
+   "event": "session_done",
+   "user": "l3-100-07",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:41:43",
+   "event": "session_done",
+   "user": "l3-100-07",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:42:14",
+   "event": "session_done",
+   "user": "l3-300-00",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:42:43",
+   "event": "session_done",
+   "user": "l3-300-00",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:43:18",
+   "event": "session_done",
+   "user": "l3-300-00",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:44:14",
+   "event": "session_done",
+   "user": "l3-300-00",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:45:10",
+   "event": "session_done",
+   "user": "l3-300-00",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:45:50",
+   "event": "session_done",
+   "user": "l3-300-00",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:46:26",
+   "event": "session_done",
+   "user": "l3-300-01",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:47:05",
+   "event": "session_done",
+   "user": "l3-300-01",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:48:04",
+   "event": "session_done",
+   "user": "l3-300-01",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:49:04",
+   "event": "session_done",
+   "user": "l3-300-01",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:49:47",
+   "event": "session_done",
+   "user": "l3-300-01",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:50:16",
+   "event": "session_done",
+   "user": "l3-300-01",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:51:00",
+   "event": "session_done",
+   "user": "l3-300-02",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:52:01",
+   "event": "session_done",
+   "user": "l3-300-02",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:53:00",
+   "event": "session_done",
+   "user": "l3-300-02",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:53:44",
+   "event": "session_done",
+   "user": "l3-300-02",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:54:16",
+   "event": "session_done",
+   "user": "l3-300-02",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:54:51",
+   "event": "session_done",
+   "user": "l3-300-02",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:55:58",
+   "event": "session_done",
+   "user": "l3-300-03",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:57:00",
+   "event": "session_done",
+   "user": "l3-300-03",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:57:43",
+   "event": "session_done",
+   "user": "l3-300-03",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:58:13",
+   "event": "session_done",
+   "user": "l3-300-03",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:58:45",
+   "event": "session_done",
+   "user": "l3-300-03",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T12:59:28",
+   "event": "session_done",
+   "user": "l3-300-03",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:00:39",
+   "event": "session_done",
+   "user": "l3-300-04",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:01:25",
+   "event": "session_done",
+   "user": "l3-300-04",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:02:02",
+   "event": "session_done",
+   "user": "l3-300-04",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:02:38",
+   "event": "session_done",
+   "user": "l3-300-04",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:03:18",
+   "event": "session_done",
+   "user": "l3-300-04",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:04:18",
+   "event": "session_done",
+   "user": "l3-300-04",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:05:02",
+   "event": "session_done",
+   "user": "l3-300-05",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:05:29",
+   "event": "session_done",
+   "user": "l3-300-05",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:05:59",
+   "event": "session_done",
+   "user": "l3-300-05",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:06:34",
+   "event": "session_done",
+   "user": "l3-300-05",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:07:33",
+   "event": "session_done",
+   "user": "l3-300-05",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:08:33",
+   "event": "session_done",
+   "user": "l3-300-05",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:09:04",
+   "event": "session_done",
+   "user": "l3-300-06",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:09:37",
+   "event": "session_done",
+   "user": "l3-300-06",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:10:13",
+   "event": "session_done",
+   "user": "l3-300-06",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:11:12",
+   "event": "session_done",
+   "user": "l3-300-06",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:12:11",
+   "event": "session_done",
+   "user": "l3-300-06",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:12:52",
+   "event": "session_done",
+   "user": "l3-300-06",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:13:31",
+   "event": "session_done",
+   "user": "l3-300-07",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:14:11",
+   "event": "session_done",
+   "user": "l3-300-07",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:15:11",
+   "event": "session_done",
+   "user": "l3-300-07",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:16:14",
+   "event": "session_done",
+   "user": "l3-300-07",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:16:59",
+   "event": "session_done",
+   "user": "l3-300-07",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:17:29",
+   "event": "session_done",
+   "user": "l3-300-07",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:18:11",
+   "event": "session_done",
+   "user": "l3-600-00",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:18:49",
+   "event": "session_done",
+   "user": "l3-600-00",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:19:28",
+   "event": "session_done",
+   "user": "l3-600-00",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:20:24",
+   "event": "session_done",
+   "user": "l3-600-00",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:21:17",
+   "event": "session_done",
+   "user": "l3-600-00",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:21:59",
+   "event": "session_done",
+   "user": "l3-600-00",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:22:35",
+   "event": "session_done",
+   "user": "l3-600-01",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:23:08",
+   "event": "session_done",
+   "user": "l3-600-01",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:24:02",
+   "event": "session_done",
+   "user": "l3-600-01",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:24:56",
+   "event": "session_done",
+   "user": "l3-600-01",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:25:34",
+   "event": "session_done",
+   "user": "l3-600-01",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:25:57",
+   "event": "session_done",
+   "user": "l3-600-01",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:26:33",
+   "event": "session_done",
+   "user": "l3-600-02",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:27:20",
+   "event": "session_done",
+   "user": "l3-600-02",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:28:07",
+   "event": "session_done",
+   "user": "l3-600-02",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:28:41",
+   "event": "session_done",
+   "user": "l3-600-02",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:29:05",
+   "event": "session_done",
+   "user": "l3-600-02",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:29:32",
+   "event": "session_done",
+   "user": "l3-600-02",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:30:23",
+   "event": "session_done",
+   "user": "l3-600-03",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:31:08",
+   "event": "session_done",
+   "user": "l3-600-03",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:31:41",
+   "event": "session_done",
+   "user": "l3-600-03",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:32:03",
+   "event": "session_done",
+   "user": "l3-600-03",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:32:28",
+   "event": "session_done",
+   "user": "l3-600-03",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:32:56",
+   "event": "session_done",
+   "user": "l3-600-03",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:33:47",
+   "event": "session_done",
+   "user": "l3-600-04",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:34:18",
+   "event": "session_done",
+   "user": "l3-600-04",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:34:42",
+   "event": "session_done",
+   "user": "l3-600-04",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:35:06",
+   "event": "session_done",
+   "user": "l3-600-04",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:35:35",
+   "event": "session_done",
+   "user": "l3-600-04",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:36:19",
+   "event": "session_done",
+   "user": "l3-600-04",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:37:04",
+   "event": "session_done",
+   "user": "l3-600-05",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:37:26",
+   "event": "session_done",
+   "user": "l3-600-05",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:37:53",
+   "event": "session_done",
+   "user": "l3-600-05",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:38:26",
+   "event": "session_done",
+   "user": "l3-600-05",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:39:15",
+   "event": "session_done",
+   "user": "l3-600-05",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:40:07",
+   "event": "session_done",
+   "user": "l3-600-05",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:40:38",
+   "event": "session_done",
+   "user": "l3-600-06",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:41:05",
+   "event": "session_done",
+   "user": "l3-600-06",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:41:39",
+   "event": "session_done",
+   "user": "l3-600-06",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:42:30",
+   "event": "session_done",
+   "user": "l3-600-06",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:43:20",
+   "event": "session_done",
+   "user": "l3-600-06",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:44:00",
+   "event": "session_done",
+   "user": "l3-600-06",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:44:33",
+   "event": "session_done",
+   "user": "l3-600-07",
+   "strategy": "stable",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:45:02",
+   "event": "session_done",
+   "user": "l3-600-07",
+   "strategy": "hybrid",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:45:50",
+   "event": "session_done",
+   "user": "l3-600-07",
+   "strategy": "recency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:46:37",
+   "event": "session_done",
+   "user": "l3-600-07",
+   "strategy": "frequency",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:47:12",
+   "event": "session_done",
+   "user": "l3-600-07",
+   "strategy": "cost_aware",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:47:35",
+   "event": "session_done",
+   "user": "l3-600-07",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-18T13:47:42",
+   "event": "done"
+  }
+ ]
+}

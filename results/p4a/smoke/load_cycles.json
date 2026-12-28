@@ -1,0 +1,109 @@
+{
+ "llm_cycles": [
+  {
+   "i": 0,
+   "load": {
+    "rc": 0,
+    "wall_s": 5.6473188400268555
+   },
+   "unload": {
+    "rc": 0,
+    "wall_s": 0.626990795135498
+   },
+   "before": {
+    "llm_footprint_mb": null,
+    "llm_n": 0,
+    "emb_footprint_mb": null,
+    "emb_n": 0,
+    "app_footprint_mb": 790.7448577880859,
+    "self_footprint_mb": 248.28241729736328
+   },
+   "loaded": {
+    "llm_footprint_mb": 7948.233924865723,
+    "llm_n": 1,
+    "emb_footprint_mb": null,
+    "emb_n": 0,
+    "app_footprint_mb": 799.1198577880859,
+    "self_footprint_mb": 175.7667694091797
+   },
+   "after": {
+    "llm_footprint_mb": null,
+    "llm_n": 0,
+    "emb_footprint_mb": null,
+    "emb_n": 0,
+    "app_footprint_mb": 799.7761077880859,
+    "self_footprint_mb": 175.9542694091797
+   },
+   "avail_before": 14271.78125,
+   "avail_loaded": 6041.359375,
+   "avail_after": 13086.6875,
+   "gpu_in_use_loaded": 506.671875,
+   "gpu_in_use_after": 506.625,
+   "gpu_alloc_loaded": 8512.546875,
+   "gpu_alloc_after": 2008.3125
+  }
+ ],
+ "emb_cycles": [
+  {
+   "i": 0,
+   "load": {
+    "rc": 0,
+    "wall_s": 0.4932699203491211
+   },
+   "unload": {
+    "rc": 0,
+    "wall_s": 0.14806509017944336
+   },
+   "before": {
+    "llm_footprint_mb": 7966.499572753906,
+    "llm_n": 1,
+    "emb_footprint_mb": null,
+    "emb_n": 0,
+    "app_footprint_mb": 793.9636077880859,
+    "self_footprint_mb": 176.6261444091797
+   },
+   "loaded": {
+    "llm_footprint_mb": 7966.468322753906,
+    "llm_n": 1,
+    "emb_footprint_mb": 140.9291763305664,
+    "emb_n": 1,
+    "app_footprint_mb": 790.2604827880859,
+    "self_footprint_mb": 176.7667694091797
+   },
+   "after": {
+    "llm_footprint_mb": 7965.499526977539,
+    "llm_n": 1,
+    "emb_footprint_mb": null,
+    "emb_n": 0,
+    "app_footprint_mb": 793.2604827880859,
+    "self_footprint_mb": 176.7980194091797
+   },
+   "avail_before": 5904.796875,
+   "avail_loaded": 8805.234375,
+   "avail_after": 8824.15625
+  }
+ ],
+ "llm_final_load": {
+  "rc": 0,
+  "wall_s": 5.015589952468872
+ },
+ "emb_final_load": {
+  "rc": 0,
+  "wall_s": 0.31965208053588867
+ },
+ "sampler_overhead": {
+  "fast": {
+   "n": 183,
+   "wall_s": 0.5267907166853547,
+   "thread_cpu_s": 0.370771167,
+   "max_wall_s": 0.06289145903429016
+  },
+  "slow": {
+   "n": 10,
+   "wall_s": 0.34738470712909475,
+   "thread_cpu_s": 0.3428655,
+   "max_wall_s": 0.04316800000378862,
+   "gpu_fail": 0
+  }
+ }
+}

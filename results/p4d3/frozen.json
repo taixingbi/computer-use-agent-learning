@@ -1,0 +1,36 @@
+{
+ "frozen_at": "P4-D3 freeze, after Phase B and before any Phase C/D primary run",
+ "gap_s": 1.9,
+ "gap_rule": {
+  "mean_service_s": 1.0846784519297736,
+  "n": 112,
+  "gap_s": 1.9
+ },
+ "detector": {
+  "kind": "sustained",
+  "params": {
+   "signal": "external_mb",
+   "win": 8,
+   "skew_max": 32.0,
+   "t_on": 1000.0,
+   "t_off": 500.0,
+   "k_on": 4,
+   "k_off": 8,
+   "tau_s": 120.0,
+   "floor": 0.25
+  }
+ },
+ "detector_source": "results/p4d2/frozen.json (unchanged)",
+ "primary_seeds": [
+  41,
+  42,
+  43
+ ],
+ "policies": [
+  "A",
+  "B",
+  "C",
+  "CS",
+  "L"
+ ]
+}

@@ -1,0 +1,21 @@
+seed 81 gap 6.0 runs UNB,CAP6,LRU512,OFF512
+2026-12-24 19:37:48 START tag=pol_s81 power='AC Power' swap=3237.62M pressure=1 thermal=0
+2026-12-24 19:37:48 UNLOADED models_loaded=0
+2026-12-24 20:02:58 RUN rc=0 power='AC Power' swap=3197.62M pressure=1
+2026-12-24 20:03:02 RESTORED qwen=1 swap=3197.62M pressure=1
+LEDGER {'tag': 'pol_s81', 'phase': 'C', 't0': 1798159068, 't1': 1798160582, 'rc': 0, 'device_bytes': 1408401408, 'proc_disk_written_mb': 1043.5859375, 'store_bytes_written': 1087263017, 'swap_before_mb': 3237.62}
+seed 81 rc=0
+seed 82 gap 6.0 runs OFF512,UNB,CAP6,LRU512
+2026-12-24 20:03:02 START tag=pol_s82 power='AC Power' swap=3197.62M pressure=1 thermal=0
+2026-12-24 20:03:03 UNLOADED models_loaded=0
+2026-12-24 20:27:04 RUN rc=0 power='AC Power' swap=3197.62M pressure=1
+2026-12-24 20:27:08 RESTORED qwen=1 swap=3197.62M pressure=1
+LEDGER {'tag': 'pol_s82', 'phase': 'C', 't0': 1798160582, 't1': 1798162028, 'rc': 0, 'device_bytes': 1530540032, 'proc_disk_written_mb': 1202.3203125, 'store_bytes_written': 1253970704, 'swap_before_mb': 3197.62}
+seed 82 rc=0
+seed 83 gap 6.0 runs LRU512,OFF512,UNB,CAP6
+2026-12-24 20:27:08 START tag=pol_s83 power='AC Power' swap=3197.62M pressure=1 thermal=0
+2026-12-24 20:27:09 UNLOADED models_loaded=0
+2026-12-24 20:48:51 RUN rc=0 power='AC Power' swap=3117.62M pressure=1
+2026-12-24 20:48:56 RESTORED qwen=1 swap=3117.62M pressure=1
+LEDGER {'tag': 'pol_s83', 'phase': 'C', 't0': 1798162028, 't1': 1798163336, 'rc': 0, 'device_bytes': 1653731328, 'proc_disk_written_mb': 1289.8515625, 'store_bytes_written': 1345998616, 'swap_before_mb': 3197.62}
+seed 83 rc=0

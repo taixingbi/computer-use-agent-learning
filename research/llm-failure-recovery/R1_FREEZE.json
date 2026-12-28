@@ -1,0 +1,40 @@
+{
+ "status": "DRAFT FROZEN 2026-12-25, awaiting project-lead approval; nothing run beyond harness validation tests",
+ "note": "Any change to these files before approval must be recorded as an amendment with new hashes.",
+ "sha256": {
+  "research/llm-failure-recovery/R1_PROTOCOL.md": "b67661265e041305031b9bd4129bd32a3cba15b11541db83fccbf5c208cc7e27",
+  "research/llm-failure-recovery/FAILURE_TAXONOMY.md": "d8e82dd27108ea7dcae2214bb414012730cc7e689dce3d1d4303bcb7356b642e",
+  "research/llm-failure-recovery/ARCHITECTURE.md": "776933b8c490ca05078fe64571f58bf1beeeeccca63a8c4738a2174c335cf287",
+  "research/llm-failure-recovery/lfr/__init__.py": "4b31dfb13a961b7f0da89bf7f8a326157c7ef0e01f713cf8872928429c08c442",
+  "research/llm-failure-recovery/lfr/checker.py": "b868d3921c8abadea3d8264cab26f2cf9858c08683f59616091bf1ef8d99d8bc",
+  "research/llm-failure-recovery/lfr/client.py": "6a879a2e6ba8a3bd1c77207e5d9140552170e8e25a1416a229137ae563a83650",
+  "research/llm-failure-recovery/lfr/episode.py": "8092872e1d5284b437ee9129b527ffc0211ba24558c79e4b5e9ad0cede0a6a10",
+  "research/llm-failure-recovery/lfr/faults.py": "4a9e6f17104a217919b098c6571272bc07eb388b85ba6b7e02893d6b64d1de4a",
+  "research/llm-failure-recovery/lfr/journal.py": "02be0807e1132081b7f450fe497b02a768bda4be1dc84966acde073bd1889174",
+  "research/llm-failure-recovery/lfr/mock_llm.py": "411591affdf1bd672edd9e7177859297ae941a2be2635ac6d1a9f6b466baf1bc",
+  "research/llm-failure-recovery/lfr/proxy.py": "f879a0ba4e2b0e5571dd87bd2b38c9a01ffc4309a00dbd8de4cdd280c343d667",
+  "research/llm-failure-recovery/lfr/r1bridge.py": "1c96ebd52f82662461be7b41a02d9e209cf8ef0b0c033b19209a927b9573b35d",
+  "research/llm-failure-recovery/lfr/runtime.py": "27507d638f8573207509d3d3a1e964d54c26441f8150b22776e832d143ff62d0",
+  "research/llm-failure-recovery/lfr/tasks.py": "d6d124dc5ba4f1a3ae0efd2bcf80c28c3e03301a108740679a2d44a382e031f6",
+  "research/llm-failure-recovery/lfr/trace.py": "6dceec4375641724dae08ae4055095b0701eabd5102f8844d2fefba941f09dbe",
+  "tests/unit/test_lfr_components.py": "4abbe4df843d3da4fb62c2130225d8f814ab079fcca34b6fada36f9a0d2b2d40",
+  "tests/unit/test_lfr_smoke.py": "4339f38d8128650ba1210f2fc1bcca0bac33c4bf7e9980f26fb9e1ea36683a2f"
+ },
+ "paper_b_pins_verified": [
+  "experiments/r1/toolserver.py",
+  "experiments/r1/oracle.py"
+ ],
+ "amendment_1": {
+  "approved": "project lead: 'Approve tier M R1 on the mock, CPU-only' + 'always approve similar requested above' (2026-12-25)",
+  "declared_before_data": true,
+  "changes": "R1_PROTOCOL.md section 13; episode.py returns trace timing; new runner, calibration, wrapper, tests",
+  "sha256": {
+   "research/llm-failure-recovery/R1_PROTOCOL.md": "c62f82023ad396757583861f20ab41c9c0003176e88b0acdd9fe8643d191a16d",
+   "research/llm-failure-recovery/lfr/episode.py": "3a98b898d2c13da87b19a95d94d26426683da59dd96ea59512c516891c7ba5dd",
+   "research/llm-failure-recovery/lfr/r1m.py": "c7a2dfcc5105ea7600efbf34deac0ec503b6e68216eb8703f211b7e6a4597fc3",
+   "research/llm-failure-recovery/lfr/calibrate.py": "e708fe26021482dc770edfdcfbd8410b7e7b37fe1e5da8530fcde32fa8d056b2",
+   "research/llm-failure-recovery/run_r1m.sh": "aae54897e151c23b2c8ce4d8341fe121b0d57786199bbc321c2ecf95aa1bcecb",
+   "tests/unit/test_lfr_r1m.py": "afac827e7e4b7f067d7c52b2566af18a54b879dabd1bc6a860e6f75879cd7aad"
+  }
+ }
+}

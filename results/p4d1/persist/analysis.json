@@ -1,0 +1,392 @@
+{
+ "analysis": {
+  "per_length": {
+   "1024": {
+    "full": {
+     "bytes_per_turn_med": 46012825.0,
+     "bytes_per_turn_mean": 46012824.75,
+     "wa_med": 7.164285620864557,
+     "save_s_med": 0.03159629157744348,
+     "restore_s_med_last": 0.02313562494236976,
+     "restore_s_med_all": 0.020426687435247004,
+     "disk_bytes_last_med": 52435153,
+     "files_last_med": 1,
+     "recompute_s_med": 2.018652291968465,
+     "base_bytes_med": 58726902
+    },
+    "chunked": {
+     "bytes_per_turn_med": 24390720.0,
+     "bytes_per_turn_mean": 24522937.625,
+     "wa_med": 3.7976821588010203,
+     "save_s_med": 0.02333024999825284,
+     "restore_s_med_last": 0.02336587500758469,
+     "restore_s_med_all": 0.020212937088217586,
+     "disk_bytes_last_med": 52441033,
+     "files_last_med": 33,
+     "recompute_s_med": 2.067658666986972,
+     "base_bytes_med": 58732865
+    },
+    "append": {
+     "bytes_per_turn_med": 6430228.0,
+     "bytes_per_turn_mean": 6430228.0,
+     "wa_med": 1.0011989048549106,
+     "save_s_med": 0.012499500007834285,
+     "restore_s_med_last": 0.05048866698052734,
+     "restore_s_med_all": 0.03979733353480697,
+     "disk_bytes_last_med": 110159323,
+     "files_last_med": 9,
+     "recompute_s_med": 2.1131654999917373,
+     "base_bytes_med": 58726904
+    },
+    "compact": {
+     "bytes_per_turn_med": 6429811.5,
+     "bytes_per_turn_mean": 11492337.125,
+     "wa_med": 1.001134055001395,
+     "save_s_med": 0.012200542027130723,
+     "restore_s_med_last": 0.032123291050083935,
+     "restore_s_med_all": 0.03220591647550464,
+     "disk_bytes_last_med": 66217361,
+     "files_last_med": 4,
+     "recompute_s_med": 2.402784083969891,
+     "base_bytes_med": 58726905
+    },
+    "chunked_vs_full_bytes_mean": 0.5329587513533387,
+    "chunked_vs_full_bytes_med": 0.5300852534048931,
+    "chunked_vs_full_restore": 1.009952186975216,
+    "chunked_restore_vs_recompute": 0.011300644241069947,
+    "chunked_vs_full_disk": 1.0001121385113532,
+    "append_vs_full_bytes_mean": 0.1397486034586477,
+    "append_vs_full_bytes_med": 0.1397486026993561,
+    "append_vs_full_restore": 2.1822910384436685,
+    "append_restore_vs_recompute": 0.02389243387738668,
+    "append_vs_full_disk": 2.100867770901708,
+    "compact_vs_full_bytes_mean": 0.249763781889961,
+    "compact_vs_full_bytes_med": 0.13973955087521794,
+    "compact_vs_full_restore": 1.3884773430630128,
+    "compact_restore_vs_recompute": 0.013369195869239188,
+    "compact_vs_full_disk": 1.2628429061702175,
+    "recon_overhead_s": {
+     "full": 0.0,
+     "chunked": 0.00023025006521493196,
+     "append": 0.027353042038157582,
+     "compact": 0.008987666107714176
+    }
+   },
+   "2048": {
+    "full": {
+     "bytes_per_turn_med": 62790049.0,
+     "bytes_per_turn_mean": 62790048.75,
+     "wa_med": 9.776531764439174,
+     "save_s_med": 0.042331521050073206,
+     "restore_s_med_last": 0.03426350001245737,
+     "restore_s_med_all": 0.029061916458886117,
+     "disk_bytes_last_med": 69212377,
+     "files_last_med": 1,
+     "recompute_s_med": 5.0824484169716015,
+     "base_bytes_med": 117447181
+    },
+    "chunked": {
+     "bytes_per_turn_med": 24394096.0,
+     "bytes_per_turn_mean": 24526316.125,
+     "wa_med": 3.7982078085140305,
+     "save_s_med": 0.023503583564888686,
+     "restore_s_med_last": 0.030785582959651947,
+     "restore_s_med_all": 0.02786145795835182,
+     "disk_bytes_last_med": 69221533,
+     "files_last_med": 49,
+     "recompute_s_med": 4.917334125027992,
+     "base_bytes_med": 117459783
+    },
+    "append": {
+     "bytes_per_turn_med": 6430228.0,
+     "bytes_per_turn_mean": 6430228.0,
+     "wa_med": 1.0011989048549106,
+     "save_s_med": 0.013791521021630615,
+     "restore_s_med_last": 0.07447983301244676,
+     "restore_s_med_all": 0.06422660395037383,
+     "disk_bytes_last_med": 168879602,
+     "files_last_med": 9,
+     "recompute_s_med": 4.995440792059526,
+     "base_bytes_med": 117447183
+    },
+    "compact": {
+     "bytes_per_turn_med": 6429811.5,
+     "bytes_per_turn_mean": 13589490.125,
+     "wa_med": 1.001134055001395,
+     "save_s_med": 0.012957708036992699,
+     "restore_s_med_last": 0.040481667034327984,
+     "restore_s_med_all": 0.04661902104271576,
+     "disk_bytes_last_med": 82994585,
+     "files_last_med": 4,
+     "recompute_s_med": 5.018132540979423,
+     "base_bytes_med": 117447184
+    },
+    "chunked_vs_full_bytes_mean": 0.3906083306711878,
+    "chunked_vs_full_bytes_med": 0.38850257944535127,
+    "chunked_vs_full_restore": 0.8984949858729862,
+    "chunked_restore_vs_recompute": 0.006260624593915855,
+    "chunked_vs_full_disk": 1.0001322884778252,
+    "append_vs_full_bytes_mean": 0.10240839317711152,
+    "append_vs_full_bytes_med": 0.1024083927693702,
+    "append_vs_full_restore": 2.1737368624153315,
+    "append_restore_vs_recompute": 0.014909561760963266,
+    "append_vs_full_disk": 2.4400202582263573,
+    "compact_vs_full_bytes_mean": 0.216427449819427,
+    "compact_vs_full_bytes_med": 0.102401759552696,
+    "compact_vs_full_restore": 1.1814807891666013,
+    "compact_restore_vs_recompute": 0.00806707808208408,
+    "compact_vs_full_disk": 1.1991292395578323,
+    "recon_overhead_s": {
+     "full": 0.0,
+     "chunked": -0.0034779170528054237,
+     "append": 0.04021633299998939,
+     "compact": 0.006218167021870613
+    }
+   },
+   "4096": {
+    "full": {
+     "bytes_per_turn_med": 96344492.0,
+     "bytes_per_turn_mean": 96344492.25,
+     "wa_med": 15.001023273078761,
+     "save_s_med": 0.06472008296987042,
+     "restore_s_med_last": 0.047462562506552786,
+     "restore_s_med_all": 0.04296262504067272,
+     "disk_bytes_last_med": 102766818.0,
+     "files_last_med": 1.0,
+     "recompute_s_med": 8.819796124531422,
+     "base_bytes_med": 171932197.0
+    },
+    "chunked": {
+     "bytes_per_turn_med": 24400852.0,
+     "bytes_per_turn_mean": 24533071.125,
+     "wa_med": 3.7992597307477682,
+     "save_s_med": 0.025864062015898526,
+     "restore_s_med_last": 0.04801704146666452,
+     "restore_s_med_all": 0.0442353340331465,
+     "disk_bytes_last_med": 102782549.0,
+     "files_last_med": 81.0,
+     "recompute_s_med": 8.859801916521974,
+     "base_bytes_med": 171958108.0
+    },
+    "append": {
+     "bytes_per_turn_med": 6430228.0,
+     "bytes_per_turn_mean": 6430228.0,
+     "wa_med": 1.0011989048549106,
+     "save_s_med": 0.01649195799836889,
+     "restore_s_med_last": 0.10729374998481944,
+     "restore_s_med_all": 0.09421243751421571,
+     "disk_bytes_last_med": 223364618.0,
+     "files_last_med": 9.0,
+     "recompute_s_med": 8.850989687489346,
+     "base_bytes_med": 171932199.0
+    },
+    "compact": {
+     "bytes_per_turn_med": 6429813.0,
+     "bytes_per_turn_mean": 17783797.375,
+     "wa_med": 1.0011342885542889,
+     "save_s_med": 0.013591249997261912,
+     "restore_s_med_last": 0.05374112504068762,
+     "restore_s_med_all": 0.06758841703413054,
+     "disk_bytes_last_med": 116549027,
+     "files_last_med": 4,
+     "recompute_s_med": 8.05390754097607,
+     "base_bytes_med": 171932201
+    },
+    "chunked_vs_full_bytes_mean": 0.2546390618919889,
+    "chunked_vs_full_bytes_med": 0.25326670464981016,
+    "chunked_vs_full_restore": 1.011682448878212,
+    "chunked_restore_vs_recompute": 0.005419651807014012,
+    "chunked_vs_full_disk": 1.0001530747016025,
+    "append_vs_full_bytes_mean": 0.06674204046158123,
+    "append_vs_full_bytes_med": 0.06674204063476716,
+    "append_vs_full_restore": 2.260597496606009,
+    "append_restore_vs_recompute": 0.01212223195067965,
+    "append_vs_full_disk": 2.1735091379398357,
+    "compact_vs_full_bytes_mean": 0.18458551142553767,
+    "compact_vs_full_bytes_med": 0.06673773317523954,
+    "compact_vs_full_restore": 1.1322845249509654,
+    "compact_restore_vs_recompute": 0.006672677177788239,
+    "compact_vs_full_disk": 1.1341114697158377,
+    "recon_overhead_s": {
+     "full": 0.0,
+     "chunked": 0.0005544789601117373,
+     "append": 0.059831187478266656,
+     "compact": 0.006278562534134835
+    }
+   }
+  },
+  "C1_bit_equal_saves": 297,
+  "C1_saves": 297,
+  "C1_cont_equal": 33,
+  "C1_cases": 33,
+  "C4_damage_cases": 28,
+  "C4_detected": 28,
+  "C4_silent_wrong": 0,
+  "C4_recovered": 28,
+  "unverified_undetected": 2,
+  "unverified_silent_wrong": 2,
+  "unverified_cases": 2,
+  "missing_cases": [
+   [
+    "full",
+    4096,
+    7003
+   ],
+   [
+    "chunked",
+    4096,
+    7003
+   ],
+   [
+    "append",
+    4096,
+    7003
+   ]
+  ],
+  "skipped_part2": [
+   [
+    "damage",
+    "full",
+    7001,
+    "delete_newest",
+    false
+   ],
+   [
+    "damage",
+    "chunked",
+    7001,
+    "delete_newest",
+    false
+   ],
+   [
+    "damage",
+    "append",
+    7001,
+    "flip_base",
+    false
+   ],
+   [
+    "damage",
+    "append",
+    7001,
+    "flip_mid",
+    false
+   ],
+   [
+    "damage",
+    "append",
+    7001,
+    "delete_mid",
+    false
+   ],
+   [
+    "damage",
+    "append",
+    7001,
+    "truncate_last",
+    false
+   ],
+   [
+    "damage",
+    "compact",
+    7001,
+    "flip_base",
+    false
+   ],
+   [
+    "damage",
+    "compact",
+    7001,
+    "flip_mid",
+    false
+   ],
+   [
+    "damage",
+    "compact",
+    7001,
+    "delete_mid",
+    false
+   ],
+   [
+    "damage",
+    "compact",
+    7001,
+    "truncate_last",
+    false
+   ]
+  ],
+  "memory_release": [
+   {
+    "mode": "full",
+    "state_mb": 60.2109375,
+    "footprint_drop_mb": 60.25,
+    "active_drop_mb": 60.25
+   },
+   {
+    "mode": "chunked",
+    "state_mb": 60.2109375,
+    "footprint_drop_mb": 60.265647888183594,
+    "active_drop_mb": 60.25
+   },
+   {
+    "mode": "append",
+    "state_mb": 60.2109375,
+    "footprint_drop_mb": 60.25,
+    "active_drop_mb": 60.25
+   },
+   {
+    "mode": "compact",
+    "state_mb": 60.2109375,
+    "footprint_drop_mb": 60.25,
+    "active_drop_mb": 60.25
+   }
+  ],
+  "written_gb": {
+   "part1": 10.195982806,
+   "part2": 6.472866217
+  },
+  "per_case_restore_last": {
+   "full_1024_7001": 0.023017667001113296,
+   "chunked_1024_7001": 0.02336587500758469,
+   "append_1024_7001": 0.05006270809099078,
+   "compact_1024_7001": 0.031196167110465467,
+   "full_1024_7002": 0.02313562494236976,
+   "chunked_1024_7002": 0.0227114170556888,
+   "append_1024_7002": 0.05048866698052734,
+   "compact_1024_7002": 0.032123291050083935,
+   "full_1024_7003": 0.02325262501835823,
+   "chunked_1024_7003": 0.026304166996851563,
+   "append_1024_7003": 0.05092150007840246,
+   "compact_1024_7003": 0.03527266695164144,
+   "full_2048_7001": 0.03426350001245737,
+   "chunked_2048_7001": 0.030785582959651947,
+   "append_2048_7001": 0.0751219589728862,
+   "compact_2048_7001": 0.040481667034327984,
+   "full_2048_7002": 0.029681915999390185,
+   "chunked_2048_7002": 0.03089287504553795,
+   "append_2048_7002": 0.07447983301244676,
+   "compact_2048_7002": 0.03949945897329599,
+   "full_2048_7003": 0.03446583298500627,
+   "chunked_2048_7003": 0.030344041995704174,
+   "append_2048_7003": 0.07430650002788752,
+   "compact_2048_7003": 0.0409611250506714,
+   "full_4096_7001": 0.043071000021882355,
+   "chunked_4096_7001": 0.04535262496210635,
+   "append_4096_7001": 0.10644062503706664,
+   "compact_4096_7001": 0.060235625016503036,
+   "full_4096_7002": 0.051854124991223216,
+   "chunked_4096_7002": 0.0506814579712227,
+   "append_4096_7002": 0.10814687493257225,
+   "compact_4096_7002": 0.05374112504068762,
+   "compact_4096_7003": 0.052771707996726036
+  }
+ },
+ "gates": {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "C5_secondary": true,
+  "phase_c": "PASS C1-C4"
+ }
+}

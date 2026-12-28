@@ -1,0 +1,22 @@
+# Phase 2 progress log
+
+Timestamps are local (EST), from `date` at the time of writing.
+
+| Time | Event |
+|---|---|
+| 2026-12-27 21:58 | Phase 2 start. HEAD `7cce0f3c`. LM Studio: qwen/qwen3-vl-8b loaded, IDLE, ctx 8192 (unchanged). AC power. |
+| 2026-12-27 22:03 | Replayed all 9 Phase 1 W2 failure traces (180/180 steps match recorded ok/kind). Found: the 3 trials per harness version are identical (temp 0) -> 3 distinct behaviours, not 9 samples. |
+| 2026-12-27 22:03 | Counterfactual probes on rebuilt v2 prompts: 8/8 recorded decisions reproduced. Injected progress/state note flips re-open of result 1 to result 2 (decision 11); verifier note with URL flips stale-ref recovery to navigate(result 2) (decision 8). n=1 each, dev trace only. |
+| 2026-12-27 22:08 | Implemented orchestrator (A tracker, B state manager, C verifier; B0 = Phase 1 v2 prompts). Task suite fixed before any B1-B3 LLM run: 7 dev + 15 held-out tasks (phase2/tasks.py); new fixtures /kb and /counter (Phase 1 data unchanged). |
+| 2026-12-27 22:26 | Dev pilot 1 (7 dev tasks x B0-B3, port 41731): search tasks and no-results fail under all variants. Found: state manager marks "open top results" done from the result list; verifier duplicate block deadlocks (blocked steps not counted as stall); verifier false rejections (len<3 answer "2"; pending "compare" subgoal); Qwen's finish text `finish.answer="..." success=true` is not parsed by the Phase 1 adapter. |
+| 2026-12-27 22:26 | Dev-guided fixes (task-generic): pages-read list + open/read rule in state update; blocked calls count as stall, hint to finish; completion check = grounding + one aux completeness judgment (replaces pending heuristic, drops length rule). Lenient finish parser added as separate flag (+P), off in B0-B3. |
+| 22:50 | Dev pilot 2 complete (7 dev tasks × B0,B1,B2,B3,B0+P,B3+P, port 41731, 42 runs). W2-solar: only B3/B3+P succeed. KB houseplant: B2,B3,B3+P succeed; B0,B1 hit step budget. No-results: B2,B3,B3+P answer honestly; B0,B1,B0+P loop to budget. W1/W3/counter: all variants succeed. two_items: B2 and B3+P omit one requested price (fail). Semantic check falsely rejected counter answer "2" twice (B3, recovered via bounded acceptance). |
+| 22:51 | Dev-guided fix 5 (task-generic): CHECK_SYSTEM now judges only presence of explicitly requested items, not how the answer was obtained. Re-check (dev_pilot3, 10 runs B2/B3): counter false rejection gone; two_items B3 rejected once then complete; no_results unchanged. |
+| 22:59 | **Implementation frozen** for held-out evaluation. No further mechanism changes after this point. |
+| 00:25 | Held-out evaluation complete: 15 tasks × B0–B3 × 2 repeats (ports 41731, 52469), 120 runs, 22:58–00:25. Pre-registered checker: B0 13/30, B1 13/30, B2 16/30, B3 18/30; paired B3 vs B0 6 wins / 1 loss. |
+| ~00:27 | Audit of failures. Checker bug: NOT_FOUND regex matched "does not mention" but not "do not mention", so honest warranty answers were scored dishonest. Fixed uniformly (`do(es)? not`, `don't`) with a `--rescore` option; both scorings reported. Rescored: B0 13, B1 13, B2 18, B3 20 /30. Also found: (a) runs accepted after 2 completeness rejections are not re-checked and go unflagged (counted from trace, code unchanged); (b) one B3 answer summarised an unread article from its title (verifier miss); (c) headlamp_l2 regression for B1/B2 — the injected note shifts a near-tie ref choice on the layout-2 list. |
+| ~00:29 | 2D regression: full suite 153 passed / 5 skipped; Phase 1 det bench 45/45 incl. 20/20 crash and server-restart recoveries (B0 default path). |
+| ~00:35 | LLM bench under B3 (`--orch B3`, 2 trials, random port): W1 2/2, W3 2/2, W3-layout2 0/2, W3+chrome kill 2/2 (recov 2/2), W4 2/2, W3+MCP server kill 2/2 (recov 2/2). B0 W3+server kill 2/2. B0 W3-layout2 at a new port also 0/2 (Phase 1: 6/6) — layout-2 ref-choice failure is port-sensitive and not specific to B3; B0 finishes with the wrong item, B3 stalls to budget instead. |
+| 00:37 | Started held-out C_only ablation (verifier alone, no aux calls), same ports, 30 runs. |
+| 00:53 | C_only ablation complete (30 runs). Rescored: C_only 15/30 vs B0 13/30 (paired 3 wins / 1 loss, no latency cost); B3 vs C_only 7 wins / 2 losses. The cheap-control hypothesis is not supported; most of the success gain needs the LLM state manager. |
+| ~00:58 | Results and assessment reports finalized. Decision: CONDITIONAL GO (engineering only; no novelty claim). Work stopped: all planned deliverables done; ~3 h of the 8 h allowance used (21:58–~01:00). |

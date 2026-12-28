@@ -1,0 +1,317 @@
+{
+ "nomem": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.0,
+  "answerable_lenient": 0.0,
+  "answerable_lenient_ci95": [
+   0.0,
+   0.0
+  ],
+  "answerable_strict_ci95": [
+   0.0,
+   0.0
+  ],
+  "abstention_acc": 1.0,
+  "abstention_acc_ci95": [
+   1.0,
+   1.0
+  ],
+  "false_abstention_rate": 1.0,
+  "recall_any": null,
+  "recall_all": null,
+  "ctx_tokens_median": 4.0,
+  "prompt_tokens_median": 112.0,
+  "ttft_median_s": 0.3542607084964402,
+  "ttft_p90_s": 0.37703554099425673,
+  "tpot_median_ms": 0.030263916414696723,
+  "e2e_median_s": 0.3546255835026386,
+  "errors": 0,
+  "available_mb_min": 5457.71875,
+  "pressure_max": 1,
+  "fallback_rate": null,
+  "lenient_knowledge-update": 0.0,
+  "lenient_multi-session": 0.0,
+  "lenient_single-session-assistant": 0.0,
+  "lenient_single-session-user": 0.0,
+  "lenient_temporal-reasoning": 0.0
+ },
+ "recent": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.24285714285714285,
+  "answerable_lenient": 0.2857142857142857,
+  "answerable_lenient_ci95": [
+   0.18571428571428572,
+   0.4
+  ],
+  "answerable_strict_ci95": [
+   0.14285714285714285,
+   0.34285714285714286
+  ],
+  "abstention_acc": 0.9333333333333333,
+  "abstention_acc_ci95": [
+   0.8333333333333334,
+   1.0
+  ],
+  "false_abstention_rate": 0.5714285714285714,
+  "recall_any": 0.9,
+  "recall_all": 0.4142857142857143,
+  "ctx_tokens_median": 4020.0,
+  "prompt_tokens_median": 4129.0,
+  "ttft_median_s": 3.3460949579966837,
+  "ttft_p90_s": 3.4847380419960245,
+  "tpot_median_ms": 0.03555208362134484,
+  "e2e_median_s": 3.429066562501248,
+  "errors": 0,
+  "available_mb_min": 4274.3125,
+  "pressure_max": 1,
+  "fallback_rate": null,
+  "lenient_knowledge-update": 0.6666666666666666,
+  "lenient_multi-session": 0.0,
+  "lenient_single-session-assistant": 0.6666666666666666,
+  "lenient_single-session-user": 0.4,
+  "lenient_temporal-reasoning": 0.1
+ },
+ "rag": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.4142857142857143,
+  "answerable_lenient": 0.4857142857142857,
+  "answerable_lenient_ci95": [
+   0.37142857142857144,
+   0.6
+  ],
+  "answerable_strict_ci95": [
+   0.3,
+   0.5285714285714286
+  ],
+  "abstention_acc": 0.9666666666666667,
+  "abstention_acc_ci95": [
+   0.9,
+   1.0
+  ],
+  "false_abstention_rate": 0.2571428571428571,
+  "recall_any": 1.0,
+  "recall_all": 0.9714285714285714,
+  "ctx_tokens_median": 4006.5,
+  "prompt_tokens_median": 4114.5,
+  "ttft_median_s": 3.320988749503158,
+  "ttft_p90_s": 3.4876860420044977,
+  "tpot_median_ms": 23.270563655064002,
+  "e2e_median_s": 3.487252291502955,
+  "errors": 0,
+  "available_mb_min": 4294.234375,
+  "pressure_max": 1,
+  "fallback_rate": null,
+  "lenient_knowledge-update": 0.6666666666666666,
+  "lenient_multi-session": 0.21052631578947367,
+  "lenient_single-session-assistant": 0.7777777777777778,
+  "lenient_single-session-user": 0.8,
+  "lenient_temporal-reasoning": 0.35
+ },
+ "struct": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.3,
+  "answerable_lenient": 0.35714285714285715,
+  "answerable_lenient_ci95": [
+   0.2571428571428571,
+   0.4714285714285714
+  ],
+  "answerable_strict_ci95": [
+   0.2,
+   0.4
+  ],
+  "abstention_acc": 0.9666666666666667,
+  "abstention_acc_ci95": [
+   0.9,
+   1.0
+  ],
+  "false_abstention_rate": 0.38571428571428573,
+  "recall_any": 0.8857142857142857,
+  "recall_all": 0.7714285714285715,
+  "ctx_tokens_median": 261.0,
+  "prompt_tokens_median": 369.0,
+  "ttft_median_s": 0.5062737705011386,
+  "ttft_p90_s": 0.6252885829890147,
+  "tpot_median_ms": 0.03719100156255688,
+  "e2e_median_s": 0.5864599790002103,
+  "errors": 0,
+  "available_mb_min": 5005.765625,
+  "pressure_max": 1,
+  "fallback_rate": null,
+  "lenient_knowledge-update": 0.4166666666666667,
+  "lenient_multi-session": 0.21052631578947367,
+  "lenient_single-session-assistant": 0.0,
+  "lenient_single-session-user": 0.7,
+  "lenient_temporal-reasoning": 0.45
+ },
+ "struct_fb": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.45714285714285713,
+  "answerable_lenient": 0.5428571428571428,
+  "answerable_lenient_ci95": [
+   0.42857142857142855,
+   0.6571428571428571
+  ],
+  "answerable_strict_ci95": [
+   0.34285714285714286,
+   0.5714285714285714
+  ],
+  "abstention_acc": 0.9333333333333333,
+  "abstention_acc_ci95": [
+   0.8333333333333334,
+   1.0
+  ],
+  "false_abstention_rate": 0.12857142857142856,
+  "recall_any": 1.0,
+  "recall_all": 0.9285714285714286,
+  "ctx_tokens_median": 3160.0,
+  "prompt_tokens_median": 3413.5,
+  "ttft_median_s": 2.7761421670002164,
+  "ttft_p90_s": 4.006665415989119,
+  "tpot_median_ms": 25.74766481405029,
+  "e2e_median_s": 3.3934749590043793,
+  "errors": 0,
+  "available_mb_min": 4301.515625,
+  "pressure_max": 1,
+  "fallback_rate": 0.56,
+  "lenient_knowledge-update": 0.5833333333333334,
+  "lenient_multi-session": 0.2631578947368421,
+  "lenient_single-session-assistant": 0.7777777777777778,
+  "lenient_single-session-user": 0.8,
+  "lenient_temporal-reasoning": 0.55
+ },
+ "oracle": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.4,
+  "answerable_lenient": 0.45714285714285713,
+  "answerable_lenient_ci95": [
+   0.34285714285714286,
+   0.5714285714285714
+  ],
+  "answerable_strict_ci95": [
+   0.2857142857142857,
+   0.5142857142857142
+  ],
+  "abstention_acc": 1.0,
+  "abstention_acc_ci95": [
+   1.0,
+   1.0
+  ],
+  "false_abstention_rate": 0.3142857142857143,
+  "recall_any": 1.0,
+  "recall_all": 1.0,
+  "ctx_tokens_median": 6255.5,
+  "prompt_tokens_median": 6361.5,
+  "ttft_median_s": 5.050277896007174,
+  "ttft_p90_s": 7.847734416005551,
+  "tpot_median_ms": 0.06248266678691532,
+  "e2e_median_s": 5.260724104504334,
+  "errors": 0,
+  "available_mb_min": 3566.71875,
+  "pressure_max": 1,
+  "fallback_rate": null,
+  "lenient_knowledge-update": 0.5833333333333334,
+  "lenient_multi-session": 0.10526315789473684,
+  "lenient_single-session-assistant": 0.8888888888888888,
+  "lenient_single-session-user": 0.8,
+  "lenient_temporal-reasoning": 0.35
+ },
+ "rag_full": {
+  "n": 100,
+  "n_answerable": 70,
+  "n_abstention": 30,
+  "answerable_strict": 0.38571428571428573,
+  "answerable_lenient": 0.45714285714285713,
+  "answerable_lenient_ci95": [
+   0.34285714285714286,
+   0.5714285714285714
+  ],
+  "answerable_strict_ci95": [
+   0.2714285714285714,
+   0.5
+  ],
+  "abstention_acc": 0.9666666666666667,
+  "abstention_acc_ci95": [
+   0.9,
+   1.0
+  ],
+  "false_abstention_rate": 0.34285714285714286,
+  "recall_any": 0.9428571428571428,
+  "recall_all": 0.8142857142857143,
+  "ctx_tokens_median": 3708.5,
+  "prompt_tokens_median": 3816.0,
+  "ttft_median_s": 2.790821603994118,
+  "ttft_p90_s": 3.3447315829980653,
+  "tpot_median_ms": 0.03831249947931307,
+  "e2e_median_s": 3.079689103993587,
+  "errors": 0,
+  "available_mb_min": 4396.828125,
+  "pressure_max": 1,
+  "fallback_rate": null,
+  "lenient_knowledge-update": 0.75,
+  "lenient_multi-session": 0.10526315789473684,
+  "lenient_single-session-assistant": 0.7777777777777778,
+  "lenient_single-session-user": 0.7,
+  "lenient_temporal-reasoning": 0.35
+ },
+ "_indexing": {
+  "embed_reduced_s": {
+   "median": 0.7541143335038214,
+   "total": 80.53385704001994
+  },
+  "embed_full_s": {
+   "median": 7.881754895497579,
+   "total": 755.399948992068
+  },
+  "struct_s": {
+   "median": 20.00445372950344,
+   "total": 2123.408223245031
+  },
+  "struct_calls": {
+   "median": 22.0,
+   "total": 2175
+  },
+  "struct_prompt_tokens": {
+   "median": 7602.5,
+   "total": 742539
+  },
+  "struct_completion_tokens": {
+   "median": 441.0,
+   "total": 47584
+  },
+  "struct_memories": {
+   "median": 10.0,
+   "total": 1134
+  },
+  "struct_failed_turns": {
+   "median": 0.0,
+   "total": 0
+  },
+  "n_rounds_reduced": {
+   "median": 22.0,
+   "total": 2192
+  },
+  "n_rounds_full": {
+   "median": 248.5,
+   "total": 24879
+  },
+  "evidence_verified": {
+   "median": 10.0,
+   "total": 1134
+  },
+  "power_sources": [
+   "AC Power"
+  ]
+ }
+}

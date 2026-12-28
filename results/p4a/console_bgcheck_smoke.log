@@ -1,0 +1,15 @@
+[2026-12-21T17:25:28] RUN start {"plan": {"users": [4], "per_half": 3, "level_mb": 512, "settle_s": 4, "idle_s": 6, "out": "bgcheck_smoke"}, "power": {"power_source": "AC Power", "battery_pct"
+[2026-12-21T17:25:34] IDLE0 start 
+[2026-12-21T17:25:40] IDLE0 end 
+[2026-12-21T17:25:44] BG start {"user": "k-04", "cond": "A", "half": 0, "pos": 1, "target": 0.0, "avail": 9088.546875, "display_asleep": false, "alloc_alive": true}
+[2026-12-21T17:26:09] BG end {"user": "k-04", "cond": "A", "half": 0, "pos": 1}
+[2026-12-21T17:26:13] BG start {"user": "k-04", "cond": "B", "half": 0, "pos": 2, "target": 512, "avail": 6745.59375, "display_asleep": false, "alloc_alive": true}
+[2026-12-21T17:26:37] BG end {"user": "k-04", "cond": "B", "half": 0, "pos": 2}
+[2026-12-21T17:26:41] BG start {"user": "k-04", "cond": "B", "half": 1, "pos": 3, "target": 512, "avail": 6669.09375, "display_asleep": false, "alloc_alive": true}
+[2026-12-21T17:27:07] BG end {"user": "k-04", "cond": "B", "half": 1, "pos": 3}
+[2026-12-21T17:27:11] BG start {"user": "k-04", "cond": "A", "half": 1, "pos": 4, "target": 0.0, "avail": 6563.875, "display_asleep": false, "alloc_alive": true}
+[2026-12-21T17:27:34] BG end {"user": "k-04", "cond": "A", "half": 1, "pos": 4}
+[2026-12-21T17:27:34] IDLE1 start 
+[2026-12-21T17:27:40] IDLE1 end 
+aligned 24 / 24
+[2026-12-21T17:27:41] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

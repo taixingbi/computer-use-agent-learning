@@ -1,0 +1,86 @@
+{
+ "power": {
+  "power_source": "AC Power",
+  "battery_pct": 99,
+  "thermal_note": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+ },
+ "adapter_watts": 100,
+ "loaded_llms": [
+  "google/gemma-4-e4b"
+ ],
+ "primary_ctx": 32768,
+ "pressure": 1,
+ "swap_mb": 1283.69,
+ "ok_power": true,
+ "ok_models": true,
+ "ok_ctx": true,
+ "ok_battery": true,
+ "battery_rule": "start if >=30%, or if adapter >=30 W and >=5% (user override 2026-12-16)"
+}
+after_idle_verify_exact measure  rep= 0 pt=28 lcp=    0 ttft=0.358 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 1 pt=28 lcp=    0 ttft=0.265 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 2 pt=27 lcp=    0 ttft=0.261 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 3 pt=28 lcp=    0 ttft=0.264 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 4 pt=28 lcp=    0 ttft=0.261 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 5 pt=27 lcp=    0 ttft=0.264 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 6 pt=28 lcp=    0 ttft=0.264 ct=48 plvl=1 err=None
+after_idle_verify_exact measure  rep= 7 pt=25 lcp=    0 ttft=0.312 ct=34 plvl=1 err=None
+after_idle_verify_exact measure  rep= 8 pt=27 lcp=    0 ttft=0.277 ct=48 plvl=1 err=None
+after_idle_verify_exact measure  rep= 9 pt=27 lcp=    0 ttft=0.261 ct=34 plvl=1 err=None
+sustained_cold_16k measure  rep= 0 pt=16384 lcp=    5 ttft=9.257 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 1 pt=16384 lcp=    7 ttft=9.202 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 2 pt=16384 lcp=    6 ttft=9.246 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 3 pt=16384 lcp=    6 ttft=9.318 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 4 pt=16384 lcp=    7 ttft=9.346 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 5 pt=16384 lcp=    6 ttft=9.408 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 6 pt=16384 lcp=    6 ttft=9.566 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 7 pt=16384 lcp=    8 ttft=9.771 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 8 pt=16384 lcp=    7 ttft=9.734 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep= 9 pt=16384 lcp=    7 ttft=9.904 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=10 pt=16384 lcp=    6 ttft=10.490 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=11 pt=16384 lcp=    6 ttft=9.995 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=12 pt=16384 lcp=    7 ttft=10.108 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=13 pt=16384 lcp=    6 ttft=10.439 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=14 pt=16384 lcp=    6 ttft=10.483 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=15 pt=16384 lcp=    7 ttft=10.485 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=16 pt=16384 lcp=    7 ttft=10.643 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=17 pt=16384 lcp=    6 ttft=10.827 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=18 pt=16384 lcp=    6 ttft=11.174 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=19 pt=16384 lcp=    6 ttft=11.411 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=20 pt=16384 lcp=    7 ttft=11.577 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=21 pt=16384 lcp=    6 ttft=11.770 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=22 pt=16384 lcp=    6 ttft=11.773 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=23 pt=16384 lcp=    6 ttft=11.827 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=24 pt=16384 lcp=    7 ttft=11.856 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=25 pt=16384 lcp=    7 ttft=12.024 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=26 pt=16384 lcp=    7 ttft=11.921 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=27 pt=16384 lcp=    6 ttft=11.971 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=28 pt=16384 lcp=    6 ttft=12.044 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=29 pt=16384 lcp=    6 ttft=12.059 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=30 pt=16384 lcp=    7 ttft=12.111 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=31 pt=16384 lcp=    7 ttft=12.159 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=32 pt=16384 lcp=    7 ttft=12.205 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=33 pt=16384 lcp=    8 ttft=12.216 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=34 pt=16384 lcp=    8 ttft=12.287 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=35 pt=16384 lcp=    7 ttft=12.259 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=36 pt=16384 lcp=    7 ttft=12.298 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=37 pt=16384 lcp=    7 ttft=12.270 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=38 pt=16384 lcp=    8 ttft=12.333 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=39 pt=16384 lcp=    7 ttft=12.335 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=40 pt=16384 lcp=    7 ttft=12.351 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=41 pt=16384 lcp=    7 ttft=12.304 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=42 pt=16384 lcp=    7 ttft=12.403 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=43 pt=16384 lcp=    7 ttft=12.427 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=44 pt=16384 lcp=    7 ttft=12.397 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=45 pt=16384 lcp=    7 ttft=12.500 ct=32 plvl=1 err=None
+sustained_cold_16k measure  rep=46 pt=16384 lcp=    7 ttft=12.465 ct=32 plvl=1 err=None
+after_load_verify_exact measure  rep= 0 pt=27 lcp=    0 ttft=0.266 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 1 pt=28 lcp=    0 ttft=0.268 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 2 pt=27 lcp=    0 ttft=0.264 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 3 pt=27 lcp=    0 ttft=0.278 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 4 pt=25 lcp=    0 ttft=0.261 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 5 pt=28 lcp=    0 ttft=0.269 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 6 pt=28 lcp=    0 ttft=0.269 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 7 pt=28 lcp=    0 ttft=0.267 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 8 pt=26 lcp=    0 ttft=0.276 ct=34 plvl=1 err=None
+after_load_verify_exact measure  rep= 9 pt=27 lcp=    0 ttft=0.267 ct=34 plvl=1 err=None

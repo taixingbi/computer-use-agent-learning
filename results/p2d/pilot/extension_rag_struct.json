@@ -1,0 +1,62 @@
+{
+ "rag": {
+  "n_ans": 70,
+  "gemma": 0.414,
+  "qwen": 0.529,
+  "qwen_only": 11,
+  "gemma_only": 3,
+  "p": 0.0574,
+  "abst_acc_gemma": 0.967,
+  "abst_acc_qwen": 0.9,
+  "e2e_med_gemma": 3.495454375006375,
+  "e2e_med_qwen": 9.480952541998704
+ },
+ "struct": {
+  "n_ans": 70,
+  "gemma": 0.3,
+  "qwen": 0.329,
+  "qwen_only": 6,
+  "gemma_only": 4,
+  "p": 0.7539,
+  "abst_acc_gemma": 0.967,
+  "abst_acc_qwen": 0.867,
+  "e2e_med_gemma": 0.5898016249993816,
+  "e2e_med_qwen": 0.7533187910012202
+ },
+ "struct_fb": {
+  "n_ans": 70,
+  "gemma": 0.457,
+  "qwen": 0.543,
+  "qwen_only": 10,
+  "gemma_only": 4,
+  "p": 0.1796,
+  "abst_acc_gemma": 0.933,
+  "abst_acc_qwen": 0.8,
+  "e2e_med_gemma": 2.972984916996211,
+  "e2e_med_qwen": 6.128431709003053
+ },
+ "oracle_p2d": {
+  "n_ans": 70,
+  "gemma": 0.4,
+  "qwen": 0.571,
+  "qwen_only": 12,
+  "gemma_only": 0,
+  "p": 0.0005,
+  "abst_acc_gemma": 1.0,
+  "abst_acc_qwen": 0.9,
+  "e2e_med_gemma": 4.9690009170008125,
+  "e2e_med_qwen": 13.575747042006697
+ },
+ "struct_fb_latency_corrected": {
+  "gemma": {
+   "struct_fb_e2e_median_s": 3.51784395899449,
+   "struct_fb_e2e_mean_s": 2.6782675570815626,
+   "fallback_rate": 0.56
+  },
+  "qwen": {
+   "struct_fb_e2e_median_s": 6.907192625993048,
+   "struct_fb_e2e_mean_s": 5.434154352459591,
+   "fallback_rate": 0.52
+  }
+ }
+}

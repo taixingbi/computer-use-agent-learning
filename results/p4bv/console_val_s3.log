@@ -1,0 +1,154 @@
+[2026-12-22T09:07:04] RUN start {"mode": "p4bv_val", "session": 3, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "pa
+[2026-12-22T09:07:04] COOL start {"thermal": 0}
+[2026-12-22T09:09:04] COOL end {"waited_s": 120.01032328605652, "thermal": 0, "nominal": true}
+[2026-12-22T09:10:16] COOL_BASELINE start {"pk": 0.5306568493067128, "pks": [0.5306568493067128, 0.5314630892968214, 0.5283713209579085]}
+[2026-12-22T09:10:16] IDLE0 start 
+[2026-12-22T09:12:16] IDLE0 end 
+[2026-12-22T09:12:16] VRUN start {"cell": "L4K-N1-ISO", "rep": 3, "mode": "val", "order": [0, 0, 0, 0, 0, 0, 0, 0]}
+[2026-12-22T09:12:16] RESET start 
+[2026-12-22T09:12:32] RESET end {"unload": {"rc": 0, "wall_s": 0.737968921661377}, "load": {"rc": 0, "wall_s": 5.7797040939331055}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:12:32] GAP start {"block": 0}
+[2026-12-22T09:13:32] GAP end 
+[2026-12-22T09:13:32] CELL start {"cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:13:32] BLOCK start {"block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "se
+[2026-12-22T09:13:54] SENTINEL start {"block": 0, "pk": 0.5250974595205995, "ratio": 0.9895235691513707, "flag": false, "pos": "end"}
+[2026-12-22T09:13:54] BLOCK end {"block": 0}
+[2026-12-22T09:13:54] CELL end {"cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:13:58] VERIFY start {"cell": "L4K-N1-ISO", "rep": 3, "n_rows": 10, "aligned": 10, "verified": true}
+[2026-12-22T09:13:58] VRUN start {"cell": "L8K-N4-ZIPF", "rep": 2, "mode": "val", "order": [1, 1, 3, 3, 0, 3, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0]}
+[2026-12-22T09:13:58] RESET start 
+[2026-12-22T09:14:14] RESET end {"unload": {"rc": 0, "wall_s": 0.6663010120391846}, "load": {"rc": 0, "wall_s": 5.582056999206543}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:14:14] GAP start {"block": 1}
+[2026-12-22T09:15:14] GAP end 
+[2026-12-22T09:15:14] CELL start {"cell": "L8K-N4-ZIPF", "L": 8192, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:15:14] BLOCK start {"block": 1, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N4-ZIPF", "L": 8192, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "val", "
+[2026-12-22T09:16:02] SENTINEL start {"block": 1, "pk": 0.528203252214575, "ratio": 0.9953763018505399, "flag": false, "pos": "end"}
+[2026-12-22T09:16:02] BLOCK end {"block": 1}
+[2026-12-22T09:16:02] CELL end {"cell": "L8K-N4-ZIPF", "L": 8192, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:16:05] VERIFY start {"cell": "L8K-N4-ZIPF", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+[2026-12-22T09:16:05] VRUN start {"cell": "L4K-N6-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5]}
+[2026-12-22T09:16:05] RESET start 
+[2026-12-22T09:16:21] RESET end {"unload": {"rc": 0, "wall_s": 0.6824078559875488}, "load": {"rc": 0, "wall_s": 5.600923776626587}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:16:21] GAP start {"block": 2}
+[2026-12-22T09:17:21] GAP end 
+[2026-12-22T09:17:21] CELL start {"cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:17:21] BLOCK start {"block": 2, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sent
+[2026-12-22T09:18:18] SENTINEL start {"block": 2, "pk": 0.5271474390131671, "ratio": 0.9933866673008543, "flag": false, "pos": "end"}
+[2026-12-22T09:18:18] BLOCK end {"block": 2}
+[2026-12-22T09:18:18] GAP start {"block": 3}
+[2026-12-22T09:19:18] GAP end 
+[2026-12-22T09:19:18] BLOCK start {"block": 3, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sent
+[2026-12-22T09:19:29] SENTINEL start {"block": 3, "pk": 0.5235524389824671, "ratio": 0.9866120444247023, "flag": false, "pos": "end"}
+[2026-12-22T09:19:29] BLOCK end {"block": 3}
+[2026-12-22T09:19:29] CELL end {"cell": "L4K-N6-RR", "L": 4096, "N": 6, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:19:32] VERIFY start {"cell": "L4K-N6-RR", "rep": 2, "n_rows": 28, "aligned": 28, "verified": true}
+[2026-12-22T09:19:32] VRUN start {"cell": "L8K-N8-ZIPF", "rep": 2, "mode": "val", "order": [2, 1, 0, 1, 1, 3, 2, 7, 1, 0, 0, 2, 1, 4, 0, 0, 3, 0, 5, 0, 0, 0, 0, 5, 2, 0, 1, 0, 2, 5, 6, 0]}
+[2026-12-22T09:19:32] RESET start 
+[2026-12-22T09:19:49] RESET end {"unload": {"rc": 0, "wall_s": 0.6349010467529297}, "load": {"rc": 0, "wall_s": 5.664798974990845}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:19:49] GAP start {"block": 4}
+[2026-12-22T09:20:49] GAP end 
+[2026-12-22T09:20:49] CELL start {"cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:20:49] BLOCK start {"block": 4, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "
+[2026-12-22T09:21:43] SENTINEL start {"block": 4, "pk": 0.5305840853578979, "ratio": 0.9998628794692654, "flag": false, "pos": "end"}
+[2026-12-22T09:21:43] BLOCK end {"block": 4}
+[2026-12-22T09:21:43] GAP start {"block": 5}
+[2026-12-22T09:22:43] GAP end 
+[2026-12-22T09:22:43] BLOCK start {"block": 5, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "
+[2026-12-22T09:23:34] SENTINEL start {"block": 5, "pk": 0.5283349795017119, "ratio": 0.9956245362553329, "flag": false, "pos": "end"}
+[2026-12-22T09:23:34] BLOCK end {"block": 5}
+[2026-12-22T09:23:34] CELL end {"cell": "L8K-N8-ZIPF", "L": 8192, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:23:37] VERIFY start {"cell": "L8K-N8-ZIPF", "rep": 2, "n_rows": 36, "aligned": 36, "verified": true}
+[2026-12-22T09:23:37] VRUN start {"cell": "L8K-N6-ZIPF", "rep": 2, "mode": "val", "order": [2, 0, 1, 2, 0, 1, 3, 3, 0, 0, 1, 3, 4, 0, 2, 3, 4, 0, 5, 3, 5, 2, 0, 1]}
+[2026-12-22T09:23:37] RESET start 
+[2026-12-22T09:23:54] RESET end {"unload": {"rc": 0, "wall_s": 0.6636230945587158}, "load": {"rc": 0, "wall_s": 5.741266965866089}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:23:54] GAP start {"block": 6}
+[2026-12-22T09:24:54] GAP end 
+[2026-12-22T09:24:54] CELL start {"cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:24:54] BLOCK start {"block": 6, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "
+[2026-12-22T09:25:49] SENTINEL start {"block": 6, "pk": 0.52663508143912, "ratio": 0.99242115149772, "flag": false, "pos": "end"}
+[2026-12-22T09:25:49] BLOCK end {"block": 6}
+[2026-12-22T09:25:49] GAP start {"block": 7}
+[2026-12-22T09:26:49] GAP end 
+[2026-12-22T09:26:49] BLOCK start {"block": 7, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "
+[2026-12-22T09:27:13] SENTINEL start {"block": 7, "pk": 0.5257404473519361, "ratio": 0.9907352520537523, "flag": false, "pos": "end"}
+[2026-12-22T09:27:13] BLOCK end {"block": 7}
+[2026-12-22T09:27:13] CELL end {"cell": "L8K-N6-ZIPF", "L": 8192, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:27:16] VERIFY start {"cell": "L8K-N6-ZIPF", "rep": 2, "n_rows": 28, "aligned": 28, "verified": true}
+[2026-12-22T09:27:16] VRUN start {"cell": "L8K-N1-ISO", "rep": 3, "mode": "val", "order": [0, 0, 0, 0, 0, 0, 0, 0]}
+[2026-12-22T09:27:16] RESET start 
+[2026-12-22T09:27:33] RESET end {"unload": {"rc": 0, "wall_s": 0.647122859954834}, "load": {"rc": 0, "wall_s": 5.595655918121338}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": 
+[2026-12-22T09:27:33] GAP start {"block": 8}
+[2026-12-22T09:28:33] GAP end 
+[2026-12-22T09:28:33] CELL start {"cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:28:33] BLOCK start {"block": 8, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "se
+[2026-12-22T09:28:56] SENTINEL start {"block": 8, "pk": 0.5238455692987617, "ratio": 0.9871644358932712, "flag": false, "pos": "end"}
+[2026-12-22T09:28:56] BLOCK end {"block": 8}
+[2026-12-22T09:28:56] CELL end {"cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 3, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:29:00] VERIFY start {"cell": "L8K-N1-ISO", "rep": 3, "n_rows": 10, "aligned": 10, "verified": true}
+[2026-12-22T09:29:00] VRUN start {"cell": "L4K-N8-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7]}
+[2026-12-22T09:29:00] RESET start 
+[2026-12-22T09:29:16] RESET end {"unload": {"rc": 0, "wall_s": 0.5811212062835693}, "load": {"rc": 0, "wall_s": 5.489708185195923}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:29:16] GAP start {"block": 9}
+[2026-12-22T09:30:16] GAP end 
+[2026-12-22T09:30:16] CELL start {"cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:30:16] BLOCK start {"block": 9, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sent
+[2026-12-22T09:31:10] SENTINEL start {"block": 9, "pk": 0.5255026019337338, "ratio": 0.9902870425969007, "flag": false, "pos": "end"}
+[2026-12-22T09:31:10] BLOCK end {"block": 9}
+[2026-12-22T09:31:10] GAP start {"block": 10}
+[2026-12-22T09:32:10] GAP end 
+[2026-12-22T09:32:10] BLOCK start {"block": 10, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sen
+[2026-12-22T09:32:42] SENTINEL start {"block": 10, "pk": 0.5252006507433223, "ratio": 0.9897180285705937, "flag": false, "pos": "end"}
+[2026-12-22T09:32:42] BLOCK end {"block": 10}
+[2026-12-22T09:32:42] CELL end {"cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:32:45] VERIFY start {"cell": "L4K-N8-RR", "rep": 2, "n_rows": 36, "aligned": 36, "verified": true}
+[2026-12-22T09:32:45] VRUN start {"cell": "L4K-N6-ZIPF", "rep": 2, "mode": "val", "order": [2, 0, 1, 2, 0, 1, 3, 3, 0, 0, 1, 3, 4, 0, 2, 3, 4, 0, 5, 3, 5, 2, 0, 1]}
+[2026-12-22T09:32:45] RESET start 
+[2026-12-22T09:33:02] RESET end {"unload": {"rc": 0, "wall_s": 0.594865083694458}, "load": {"rc": 0, "wall_s": 5.554357051849365}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": 
+[2026-12-22T09:33:02] GAP start {"block": 11}
+[2026-12-22T09:34:02] GAP end 
+[2026-12-22T09:34:02] CELL start {"cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:34:02] BLOCK start {"block": 11, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", 
+[2026-12-22T09:34:57] SENTINEL start {"block": 11, "pk": 0.5286185975504539, "ratio": 0.9961590022649821, "flag": false, "pos": "end"}
+[2026-12-22T09:34:57] BLOCK end {"block": 11}
+[2026-12-22T09:34:57] GAP start {"block": 12}
+[2026-12-22T09:35:57] GAP end 
+[2026-12-22T09:35:57] BLOCK start {"block": 12, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", 
+[2026-12-22T09:36:09] SENTINEL start {"block": 12, "pk": 0.5256663009569776, "ratio": 0.9905955263627425, "flag": false, "pos": "end"}
+[2026-12-22T09:36:09] BLOCK end {"block": 12}
+[2026-12-22T09:36:09] CELL end {"cell": "L4K-N6-ZIPF", "L": 4096, "N": 6, "pattern": "ZIPF", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:36:13] VERIFY start {"cell": "L4K-N6-ZIPF", "rep": 2, "n_rows": 28, "aligned": 28, "verified": true}
+[2026-12-22T09:36:13] VRUN start {"cell": "L8K-N4-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3]}
+[2026-12-22T09:36:13] RESET start 
+[2026-12-22T09:36:29] RESET end {"unload": {"rc": 0, "wall_s": 0.6047790050506592}, "load": {"rc": 0, "wall_s": 5.507798910140991}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-22T09:36:29] GAP start {"block": 13}
+[2026-12-22T09:37:29] GAP end 
+[2026-12-22T09:37:29] CELL start {"cell": "L8K-N4-RR", "L": 8192, "N": 4, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:37:29] BLOCK start {"block": 13, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N4-RR", "L": 8192, "N": 4, "pattern": "RR", "rep": 2, "mode": "val", "sen
+[2026-12-22T09:38:21] SENTINEL start {"block": 13, "pk": 0.5260017273447863, "ratio": 0.9912276229582108, "flag": false, "pos": "end"}
+[2026-12-22T09:38:21] BLOCK end {"block": 13}
+[2026-12-22T09:38:21] CELL end {"cell": "L8K-N4-RR", "L": 8192, "N": 4, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:38:25] VERIFY start {"cell": "L8K-N4-RR", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+[2026-12-22T09:38:25] VRUN start {"cell": "L8K-N5-RR", "rep": 2, "mode": "val", "order": [0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4]}
+[2026-12-22T09:38:25] RESET start 
+[2026-12-22T09:38:42] RESET end {"unload": {"rc": 0, "wall_s": 0.647907018661499}, "load": {"rc": 0, "wall_s": 5.60896897315979}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "
+[2026-12-22T09:38:42] GAP start {"block": 14}
+[2026-12-22T09:39:42] GAP end 
+[2026-12-22T09:39:42] CELL start {"cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:39:42] BLOCK start {"block": 14, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sen
+[2026-12-22T09:40:38] SENTINEL start {"block": 14, "pk": 0.5242095526489543, "ratio": 0.9878503468556344, "flag": false, "pos": "end"}
+[2026-12-22T09:40:38] BLOCK end {"block": 14}
+[2026-12-22T09:40:38] GAP start {"block": 15}
+[2026-12-22T09:41:38] GAP end 
+[2026-12-22T09:41:38] BLOCK start {"block": 15, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sen
+[2026-12-22T09:42:35] SENTINEL start {"block": 15, "pk": 0.5333561380393803, "ratio": 1.0050866934746892, "flag": false, "pos": "end"}
+[2026-12-22T09:42:35] BLOCK end {"block": 15}
+[2026-12-22T09:42:35] GAP start {"block": 16}
+[2026-12-22T09:43:35] GAP end 
+[2026-12-22T09:43:35] BLOCK start {"block": 16, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sen
+[2026-12-22T09:43:52] SENTINEL start {"block": 16, "pk": 0.5334006302717437, "ratio": 1.005170537172215, "flag": false, "pos": "end"}
+[2026-12-22T09:43:52] BLOCK end {"block": 16}
+[2026-12-22T09:43:52] CELL end {"cell": "L8K-N5-RR", "L": 8192, "N": 5, "pattern": "RR", "rep": 2, "mode": "val", "sentinel_cond": "ON"}
+[2026-12-22T09:43:55] VERIFY start {"cell": "L8K-N5-RR", "rep": 2, "n_rows": 26, "aligned": 26, "verified": true}
+[2026-12-22T09:43:55] RUN_OK start 
+aligned 244 / 244
+[2026-12-22T09:43:56] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

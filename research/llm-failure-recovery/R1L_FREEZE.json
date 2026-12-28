@@ -1,0 +1,41 @@
+{
+ "frozen": "2026-12-26T08:06:58-0500",
+ "protocol": "R1L_PROTOCOL.md",
+ "sha256": {
+  "R1L_PROTOCOL.md": "4b5ae8843aad406b8bf86b348d4eea55d579eaf5665a54c446165e75f72eb008",
+  "lfr/r1l.py": "0dafac91368f5612018bf664709821fe700196603f11d1a79d4c7ab95973a197",
+  "../../tests/unit/test_lfr_r1l.py": "a28c6e95ac075c6a1999031cff5ee9aa1f42e128ecd6aac8b7c2562c9d57995d",
+  "lfr/runtime.py": "27507d638f8573207509d3d3a1e964d54c26441f8150b22776e832d143ff62d0",
+  "lfr/mock_llm.py": "411591affdf1bd672edd9e7177859297ae941a2be2635ac6d1a9f6b466baf1bc",
+  "lfr/client.py": "6a879a2e6ba8a3bd1c77207e5d9140552170e8e25a1416a229137ae563a83650",
+  "lfr/checker.py": "b868d3921c8abadea3d8264cab26f2cf9858c08683f59616091bf1ef8d99d8bc",
+  "lfr/r1m.py": "c7a2dfcc5105ea7600efbf34deac0ec503b6e68216eb8703f211b7e6a4597fc3"
+ },
+ "design_sha256": "67d0fcab0fd40c473e26959a3648c226fdd8b255ed4f6154fd5fd4695c1ec913",
+ "episodes": {
+  "Q1": 360,
+  "Q3b": 24,
+  "Q3a": 72
+ },
+ "order": [
+  "Q1",
+  "Q3b",
+  "Q3a"
+ ],
+ "models": {
+  "primary": "qwen/qwen3-vl-8b",
+  "fallback": "google/gemma-4-e4b",
+  "server": "LM Studio 0.4.31 (loopback :1234)"
+ },
+ "gen": {
+  "temperature": 0,
+  "max_tokens": 256,
+  "seed": 20261226
+ },
+ "timeouts": {
+  "connect_timeout_s": 2.0,
+  "read_timeout_s": 120.0
+ },
+ "deadline_local": "2026-12-26T10:20 (no episode starts later); hard stop 10:58",
+ "q2_status": "NOT TESTABLE (R1L_PROTOCOL.md section 2)"
+}

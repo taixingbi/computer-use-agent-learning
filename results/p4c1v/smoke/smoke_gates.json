@@ -1,0 +1,40 @@
+{
+ "gates": {
+  "K1_aligned_verified": true,
+  "K2_arrivals": true,
+  "K3_decision_log": true,
+  "K4_streamed_multitoken": true,
+  "K5_modelB_streamed": true,
+  "K6_gate_behaviour": true,
+  "K7_guards_sentinel_restore": true
+ },
+ "pass": true,
+ "invariant_violations": {},
+ "timing": {
+  "HS-3-HG": {
+   "obs_makespan": 76.66413593292236,
+   "sim_makespan": 76.77187799999999
+  },
+  "HS-3-FIFO": {
+   "obs_makespan": 76.58903002738953,
+   "sim_makespan": 76.77187799999999
+  },
+  "LS-4-HG": {
+   "obs_makespan": 33.941510915756226,
+   "sim_makespan": 37.11269599999999
+  }
+ },
+ "agree": 1.0,
+ "n_agree": 24,
+ "hg_gate_share_HS": 0.25,
+ "hg_gate_share_LS": 0.0,
+ "check": {
+  "n_requests": 36,
+  "n_aligned": 36,
+  "policy_runs": 3,
+  "n_runs_verified": 3,
+  "swap_growth_mb": 0.0,
+  "pressure_max": 1,
+  "thermal_max": 0
+ }
+}

@@ -1,0 +1,7 @@
+full: 5183 docs, 8626 chunks, embed 138.3s
+level 100   chunks=  100 q=35 lexical=0.865 dense=0.986 hybrid_doc=0.900 hybrid_chunk=0.900 | dense e2e p95=12.2ms lex p95=0.1ms
+level 1000  chunks= 1001 q=299 lexical=0.806 dense=0.848 hybrid_doc=0.863 hybrid_chunk=0.864 | dense e2e p95=21.8ms lex p95=1.5ms
+level 5000  chunks= 5000 q=809 lexical=0.697 dense=0.759 hybrid_doc=0.761 hybrid_chunk=0.760 | dense e2e p95=24.2ms lex p95=6.8ms
+level full  chunks= 8626 q=809 lexical=0.662 dense=0.718 hybrid_doc=0.721 hybrid_chunk=0.721 | dense e2e p95=26.4ms lex p95=9.5ms
+level 10000 chunks=10014 q=809 lexical=0.662 dense=0.718 hybrid_doc=0.720 hybrid_chunk=0.721 | dense e2e p95=24.6ms lex p95=10.9ms
+selection: {"eligible_p95": ["lexical", "dense", "hybrid_doc", "hybrid_chunk"], "best_quality": "hybrid_chunk", "within_margin": ["dense", "hybrid_doc", "hybrid_chunk"], "selected": "dense", "margin": 0.02, "p95_limit_ms": 100.0}

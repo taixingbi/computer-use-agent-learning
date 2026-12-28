@@ -1,0 +1,35 @@
+[2026-12-23T07:15:05] RUN start {"mode": "p4c1v_smoke", "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}
+[2026-12-23T07:15:05] COOL start {"thermal": 0}
+[2026-12-23T07:15:25] COOL end {"waited_s": 20.0103018283844, "thermal": 0, "nominal": true}
+[2026-12-23T07:16:36] COOL_BASELINE start {"pk": 0.5333355692692282, "pks": [0.5321545731389851, 0.5333355692692282, 0.5346628453968684]}
+[2026-12-23T07:16:36] IDLE0 start 
+[2026-12-23T07:16:56] IDLE0 end 
+[2026-12-23T07:16:56] PRUN start {"cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "pattern": "cyclic"}
+[2026-12-23T07:16:56] RESET start 
+[2026-12-23T07:17:13] RESET end {"unload": {"rc": 0, "wall_s": 0.6715080738067627}, "load": {"rc": 0, "wall_s": 5.888420820236206}, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey":
+[2026-12-23T07:17:13] GAP start {"block": 0}
+[2026-12-23T07:18:13] GAP end 
+[2026-12-23T07:18:13] BLOCK start {"block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "
+[2026-12-23T07:18:14] TRACE_T0 start {"t0": 1798028294.9866529, "cell": "HS-3", "rep": "HG", "mode": "dev-c1", "workload": "HS", "seed": 3, "policy": "HG", "order_pos": 0, "L": null, "N": 6, "patte
+[2026-12-23T07:18:22] DISPATCH start {"rid": 0, "sid": 0, "policy": "HG", "est_store_mib_after": 448.0, "wall_start": 1798028295.060023}
+[2026-12-23T07:18:30] DISPATCH start {"rid": 1, "sid": 1, "policy": "HG", "est_store_mib_after": 896.0, "wall_start": 1798028302.951376}
+[2026-12-23T07:18:37] DISPATCH start {"rid": 2, "sid": 2, "policy": "HG", "est_store_mib_after": 1344.0, "wall_start": 1798028310.112567}
+[2026-12-23T07:18:45] DISPATCH start {"rid": 3, "sid": 3, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028318.046826}
+[2026-12-23T07:18:53] DISPATCH start {"rid": 4, "sid": 4, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028325.995679}
+[2026-12-23T07:19:01] DISPATCH start {"rid": 5, "sid": 5, "policy": "HG", "est_store_mib_after": 1792.0, "wall_start": 1798028333.9301639}
+aligned 13 / 13
+[2026-12-23T07:19:17] RUN end {"power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}
+Traceback (most recent call last):
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4c1v/run.py", line 161, in <module>
+    main()
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4c1v/run.py", line 157, in main
+    smoke() if a.mode == "smoke" else evaluate(a.session)
+    ^^^^^^^
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4c1v/run.py", line 125, in smoke
+    run_trace(S, wl, seed, order, "dev-c1", n=n)
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4c1v/run.py", line 109, in run_trace
+    policy_run(S, trace, reqs, content, pol, mode, pos)
+  File "~/Desktop/work/paper/platform-personal-llm/adaptive-memory/experiments/p4c1v/run.py", line 82, in policy_run
+    "expected_reusable": ((q.L - D.SUFFIX) // 256) * 256 if q.turn > 0 else 0,
+                                 ^^^^^^^^
+AttributeError: module 'p4c1v_design' has no attribute 'SUFFIX'

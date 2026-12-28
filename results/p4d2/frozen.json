@@ -1,0 +1,79 @@
+{
+ "frozen_at": "2026-12-24 ~07:12 EST, before any holdout or primary run",
+ "detector": {
+  "kind": "sustained",
+  "params": {
+   "signal": "external_mb",
+   "win": 8,
+   "skew_max": 32.0,
+   "t_on": 1000.0,
+   "t_off": 500.0,
+   "k_on": 4,
+   "k_off": 8,
+   "tau_s": 120.0,
+   "floor": 0.25
+  }
+ },
+ "headroom_params": {
+  "h_on": 2586.1875,
+  "h_off": 3086.1875
+ },
+ "combined_params": {
+  "sustained": {
+   "signal": "external_mb",
+   "win": 8,
+   "skew_max": 32.0,
+   "t_on": 1000.0,
+   "t_off": 500.0,
+   "k_on": 4,
+   "k_off": 8,
+   "tau_s": 120.0,
+   "floor": 0.25
+  },
+  "h_crit": 1536.0,
+  "h_crit_off": 2048.0
+ },
+ "dev_selection": {
+  "false_episodes": 0,
+  "lat_med": 1.2509745359420776,
+  "fpr": 0.0,
+  "recall": 0.7413249211356467,
+  "burst_tpr": 1.0,
+  "admissible": true
+ },
+ "b_cfg_mb": 360.0,
+ "b_min_frac": 0.25,
+ "cooldown_s": 5.0,
+ "recover_frac_per_s": 0.25,
+ "high_mb": 3072.0,
+ "high_basis": "dev ramp stopped at 3584 MiB (pressure warn) on both dev traces; minus 512",
+ "seeds": {
+  "holdout_probe": [
+   11,
+   12,
+   13
+  ],
+  "rtc_primary": [
+   21,
+   22,
+   23
+  ],
+  "faults_reps": 5
+ },
+ "run_write_cap_gb": 10.0,
+ "cum_store_cap_gb": 25.0,
+ "device_cap_gb": 40.0,
+ "device_stop_gb": 32.0,
+ "code_sha256": {
+  "experiments/p4d2/detect.py": "79beb82d88576eef",
+  "experiments/p4d2/sensors.py": "69d177abe02ce092",
+  "experiments/p4d2/probe.py": "4fbb3c049740757a",
+  "experiments/p4d2/rtc.py": "c0723df80d595536",
+  "experiments/p4d2/faults.py": "30380de0685d32c4",
+  "experiments/p4d2/eval_detection.py": "c92a612faf67c680",
+  "experiments/p4d2/analyze_rtc.py": "3afdd9700d447b07",
+  "experiments/p4d2/analyze_faults.py": "b22fd5377d8e2d99",
+  "experiments/p4d2/select_detector.py": "88c5dfb312a6abc1",
+  "experiments/p4d2/run_p4d2.sh": "14ad24ec0beb3975"
+ }
+}

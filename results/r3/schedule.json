@@ -1,0 +1,574 @@
+{
+ "protocol": "docs/PAPER_B_R3_EVENT_TRIGGERED_RECOVERY_PROTOCOL.md",
+ "eligibility": [
+  {
+   "family": "outbox",
+   "inst": 0,
+   "seed": 5000
+  },
+  {
+   "family": "outbox",
+   "inst": 1,
+   "seed": 5001
+  },
+  {
+   "family": "outbox",
+   "inst": 2,
+   "seed": 5002
+  },
+  {
+   "family": "kv",
+   "inst": 0,
+   "seed": 5100
+  },
+  {
+   "family": "kv",
+   "inst": 1,
+   "seed": 5101
+  },
+  {
+   "family": "kv",
+   "inst": 2,
+   "seed": 5102
+  },
+  {
+   "family": "file",
+   "inst": 0,
+   "seed": 5200
+  },
+  {
+   "family": "file",
+   "inst": 1,
+   "seed": 5201
+  },
+  {
+   "family": "file",
+   "inst": 2,
+   "seed": 5202
+  }
+ ],
+ "confirm": [
+  {
+   "family": "file",
+   "inst": 2,
+   "seed": 5202,
+   "point": "post_effect_pre_ack",
+   "cell": 0,
+   "order": [
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 1,
+   "seed": 5001,
+   "point": "post_durable",
+   "cell": 1,
+   "order": [
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "kv",
+   "inst": 0,
+   "seed": 5100,
+   "point": "post_effect_pre_ack",
+   "cell": 2,
+   "order": [
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "kv",
+   "inst": 2,
+   "seed": 5102,
+   "point": "post_effect_pre_ack",
+   "cell": 3,
+   "order": [
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 0,
+   "seed": 5000,
+   "point": "post_durable",
+   "cell": 4,
+   "order": [
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "file",
+   "inst": 1,
+   "seed": 5201,
+   "point": "post_durable",
+   "cell": 5,
+   "order": [
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "file",
+   "inst": 1,
+   "seed": 5201,
+   "point": "post_effect_pre_ack",
+   "cell": 6,
+   "order": [
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "kv",
+   "inst": 1,
+   "seed": 5101,
+   "point": "post_effect_pre_ack",
+   "cell": 7,
+   "order": [
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "file",
+   "inst": 2,
+   "seed": 5202,
+   "point": "post_durable",
+   "cell": 8,
+   "order": [
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 0,
+   "seed": 5000,
+   "point": "post_effect_pre_ack",
+   "cell": 9,
+   "order": [
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "kv",
+   "inst": 0,
+   "seed": 5100,
+   "point": "post_durable",
+   "cell": 10,
+   "order": [
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "kv",
+   "inst": 2,
+   "seed": 5102,
+   "point": "post_durable",
+   "cell": 11,
+   "order": [
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "kv",
+   "inst": 1,
+   "seed": 5101,
+   "point": "post_durable",
+   "cell": 12,
+   "order": [
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "file",
+   "inst": 0,
+   "seed": 5200,
+   "point": "post_durable",
+   "cell": 13,
+   "order": [
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 2,
+   "seed": 5002,
+   "point": "post_durable",
+   "cell": 14,
+   "order": [
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ]
+   ]
+  },
+  {
+   "family": "file",
+   "inst": 0,
+   "seed": 5200,
+   "point": "post_effect_pre_ack",
+   "cell": 15,
+   "order": [
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 1,
+   "seed": 5001,
+   "point": "post_effect_pre_ack",
+   "cell": 16,
+   "order": [
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 2,
+   "seed": 5002,
+   "point": "post_effect_pre_ack",
+   "cell": 17,
+   "order": [
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ]
+   ]
+  }
+ ],
+ "pilot": [
+  {
+   "family": "kv",
+   "inst": 0,
+   "seed": 5901,
+   "point": "post_durable",
+   "cell": "P0",
+   "order": [
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ],
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ]
+   ]
+  },
+  {
+   "family": "outbox",
+   "inst": 0,
+   "seed": 5902,
+   "point": "post_effect_pre_ack",
+   "cell": "P1",
+   "order": [
+    [
+     "B5",
+     "CON"
+    ],
+    [
+     "B6",
+     "CON"
+    ],
+    [
+     "B5",
+     "CTRL"
+    ],
+    [
+     "B6",
+     "CTRL"
+    ]
+   ]
+  }
+ ],
+ "warmup": {
+  "family": "file",
+  "seed": 5990,
+  "point": "post_durable",
+  "baseline": "B6",
+  "cond": "CTRL"
+ },
+ "n_confirm_episodes": 72,
+ "constants": {
+  "T_LO": 6144.0,
+  "T_SET": 6400.0,
+  "T_HI": 6656.0,
+  "CAP": 6144.0,
+  "PAD_WORDS": 3000,
+  "FAULT_STEP": 1,
+  "POINTS": [
+   "post_durable",
+   "post_effect_pre_ack"
+  ]
+ }
+}

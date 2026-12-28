@@ -1,0 +1,207 @@
+{
+ "tag": "dev_extract",
+ "users": [
+  "l2-00",
+  "l2-01",
+  "l2-02",
+  "l2-03"
+ ],
+ "health": {
+  "n_rows": 80,
+  "errors": 0,
+  "aligned": 80,
+  "token_mismatch": 0,
+  "truncated": 0,
+  "power": {
+   "AC Power": 80
+  },
+  "battery_min": 100,
+  "guard_waits": 0,
+  "skips": [],
+  "safety": [],
+  "integrity_violations": {},
+  "footprint_max_mb": 8605.782447814941,
+  "available_min_mb": 5420.953125,
+  "state": "complete"
+ },
+ "ingest": {
+  "n_turns": 244,
+  "ingest_s_mean": 6.2632820534994105,
+  "llm_calls_per_turn": 2.4959016393442623,
+  "ops": {
+   "ADD": 43,
+   "UPDATE": 157,
+   "DELETE": 8
+  },
+  "fallbacks": 0
+ },
+ "store_level": {
+  "current_value_present": 0.84375,
+  "missed_update_rate": 0.15625,
+  "stale_value_active_rate": 0.140625,
+  "deleted_still_active": 0,
+  "n_deleted_probes": 16,
+  "by_n_updates": {
+   "1": {
+    "n": 4,
+    "current_present": 0.5,
+    "stale_active": 0.25
+   },
+   "5": {
+    "n": 8,
+    "current_present": 1.0,
+    "stale_active": 0.0
+   },
+   "10": {
+    "n": 8,
+    "current_present": 0.875,
+    "stale_active": 0.125
+   },
+   "20": {
+    "n": 8,
+    "current_present": 1.0,
+    "stale_active": 0.0
+   }
+  }
+ },
+ "qa": {
+  "current_acc_extracted": 0.84375,
+  "current_stale_violation": 0.140625,
+  "deleted_correct": 1.0,
+  "deleted_leak_answer": 0,
+  "oracle_patch_same_questions": 0.953125,
+  "paired_n": 64
+ },
+ "examples_missed": [
+  {
+   "user": "l2-00",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "in review"
+   ],
+   "store_state": {
+    "n_active": 10,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-00",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "finished"
+   ],
+   "store_state": {
+    "n_active": 9,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-01",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "in review"
+   ],
+   "store_state": {
+    "n_active": 10,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-01",
+   "slot": "rep:odometer",
+   "question": "What is my bike odometer reading right now?",
+   "expect": [
+    "5398"
+   ],
+   "store_state": {
+    "n_active": 10,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-01",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "finished"
+   ],
+   "store_state": {
+    "n_active": 8,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-01",
+   "slot": "rep:page",
+   "question": "What is my current page in my book club novel?",
+   "expect": [
+    "977"
+   ],
+   "store_state": {
+    "n_active": 8,
+    "current_in_store": false,
+    "stale_in_store": false
+   }
+  },
+  {
+   "user": "l2-02",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "in review"
+   ],
+   "store_state": {
+    "n_active": 11,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-03",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "in review"
+   ],
+   "store_state": {
+    "n_active": 11,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-03",
+   "slot": "task:thesis chapter",
+   "question": "What is the status of my thesis chapter?",
+   "expect": [
+    "finished"
+   ],
+   "store_state": {
+    "n_active": 9,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  },
+  {
+   "user": "l2-03",
+   "slot": "rep:odometer",
+   "question": "What is my bike odometer reading?",
+   "expect": [
+    "6482"
+   ],
+   "store_state": {
+    "n_active": 9,
+    "current_in_store": false,
+    "stale_in_store": true
+   }
+  }
+ ]
+}

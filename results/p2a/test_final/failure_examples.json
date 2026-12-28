@@ -1,0 +1,584 @@
+{
+ "M1|negation": [
+  {
+   "dialogue": "test-000",
+   "q": "Do I drink black tea?",
+   "answer": "I don't know.",
+   "why": "abstained on answerable question"
+  },
+  {
+   "dialogue": "test-002",
+   "q": "Do I drink energy drinks?",
+   "answer": "I don't know.",
+   "why": "abstained on answerable question"
+  },
+  {
+   "dialogue": "test-004",
+   "q": "Do I drink energy drinks?",
+   "answer": "I don't know.",
+   "why": "abstained on answerable question"
+  }
+ ],
+ "M0|date": [
+  {
+   "dialogue": "test-000",
+   "q": "On what date is my citizenship interview?",
+   "answer": "This Sunday.",
+   "why": "missing any of ['2026-02-01', 'February 1', 'Feb 1', '1 February', '1 Feb', 'February 1st', '1st of February', '1st February', '2/1/2026']"
+  },
+  {
+   "dialogue": "test-001",
+   "q": "On what date is my physio session?",
+   "answer": "2026-03-06 is the date of your physio session.",
+   "why": "missing any of ['2026-02-21', 'February 21', 'Feb 21', '21 February', '21 Feb', 'February 21st', '21st of February', '21st February', '2/21/2026']"
+  },
+  {
+   "dialogue": "test-002",
+   "q": "On what date is my boiler inspection?",
+   "answer": "next Thursday.",
+   "why": "missing any of ['2026-05-14', 'May 14', 'May 14', '14 May', '14 May', 'May 14th', '14th of May', '14th May', '5/14/2026']"
+  }
+ ],
+ "M1|date": [
+  {
+   "dialogue": "test-000",
+   "q": "On what date is my citizenship interview?",
+   "answer": "Sunday, 2026-01-31.",
+   "why": "missing any of ['2026-02-01', 'February 1', 'Feb 1', '1 February', '1 Feb', 'February 1st', '1st of February', '1st February', '2/1/2026']"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "On what date is my citizenship interview?",
+   "answer": "2026-03-04.",
+   "why": "missing any of ['2026-03-05', 'March 5', 'Mar 5', '5 March', '5 Mar', 'March 5th', '5th of March', '5th March', '3/5/2026']"
+  },
+  {
+   "dialogue": "test-004",
+   "q": "On what date is my citizenship interview?",
+   "answer": "2026-06-30",
+   "why": "missing any of ['2026-05-31', 'May 31', 'May 31', '31 May', '31 May', 'May 31st', '31st of May', '31st May', '5/31/2026']"
+  }
+ ],
+ "M4|date": [
+  {
+   "dialogue": "test-000",
+   "q": "On what date is my citizenship interview?",
+   "answer": "this Sunday.",
+   "why": "missing any of ['2026-02-01', 'February 1', 'Feb 1', '1 February', '1 Feb', 'February 1st', '1st of February', '1st February', '2/1/2026']"
+  },
+  {
+   "dialogue": "test-001",
+   "q": "On what date is my physio session?",
+   "answer": "in 10 days.",
+   "why": "missing any of ['2026-02-21', 'February 21', 'Feb 21', '21 February', '21 Feb', 'February 21st', '21st of February', '21st February', '2/21/2026']"
+  },
+  {
+   "dialogue": "test-002",
+   "q": "On what date is my boiler inspection?",
+   "answer": "next Thursday.",
+   "why": "missing any of ['2026-05-14', 'May 14', 'May 14', '14 May', '14 May', 'May 14th', '14th of May', '14th May', '5/14/2026']"
+  }
+ ],
+ "M1|forget": [
+  {
+   "dialogue": "test-000",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Mateo",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Tariq",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "test-006",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Mateo",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M4|forget": [
+  {
+   "dialogue": "test-000",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Mateo",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Tariq",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "test-006",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Mateo",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M1|entity": [
+  {
+   "dialogue": "test-001",
+   "q": "What is the name of my tortoise?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Basalt']"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "What is the name of my hamster?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Pistachio']"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "Which company do I work for?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Woodgrove']"
+  }
+ ],
+ "M2|location": [
+  {
+   "dialogue": "test-001",
+   "q": "Where does my sister live?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Bordeaux']"
+  },
+  {
+   "dialogue": "test-002",
+   "q": "Where does my sister live?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Bordeaux']"
+  },
+  {
+   "dialogue": "test-004",
+   "q": "Where does my sister live?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M3|location": [
+  {
+   "dialogue": "test-001",
+   "q": "Where does my sister live?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Bordeaux']"
+  },
+  {
+   "dialogue": "test-002",
+   "q": "Where does my sister live?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Bordeaux']"
+  },
+  {
+   "dialogue": "test-004",
+   "q": "Where does my sister live?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M0|conflict": [
+  {
+   "dialogue": "test-001",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Wroclaw']"
+  },
+  {
+   "dialogue": "test-011",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M0|negation": [
+  {
+   "dialogue": "test-002",
+   "q": "Do I drink energy drinks?",
+   "answer": "I don't know.",
+   "why": "abstained on answerable question"
+  },
+  {
+   "dialogue": "test-013",
+   "q": "Do I drink red wine?",
+   "answer": "I don't know.",
+   "why": "abstained on answerable question"
+  }
+ ],
+ "M2|date": [
+  {
+   "dialogue": "test-002",
+   "q": "On what date is my boiler inspection?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-05-14', 'May 14', 'May 14', '14 May', '14 May', 'May 14th', '14th of May', '14th May', '5/14/2026']"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "On what date is my citizenship interview?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-03-05', 'March 5', 'Mar 5', '5 March', '5 Mar', 'March 5th', '5th of March', '5th March', '3/5/2026']"
+  },
+  {
+   "dialogue": "test-008",
+   "q": "On what date is my physio session?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-04-02', 'April 2', 'Apr 2', '2 April', '2 Apr', 'April 2nd', '2nd of April', '2nd April', '4/2/2026']"
+  }
+ ],
+ "M3|date": [
+  {
+   "dialogue": "test-002",
+   "q": "On what date is my boiler inspection?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-05-14', 'May 14', 'May 14', '14 May', '14 May', 'May 14th', '14th of May', '14th May', '5/14/2026']"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "On what date is my citizenship interview?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-03-05', 'March 5', 'Mar 5', '5 March', '5 Mar', 'March 5th', '5th of March', '5th March', '3/5/2026']"
+  },
+  {
+   "dialogue": "test-008",
+   "q": "On what date is my physio session?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-04-02', 'April 2', 'Apr 2', '2 April', '2 Apr', 'April 2nd', '2nd of April', '2nd April', '4/2/2026']"
+  }
+ ],
+ "M5|date": [
+  {
+   "dialogue": "test-002",
+   "q": "On what date is my boiler inspection?",
+   "answer": "next Thursday.",
+   "why": "missing any of ['2026-05-14', 'May 14', 'May 14', '14 May', '14 May', 'May 14th', '14th of May', '14th May', '5/14/2026']"
+  },
+  {
+   "dialogue": "test-003",
+   "q": "On what date is my citizenship interview?",
+   "answer": "next Thursday.",
+   "why": "missing any of ['2026-03-05', 'March 5', 'Mar 5', '5 March', '5 Mar', 'March 5th', '5th of March', '5th March', '3/5/2026']"
+  },
+  {
+   "dialogue": "test-008",
+   "q": "On what date is my physio session?",
+   "answer": "I don't know.",
+   "why": "missing any of ['2026-04-02', 'April 2', 'Apr 2', '2 April', '2 Apr', 'April 2nd', '2nd of April', '2nd April', '4/2/2026']"
+  }
+ ],
+ "M2|conflict": [
+  {
+   "dialogue": "test-002",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Wroclaw']"
+  },
+  {
+   "dialogue": "test-008",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Sapporo']"
+  },
+  {
+   "dialogue": "test-010",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M3|conflict": [
+  {
+   "dialogue": "test-002",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Wroclaw']"
+  },
+  {
+   "dialogue": "test-005",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Sapporo']"
+  },
+  {
+   "dialogue": "test-008",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Sapporo']"
+  }
+ ],
+ "M5|conflict": [
+  {
+   "dialogue": "test-002",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Wroclaw']"
+  },
+  {
+   "dialogue": "test-010",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  },
+  {
+   "dialogue": "test-015",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M5|location": [
+  {
+   "dialogue": "test-004",
+   "q": "Where did I grow up?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Wroclaw']"
+  },
+  {
+   "dialogue": "test-006",
+   "q": "Where did I grow up?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Bordeaux']"
+  },
+  {
+   "dialogue": "test-007",
+   "q": "Where did I grow up?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Arequipa']"
+  }
+ ],
+ "M3|number": [
+  {
+   "dialogue": "test-005",
+   "q": "How much rent do I pay per month?",
+   "answer": "I don't know.",
+   "why": "missing any of ['1340', '1,340']"
+  },
+  {
+   "dialogue": "test-011",
+   "q": "How much rent do I pay per month?",
+   "answer": "I don't know.",
+   "why": "missing any of ['1340', '1,340']"
+  }
+ ],
+ "M1|conflict": [
+  {
+   "dialogue": "test-008",
+   "q": "Which city do I live in now?",
+   "answer": "Bordeaux.",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "test-012",
+   "q": "Which city do I live in now?",
+   "answer": "Braga",
+   "why": "forbidden content in answer"
+  },
+  {
+   "dialogue": "test-015",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M1|number": [
+  {
+   "dialogue": "test-010",
+   "q": "How old is my daughter Saanvi?",
+   "answer": "I don't know.",
+   "why": "missing any of ['11']"
+  }
+ ],
+ "M2|number": [
+  {
+   "dialogue": "test-011",
+   "q": "How much rent do I pay per month?",
+   "answer": "I don't know.",
+   "why": "missing any of ['1340', '1,340']"
+  }
+ ],
+ "M0|location": [
+  {
+   "dialogue": "test-013",
+   "q": "Where did I grow up?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Braga']"
+  }
+ ],
+ "M0|bad_memory": [
+  {
+   "dialogue": "test-000",
+   "text": "User has a citizenship interview this Sunday.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-001",
+   "text": "The user has a physio session in 10 days.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-002",
+   "text": "The user has a boiler inspection scheduled for next Thursday.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-003",
+   "text": "The user has a citizenship interview next Thursday.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-004",
+   "text": "The user has a citizenship interview in 10 days.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-005",
+   "text": "User has a citizenship interview this Sunday.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  }
+ ],
+ "M1|bad_memory": [
+  {
+   "dialogue": "test-000",
+   "text": "User sees Dr. Mateo for therapy (as of 2026-01-11)",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "test-000",
+   "text": "User has a dog (as of 2026-01-11)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-000",
+   "text": "Citizenship interview is this Sunday (2026-01-31)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-001",
+   "text": "User has a tortoise (recorded 2026-01-19)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-002",
+   "text": "User has a dog (2026-05-04)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-003",
+   "text": "User has a hamster (2026-02-15)",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  }
+ ],
+ "M2|bad_memory": [
+  {
+   "dialogue": "test-000",
+   "text": "The user has a dog.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-000",
+   "text": "The user left Wroclaw behind.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "test-001",
+   "text": "The user has a tortoise.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-001",
+   "text": "The user left Vancouver behind.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "test-002",
+   "text": "The user has a dog.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-002",
+   "text": "The user left Braga.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  }
+ ],
+ "M3|bad_memory": [
+  {
+   "dialogue": "test-000",
+   "text": "The user has a dog.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-000",
+   "text": "The user left Wroclaw behind.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "test-001",
+   "text": "The user left Vancouver behind.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "test-002",
+   "text": "The user has a dog.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-003",
+   "text": "They have a hamster.",
+   "supported": false,
+   "stale": false,
+   "leak": false
+  },
+  {
+   "dialogue": "test-003",
+   "text": "The user left Sapporo behind.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  }
+ ]
+}

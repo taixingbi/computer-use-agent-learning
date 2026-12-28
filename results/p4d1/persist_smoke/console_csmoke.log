@@ -1,0 +1,32 @@
+~/.lmstudio/extensions/backends/vendor/_amphibian/app-mlx-generate-mac26-arm64@45/lib/python3.11/site-packages/transformers/audio_utils.py:860: UserWarning: At least one mel filter has all zero values. The value for `num_mel_filters` (128) may be set too high. Or, the value for `num_frequency_bins` (257) may be set too low.
+  warnings.warn(
+full 1024 6001 [(58726, 0), (39590, 0), (41425, 0), (43260, 0), (45095, 0), (46930, 0), (48765, 0), (50600, 0), (52435, 0)] True
+chunked 1024 6001 [(58732, 0), (22817, 0), (24652, 0), (26489, 0), (24129, 0), (25965, 0), (23605, 0), (25442, 0), (23082, 0)] True
+append 1024 6001 [(58726, 0), (6429, 0), (6429, 0), (6429, 0), (6430, 0), (6430, 0), (6430, 0), (6430, 0), (6431, 0)] True
+compact 1024 6001 [(58726, 0), (6429, 0), (6429, 0), (6429, 0), (6430, 0), (46930, 0), (6429, 0), (6429, 0), (6429, 0)] True
+dmg full 6001 flip_newest True failed_then_recompute True True
+dmg full 6001 delete_newest True failed_then_recompute True True
+dmg chunked 6001 flip_newest True failed_then_recompute True True
+dmg chunked 6001 delete_newest True failed_then_recompute True True
+dmg append 6001 flip_base True failed_then_recompute True True
+dmg append 6001 flip_mid True partial_restore True True
+dmg append 6001 delete_mid True partial_restore True True
+dmg append 6001 truncate_last True partial_restore True True
+dmg compact 6001 flip_base True failed_then_recompute True True
+dmg compact 6001 flip_mid True partial_restore True True
+dmg compact 6001 delete_mid True partial_restore True True
+dmg compact 6001 truncate_last True partial_restore True True
+dmg full 6001 flip_newest False restored_undetected False False
+dmg full 6001 delete_newest False failed_then_recompute True True
+dmg chunked 6001 flip_newest False restored_undetected False False
+dmg chunked 6001 delete_newest False failed_then_recompute True True
+dmg append 6001 flip_base False restored_undetected False False
+dmg append 6001 flip_mid False restored_undetected False False
+dmg append 6001 delete_mid False failed_then_recompute True True
+dmg append 6001 truncate_last False failed_then_recompute True True
+dmg compact 6001 flip_base False restored_undetected False False
+dmg compact 6001 flip_mid False restored_undetected False False
+dmg compact 6001 delete_mid False failed_then_recompute True True
+dmg compact 6001 truncate_last False failed_then_recompute True True
+mem [{'mode': 'full', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.25, 'active_drop_mb': 60.25}, {'mode': 'chunked', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.296897888183594, 'active_drop_mb': 60.25}, {'mode': 'append', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.25, 'active_drop_mb': 60.25}, {'mode': 'compact', 'state_mb': 60.2109375, 'footprint_drop_mb': 60.28125, 'active_drop_mb': 60.25}]
+{"C1": true, "C2": true, "C3": false, "C4": true, "C5_secondary": true, "phase_c": "PERFORMANCE FAIL"}

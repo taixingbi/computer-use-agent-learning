@@ -1,0 +1,20 @@
+{
+ "note": "DEV SMOKE ONLY - provisional, not frozen",
+ "detector": {
+  "kind": "sustained",
+  "params": {
+   "signal": "external_mb",
+   "win": 8,
+   "skew_max": 32.0,
+   "t_on": 1000.0,
+   "t_off": 500.0,
+   "k_on": 4,
+   "k_off": 8,
+   "tau_s": 120.0,
+   "floor": 0.25
+  }
+ },
+ "b_cfg_mb": 360.0,
+ "high_mb": 3072.0,
+ "run_write_cap_gb": 10.0
+}

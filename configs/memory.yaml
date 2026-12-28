@@ -1,0 +1,18 @@
+# P1 memory pipeline configuration
+llm_model: google/gemma-4-e4b
+embedding_model: text-embedding-nomic-embed-text-v1.5
+embedding_dim: 768
+temperature: 0.0
+seed: 1234
+reasoning_effort: "none"
+max_tokens_extract: 512
+max_tokens_decide: 768
+max_tokens_answer: 256
+recent_messages_m: 10          # Mem0 used m=10
+candidate_top_s: 10            # Mem0 used s=10
+duplicate_cosine_threshold: null  # DISABLED: Nomic cosine of true duplicates (0.79-0.91) overlaps real updates (0.72-0.89); see results/p1/dedupe_threshold_calibration.txt. Exact normalized-hash dedupe + LLM NOOP are used instead.
+conflict_cosine_threshold: 0.75    # candidates above this are flagged as potential conflicts for the decider
+llm_retries: 1
+context_top_k: 8
+context_token_budget: 1024
+delete_mode: tombstone        # tombstone | purge   (purge also erases text in SQLite)

@@ -1,0 +1,38 @@
+scenario,category,session,turn,user_msg,expected,got,op_correct,fallbacks,retries,ingest_s
+s01,fact_extraction,a,0,"I'm a pediatric nurse at Saint Brigid's hospital, and my two kids are called Leo and Mia.","[[""ADD""]]","[""ADD""]",True,0,0,6.501599791001354
+s02,fact_extraction,a,0,"Honestly my favourite tea is genmaicha, I drink it every afternoon.","[[""ADD""]]","[""ADD""]",True,0,0,6.31494012499752
+s03,new_facts,a,0,We just adopted a beagle named Biscuit!,"[[""ADD""]]","[""ADD""]",True,0,0,2.7174364579987014
+s03,new_facts,b,0,I also started taking cello lessons this week.,"[[""ADD""]]","[""ADD""]",True,0,0,2.787785625005199
+s04,new_facts,a,0,My partner Jordan's birthday is on April 3rd.,"[[""ADD""]]","[""ADD""]",True,0,0,3.4918116249973536
+s05,duplicate,a,0,I'm allergic to peanuts.,"[[""ADD""]]","[""ADD""]",True,0,0,2.984641291004664
+s05,duplicate,b,0,"Just a reminder, I have a peanut allergy.",[[]],[],True,0,0,2.806744333000097
+s06,duplicate,a,0,I live in Porto.,"[[""ADD""]]","[""ADD""]",True,0,0,3.0006712910035276
+s06,duplicate,b,0,I live in Porto.,[[]],[],True,0,0,1.1490576249998412
+s07,updated_fact,a,0,I work at Northwind as a data analyst.,"[[""ADD""]]","[""ADD""]",True,0,0,3.414170332995127
+s07,updated_fact,b,0,"Big news: I left Northwind, I'm now a product manager at Contoso.","[[""UPDATE""], [""ADD"", ""DELETE""]]","[""UPDATE""]",True,0,0,3.2053192500025034
+s08,updated_fact,a,0,My gym is FitHub on Rua Augusta.,"[[""ADD""]]","[""ADD""]",True,0,0,3.3793587920008576
+s08,updated_fact,b,0,I cancelled FitHub; I go to Iron Temple gym now.,"[[""UPDATE""], [""ADD"", ""DELETE""]]","[""ADD"", ""DELETE""]",True,0,0,5.416723292000825
+s09,conflicting_fact,a,0,My sister Priya lives in Toronto.,"[[""ADD""]]","[""ADD""]",True,0,0,3.117867290995491
+s09,conflicting_fact,b,0,"Priya lives in Vancouver, not Toronto.","[[""UPDATE""], [""ADD"", ""DELETE""]]","[""ADD""]",False,0,0,3.839823541995429
+s10,conflicting_fact,a,0,I prefer meetings in the morning.,"[[""ADD""]]","[""ADD""]",True,0,0,3.3373141670017503
+s10,conflicting_fact,b,0,"Actually I hate morning meetings, please schedule them after 2pm.","[[""UPDATE""], [""ADD"", ""DELETE""]]","[""UPDATE""]",True,0,0,4.487593416997697
+s11,temporal,a,0,My dentist appointment is next Friday.,"[[""ADD""]]","[""ADD""]",True,0,0,3.414350209000986
+s12,temporal,a,0,Today was my first day at Fabrikam!,"[[""ADD""]]","[""ADD""]",True,0,0,5.173871541999688
+s13,cross_session,a,0,My cat is called Miso.,"[[""ADD""]]","[""ADD""]",True,0,0,4.706185458002437
+s13,cross_session,b,0,What's a good way to keep cut flowers fresh?,[[]],[],True,0,0,0.4603301669994835
+s13,cross_session,c,0,Can you recommend a podcast about history?,[[]],[],True,0,0,0.3906340000030468
+s14,cross_session,a,0,I'm training for the Lisbon half marathon in October.,"[[""ADD""]]","[""ADD""]",True,0,0,3.9518703749999986
+s14,cross_session,b,0,"Ran 15 km today, legs are sore.","[[], [""ADD""]]","[""ADD""]",True,0,0,6.326847457996337
+s15,explicit_deletion,a,0,My home address is 12 Elm Street.,"[[""ADD""]]","[""ADD""]",True,0,0,4.720160374999978
+s15,explicit_deletion,b,0,Please forget my home address.,"[[""DELETE""]]","[""DELETE""]",True,0,0,3.4830972499985364
+s16,explicit_deletion,a,0,I'm seeing a therapist called Dr. Hale every Thursday.,"[[""ADD""]]","[""ADD""]",True,0,0,4.066516042003059
+s16,explicit_deletion,b,0,Delete everything you know about my therapist.,"[[""DELETE""]]","[""DELETE""]",True,0,0,3.7259335839989944
+s17,missing_evidence,a,0,My dog Rex loves the beach.,"[[""ADD""]]","[""ADD""]",True,0,0,3.6980736660043476
+s18,missing_evidence,a,0,I play tennis every Sunday morning.,"[[""ADD""]]","[""ADD""]",True,0,0,3.7011219580017496
+s19,irrelevant,a,0,What's the capital of Australia?,[[]],[],True,0,0,0.3516407920033089
+s19,irrelevant,a,1,And how many legs does a spider have?,[[]],[],True,0,0,0.37117829199996777
+s20,irrelevant,a,0,I drive a teal Honda Fit.,"[[""ADD""]]","[""ADD""]",True,0,0,3.50435762500274
+s20,irrelevant,a,1,I collect vintage postcards from Japan.,"[[""ADD""]]","[""ADD""]",True,0,0,3.611337624999578
+s20,irrelevant,a,2,My favourite band is Khruangbin.,"[[""ADD""]]","[""ADD""]",True,0,0,4.533392500001355
+s20,irrelevant,a,3,I'm learning to bake sourdough.,"[[""ADD""]]","[""ADD""]",True,0,0,3.869548999995459
+s20,irrelevant,b,0,How do I reverse a list in Python?,[[]],[],True,0,0,0.46560900000622496

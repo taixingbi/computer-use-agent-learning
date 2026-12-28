@@ -1,0 +1,394 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-19T09:29:39",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.108929872512817,
+   "llm_pid": 86881,
+   "t_loaded": 1797690575.652338,
+   "mem_after_load": {
+    "t": 1797690575.652343,
+    "pressure": 1,
+    "free_mb": 574.09375,
+    "active_mb": 11191.6875,
+    "inactive_mb": 5473.984375,
+    "speculative_mb": 382.65625,
+    "wired_mb": 2650.546875,
+    "purgeable_mb": 8.265625,
+    "compressed_mb": 3838.078125,
+    "compressed_stored_mb": 9908.890625,
+    "file_backed_mb": 5614.984375,
+    "anonymous_mb": 11433.34375,
+    "pageins": 40192159,
+    "pageouts": 6023492,
+    "swapins": 358236,
+    "swapouts": 513730,
+    "compressions": 42700804,
+    "decompressions": 35429404,
+    "available_mb": 6048.078125,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 945.875,
+    "llm_footprint_mb": 7966.046356201172,
+    "llm_resident_mb": 5892.046875,
+    "llm_lifetime_max_footprint_mb": 7995.845840454102,
+    "llm_disk_read_mb": 6619.734375,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-19T09:29:39",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-19T09:29:55",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:30:12",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:30:28",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:30:43",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:30:57",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:31:12",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:31:35",
+   "event": "session_done",
+   "user": "del-00",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:31:52",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:32:09",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:32:27",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:32:43",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:32:59",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:33:22",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:33:38",
+   "event": "session_done",
+   "user": "del-01",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:33:56",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:34:12",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:34:27",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:34:43",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:35:08",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:35:23",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:35:40",
+   "event": "session_done",
+   "user": "del-02",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:35:59",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:36:13",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:36:28",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:36:54",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:37:12",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:37:31",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:37:50",
+   "event": "session_done",
+   "user": "del-03",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:38:07",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:38:24",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:38:50",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:39:05",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:39:25",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:39:43",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:40:01",
+   "event": "session_done",
+   "user": "del-04",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:40:17",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:40:44",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:41:00",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:41:20",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:41:40",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:42:00",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:42:16",
+   "event": "session_done",
+   "user": "del-05",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:42:42",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:42:58",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:43:17",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:43:36",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:43:54",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:44:09",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:44:24",
+   "event": "session_done",
+   "user": "del-06",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:44:40",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "none"
+  },
+  {
+   "time": "2026-12-19T09:44:59",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "hash"
+  },
+  {
+   "time": "2026-12-19T09:45:18",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "canon"
+  },
+  {
+   "time": "2026-12-19T09:45:35",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "prov"
+  },
+  {
+   "time": "2026-12-19T09:45:51",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "entity"
+  },
+  {
+   "time": "2026-12-19T09:46:07",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "sem"
+  },
+  {
+   "time": "2026-12-19T09:46:32",
+   "event": "session_done",
+   "user": "del-07",
+   "strategy": "sem_llm"
+  },
+  {
+   "time": "2026-12-19T09:46:35",
+   "event": "done"
+  }
+ ]
+}

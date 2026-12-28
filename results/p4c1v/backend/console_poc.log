@@ -1,0 +1,96 @@
+1024 0 pre 115.1 save 5.6 restore 8.7 cold 0.0 ident True reclaim 0.0 iso True
+1024 1 pre 115.1 save 5.0 restore 8.6 cold 0.0 ident True reclaim 0.0 iso True
+1024 2 pre 115.2 save 2.0 restore 1.7 cold 0.0 ident True reclaim 0.0 iso True
+1024 3 pre 115.1 save 5.4 restore 8.4 cold 0.0 ident True reclaim 0.0 iso True
+1024 4 pre 115.0 save 4.3 restore 1.8 cold 0.0 ident True reclaim 0.0 iso True
+1024 5 pre 115.3 save 4.4 restore 1.7 cold 0.0 ident True reclaim 0.0 iso True
+2048 0 pre 250.5 save 9.0 restore 16.0 cold 0.0 ident True reclaim 0.0 iso True
+2048 1 pre 250.2 save 3.0 restore 16.0 cold 0.0 ident True reclaim 0.0 iso True
+2048 2 pre 250.1 save 3.3 restore 15.0 cold 0.0 ident True reclaim 0.0 iso True
+2048 3 pre 250.2 save 3.4 restore 17.8 cold 0.0 ident True reclaim 0.0 iso True
+2048 4 pre 250.2 save 3.3 restore 19.2 cold 0.0 ident True reclaim 0.0 iso True
+2048 5 pre 250.4 save 5.7 restore 16.7 cold 0.0 ident True reclaim 0.0 iso True
+4096 0 pre 586.2 save 5.3 restore 16.0 cold 0.0 ident True reclaim 0.0 iso True
+4096 1 pre 586.2 save 5.0 restore 18.7 cold 0.0 ident True reclaim 0.0 iso True
+4096 2 pre 589.2 save 19.2 restore 16.0 cold 0.0 ident True reclaim 0.0 iso True
+4096 3 pre 586.4 save 7.0 restore 21.9 cold 0.0 ident True reclaim 0.0 iso True
+4096 4 pre 586.2 save 7.1 restore 21.9 cold 0.0 ident True reclaim 0.0 iso True
+4096 5 pre 587.4 save 7.7 restore 23.3 cold 0.0 ident True reclaim 0.0 iso True
+{
+ "1024": {
+  "n": 5,
+  "recompute_prompt_ms_median": 115.106,
+  "save_client_ms_median": 4.360042046755552,
+  "save_server_ms_median": 4.12,
+  "restore_client_ms_median": 1.8237089971080422,
+  "restore_server_ms_median": 1.594,
+  "state_file_bytes_median": 12784488,
+  "proc_disk_written_mb_median": 12.1953125,
+  "after_restore_prompt_n": [
+   1
+  ],
+  "after_restore_prompt_ms_median": 5.237,
+  "identical_all": true,
+  "n_identical": 5,
+  "max_abs_dlogprob": 0.0041610002517700195,
+  "cold_verified": 5,
+  "reclaimed_on_erase_mb_median": 0.0,
+  "isolation_all": true,
+  "restore_over_recompute": 0.01584373531447572
+ },
+ "2048": {
+  "n": 5,
+  "recompute_prompt_ms_median": 250.186,
+  "save_client_ms_median": 3.3173339907079935,
+  "save_server_ms_median": 3.059,
+  "restore_client_ms_median": 16.742542036809027,
+  "restore_server_ms_median": 16.506,
+  "state_file_bytes_median": 25383784,
+  "proc_disk_written_mb_median": 24.2109375,
+  "after_restore_prompt_n": [
+   1
+  ],
+  "after_restore_prompt_ms_median": 5.473,
+  "identical_all": true,
+  "n_identical": 5,
+  "max_abs_dlogprob": 0.003814101219177246,
+  "cold_verified": 5,
+  "reclaimed_on_erase_mb_median": 0.0,
+  "isolation_all": true,
+  "restore_over_recompute": 0.06692037938497368
+ },
+ "4096": {
+  "n": 5,
+  "recompute_prompt_ms_median": 586.434,
+  "save_client_ms_median": 7.089124992489815,
+  "save_server_ms_median": 6.778,
+  "restore_client_ms_median": 21.91841695457697,
+  "restore_server_ms_median": 21.699,
+  "state_file_bytes_median": 50582376,
+  "proc_disk_written_mb_median": 48.2421875,
+  "after_restore_prompt_n": [
+   1
+  ],
+  "after_restore_prompt_ms_median": 6.049,
+  "identical_all": true,
+  "n_identical": 5,
+  "max_abs_dlogprob": 0.007875919342041016,
+  "cold_verified": 5,
+  "reclaimed_on_erase_mb_median": 0.0,
+  "isolation_all": true,
+  "restore_over_recompute": 0.037375760877740666
+ }
+}
+{
+ "n_saves": 5,
+ "file_bytes": [
+  50582376,
+  50582376,
+  50582376,
+  50582376,
+  50582376
+ ],
+ "identical_files": true,
+ "proc_disk_written_mb": 241.2109375,
+ "amplification_vs_one_state": 5.000318688074281
+}

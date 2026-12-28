@@ -1,0 +1,137 @@
+{"t": 1797912679.096709, "time": "2026-12-21T23:11:19", "phase": "RUN", "kind": "start", "mode": "primary", "session": 3, "runtime": [{"identifier": "google/gemma-4-e4b", "modelKey": "google/gemma-4-e4b", "type": "llm", "contextLength": 32768, "parallel": 1}, {"identifier": "text-embedding-nomic-embed-text-v1.5", "modelKey": "text-embedding-nomic-embed-text-v1.5", "type": "embedding", "contextLength": 2048, "parallel": null}], "plan": [["L8K-N2-ZIPF", 2], ["L2K-N4-ZIPF", 2], ["L8K-N1-ISO", 2], ["L4K-N4-ZIPF", 2], ["L2K-N8-ZIPF", 2], ["L2K-N8-RR", 2], ["L4K-N2-ZIPF", 2], ["L4K-N2-RR", 2], ["L8K-N8-RR", 2], ["L4K-N1-ISO", 2], ["L2K-N2-RR", 2], ["L4K-N8-RR", 2], ["L4K-N4-RR", 2], ["L2K-N1-ISO", 2], ["L2K-N4-RR", 2], ["L8K-N2-RR", 2], ["L2K-N2-ZIPF", 2]]}
+{"t": 1797912679.096881, "time": "2026-12-21T23:11:19", "phase": "COOL", "kind": "start", "thermal": 0}
+{"t": 1797912799.1073449, "time": "2026-12-21T23:13:19", "phase": "COOL", "kind": "end", "waited_s": 120.0104329586029, "thermal": 0, "nominal": true}
+{"t": 1797912870.444136, "time": "2026-12-21T23:14:30", "phase": "COOL_BASELINE", "kind": "start", "pk": 0.5262513004992975, "pks": [0.5159133941321293, 0.5262513004992975, 0.526963536565124]}
+{"t": 1797912870.44731, "time": "2026-12-21T23:14:30", "phase": "IDLE0", "kind": "start"}
+{"t": 1797912990.456279, "time": "2026-12-21T23:16:30", "phase": "IDLE0", "kind": "end"}
+{"t": 1797912990.456884, "time": "2026-12-21T23:16:30", "phase": "CELL", "kind": "start", "cell": "L8K-N2-ZIPF", "L": 8192, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797912990.4571788, "time": "2026-12-21T23:16:30", "phase": "BLOCK", "kind": "start", "block": 0, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N2-ZIPF", "L": 8192, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913016.209642, "time": "2026-12-21T23:16:56", "phase": "CELL", "kind": "end", "cell": "L8K-N2-ZIPF", "L": 8192, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913019.4303281, "time": "2026-12-21T23:16:59", "phase": "VERIFY", "kind": "start", "cell": "L8K-N2-ZIPF", "rep": 2, "n_rows": 9, "aligned": 9, "verified": true}
+{"t": 1797913019.430391, "time": "2026-12-21T23:16:59", "phase": "CELL", "kind": "start", "cell": "L2K-N4-ZIPF", "L": 2048, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913044.4113832, "time": "2026-12-21T23:17:24", "phase": "SENTINEL", "kind": "start", "block": 0, "pk": 0.5209481507460246, "ratio": 0.9899227807166627, "flag": false, "pos": "end"}
+{"t": 1797913044.4114938, "time": "2026-12-21T23:17:24", "phase": "BLOCK", "kind": "end", "block": 0}
+{"t": 1797913044.4115682, "time": "2026-12-21T23:17:24", "phase": "GAP", "kind": "start", "block": 1}
+{"t": 1797913104.421856, "time": "2026-12-21T23:18:24", "phase": "GAP", "kind": "end"}
+{"t": 1797913104.4225569, "time": "2026-12-21T23:18:24", "phase": "BLOCK", "kind": "start", "block": 1, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N4-ZIPF", "L": 2048, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913119.2593012, "time": "2026-12-21T23:18:39", "phase": "CELL", "kind": "end", "cell": "L2K-N4-ZIPF", "L": 2048, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913122.500948, "time": "2026-12-21T23:18:42", "phase": "VERIFY", "kind": "start", "cell": "L2K-N4-ZIPF", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+{"t": 1797913122.501109, "time": "2026-12-21T23:18:42", "phase": "CELL", "kind": "start", "cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913143.780786, "time": "2026-12-21T23:19:03", "phase": "CELL", "kind": "end", "cell": "L8K-N1-ISO", "L": 8192, "N": 1, "pattern": "ISO", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913147.0387578, "time": "2026-12-21T23:19:07", "phase": "VERIFY", "kind": "start", "cell": "L8K-N1-ISO", "rep": 2, "n_rows": 8, "aligned": 8, "verified": true}
+{"t": 1797913147.038856, "time": "2026-12-21T23:19:07", "phase": "CELL", "kind": "start", "cell": "L4K-N4-ZIPF", "L": 4096, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913159.301108, "time": "2026-12-21T23:19:19", "phase": "SENTINEL", "kind": "start", "block": 1, "pk": 0.5244477034160278, "ratio": 0.9965727456035577, "flag": false, "pos": "end"}
+{"t": 1797913159.301173, "time": "2026-12-21T23:19:19", "phase": "BLOCK", "kind": "end", "block": 1}
+{"t": 1797913159.301215, "time": "2026-12-21T23:19:19", "phase": "GAP", "kind": "start", "block": 2}
+{"t": 1797913219.311473, "time": "2026-12-21T23:20:19", "phase": "GAP", "kind": "end"}
+{"t": 1797913219.311989, "time": "2026-12-21T23:20:19", "phase": "BLOCK", "kind": "start", "block": 2, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N4-ZIPF", "L": 4096, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913251.4950101, "time": "2026-12-21T23:20:51", "phase": "CELL", "kind": "end", "cell": "L4K-N4-ZIPF", "L": 4096, "N": 4, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913254.795139, "time": "2026-12-21T23:20:54", "phase": "VERIFY", "kind": "start", "cell": "L4K-N4-ZIPF", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+{"t": 1797913254.795248, "time": "2026-12-21T23:20:54", "phase": "CELL", "kind": "start", "cell": "L2K-N8-ZIPF", "L": 2048, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913273.075593, "time": "2026-12-21T23:21:13", "phase": "SENTINEL", "kind": "start", "block": 2, "pk": 0.5243666868134425, "ratio": 0.9964187951952481, "flag": false, "pos": "end"}
+{"t": 1797913273.075671, "time": "2026-12-21T23:21:13", "phase": "BLOCK", "kind": "end", "block": 2}
+{"t": 1797913273.075712, "time": "2026-12-21T23:21:13", "phase": "GAP", "kind": "start", "block": 3}
+{"t": 1797913333.085967, "time": "2026-12-21T23:22:13", "phase": "GAP", "kind": "end"}
+{"t": 1797913333.086478, "time": "2026-12-21T23:22:13", "phase": "BLOCK", "kind": "start", "block": 3, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N8-ZIPF", "L": 2048, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913386.523255, "time": "2026-12-21T23:23:06", "phase": "SENTINEL", "kind": "start", "block": 3, "pk": 0.5247988819610327, "ratio": 0.9972400666052764, "flag": false, "pos": "end"}
+{"t": 1797913386.523459, "time": "2026-12-21T23:23:06", "phase": "BLOCK", "kind": "end", "block": 3}
+{"t": 1797913386.523508, "time": "2026-12-21T23:23:06", "phase": "GAP", "kind": "start", "block": 4}
+{"t": 1797913446.533758, "time": "2026-12-21T23:24:06", "phase": "GAP", "kind": "end"}
+{"t": 1797913446.534199, "time": "2026-12-21T23:24:06", "phase": "BLOCK", "kind": "start", "block": 4, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N8-ZIPF", "L": 2048, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913453.213444, "time": "2026-12-21T23:24:13", "phase": "CELL", "kind": "end", "cell": "L2K-N8-ZIPF", "L": 2048, "N": 8, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913456.577396, "time": "2026-12-21T23:24:16", "phase": "VERIFY", "kind": "start", "cell": "L2K-N8-ZIPF", "rep": 2, "n_rows": 36, "aligned": 36, "verified": true}
+{"t": 1797913456.577544, "time": "2026-12-21T23:24:16", "phase": "CELL", "kind": "start", "cell": "L2K-N8-RR", "L": 2048, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913499.227438, "time": "2026-12-21T23:24:59", "phase": "SENTINEL", "kind": "start", "block": 4, "pk": 0.523075752198787, "ratio": 0.9939657188542859, "flag": false, "pos": "end"}
+{"t": 1797913499.2300339, "time": "2026-12-21T23:24:59", "phase": "BLOCK", "kind": "end", "block": 4}
+{"t": 1797913499.230098, "time": "2026-12-21T23:24:59", "phase": "GAP", "kind": "start", "block": 5}
+{"t": 1797913559.240351, "time": "2026-12-21T23:25:59", "phase": "GAP", "kind": "end"}
+{"t": 1797913559.240927, "time": "2026-12-21T23:25:59", "phase": "BLOCK", "kind": "start", "block": 5, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N8-RR", "L": 2048, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913590.793747, "time": "2026-12-21T23:26:30", "phase": "CELL", "kind": "end", "cell": "L2K-N8-RR", "L": 2048, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913594.2278872, "time": "2026-12-21T23:26:34", "phase": "VERIFY", "kind": "start", "cell": "L2K-N8-RR", "rep": 2, "n_rows": 34, "aligned": 34, "verified": true}
+{"t": 1797913594.228054, "time": "2026-12-21T23:26:34", "phase": "CELL", "kind": "start", "cell": "L4K-N2-ZIPF", "L": 4096, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913612.032732, "time": "2026-12-21T23:26:52", "phase": "SENTINEL", "kind": "start", "block": 5, "pk": 0.5241752234173984, "ratio": 0.9960549701636284, "flag": false, "pos": "end"}
+{"t": 1797913612.0355651, "time": "2026-12-21T23:26:52", "phase": "BLOCK", "kind": "end", "block": 5}
+{"t": 1797913612.0356228, "time": "2026-12-21T23:26:52", "phase": "GAP", "kind": "start", "block": 6}
+{"t": 1797913672.04587, "time": "2026-12-21T23:27:52", "phase": "GAP", "kind": "end"}
+{"t": 1797913672.0463428, "time": "2026-12-21T23:27:52", "phase": "BLOCK", "kind": "start", "block": 6, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N2-ZIPF", "L": 4096, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913677.357308, "time": "2026-12-21T23:27:57", "phase": "CELL", "kind": "end", "cell": "L4K-N2-ZIPF", "L": 4096, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913680.826165, "time": "2026-12-21T23:28:00", "phase": "VERIFY", "kind": "start", "cell": "L4K-N2-ZIPF", "rep": 2, "n_rows": 10, "aligned": 10, "verified": true}
+{"t": 1797913680.826349, "time": "2026-12-21T23:28:00", "phase": "CELL", "kind": "start", "cell": "L4K-N2-RR", "L": 4096, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913700.53949, "time": "2026-12-21T23:28:20", "phase": "CELL", "kind": "end", "cell": "L4K-N2-RR", "L": 4096, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913704.010287, "time": "2026-12-21T23:28:24", "phase": "VERIFY", "kind": "start", "cell": "L4K-N2-RR", "rep": 2, "n_rows": 8, "aligned": 8, "verified": true}
+{"t": 1797913704.010509, "time": "2026-12-21T23:28:24", "phase": "CELL", "kind": "start", "cell": "L8K-N8-RR", "L": 8192, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913730.625298, "time": "2026-12-21T23:28:50", "phase": "SENTINEL", "kind": "start", "block": 6, "pk": 0.5293257517183608, "ratio": 1.0058421731521545, "flag": false, "pos": "end"}
+{"t": 1797913730.628103, "time": "2026-12-21T23:28:50", "phase": "BLOCK", "kind": "end", "block": 6}
+{"t": 1797913730.628143, "time": "2026-12-21T23:28:50", "phase": "GAP", "kind": "start", "block": 7}
+{"t": 1797913790.6383932, "time": "2026-12-21T23:29:50", "phase": "GAP", "kind": "end"}
+{"t": 1797913790.638898, "time": "2026-12-21T23:29:50", "phase": "BLOCK", "kind": "start", "block": 7, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-RR", "L": 8192, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913847.404091, "time": "2026-12-21T23:30:47", "phase": "SENTINEL", "kind": "start", "block": 7, "pk": 0.5343868697584584, "ratio": 1.015459475827313, "flag": false, "pos": "end"}
+{"t": 1797913847.4069371, "time": "2026-12-21T23:30:47", "phase": "BLOCK", "kind": "end", "block": 7}
+{"t": 1797913847.406989, "time": "2026-12-21T23:30:47", "phase": "GAP", "kind": "start", "block": 8}
+{"t": 1797913907.4172401, "time": "2026-12-21T23:31:47", "phase": "GAP", "kind": "end"}
+{"t": 1797913907.417669, "time": "2026-12-21T23:31:47", "phase": "BLOCK", "kind": "start", "block": 8, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-RR", "L": 8192, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797913963.4886742, "time": "2026-12-21T23:32:43", "phase": "SENTINEL", "kind": "start", "block": 8, "pk": 0.5326858946269878, "ratio": 1.0122272270331405, "flag": false, "pos": "end"}
+{"t": 1797913963.4913568, "time": "2026-12-21T23:32:43", "phase": "BLOCK", "kind": "end", "block": 8}
+{"t": 1797913963.4914088, "time": "2026-12-21T23:32:43", "phase": "GAP", "kind": "start", "block": 9}
+{"t": 1797914023.501676, "time": "2026-12-21T23:33:43", "phase": "GAP", "kind": "end"}
+{"t": 1797914023.5022311, "time": "2026-12-21T23:33:43", "phase": "BLOCK", "kind": "start", "block": 9, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-RR", "L": 8192, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914080.1826198, "time": "2026-12-21T23:34:40", "phase": "SENTINEL", "kind": "start", "block": 9, "pk": 0.5338028453506256, "ratio": 1.0143496934718514, "flag": false, "pos": "end"}
+{"t": 1797914080.185426, "time": "2026-12-21T23:34:40", "phase": "BLOCK", "kind": "end", "block": 9}
+{"t": 1797914080.185475, "time": "2026-12-21T23:34:40", "phase": "GAP", "kind": "start", "block": 10}
+{"t": 1797914140.195733, "time": "2026-12-21T23:35:40", "phase": "GAP", "kind": "end"}
+{"t": 1797914140.196243, "time": "2026-12-21T23:35:40", "phase": "BLOCK", "kind": "start", "block": 10, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N8-RR", "L": 8192, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914149.536119, "time": "2026-12-21T23:35:49", "phase": "CELL", "kind": "end", "cell": "L8K-N8-RR", "L": 8192, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914153.089621, "time": "2026-12-21T23:35:53", "phase": "VERIFY", "kind": "start", "cell": "L8K-N8-RR", "rep": 2, "n_rows": 40, "aligned": 40, "verified": true}
+{"t": 1797914153.089866, "time": "2026-12-21T23:35:53", "phase": "CELL", "kind": "start", "cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914171.520745, "time": "2026-12-21T23:36:11", "phase": "CELL", "kind": "end", "cell": "L4K-N1-ISO", "L": 4096, "N": 1, "pattern": "ISO", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914175.0860841, "time": "2026-12-21T23:36:15", "phase": "VERIFY", "kind": "start", "cell": "L4K-N1-ISO", "rep": 2, "n_rows": 8, "aligned": 8, "verified": true}
+{"t": 1797914175.086356, "time": "2026-12-21T23:36:15", "phase": "CELL", "kind": "start", "cell": "L2K-N2-RR", "L": 2048, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914192.191726, "time": "2026-12-21T23:36:32", "phase": "CELL", "kind": "end", "cell": "L2K-N2-RR", "L": 2048, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914195.75737, "time": "2026-12-21T23:36:35", "phase": "VERIFY", "kind": "start", "cell": "L2K-N2-RR", "rep": 2, "n_rows": 8, "aligned": 8, "verified": true}
+{"t": 1797914195.757644, "time": "2026-12-21T23:36:35", "phase": "CELL", "kind": "start", "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914198.152829, "time": "2026-12-21T23:36:38", "phase": "SENTINEL", "kind": "start", "block": 10, "pk": 0.5625726014557408, "ratio": 1.069018928641093, "flag": true, "pos": "end"}
+{"t": 1797914198.152906, "time": "2026-12-21T23:36:38", "phase": "BLOCK", "kind": "end", "block": 10}
+{"t": 1797914198.152979, "time": "2026-12-21T23:36:38", "phase": "GAP", "kind": "start", "block": 11}
+{"t": 1797914258.163234, "time": "2026-12-21T23:37:38", "phase": "GAP", "kind": "end"}
+{"t": 1797914258.163734, "time": "2026-12-21T23:37:38", "phase": "BLOCK", "kind": "start", "block": 11, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914310.5081642, "time": "2026-12-21T23:38:30", "phase": "SENTINEL", "kind": "start", "block": 11, "pk": 0.5270977233956773, "ratio": 1.0016084005789188, "flag": false, "pos": "end"}
+{"t": 1797914310.511126, "time": "2026-12-21T23:38:30", "phase": "BLOCK", "kind": "end", "block": 11}
+{"t": 1797914310.5111969, "time": "2026-12-21T23:38:30", "phase": "GAP", "kind": "start", "block": 12}
+{"t": 1797914370.52144, "time": "2026-12-21T23:39:30", "phase": "GAP", "kind": "end"}
+{"t": 1797914370.521863, "time": "2026-12-21T23:39:30", "phase": "BLOCK", "kind": "start", "block": 12, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914403.9599, "time": "2026-12-21T23:40:03", "phase": "CELL", "kind": "end", "cell": "L4K-N8-RR", "L": 4096, "N": 8, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914407.558144, "time": "2026-12-21T23:40:07", "phase": "VERIFY", "kind": "start", "cell": "L4K-N8-RR", "rep": 2, "n_rows": 36, "aligned": 36, "verified": true}
+{"t": 1797914407.5584378, "time": "2026-12-21T23:40:07", "phase": "CELL", "kind": "start", "cell": "L4K-N4-RR", "L": 4096, "N": 4, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914425.581141, "time": "2026-12-21T23:40:25", "phase": "SENTINEL", "kind": "start", "block": 12, "pk": 0.562924268292036, "ratio": 1.0696871775099537, "flag": true, "pos": "end"}
+{"t": 1797914425.5811892, "time": "2026-12-21T23:40:25", "phase": "BLOCK", "kind": "end", "block": 12}
+{"t": 1797914425.581229, "time": "2026-12-21T23:40:25", "phase": "GAP", "kind": "start", "block": 13}
+{"t": 1797914485.590507, "time": "2026-12-21T23:41:25", "phase": "GAP", "kind": "end"}
+{"t": 1797914485.590993, "time": "2026-12-21T23:41:25", "phase": "BLOCK", "kind": "start", "block": 13, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L4K-N4-RR", "L": 4096, "N": 4, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914511.347799, "time": "2026-12-21T23:41:51", "phase": "CELL", "kind": "end", "cell": "L4K-N4-RR", "L": 4096, "N": 4, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914514.9277382, "time": "2026-12-21T23:41:54", "phase": "VERIFY", "kind": "start", "cell": "L4K-N4-RR", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+{"t": 1797914514.928125, "time": "2026-12-21T23:41:54", "phase": "CELL", "kind": "start", "cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914532.625234, "time": "2026-12-21T23:42:12", "phase": "CELL", "kind": "end", "cell": "L2K-N1-ISO", "L": 2048, "N": 1, "pattern": "ISO", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914536.189613, "time": "2026-12-21T23:42:16", "phase": "VERIFY", "kind": "start", "cell": "L2K-N1-ISO", "rep": 2, "n_rows": 8, "aligned": 8, "verified": true}
+{"t": 1797914536.1899571, "time": "2026-12-21T23:42:16", "phase": "CELL", "kind": "start", "cell": "L2K-N4-RR", "L": 2048, "N": 4, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914538.552345, "time": "2026-12-21T23:42:18", "phase": "SENTINEL", "kind": "start", "block": 13, "pk": 0.5519915043898835, "ratio": 1.0489123805797045, "flag": false, "pos": "end"}
+{"t": 1797914538.552407, "time": "2026-12-21T23:42:18", "phase": "BLOCK", "kind": "end", "block": 13}
+{"t": 1797914538.552452, "time": "2026-12-21T23:42:18", "phase": "GAP", "kind": "start", "block": 14}
+{"t": 1797914598.562678, "time": "2026-12-21T23:43:18", "phase": "GAP", "kind": "end"}
+{"t": 1797914598.563066, "time": "2026-12-21T23:43:18", "phase": "BLOCK", "kind": "start", "block": 14, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L2K-N4-RR", "L": 2048, "N": 4, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914634.928159, "time": "2026-12-21T23:43:54", "phase": "CELL", "kind": "end", "cell": "L2K-N4-RR", "L": 2048, "N": 4, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914638.5169148, "time": "2026-12-21T23:43:58", "phase": "VERIFY", "kind": "start", "cell": "L2K-N4-RR", "rep": 2, "n_rows": 18, "aligned": 18, "verified": true}
+{"t": 1797914638.5173728, "time": "2026-12-21T23:43:58", "phase": "CELL", "kind": "start", "cell": "L8K-N2-RR", "L": 8192, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914651.7874491, "time": "2026-12-21T23:44:11", "phase": "SENTINEL", "kind": "start", "block": 14, "pk": 0.5637085770552115, "ratio": 1.0711775467735192, "flag": true, "pos": "end"}
+{"t": 1797914651.7901719, "time": "2026-12-21T23:44:11", "phase": "BLOCK", "kind": "end", "block": 14}
+{"t": 1797914651.790255, "time": "2026-12-21T23:44:11", "phase": "GAP", "kind": "start", "block": 15}
+{"t": 1797914711.80049, "time": "2026-12-21T23:45:11", "phase": "GAP", "kind": "end"}
+{"t": 1797914711.800926, "time": "2026-12-21T23:45:11", "phase": "BLOCK", "kind": "start", "block": 15, "sentinel_on": true, "thermal": 0, "display_asleep": false, "cell": "L8K-N2-RR", "L": 8192, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914724.7136178, "time": "2026-12-21T23:45:24", "phase": "CELL", "kind": "end", "cell": "L8K-N2-RR", "L": 8192, "N": 2, "pattern": "RR", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914728.306037, "time": "2026-12-21T23:45:28", "phase": "VERIFY", "kind": "start", "cell": "L8K-N2-RR", "rep": 2, "n_rows": 10, "aligned": 10, "verified": true}
+{"t": 1797914728.3064709, "time": "2026-12-21T23:45:28", "phase": "CELL", "kind": "start", "cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914746.5929542, "time": "2026-12-21T23:45:46", "phase": "CELL", "kind": "end", "cell": "L2K-N2-ZIPF", "L": 2048, "N": 2, "pattern": "ZIPF", "rep": 2, "mode": "prim", "sentinel_cond": "ON"}
+{"t": 1797914750.186411, "time": "2026-12-21T23:45:50", "phase": "VERIFY", "kind": "start", "cell": "L2K-N2-ZIPF", "rep": 2, "n_rows": 8, "aligned": 8, "verified": true}
+{"t": 1797914752.525399, "time": "2026-12-21T23:45:52", "phase": "SENTINEL", "kind": "start", "block": 15, "pk": 0.5429963819489518, "ratio": 1.0318195535740566, "flag": false, "pos": "end"}
+{"t": 1797914752.52545, "time": "2026-12-21T23:45:52", "phase": "BLOCK", "kind": "end", "block": 15}
+{"t": 1797914752.525731, "time": "2026-12-21T23:45:52", "phase": "RUN_OK", "kind": "start"}
+{"t": 1797914753.008568, "time": "2026-12-21T23:45:53", "phase": "RUN", "kind": "end", "power": {"power_source": "AC Power", "battery_pct": 100, "adapter_watts": 60, "low_power_mode": 0}}

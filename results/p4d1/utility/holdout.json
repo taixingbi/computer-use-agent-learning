@@ -1,0 +1,1020 @@
+{
+ "frozen_hash": "e4dd42507e65e2a0",
+ "selected": "rf600",
+ "holdout_devices": 61,
+ "lambdas": {
+  "0.5": {
+   "aggregate": {
+    "LRU": {
+     "net_cost": 2079.518475154482,
+     "sum_ttft_s": 2079.518475154482,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 482,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2119,
+     "evict_then_revisit": 479,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "REACT_R": {
+     "net_cost": 1792.5577266966675,
+     "sum_ttft_s": 1732.8906065686676,
+     "bytes_written": 119334240256,
+     "unused_offload_bytes": 95123144704,
+     "missed_reuse": 84,
+     "revisits": 667,
+     "offload_writes": 2127,
+     "unused_offload_writes": 1721,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 119.334240256,
+     "unused_gb": 95.123144704,
+     "restore_s": 18.056529154871114
+    },
+    "recency@1": {
+     "net_cost": 1779.5323551459057,
+     "sum_ttft_s": 1720.952477257906,
+     "bytes_written": 117159755776,
+     "unused_offload_bytes": 94468046848,
+     "missed_reuse": 81,
+     "revisits": 667,
+     "offload_writes": 2140,
+     "unused_offload_writes": 1739,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.159755776,
+     "unused_gb": 94.468046848,
+     "restore_s": 17.56461113436983
+    },
+    "recency@cal": {
+     "net_cost": 1779.5323551459057,
+     "sum_ttft_s": 1720.952477257906,
+     "bytes_written": 117159755776,
+     "unused_offload_bytes": 94468046848,
+     "missed_reuse": 81,
+     "revisits": 667,
+     "offload_writes": 2140,
+     "unused_offload_writes": 1739,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.159755776,
+     "unused_gb": 94.468046848,
+     "restore_s": 17.56461113436983
+    },
+    "lfu@1": {
+     "net_cost": 1780.8466358407043,
+     "sum_ttft_s": 1722.3025406087045,
+     "bytes_written": 117088190464,
+     "unused_offload_bytes": 95115804672,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2136,
+     "unused_offload_writes": 1749,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.088190464,
+     "unused_gb": 95.115804672,
+     "restore_s": 16.967474602849894
+    },
+    "lfu@cal": {
+     "net_cost": 1780.8466358407043,
+     "sum_ttft_s": 1722.3025406087045,
+     "bytes_written": 117088190464,
+     "unused_offload_bytes": 95115804672,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2136,
+     "unused_offload_writes": 1749,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.088190464,
+     "unused_gb": 95.115804672,
+     "restore_s": 16.967474602849894
+    },
+    "hist@1": {
+     "net_cost": 1778.555478078095,
+     "sum_ttft_s": 1720.643543102095,
+     "bytes_written": 115823869952,
+     "unused_offload_bytes": 94449696768,
+     "missed_reuse": 79,
+     "revisits": 667,
+     "offload_writes": 2100,
+     "unused_offload_writes": 1730,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 15,
+     "evict_then_revisit": 2,
+     "gb_written": 115.823869952,
+     "unused_gb": 94.449696768,
+     "restore_s": 16.30313350772485
+    },
+    "hist@cal": {
+     "net_cost": 1778.555478078095,
+     "sum_ttft_s": 1720.643543102095,
+     "bytes_written": 115823869952,
+     "unused_offload_bytes": 94449696768,
+     "missed_reuse": 79,
+     "revisits": 667,
+     "offload_writes": 2100,
+     "unused_offload_writes": 1730,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 15,
+     "evict_then_revisit": 2,
+     "gb_written": 115.823869952,
+     "unused_gb": 94.449696768,
+     "restore_s": 16.30313350772485
+    },
+    "logit_d0@1": {
+     "net_cost": 1783.531309164561,
+     "sum_ttft_s": 1726.137763948561,
+     "bytes_written": 114787090432,
+     "unused_offload_bytes": 93132161024,
+     "missed_reuse": 88,
+     "revisits": 667,
+     "offload_writes": 2086,
+     "unused_offload_writes": 1704,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 44,
+     "evict_then_revisit": 6,
+     "gb_written": 114.787090432,
+     "unused_gb": 93.132161024,
+     "restore_s": 16.740845837671387
+    },
+    "logit_d0@cal": {
+     "net_cost": 1782.5080349050274,
+     "sum_ttft_s": 1724.1061527930276,
+     "bytes_written": 116803764224,
+     "unused_offload_bytes": 94904778752,
+     "missed_reuse": 84,
+     "revisits": 667,
+     "offload_writes": 2131,
+     "unused_offload_writes": 1744,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 116.803764224,
+     "unused_gb": 94.904778752,
+     "restore_s": 16.95127373229583
+    },
+    "rf600@1": {
+     "net_cost": 1777.6814974177296,
+     "sum_ttft_s": 1719.3667781857296,
+     "bytes_written": 116629438464,
+     "unused_offload_bytes": 94827708416,
+     "missed_reuse": 80,
+     "revisits": 667,
+     "offload_writes": 2130,
+     "unused_offload_writes": 1744,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 116.629438464,
+     "unused_gb": 94.827708416,
+     "restore_s": 16.898495578805264
+    },
+    "rf600@cal": {
+     "net_cost": 1777.6814974177296,
+     "sum_ttft_s": 1719.3667781857296,
+     "bytes_written": 116629438464,
+     "unused_offload_bytes": 94827708416,
+     "missed_reuse": 80,
+     "revisits": 667,
+     "offload_writes": 2130,
+     "unused_offload_writes": 1744,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 116.629438464,
+     "unused_gb": 94.827708416,
+     "restore_s": 16.898495578805264
+    },
+    "logit600@1": {
+     "net_cost": 1781.7527710403353,
+     "sum_ttft_s": 1723.1839032003352,
+     "bytes_written": 117137735680,
+     "unused_offload_bytes": 94811193344,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2139,
+     "unused_offload_writes": 1744,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.13773568,
+     "unused_gb": 94.811193344,
+     "restore_s": 17.296139803324746
+    },
+    "logit600@cal": {
+     "net_cost": 1781.7527710403353,
+     "sum_ttft_s": 1723.1839032003352,
+     "bytes_written": 117137735680,
+     "unused_offload_bytes": 94811193344,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2139,
+     "unused_offload_writes": 1744,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.13773568,
+     "unused_gb": 94.811193344,
+     "restore_s": 17.296139803324746
+    },
+    "COST": {
+     "net_cost": 1777.6814974177296,
+     "sum_ttft_s": 1719.3667781857296,
+     "bytes_written": 116629438464,
+     "unused_offload_bytes": 94827708416,
+     "missed_reuse": 80,
+     "revisits": 667,
+     "offload_writes": 2130,
+     "unused_offload_writes": 1744,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 116.629438464,
+     "unused_gb": 94.827708416,
+     "restore_s": 16.898495578805264
+    },
+    "ORACLE": {
+     "net_cost": 1685.418078020386,
+     "sum_ttft_s": 1679.015735108386,
+     "bytes_written": 12804685824,
+     "unused_offload_bytes": 2124939264,
+     "missed_reuse": 58,
+     "revisits": 667,
+     "offload_writes": 231,
+     "unused_offload_writes": 40,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 1650,
+     "evict_then_revisit": 0,
+     "gb_written": 12.804685824,
+     "unused_gb": 2.124939264,
+     "restore_s": 8.337818666845642
+    }
+   },
+   "comparisons": {
+    "COST_vs_REACT": {
+     "rel": -0.008298884358023673,
+     "ci": [
+      -0.013801809642015524,
+      -0.003374634298024422
+     ]
+    },
+    "COST_vs_recency": {
+     "rel": -0.0010325233606767535,
+     "ci": [
+      -0.005399936262485719,
+      0.003566457112366673
+     ]
+    },
+    "COST_vs_LRU": {
+     "rel": -0.1683834072629718,
+     "ci": [
+      -0.1979976806792305,
+      -0.13992575968353857
+     ]
+    },
+    "ORACLE_vs_REACT": {
+     "rel": -0.05976914834074472,
+     "ci": [
+      -0.06851070175646144,
+      -0.0513844695833092
+     ]
+    },
+    "recency_cal_vs_REACT": {
+     "rel": -0.007266360997346918,
+     "ci": [
+      -0.012013782302206238,
+      -0.0024952537389990614
+     ]
+    }
+   },
+   "recency_best_arm": "recency@1"
+  },
+  "2.0": {
+   "aggregate": {
+    "LRU": {
+     "net_cost": 2079.518475154482,
+     "sum_ttft_s": 2079.518475154482,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 482,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2119,
+     "evict_then_revisit": 479,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "REACT_R": {
+     "net_cost": 1971.5590870806675,
+     "sum_ttft_s": 1732.8906065686676,
+     "bytes_written": 119334240256,
+     "unused_offload_bytes": 95123144704,
+     "missed_reuse": 84,
+     "revisits": 667,
+     "offload_writes": 2127,
+     "unused_offload_writes": 1721,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 119.334240256,
+     "unused_gb": 95.123144704,
+     "restore_s": 18.056529154871114
+    },
+    "recency@1": {
+     "net_cost": 1955.6666624456298,
+     "sum_ttft_s": 1722.4408156616298,
+     "bytes_written": 116612923392,
+     "unused_offload_bytes": 94001954816,
+     "missed_reuse": 83,
+     "revisits": 667,
+     "offload_writes": 2126,
+     "unused_offload_writes": 1727,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 14,
+     "evict_then_revisit": 2,
+     "gb_written": 116.612923392,
+     "unused_gb": 94.001954816,
+     "restore_s": 17.48416617674749
+    },
+    "recency@cal": {
+     "net_cost": 1955.271988809906,
+     "sum_ttft_s": 1720.952477257906,
+     "bytes_written": 117159755776,
+     "unused_offload_bytes": 94468046848,
+     "missed_reuse": 81,
+     "revisits": 667,
+     "offload_writes": 2140,
+     "unused_offload_writes": 1739,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 117.159755776,
+     "unused_gb": 94.468046848,
+     "restore_s": 17.56461113436983
+    },
+    "lfu@1": {
+     "net_cost": 2022.1893258560901,
+     "sum_ttft_s": 2006.39724700809,
+     "bytes_written": 7896039424,
+     "unused_offload_bytes": 6057361408,
+     "missed_reuse": 442,
+     "revisits": 667,
+     "offload_writes": 119,
+     "unused_offload_writes": 92,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2017,
+     "evict_then_revisit": 434,
+     "gb_written": 7.896039424,
+     "unused_gb": 6.057361408,
+     "restore_s": 1.251255807553077
+    },
+    "lfu@cal": {
+     "net_cost": 1942.6641449933345,
+     "sum_ttft_s": 1751.1627101133345,
+     "bytes_written": 95750717440,
+     "unused_offload_bytes": 76374867968,
+     "missed_reuse": 156,
+     "revisits": 667,
+     "offload_writes": 1524,
+     "unused_offload_writes": 1211,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 612,
+     "evict_then_revisit": 92,
+     "gb_written": 95.75071744,
+     "unused_gb": 76.374867968,
+     "restore_s": 14.077280806523568
+    },
+    "hist@1": {
+     "net_cost": 1985.520165537274,
+     "sum_ttft_s": 1928.9248488012738,
+     "bytes_written": 28297658368,
+     "unused_offload_bytes": 21930180608,
+     "missed_reuse": 350,
+     "revisits": 667,
+     "offload_writes": 446,
+     "unused_offload_writes": 347,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 1669,
+     "evict_then_revisit": 330,
+     "gb_written": 28.297658368,
+     "unused_gb": 21.930180608,
+     "restore_s": 4.505313521202229
+    },
+    "hist@cal": {
+     "net_cost": 1952.291283006095,
+     "sum_ttft_s": 1720.643543102095,
+     "bytes_written": 115823869952,
+     "unused_offload_bytes": 94449696768,
+     "missed_reuse": 79,
+     "revisits": 667,
+     "offload_writes": 2100,
+     "unused_offload_writes": 1730,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 15,
+     "evict_then_revisit": 2,
+     "gb_written": 115.823869952,
+     "unused_gb": 94.449696768,
+     "restore_s": 16.30313350772485
+    },
+    "logit_d0@1": {
+     "net_cost": 1986.9088609624664,
+     "sum_ttft_s": 1944.1715246424665,
+     "bytes_written": 21368668160,
+     "unused_offload_bytes": 15797583872,
+     "missed_reuse": 380,
+     "revisits": 667,
+     "offload_writes": 328,
+     "unused_offload_writes": 241,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 1798,
+     "evict_then_revisit": 361,
+     "gb_written": 21.36866816,
+     "unused_gb": 15.797583872,
+     "restore_s": 3.953790075613402
+    },
+    "logit_d0@cal": {
+     "net_cost": 1955.7119448125611,
+     "sum_ttft_s": 1726.137763948561,
+     "bytes_written": 114787090432,
+     "unused_offload_bytes": 93132161024,
+     "missed_reuse": 88,
+     "revisits": 667,
+     "offload_writes": 2086,
+     "unused_offload_writes": 1704,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 44,
+     "evict_then_revisit": 6,
+     "gb_written": 114.787090432,
+     "unused_gb": 93.132161024,
+     "restore_s": 16.740845837671387
+    },
+    "rf600@1": {
+     "net_cost": 1952.9212383174538,
+     "sum_ttft_s": 1720.8551165894537,
+     "bytes_written": 116033060864,
+     "unused_offload_bytes": 94312071168,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2115,
+     "unused_offload_writes": 1731,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 15,
+     "evict_then_revisit": 2,
+     "gb_written": 116.033060864,
+     "unused_gb": 94.312071168,
+     "restore_s": 16.81805062118292
+    },
+    "rf600@cal": {
+     "net_cost": 1952.9212383174538,
+     "sum_ttft_s": 1720.8551165894537,
+     "bytes_written": 116033060864,
+     "unused_offload_bytes": 94312071168,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2115,
+     "unused_offload_writes": 1731,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 15,
+     "evict_then_revisit": 2,
+     "gb_written": 116.033060864,
+     "unused_gb": 94.312071168,
+     "restore_s": 16.81805062118292
+    },
+    "logit600@1": {
+     "net_cost": 1955.5228921164157,
+     "sum_ttft_s": 1726.6717044044158,
+     "bytes_written": 114425593856,
+     "unused_offload_bytes": 92394487808,
+     "missed_reuse": 89,
+     "revisits": 667,
+     "offload_writes": 2072,
+     "unused_offload_writes": 1684,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 67,
+     "evict_then_revisit": 8,
+     "gb_written": 114.425593856,
+     "unused_gb": 92.394487808,
+     "restore_s": 17.011747299299582
+    },
+    "logit600@cal": {
+     "net_cost": 1955.5228921164157,
+     "sum_ttft_s": 1726.6717044044158,
+     "bytes_written": 114425593856,
+     "unused_offload_bytes": 92394487808,
+     "missed_reuse": 89,
+     "revisits": 667,
+     "offload_writes": 2072,
+     "unused_offload_writes": 1684,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 67,
+     "evict_then_revisit": 8,
+     "gb_written": 114.425593856,
+     "unused_gb": 92.394487808,
+     "restore_s": 17.011747299299582
+    },
+    "COST": {
+     "net_cost": 1952.9212383174538,
+     "sum_ttft_s": 1720.8551165894537,
+     "bytes_written": 116033060864,
+     "unused_offload_bytes": 94312071168,
+     "missed_reuse": 82,
+     "revisits": 667,
+     "offload_writes": 2115,
+     "unused_offload_writes": 1731,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 15,
+     "evict_then_revisit": 2,
+     "gb_written": 116.033060864,
+     "unused_gb": 94.312071168,
+     "restore_s": 16.81805062118292
+    },
+    "ORACLE": {
+     "net_cost": 1704.625106756386,
+     "sum_ttft_s": 1679.015735108386,
+     "bytes_written": 12804685824,
+     "unused_offload_bytes": 2124939264,
+     "missed_reuse": 58,
+     "revisits": 667,
+     "offload_writes": 231,
+     "unused_offload_writes": 40,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 1650,
+     "evict_then_revisit": 0,
+     "gb_written": 12.804685824,
+     "unused_gb": 2.124939264,
+     "restore_s": 8.337818666845642
+    }
+   },
+   "comparisons": {
+    "COST_vs_REACT": {
+     "rel": -0.009453355410621339,
+     "ci": [
+      -0.015350258698703418,
+      -0.003908410238628968
+     ]
+    },
+    "COST_vs_recency": {
+     "rel": -0.0011923307335073023,
+     "ci": [
+      -0.005868306272608927,
+      0.003631566587282005
+     ]
+    },
+    "COST_vs_LRU": {
+     "rel": -0.06421173865221712,
+     "ci": [
+      -0.0898374194624942,
+      -0.039776123193909364
+     ]
+    },
+    "ORACLE_vs_REACT": {
+     "rel": -0.13539233090880218,
+     "ci": [
+      -0.14371036774881354,
+      -0.12757575565627027
+     ]
+    },
+    "recency_cal_vs_REACT": {
+     "rel": -0.008261024677114035,
+     "ci": [
+      -0.01309959796468306,
+      -0.003326146724363254
+     ]
+    }
+   },
+   "recency_best_arm": "recency@cal"
+  },
+  "8.0": {
+   "aggregate": {
+    "LRU": {
+     "net_cost": 2079.518475154482,
+     "sum_ttft_s": 2079.518475154482,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 482,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2119,
+     "evict_then_revisit": 479,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "REACT_R": {
+     "net_cost": 2687.5645286166678,
+     "sum_ttft_s": 1732.8906065686676,
+     "bytes_written": 119334240256,
+     "unused_offload_bytes": 95123144704,
+     "missed_reuse": 84,
+     "revisits": 667,
+     "offload_writes": 2127,
+     "unused_offload_writes": 1721,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 0,
+     "evict_then_revisit": 0,
+     "gb_written": 119.334240256,
+     "unused_gb": 95.123144704,
+     "restore_s": 18.056529154871114
+    },
+    "recency@1": {
+     "net_cost": 2046.7021199244923,
+     "sum_ttft_s": 2046.7021199244923,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 482,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2140,
+     "evict_then_revisit": 478,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "recency@cal": {
+     "net_cost": 2046.7021199244923,
+     "sum_ttft_s": 2046.7021199244923,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 482,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2140,
+     "evict_then_revisit": 478,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "lfu@1": {
+     "net_cost": 2035.5560587983339,
+     "sum_ttft_s": 2035.5560587983339,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 469,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2136,
+     "evict_then_revisit": 466,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "lfu@cal": {
+     "net_cost": 2035.5560587983339,
+     "sum_ttft_s": 2035.5560587983339,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 469,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2136,
+     "evict_then_revisit": 466,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "hist@1": {
+     "net_cost": 2048.9149307793273,
+     "sum_ttft_s": 2002.3938079633272,
+     "bytes_written": 5815140352,
+     "unused_offload_bytes": 4310433792,
+     "missed_reuse": 428,
+     "revisits": 667,
+     "offload_writes": 81,
+     "unused_offload_writes": 60,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2034,
+     "evict_then_revisit": 421,
+     "gb_written": 5.815140352,
+     "unused_gb": 4.310433792,
+     "restore_s": 0.989669846493468
+    },
+    "hist@cal": {
+     "net_cost": 2026.9212114334873,
+     "sum_ttft_s": 2026.9212114334873,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 449,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2115,
+     "evict_then_revisit": 445,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "logit_d0@1": {
+     "net_cost": 2027.7885250055097,
+     "sum_ttft_s": 2027.7885250055097,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 464,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2123,
+     "evict_then_revisit": 461,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "logit_d0@cal": {
+     "net_cost": 2027.7885250055097,
+     "sum_ttft_s": 2027.7885250055097,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 464,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2123,
+     "evict_then_revisit": 461,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "rf600@1": {
+     "net_cost": 2030.2626971581938,
+     "sum_ttft_s": 2011.8538969021938,
+     "bytes_written": 2301100032,
+     "unused_offload_bytes": 1389101056,
+     "missed_reuse": 453,
+     "revisits": 667,
+     "offload_writes": 30,
+     "unused_offload_writes": 18,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2099,
+     "evict_then_revisit": 451,
+     "gb_written": 2.301100032,
+     "unused_gb": 1.389101056,
+     "restore_s": 0.5770398167114763
+    },
+    "rf600@cal": {
+     "net_cost": 2026.85436328645,
+     "sum_ttft_s": 2026.85436328645,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 465,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2129,
+     "evict_then_revisit": 464,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "logit600@1": {
+     "net_cost": 2084.543758600953,
+     "sum_ttft_s": 2006.2990174809527,
+     "bytes_written": 9780592640,
+     "unused_offload_bytes": 7211581440,
+     "missed_reuse": 445,
+     "revisits": 667,
+     "offload_writes": 141,
+     "unused_offload_writes": 105,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2001,
+     "evict_then_revisit": 435,
+     "gb_written": 9.78059264,
+     "unused_gb": 7.21158144,
+     "restore_s": 1.6942624696239363
+    },
+    "logit600@cal": {
+     "net_cost": 2049.8884454235726,
+     "sum_ttft_s": 2049.8884454235726,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 482,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2143,
+     "evict_then_revisit": 478,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "COST": {
+     "net_cost": 2026.85436328645,
+     "sum_ttft_s": 2026.85436328645,
+     "bytes_written": 0,
+     "unused_offload_bytes": 0,
+     "missed_reuse": 465,
+     "revisits": 667,
+     "offload_writes": 0,
+     "unused_offload_writes": 0,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 2129,
+     "evict_then_revisit": 464,
+     "gb_written": 0.0,
+     "unused_gb": 0.0,
+     "restore_s": 0.0
+    },
+    "ORACLE": {
+     "net_cost": 1781.4532217003862,
+     "sum_ttft_s": 1679.015735108386,
+     "bytes_written": 12804685824,
+     "unused_offload_bytes": 2124939264,
+     "missed_reuse": 58,
+     "revisits": 667,
+     "offload_writes": 231,
+     "unused_offload_writes": 40,
+     "failed": 0,
+     "tainted_outputs": 0,
+     "evictions": 1650,
+     "evict_then_revisit": 0,
+     "gb_written": 12.804685824,
+     "unused_gb": 2.124939264,
+     "restore_s": 8.337818666845642
+    }
+   },
+   "comparisons": {
+    "COST_vs_REACT": {
+     "rel": -0.24583974014208906,
+     "ci": [
+      -0.2574272405215774,
+      -0.23348090072953948
+     ]
+    },
+    "COST_vs_recency": {
+     "rel": -0.007385034452831617,
+     "ci": [
+      -0.014173886109495543,
+      -0.0011024108230985176
+     ]
+    },
+    "COST_vs_LRU": {
+     "rel": -0.019595478101929936,
+     "ci": [
+      -0.03081838702197171,
+      -0.009321795576948096
+     ]
+    },
+    "ORACLE_vs_REACT": {
+     "rel": -0.33714960041635594,
+     "ci": [
+      -0.3455581653567124,
+      -0.3289261676813216
+     ]
+    },
+    "recency_cal_vs_REACT": {
+     "rel": -0.23845470568925745,
+     "ci": [
+      -0.24981555958671645,
+      -0.22621813204707572
+     ]
+    }
+   },
+   "recency_best_arm": "recency@1"
+  }
+ },
+ "prediction": {
+  "n": 12142,
+  "events": 6060,
+  "base_rate": 0.4990940536979081,
+  "models": {
+   "recency": {
+    "pr_auc": 0.5479361740359019,
+    "roc_auc": 0.5593103683107541,
+    "brier": 0.30502915560096155,
+    "ece": 0.23157642361067654,
+    "bss": 0.24132653601952336
+   },
+   "lfu": {
+    "pr_auc": 0.6117953729303667,
+    "roc_auc": 0.6186622349344438,
+    "brier": 0.39635351658377377,
+    "ece": 0.3952955264514105,
+    "bss": 0.01418310392324007
+   },
+   "hist": {
+    "pr_auc": 0.6755212416737625,
+    "roc_auc": 0.6338466562045879,
+    "brier": 0.35772565337872764,
+    "ece": 0.3534844197866233,
+    "bss": 0.11025895190635648
+   },
+   "logit_d0": {
+    "pr_auc": 0.6535959661010039,
+    "roc_auc": 0.6283011168594663,
+    "brier": 0.41864129137858724,
+    "ece": 0.4229299354073542,
+    "bss": -0.041251411097738444
+   },
+   "rf600": {
+    "pr_auc": 0.6485396687507105,
+    "roc_auc": 0.6155651367504392,
+    "brier": 0.299909173938606,
+    "ece": 0.25009609519575143,
+    "bss": 0.2540610374662551
+   },
+   "logit600": {
+    "pr_auc": 0.6628264479632511,
+    "roc_auc": 0.6357884760853593,
+    "brier": 0.29833794282365916,
+    "ece": 0.25380240576258967,
+    "bss": 0.25796902898379404
+   }
+  }
+ },
+ "gates": {
+  "per_lambda": {
+   "0.5": {
+    "B1_vs_react": false,
+    "B2_vs_recency": false,
+    "B3_missed_reuse": true
+   },
+   "2.0": {
+    "B1_vs_react": false,
+    "B2_vs_recency": false,
+    "B3_missed_reuse": true
+   },
+   "8.0": {
+    "B1_vs_react": true,
+    "B2_vs_recency": true,
+    "B3_missed_reuse": false
+   }
+  },
+  "regimes_passing_all": 0,
+  "regimes_beating_react": 0,
+  "decision": "NO-GO"
+ }
+}

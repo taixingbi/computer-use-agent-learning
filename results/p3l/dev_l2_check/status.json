@@ -1,0 +1,100 @@
+{
+ "state": "complete",
+ "events": [
+  {
+   "time": "2026-12-19T14:22:13",
+   "event": "load",
+   "ctx": 32768,
+   "load_rc": 0,
+   "load_s": 6.017222166061401,
+   "llm_pid": 88105,
+   "t_loaded": 1797708129.647905,
+   "mem_after_load": {
+    "t": 1797708129.6479099,
+    "pressure": 1,
+    "free_mb": 417.78125,
+    "active_mb": 11075.28125,
+    "inactive_mb": 6178.703125,
+    "speculative_mb": 349.328125,
+    "wired_mb": 2300.921875,
+    "purgeable_mb": 30.046875,
+    "compressed_mb": 3749.328125,
+    "compressed_stored_mb": 9773.5,
+    "file_backed_mb": 6012.109375,
+    "anonymous_mb": 11591.203125,
+    "pageins": 44552656,
+    "pageouts": 6254548,
+    "swapins": 358321,
+    "swapouts": 513730,
+    "compressions": 45129705,
+    "decompressions": 37566474,
+    "available_mb": 6596.484375,
+    "swap_total_mb": 2048.0,
+    "swap_used_mb": 937.875,
+    "llm_footprint_mb": 7967.2807540893555,
+    "llm_resident_mb": 6399.890625,
+    "llm_lifetime_max_footprint_mb": 8012.2657470703125,
+    "llm_disk_read_mb": 6610.74609375,
+    "llm_disk_written_mb": 0.16796875
+   },
+   "emb_rc": 0
+  },
+  {
+   "time": "2026-12-19T14:22:13",
+   "event": "start",
+   "power": {
+    "power_source": "AC Power",
+    "battery_pct": 100,
+    "adapter_watts": 60,
+    "low_power_mode": 0
+   },
+   "power_source": "AC Power"
+  },
+  {
+   "time": "2026-12-19T14:23:17",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "rebuild",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T14:24:38",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "patch",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T14:25:32",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "append",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T14:26:43",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "append_cb",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T14:27:47",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "retrieve",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T14:28:34",
+   "event": "session_done",
+   "user": "l2-00",
+   "strategy": "none",
+   "integrity": {}
+  },
+  {
+   "time": "2026-12-19T14:28:39",
+   "event": "done"
+  }
+ ]
+}

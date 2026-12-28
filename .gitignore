@@ -1,0 +1,62 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/
+results/**/stores/
+.DS_Store
+results/p2b/*/index/
+results/p2_deletion/work*/
+results/p3a/heldout_build/index/
+
+# P3-R: uncompressed resource samples (committed as .jsonl.gz)
+results/p3r/*/samples_*.jsonl
+
+# P3-C: uncompressed samples (committed as .jsonl.gz) and the held-out index
+results/p3c/*/samples_*.jsonl
+results/p3c/heldout_build/index/
+results/p3l/*/stores/
+results/p3l/*/samples_*.jsonl
+
+# P3-K: regenerable synthetic corpora, stores and embedding caches
+results/p3k/*/work/
+results/p3k/k45_work/
+results/p3k/*/samples_*.jsonl
+results/p3k/*/raw_req_*.jsonl
+results/p3k/heldout_*/stores/
+results/p4a/*/samples_*.jsonl
+results/p4a/*/raw_req_*.jsonl
+results/p4a/*/stores/
+results/p4a/*/work/
+results/p4b/*/samples_*.jsonl
+results/p4b/*/raw_req_*.jsonl
+results/p4b/*/stores/
+results/p4b/*/work/
+results/p4bv/*/samples_*.jsonl
+results/p4bv/*/raw_req_*.jsonl
+results/p4bv/*/stores/
+results/p4bv/*/work/
+results/p4c/*/samples_*.jsonl
+results/p4c/*/raw_req_*.jsonl
+results/p4c/*/stores/
+results/p4c/*/work/
+results/p4c/poc_work/
+results/p4c1/*/samples_*.jsonl
+results/p4c1/*/raw_req_*.jsonl
+results/p4c1/*/stores/
+results/p4c1/*/work/
+results/p4c1/offload/cost_work/
+results/p4c1/profiler/overhead_samples.jsonl
+results/p4c1v/*/samples_*.jsonl
+results/p4c1v/*/raw_req_*.jsonl
+results/p4c1v/*/stores/
+results/p4c1v/*/work/
+results/p4c1v/profiler/*_samples.jsonl
+results/p4c1v/backend/work/
+
+# P4-D0: state-file work directories (deleted by the harness; never committed)
+results/p4d0/**/work_*/
+
+# P4-D1: transient state files (deleted at run end) 
+results/p4d1/**/work*/

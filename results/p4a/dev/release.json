@@ -1,0 +1,39 @@
+{
+ "before": {
+  "llm_footprint_mb": 8152.454322814941,
+  "llm_n": 1,
+  "emb_footprint_mb": 142.7729721069336,
+  "emb_n": 1,
+  "app_footprint_mb": 766.1198120117188,
+  "self_footprint_mb": 284.34510040283203
+ },
+ "after_emb_unload": {
+  "llm_footprint_mb": 8152.454322814941,
+  "llm_n": 1,
+  "emb_footprint_mb": null,
+  "emb_n": 0,
+  "app_footprint_mb": 767.0885620117188,
+  "self_footprint_mb": 284.39197540283203
+ },
+ "after_llm_unload": {
+  "llm_footprint_mb": null,
+  "llm_n": 0,
+  "emb_footprint_mb": null,
+  "emb_n": 0,
+  "app_footprint_mb": 768.4166870117188,
+  "self_footprint_mb": 284.54822540283203
+ },
+ "avail": [
+  8718.28125,
+  10047.984375,
+  15018.65625
+ ],
+ "unload_emb": {
+  "rc": 0,
+  "wall_s": 0.2328028678894043
+ },
+ "unload_llm": {
+  "rc": 0,
+  "wall_s": 0.7785749435424805
+ }
+}

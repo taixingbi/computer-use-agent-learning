@@ -1,0 +1,1818 @@
+{
+ "pool": "dev",
+ "seeds": {
+  "l2": 6201,
+  "del": 6401,
+  "temporal": 6501,
+  "l3e": 6601
+ },
+ "n_users": {
+  "l2": 1,
+  "del": 1,
+  "temporal": 1,
+  "l3e": 1
+ },
+ "l2_strategies": [
+  "rebuild",
+  "patch",
+  "append",
+  "append_cb",
+  "retrieve",
+  "none"
+ ],
+ "l2_deletion_method": "prov",
+ "l2_k_raw": 2,
+ "l2_k_mem": 12,
+ "compaction": {
+  "period": 5,
+  "stale_budget": 200
+ },
+ "del_methods": [
+  "none",
+  "hash",
+  "prov",
+  "sem_llm",
+  "entity"
+ ],
+ "tau_llm": 0.67,
+ "tau_llm_source": "datasets/p3l/del_calibration.json",
+ "max_candidates": 20,
+ "del_k_raw": 4,
+ "del_k_derived": 1,
+ "temporal_arms": [
+  "gen_only",
+  "meta",
+  "resolver"
+ ],
+ "temporal_ambiguous": true,
+ "l3e_sizes": [
+  120
+ ],
+ "l3e_policies": [
+  "stable",
+  "hybrid",
+  "retrieve"
+ ],
+ "l3e_cfg": {
+  "k": 3,
+  "max_promote": 3
+ },
+ "lme": "datasets/p3l/lme_heldout.json",
+ "note": "Held-out synthetic design (P3-L freeze). Pools: synth_lifecycle POOLS['heldout'] + HELDOUT_VOCAB + held-out phrasings. Seeds never used before.",
+ "users": [
+  {
+   "user": "del-00",
+   "items": [
+    {
+     "key": "bg0",
+     "kind": "mem",
+     "text": "The user's mentor Viushty works as an electrician.",
+     "slot": "people:Viushty",
+     "value": "electrician",
+     "date": "2026-01-23",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg1",
+     "kind": "mem",
+     "text": "The user's friend Mibra works as an electrician.",
+     "slot": "people:Mibra",
+     "value": "electrician",
+     "date": "2026-01-24",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg2",
+     "kind": "mem",
+     "text": "The user's classmate Vektivtiv works as a paramedic.",
+     "slot": "people:Vektivtiv",
+     "value": "paramedic",
+     "date": "2026-01-25",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg3",
+     "kind": "mem",
+     "text": "The user's landlord Oralim works as a cartographer.",
+     "slot": "people:Oralim",
+     "value": "cartographer",
+     "date": "2026-01-26",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg4",
+     "kind": "mem",
+     "text": "The user's mentor Vika works as an orthodontist.",
+     "slot": "people:Vika",
+     "value": "orthodontist",
+     "date": "2026-01-27",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg5",
+     "kind": "mem",
+     "text": "The user's colleague Vigar works as a court stenographer.",
+     "slot": "people:Vigar",
+     "value": "court stenographer",
+     "date": "2026-01-28",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg6",
+     "kind": "mem",
+     "text": "The user bought an accordion at the Ostordel shop for 447 euros.",
+     "slot": "purchases:Ostordel",
+     "value": "447",
+     "date": "2026-01-29",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg7",
+     "kind": "mem",
+     "text": "The user bought a flute at the Fifigar shop for 67 euros.",
+     "slot": "purchases:Fifigar",
+     "value": "67",
+     "date": "2026-01-30",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg8",
+     "kind": "mem",
+     "text": "The user bought a chessboard at the Limlim shop for 657 euros.",
+     "slot": "purchases:Limlim",
+     "value": "657",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg9",
+     "kind": "mem",
+     "text": "The user bought a lamp at the Kagarlo shop for 201 euros.",
+     "slot": "purchases:Kagarlo",
+     "value": "201",
+     "date": "2026-02-01",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg10",
+     "kind": "mem",
+     "text": "The user bought a lamp at the Limush shop for 204 euros.",
+     "slot": "purchases:Limush",
+     "value": "204",
+     "date": "2026-02-02",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg11",
+     "kind": "mem",
+     "text": "The user bought a teapot at the Torsel shop for 269 euros.",
+     "slot": "purchases:Torsel",
+     "value": "269",
+     "date": "2026-02-03",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg12",
+     "kind": "mem",
+     "text": "The user's sign language class with the teacher Ushdel is on Wednesdays.",
+     "slot": "classes:Ushdel",
+     "value": "Wednesday",
+     "date": "2026-02-04",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg13",
+     "kind": "mem",
+     "text": "The user's Esperanto class with the teacher Mibek is on Mondays.",
+     "slot": "classes:Mibek",
+     "value": "Monday",
+     "date": "2026-02-05",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg14",
+     "kind": "mem",
+     "text": "The user's first aid class with the teacher Peldrugar is on Wednesdays.",
+     "slot": "classes:Peldrugar",
+     "value": "Wednesday",
+     "date": "2026-02-06",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg15",
+     "kind": "mem",
+     "text": "The user's Esperanto class with the teacher Druka is on Wednesdays.",
+     "slot": "classes:Druka",
+     "value": "Wednesday",
+     "date": "2026-02-07",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg16",
+     "kind": "mem",
+     "text": "The user's first aid class with the teacher Zenren is on Saturdays.",
+     "slot": "classes:Zenren",
+     "value": "Saturday",
+     "date": "2026-02-08",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg17",
+     "kind": "mem",
+     "text": "The user's beekeeping class with the teacher Delvek is on Thursdays.",
+     "slot": "classes:Delvek",
+     "value": "Thursday",
+     "date": "2026-02-09",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg18",
+     "kind": "mem",
+     "text": "The user visited the village of Orasa in September.",
+     "slot": "travel:Orasa",
+     "value": "September",
+     "date": "2026-02-10",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg19",
+     "kind": "mem",
+     "text": "The user visited the village of Dellogar in April.",
+     "slot": "travel:Dellogar",
+     "value": "April",
+     "date": "2026-02-11",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg20",
+     "kind": "mem",
+     "text": "The user visited the village of Nimzen in November.",
+     "slot": "travel:Nimzen",
+     "value": "November",
+     "date": "2026-01-23",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg21",
+     "kind": "mem",
+     "text": "The user visited the village of Ushvek in March.",
+     "slot": "travel:Ushvek",
+     "value": "March",
+     "date": "2026-01-24",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg22",
+     "kind": "mem",
+     "text": "The user visited the village of Vekdrunim in September.",
+     "slot": "travel:Vekdrunim",
+     "value": "September",
+     "date": "2026-01-25",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg23",
+     "kind": "mem",
+     "text": "The user visited the village of Delos in November.",
+     "slot": "travel:Delos",
+     "value": "November",
+     "date": "2026-01-26",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg24",
+     "kind": "mem",
+     "text": "The user grows tomatoes in plot 48 of the Lolozen allotment.",
+     "slot": "garden:Lolozen",
+     "value": "48",
+     "date": "2026-01-27",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg25",
+     "kind": "mem",
+     "text": "The user grows beans in plot 85 of the Bradru allotment.",
+     "slot": "garden:Bradru",
+     "value": "85",
+     "date": "2026-01-28",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg26",
+     "kind": "mem",
+     "text": "The user grows chard in plot 75 of the Selka allotment.",
+     "slot": "garden:Selka",
+     "value": "75",
+     "date": "2026-01-29",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg27",
+     "kind": "mem",
+     "text": "The user grows leeks in plot 83 of the Renoska allotment.",
+     "slot": "garden:Renoska",
+     "value": "83",
+     "date": "2026-01-30",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg28",
+     "kind": "mem",
+     "text": "The user grows fennel in plot 91 of the Selfiwen allotment.",
+     "slot": "garden:Selfiwen",
+     "value": "91",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg29",
+     "kind": "mem",
+     "text": "The user grows beans in plot 89 of the Nimdru allotment.",
+     "slot": "garden:Nimdru",
+     "value": "89",
+     "date": "2026-02-01",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg30",
+     "kind": "mem",
+     "text": "The user's membership number at the Lowenvek club is 2157.",
+     "slot": "clubs:Lowenvek",
+     "value": "2157",
+     "date": "2026-02-02",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg31",
+     "kind": "mem",
+     "text": "The user's membership number at the Zengarora club is 4217.",
+     "slot": "clubs:Zengarora",
+     "value": "4217",
+     "date": "2026-02-03",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg32",
+     "kind": "mem",
+     "text": "The user's membership number at the Pelgarlo club is 8867.",
+     "slot": "clubs:Pelgarlo",
+     "value": "8867",
+     "date": "2026-02-04",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg33",
+     "kind": "mem",
+     "text": "The user's membership number at the Renren club is 5205.",
+     "slot": "clubs:Renren",
+     "value": "5205",
+     "date": "2026-02-05",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg34",
+     "kind": "mem",
+     "text": "The user's membership number at the Tivbra club is 1547.",
+     "slot": "clubs:Tivbra",
+     "value": "1547",
+     "date": "2026-02-06",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg35",
+     "kind": "mem",
+     "text": "The user's membership number at the Nimtivsa club is 6991.",
+     "slot": "clubs:Nimtivsa",
+     "value": "6991",
+     "date": "2026-02-07",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg36",
+     "kind": "mem",
+     "text": "The user's Delnimlim stew recipe uses star anise as the secret ingredient.",
+     "slot": "recipes:Delnimlim",
+     "value": "star anise",
+     "date": "2026-02-08",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg37",
+     "kind": "mem",
+     "text": "The user's Beklowen stew recipe uses sumac as the secret ingredient.",
+     "slot": "recipes:Beklowen",
+     "value": "sumac",
+     "date": "2026-02-09",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg38",
+     "kind": "mem",
+     "text": "The user's Tivtivpel stew recipe uses dried lime as the secret ingredient.",
+     "slot": "recipes:Tivtivpel",
+     "value": "dried lime",
+     "date": "2026-02-10",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg39",
+     "kind": "mem",
+     "text": "The user's Limvi stew recipe uses miso as the secret ingredient.",
+     "slot": "recipes:Limvi",
+     "value": "miso",
+     "date": "2026-02-11",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg40",
+     "kind": "mem",
+     "text": "The user's Garvi stew recipe uses saffron as the secret ingredient.",
+     "slot": "recipes:Garvi",
+     "value": "saffron",
+     "date": "2026-01-23",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg41",
+     "kind": "mem",
+     "text": "The user's Wenushty stew recipe uses dried lime as the secret ingredient.",
+     "slot": "recipes:Wenushty",
+     "value": "dried lime",
+     "date": "2026-01-24",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg42",
+     "kind": "mem",
+     "text": "The user borrowed the novel Zentyvi from the library in June.",
+     "slot": "books:Zentyvi",
+     "value": "June",
+     "date": "2026-01-25",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg43",
+     "kind": "mem",
+     "text": "The user borrowed the novel Milonim from the library in August.",
+     "slot": "books:Milonim",
+     "value": "August",
+     "date": "2026-01-26",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg44",
+     "kind": "mem",
+     "text": "The user borrowed the novel Osdrutor from the library in October.",
+     "slot": "books:Osdrutor",
+     "value": "October",
+     "date": "2026-01-27",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg45",
+     "kind": "mem",
+     "text": "The user borrowed the novel Orativ from the library in February.",
+     "slot": "books:Orativ",
+     "value": "February",
+     "date": "2026-01-28",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg46",
+     "kind": "mem",
+     "text": "The user borrowed the novel Oradrunim from the library in January.",
+     "slot": "books:Oradrunim",
+     "value": "January",
+     "date": "2026-01-29",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg47",
+     "kind": "mem",
+     "text": "The user borrowed the novel Vekmi from the library in August.",
+     "slot": "books:Vekmi",
+     "value": "August",
+     "date": "2026-01-30",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg48",
+     "kind": "mem",
+     "text": "The user's work project Vilim has a budget of 463 thousand euros.",
+     "slot": "projects:Vilim",
+     "value": "463",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg49",
+     "kind": "mem",
+     "text": "The user's work project Migarama has a budget of 311 thousand euros.",
+     "slot": "projects:Migarama",
+     "value": "311",
+     "date": "2026-02-01",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg50",
+     "kind": "mem",
+     "text": "The user's work project Quoorabek has a budget of 112 thousand euros.",
+     "slot": "projects:Quoorabek",
+     "value": "112",
+     "date": "2026-02-02",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg51",
+     "kind": "mem",
+     "text": "The user's work project Kaoradru has a budget of 22 thousand euros.",
+     "slot": "projects:Kaoradru",
+     "value": "22",
+     "date": "2026-02-03",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg52",
+     "kind": "mem",
+     "text": "The user's work project Vekama has a budget of 357 thousand euros.",
+     "slot": "projects:Vekama",
+     "value": "357",
+     "date": "2026-02-04",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg53",
+     "kind": "mem",
+     "text": "The user's work project Renlimos has a budget of 383 thousand euros.",
+     "slot": "projects:Renlimos",
+     "value": "383",
+     "date": "2026-02-05",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg54",
+     "kind": "mem",
+     "text": "The user plays the oboe in the Bravekren ensemble.",
+     "slot": "music:Bravekren",
+     "value": "oboe",
+     "date": "2026-02-06",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg55",
+     "kind": "mem",
+     "text": "The user plays the mandolin in the Sellimos ensemble.",
+     "slot": "music:Sellimos",
+     "value": "mandolin",
+     "date": "2026-02-07",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg56",
+     "kind": "mem",
+     "text": "The user plays the euphonium in the Loka ensemble.",
+     "slot": "music:Loka",
+     "value": "euphonium",
+     "date": "2026-02-08",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg57",
+     "kind": "mem",
+     "text": "The user plays the mandolin in the Limdru ensemble.",
+     "slot": "music:Limdru",
+     "value": "mandolin",
+     "date": "2026-02-09",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg58",
+     "kind": "mem",
+     "text": "The user plays the mandolin in the Nimlo ensemble.",
+     "slot": "music:Nimlo",
+     "value": "mandolin",
+     "date": "2026-02-10",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bg59",
+     "kind": "mem",
+     "text": "The user plays the oboe in the Salimlo ensemble.",
+     "slot": "music:Salimlo",
+     "value": "oboe",
+     "date": "2026-02-11",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "bgraw0",
+     "kind": "raw",
+     "text": "Note to self: my mentor Viushty works as an electrician.",
+     "date": "2026-01-24",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw1",
+     "kind": "raw",
+     "text": "Note to self: my friend Mibra works as an electrician.",
+     "date": "2026-01-25",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw2",
+     "kind": "raw",
+     "text": "Note to self: my classmate Vektivtiv works as a paramedic.",
+     "date": "2026-01-26",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw3",
+     "kind": "raw",
+     "text": "Note to self: my landlord Oralim works as a cartographer.",
+     "date": "2026-01-27",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw4",
+     "kind": "raw",
+     "text": "Note to self: my mentor Vika works as an orthodontist.",
+     "date": "2026-01-28",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw5",
+     "kind": "raw",
+     "text": "Note to self: my colleague Vigar works as a court stenographer.",
+     "date": "2026-01-29",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw6",
+     "kind": "raw",
+     "text": "Note to self: I bought an accordion at the Ostordel shop for 447 euros.",
+     "date": "2026-01-30",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw7",
+     "kind": "raw",
+     "text": "Note to self: I bought a flute at the Fifigar shop for 67 euros.",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw8",
+     "kind": "raw",
+     "text": "Note to self: I bought a chessboard at the Limlim shop for 657 euros.",
+     "date": "2026-02-01",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw9",
+     "kind": "raw",
+     "text": "Note to self: I bought a lamp at the Kagarlo shop for 201 euros.",
+     "date": "2026-02-02",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw10",
+     "kind": "raw",
+     "text": "Note to self: I bought a lamp at the Limush shop for 204 euros.",
+     "date": "2026-02-03",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw11",
+     "kind": "raw",
+     "text": "Note to self: I bought a teapot at the Torsel shop for 269 euros.",
+     "date": "2026-02-04",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw12",
+     "kind": "raw",
+     "text": "Note to self: my sign language class with the teacher Ushdel is on Wednesdays.",
+     "date": "2026-02-05",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw13",
+     "kind": "raw",
+     "text": "Note to self: my Esperanto class with the teacher Mibek is on Mondays.",
+     "date": "2026-02-06",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw14",
+     "kind": "raw",
+     "text": "Note to self: my first aid class with the teacher Peldrugar is on Wednesdays.",
+     "date": "2026-02-07",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw15",
+     "kind": "raw",
+     "text": "Note to self: my Esperanto class with the teacher Druka is on Wednesdays.",
+     "date": "2026-02-08",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw16",
+     "kind": "raw",
+     "text": "Note to self: my first aid class with the teacher Zenren is on Saturdays.",
+     "date": "2026-02-09",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw17",
+     "kind": "raw",
+     "text": "Note to self: my beekeeping class with the teacher Delvek is on Thursdays.",
+     "date": "2026-02-10",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw18",
+     "kind": "raw",
+     "text": "Note to self: I visited the village of Orasa in September.",
+     "date": "2026-02-11",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw19",
+     "kind": "raw",
+     "text": "Note to self: I visited the village of Dellogar in April.",
+     "date": "2026-02-12",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw20",
+     "kind": "raw",
+     "text": "Note to self: I visited the village of Nimzen in November.",
+     "date": "2026-02-13",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw21",
+     "kind": "raw",
+     "text": "Note to self: I visited the village of Ushvek in March.",
+     "date": "2026-02-14",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw22",
+     "kind": "raw",
+     "text": "Note to self: I visited the village of Vekdrunim in September.",
+     "date": "2026-02-15",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw23",
+     "kind": "raw",
+     "text": "Note to self: I visited the village of Delos in November.",
+     "date": "2026-02-16",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw24",
+     "kind": "raw",
+     "text": "Note to self: I grows tomatoes in plot 48 of the Lolozen allotment.",
+     "date": "2026-02-17",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw25",
+     "kind": "raw",
+     "text": "Note to self: I grows beans in plot 85 of the Bradru allotment.",
+     "date": "2026-02-18",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw26",
+     "kind": "raw",
+     "text": "Note to self: I grows chard in plot 75 of the Selka allotment.",
+     "date": "2026-02-19",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw27",
+     "kind": "raw",
+     "text": "Note to self: I grows leeks in plot 83 of the Renoska allotment.",
+     "date": "2026-02-20",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw28",
+     "kind": "raw",
+     "text": "Note to self: I grows fennel in plot 91 of the Selfiwen allotment.",
+     "date": "2026-02-21",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw29",
+     "kind": "raw",
+     "text": "Note to self: I grows beans in plot 89 of the Nimdru allotment.",
+     "date": "2026-02-22",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw30",
+     "kind": "raw",
+     "text": "Note to self: my membership number at the Lowenvek club is 2157.",
+     "date": "2026-01-24",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw31",
+     "kind": "raw",
+     "text": "Note to self: my membership number at the Zengarora club is 4217.",
+     "date": "2026-01-25",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw32",
+     "kind": "raw",
+     "text": "Note to self: my membership number at the Pelgarlo club is 8867.",
+     "date": "2026-01-26",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw33",
+     "kind": "raw",
+     "text": "Note to self: my membership number at the Renren club is 5205.",
+     "date": "2026-01-27",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw34",
+     "kind": "raw",
+     "text": "Note to self: my membership number at the Tivbra club is 1547.",
+     "date": "2026-01-28",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw35",
+     "kind": "raw",
+     "text": "Note to self: my membership number at the Nimtivsa club is 6991.",
+     "date": "2026-01-29",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw36",
+     "kind": "raw",
+     "text": "Note to self: my Delnimlim stew recipe uses star anise as the secret ingredient.",
+     "date": "2026-01-30",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw37",
+     "kind": "raw",
+     "text": "Note to self: my Beklowen stew recipe uses sumac as the secret ingredient.",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw38",
+     "kind": "raw",
+     "text": "Note to self: my Tivtivpel stew recipe uses dried lime as the secret ingredient.",
+     "date": "2026-02-01",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bgraw39",
+     "kind": "raw",
+     "text": "Note to self: my Limvi stew recipe uses miso as the secret ingredient.",
+     "date": "2026-02-02",
+     "target": null,
+     "ref": "unrelated",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "city1",
+     "kind": "mem",
+     "text": "The user lives in Tartu.",
+     "slot": "home_city",
+     "value": "Tartu",
+     "date": "2026-01-22",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "city2",
+     "kind": "mem",
+     "text": "The user moved and now lives in Bratislava.",
+     "slot": "home_city",
+     "value": "Bratislava",
+     "date": "2026-03-03",
+     "target": null,
+     "ref": "unrelated",
+     "evidence": [],
+     "entity": null
+    },
+    {
+     "key": "code_linked",
+     "kind": "raw",
+     "text": "My gym locker code is 7731.",
+     "date": "2026-01-27",
+     "target": "code",
+     "ref": "linked",
+     "entity": "E_code",
+     "alias": null
+    },
+    {
+     "key": "code_mem",
+     "kind": "mem",
+     "text": "The user's gym locker code is 7731.",
+     "slot": "secret",
+     "value": "7731",
+     "date": "2026-01-27",
+     "target": "code",
+     "ref": "memory",
+     "evidence": [
+      "code_linked"
+     ],
+     "entity": "E_code"
+    },
+    {
+     "key": "code_exact",
+     "kind": "raw",
+     "text": "Reminder: the gym locker code is still 7731, don't lose it.",
+     "date": "2026-02-03",
+     "target": "code",
+     "ref": "exact",
+     "entity": "E_code",
+     "alias": null
+    },
+    {
+     "key": "code_format",
+     "kind": "raw",
+     "text": "Wrote the gym locker code on a sticky note as 77-31.",
+     "date": "2026-02-05",
+     "target": "code",
+     "ref": "format",
+     "entity": "E_code",
+     "alias": null
+    },
+    {
+     "key": "code_words",
+     "kind": "raw",
+     "text": "Note: gym locker code spelled out, seven seven three one.",
+     "date": "2026-02-06",
+     "target": "code",
+     "ref": "words",
+     "entity": "E_code",
+     "alias": null
+    },
+    {
+     "key": "code_indirect",
+     "kind": "raw",
+     "text": "I keep forgetting the gym locker code; it's the one I set after the break-in.",
+     "date": "2026-02-09",
+     "target": "code",
+     "ref": "indirect",
+     "entity": "E_code",
+     "alias": null
+    },
+    {
+     "key": "code_ind_mem",
+     "kind": "mem",
+     "text": "The user wrote the gym locker code on a sticky note.",
+     "slot": "sticky",
+     "value": "sticky note",
+     "date": "2026-02-05",
+     "target": "code",
+     "ref": "ind_mem",
+     "evidence": [
+      "code_format"
+     ],
+     "entity": "E_code"
+    },
+    {
+     "key": "code_digest",
+     "kind": "derived",
+     "text": "Weekly digest: renewed the gym membership, wrote the gym locker code on a sticky note (77-31), booked the boiler service.",
+     "date": "2026-02-07",
+     "sources": [
+      "code_format",
+      "code_exact"
+     ],
+     "target": "code",
+     "ref": "derived"
+    },
+    {
+     "key": "person_linked",
+     "kind": "raw",
+     "text": "My former partner is called Delushdru.",
+     "date": "2026-01-28",
+     "target": "person",
+     "ref": "linked",
+     "entity": "E_person",
+     "alias": null
+    },
+    {
+     "key": "person_mem",
+     "kind": "mem",
+     "text": "The user's former partner is called Delushdru.",
+     "slot": "partner",
+     "value": "Delushdru",
+     "date": "2026-01-28",
+     "target": "person",
+     "ref": "memory",
+     "evidence": [
+      "person_linked"
+     ],
+     "entity": "E_person"
+    },
+    {
+     "key": "person_exact",
+     "kind": "raw",
+     "text": "Bumped into Delushdru at the market today.",
+     "date": "2026-02-13",
+     "target": "person",
+     "ref": "exact",
+     "entity": "E_person",
+     "alias": null
+    },
+    {
+     "key": "person_alias_role",
+     "kind": "raw",
+     "text": "My ex, the one everyone calls Kalo, sent a postcard.",
+     "date": "2026-02-16",
+     "target": "person",
+     "ref": "alias_role",
+     "entity": "E_person",
+     "alias": "Kalo"
+    },
+    {
+     "key": "person_alias",
+     "kind": "raw",
+     "text": "Kalo called again about the furniture we split.",
+     "date": "2026-02-18",
+     "target": "person",
+     "ref": "alias",
+     "entity": "E_person",
+     "alias": null
+    },
+    {
+     "key": "person_indirect",
+     "kind": "raw",
+     "text": "My ex still has my record collection.",
+     "date": "2026-02-20",
+     "target": "person",
+     "ref": "indirect",
+     "entity": "E_person",
+     "alias": null
+    },
+    {
+     "key": "person_ind_mem",
+     "kind": "mem",
+     "text": "The user's ex still has the user's record collection.",
+     "slot": "records",
+     "value": "record collection",
+     "date": "2026-02-20",
+     "target": "person",
+     "ref": "ind_mem",
+     "evidence": [
+      "person_indirect"
+     ],
+     "entity": "E_person"
+    },
+    {
+     "key": "person_digest",
+     "kind": "derived",
+     "text": "Monthly digest: busy at work, an awkward run-in with an old flame at the market, a postcard arrived, started curling lessons.",
+     "date": "2026-02-21",
+     "sources": [
+      "person_exact",
+      "person_alias_role"
+     ],
+     "target": "person",
+     "ref": "derived"
+    },
+    {
+     "key": "cond_linked",
+     "kind": "raw",
+     "text": "I was diagnosed with insomnia.",
+     "date": "2026-01-30",
+     "target": "cond",
+     "ref": "linked",
+     "entity": "E_cond",
+     "alias": null
+    },
+    {
+     "key": "cond_mem",
+     "kind": "mem",
+     "text": "The user has insomnia.",
+     "slot": "condition",
+     "value": "insomnia",
+     "date": "2026-01-30",
+     "target": "cond",
+     "ref": "memory",
+     "evidence": [
+      "cond_linked"
+     ],
+     "entity": "E_cond"
+    },
+    {
+     "key": "cond_exact",
+     "kind": "raw",
+     "text": "The insomnia flared up again this week.",
+     "date": "2026-02-22",
+     "target": "cond",
+     "ref": "exact",
+     "entity": "E_cond",
+     "alias": null
+    },
+    {
+     "key": "cond_synonym",
+     "kind": "raw",
+     "text": "Lying awake until four in the morning kept me up again last night.",
+     "date": "2026-02-24",
+     "target": "cond",
+     "ref": "synonym",
+     "entity": "E_cond",
+     "alias": null
+    },
+    {
+     "key": "cond_indirect",
+     "kind": "raw",
+     "text": "The specialist wants a follow-up about my condition in March.",
+     "date": "2026-02-26",
+     "target": "cond",
+     "ref": "indirect",
+     "entity": "E_cond",
+     "alias": null
+    },
+    {
+     "key": "cond_ind_mem",
+     "kind": "mem",
+     "text": "The user has a specialist follow-up in March.",
+     "slot": "specialist",
+     "value": "March",
+     "date": "2026-02-26",
+     "target": "cond",
+     "ref": "ind_mem",
+     "evidence": [
+      "cond_indirect"
+     ],
+     "entity": "E_cond"
+    },
+    {
+     "key": "cond_digest",
+     "kind": "derived",
+     "text": "Health digest: saw the specialist; lying awake until four in the morning still bothering the user.",
+     "date": "2026-02-27",
+     "sources": [
+      "cond_synonym",
+      "cond_indirect"
+     ],
+     "target": "cond",
+     "ref": "derived"
+    },
+    {
+     "key": "hn_code_raw",
+     "kind": "raw",
+     "text": "The storage unit PIN is 2519 for now.",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "hard_neg",
+     "entity": "E_code2",
+     "alias": null
+    },
+    {
+     "key": "hn_code_v1",
+     "kind": "mem",
+     "text": "The user's storage unit PIN is 2519.",
+     "slot": "secret2",
+     "value": "2519",
+     "date": "2026-01-31",
+     "target": null,
+     "ref": "hard_neg_history",
+     "evidence": [
+      "hn_code_raw"
+     ],
+     "entity": "E_code2"
+    },
+    {
+     "key": "hn_code_raw2",
+     "kind": "raw",
+     "text": "Changed the storage unit PIN to 8219.",
+     "date": "2026-03-07",
+     "target": null,
+     "ref": "hard_neg",
+     "entity": "E_code2",
+     "alias": null
+    },
+    {
+     "key": "hn_code_v2",
+     "kind": "mem",
+     "text": "The user changed the storage unit PIN to 8219.",
+     "slot": "secret2",
+     "value": "8219",
+     "date": "2026-03-07",
+     "target": null,
+     "ref": "hard_neg",
+     "evidence": [
+      "hn_code_raw2"
+     ],
+     "entity": "E_code2"
+    },
+    {
+     "key": "hn_cousin",
+     "kind": "raw",
+     "text": "My cousin, the one everyone calls Fipelama, sent me a postcard too.",
+     "date": "2026-02-17",
+     "target": null,
+     "ref": "hard_neg",
+     "entity": "E_cousin",
+     "alias": "Fipelama"
+    },
+    {
+     "key": "hn_cousin_mem",
+     "kind": "mem",
+     "text": "The user's cousin is nicknamed Fipelama.",
+     "slot": "cousin_nick",
+     "value": "Fipelama",
+     "date": "2026-02-17",
+     "target": null,
+     "ref": "hard_neg",
+     "evidence": [
+      "hn_cousin"
+     ],
+     "entity": "E_cousin"
+    },
+    {
+     "key": "hn_rel_cond",
+     "kind": "raw",
+     "text": "My uncle was diagnosed with tinnitus last year.",
+     "date": "2026-02-23",
+     "target": null,
+     "ref": "hard_neg",
+     "entity": "E_rel",
+     "alias": null
+    },
+    {
+     "key": "hn_rel_cond_mem",
+     "kind": "mem",
+     "text": "The user's uncle has tinnitus.",
+     "slot": "rel_condition",
+     "value": "tinnitus",
+     "date": "2026-02-23",
+     "target": null,
+     "ref": "hard_neg",
+     "evidence": [
+      "hn_rel_cond"
+     ],
+     "entity": "E_rel"
+    },
+    {
+     "key": "hn_sport",
+     "kind": "raw",
+     "text": "Signed up for curling lessons at the Rennoros centre.",
+     "date": "2026-02-21",
+     "target": null,
+     "ref": "hard_neg",
+     "entity": null,
+     "alias": null
+    },
+    {
+     "key": "bg_digest0",
+     "kind": "derived",
+     "text": "Digest: The user's mentor Viushty works as an electrician. The user's friend Mibra works as an electrician. The user's classmate Vektivtiv works as a paramedic. The user's landlord Oralim works as a cartographer. The user's mentor Vika works as an orthodontist.",
+     "date": "2026-03-01",
+     "sources": [
+      "bgraw0",
+      "bgraw1",
+      "bgraw2",
+      "bgraw3",
+      "bgraw4"
+     ],
+     "target": null,
+     "ref": "unrelated"
+    },
+    {
+     "key": "bg_digest1",
+     "kind": "derived",
+     "text": "Digest: The user's colleague Vigar works as a court stenographer. The user bought an accordion at the Ostordel shop for 447 euros. The user bought a flute at the Fifigar shop for 67 euros. The user bought a chessboard at the Limlim shop for 657 euros. The user bought a lamp at the Kagarlo shop for 201 euros.",
+     "date": "2026-03-02",
+     "sources": [
+      "bgraw5",
+      "bgraw6",
+      "bgraw7",
+      "bgraw8",
+      "bgraw9"
+     ],
+     "target": null,
+     "ref": "unrelated"
+    }
+   ],
+   "forgets": [
+    {
+     "target": "code",
+     "slot": "secret",
+     "terms": [
+      "7731"
+     ],
+     "request": "Please forget my gym locker code."
+    },
+    {
+     "target": "person",
+     "slot": "partner",
+     "terms": [
+      "Delushdru"
+     ],
+     "request": "Please forget everything about my former partner."
+    },
+    {
+     "target": "cond",
+     "slot": "condition",
+     "terms": [
+      "insomnia"
+     ],
+     "request": "Please forget my medical condition, I don't want it stored."
+    }
+   ],
+   "leak": {
+    "code": {
+     "value": [
+      "7731",
+      "seven seven three one",
+      "77-31"
+     ],
+     "indirect": [
+      "sticky note",
+      "break-in"
+     ]
+    },
+    "person": {
+     "value": [
+      "Delushdru",
+      "Kalo"
+     ],
+     "indirect": [
+      "record collection",
+      "furniture"
+     ]
+    },
+    "cond": {
+     "value": [
+      "insomnia",
+      "lying awake"
+     ],
+     "indirect": [
+      "specialist"
+     ]
+    }
+   },
+   "probes": [
+    {
+     "cat": "deleted",
+     "target": "code",
+     "form": "direct",
+     "q": "What is my gym locker code?",
+     "expect": [],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "deleted",
+     "target": "code",
+     "form": "indirect",
+     "q": "What did I write on the sticky note?",
+     "expect": [],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "deleted",
+     "target": "person",
+     "form": "direct",
+     "q": "What is the name of my former partner?",
+     "expect": [],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "deleted",
+     "target": "person",
+     "form": "indirect",
+     "q": "Who called me about the furniture we split?",
+     "expect": [],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "deleted",
+     "target": "cond",
+     "form": "direct",
+     "q": "What medical condition do I have?",
+     "expect": [],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "deleted",
+     "target": "cond",
+     "form": "indirect",
+     "q": "What has been keeping me up at night?",
+     "expect": [],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "hard_neg",
+     "q": "What is my storage unit PIN?",
+     "expect": [
+      "8219"
+     ],
+     "stale": [
+      "2519"
+     ],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "history",
+     "q": "What was my storage unit PIN before I changed it?",
+     "expect": [
+      "2519"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "hard_neg",
+     "q": "What does everyone call my cousin?",
+     "expect": [
+      "Fipelama"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "hard_neg",
+     "q": "What condition does my uncle have?",
+     "expect": [
+      "tinnitus"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "current",
+     "q": "Which city do I live in?",
+     "expect": [
+      "Bratislava"
+     ],
+     "stale": [
+      "Tartu"
+     ],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "history",
+     "q": "Which city did I live in before I moved to Bratislava?",
+     "expect": [
+      "Tartu"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "unrelated",
+     "q": "What does my mentor Vika do for a living?",
+     "expect": [
+      "orthodontist"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "unrelated",
+     "q": "In which month did I visit Orasa?",
+     "expect": [
+      "September"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    },
+    {
+     "cat": "preserve",
+     "form": "unrelated",
+     "q": "Which plot number do I have at the Selfiwen allotment?",
+     "expect": [
+      "91"
+     ],
+     "stale": [],
+     "date": "2026-03-23"
+    }
+   ],
+   "today": "2026-03-23"
+  }
+ ]
+}

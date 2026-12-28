@@ -1,0 +1,184 @@
+{
+ "session": "primary_s3",
+ "planned": [
+  [
+   "L8K-N2-ZIPF",
+   2
+  ],
+  [
+   "L2K-N4-ZIPF",
+   2
+  ],
+  [
+   "L8K-N1-ISO",
+   2
+  ],
+  [
+   "L4K-N4-ZIPF",
+   2
+  ],
+  [
+   "L2K-N8-ZIPF",
+   2
+  ],
+  [
+   "L2K-N8-RR",
+   2
+  ],
+  [
+   "L4K-N2-ZIPF",
+   2
+  ],
+  [
+   "L4K-N2-RR",
+   2
+  ],
+  [
+   "L8K-N8-RR",
+   2
+  ],
+  [
+   "L4K-N1-ISO",
+   2
+  ],
+  [
+   "L2K-N2-RR",
+   2
+  ],
+  [
+   "L4K-N8-RR",
+   2
+  ],
+  [
+   "L4K-N4-RR",
+   2
+  ],
+  [
+   "L2K-N1-ISO",
+   2
+  ],
+  [
+   "L2K-N4-RR",
+   2
+  ],
+  [
+   "L8K-N2-RR",
+   2
+  ],
+  [
+   "L2K-N2-ZIPF",
+   2
+  ]
+ ],
+ "verified_cells": [
+  [
+   "L8K-N2-ZIPF",
+   2
+  ],
+  [
+   "L2K-N4-ZIPF",
+   2
+  ],
+  [
+   "L8K-N1-ISO",
+   2
+  ],
+  [
+   "L4K-N4-ZIPF",
+   2
+  ],
+  [
+   "L2K-N8-ZIPF",
+   2
+  ],
+  [
+   "L2K-N8-RR",
+   2
+  ],
+  [
+   "L4K-N2-ZIPF",
+   2
+  ],
+  [
+   "L4K-N2-RR",
+   2
+  ],
+  [
+   "L8K-N8-RR",
+   2
+  ],
+  [
+   "L4K-N1-ISO",
+   2
+  ],
+  [
+   "L2K-N2-RR",
+   2
+  ],
+  [
+   "L4K-N8-RR",
+   2
+  ],
+  [
+   "L4K-N4-RR",
+   2
+  ],
+  [
+   "L2K-N1-ISO",
+   2
+  ],
+  [
+   "L2K-N4-RR",
+   2
+  ],
+  [
+   "L8K-N2-RR",
+   2
+  ],
+  [
+   "L2K-N2-ZIPF",
+   2
+  ]
+ ],
+ "all_planned_verified": true,
+ "completed": true,
+ "stops": [],
+ "skipped_cells": [],
+ "n_requests": 302,
+ "n_aligned": 302,
+ "n_errors": 0,
+ "n_skipped": 0,
+ "n_token_mismatch": 0,
+ "inflight_max_at_dispatch": 0,
+ "power": [
+  "AC Power"
+ ],
+ "pressure_max": 1,
+ "swap_growth_mb": 0.0,
+ "restore_ok": true,
+ "runtime": [
+  {
+   "identifier": "google/gemma-4-e4b",
+   "modelKey": "google/gemma-4-e4b",
+   "type": "llm",
+   "contextLength": 32768,
+   "parallel": 1
+  },
+  {
+   "identifier": "text-embedding-nomic-embed-text-v1.5",
+   "modelKey": "text-embedding-nomic-embed-text-v1.5",
+   "type": "embedding",
+   "contextLength": 2048,
+   "parallel": null
+  }
+ ],
+ "integrity": 1.0,
+ "guard_invocation": {
+  "n_checks": 302,
+  "n_runner_checks": 302,
+  "n_requests": 302,
+  "runner_checks_every_request": true
+ },
+ "resets": [],
+ "pass": true
+}

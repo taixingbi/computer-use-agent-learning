@@ -1,0 +1,32 @@
+{
+ "ledger": {
+  "smoke": {
+   "session": "smoke",
+   "llm_written_gb": 6.1256866455078125,
+   "system_written_gb": 8.493186950683594
+  },
+  "eval_s1": {
+   "session": "eval_s1",
+   "llm_written_gb": 8.201251983642578,
+   "system_written_gb": 18.55095672607422
+  },
+  "eval_s2": {
+   "session": "eval_s2",
+   "llm_written_gb": 12.943992614746094,
+   "system_written_gb": 21.104114532470703
+  },
+  "eval_s3": {
+   "session": "eval_s3",
+   "llm_written_gb": 13.965465545654297,
+   "system_written_gb": 23.715904235839844
+  }
+ },
+ "cumulative_live_llm_gb": 41.23639678955078,
+ "budget": {
+  "session": 30.0,
+  "cumulative_live": 150.0,
+  "backend_poc": 10.0
+ },
+ "session_ok": true,
+ "cumulative_ok": true
+}

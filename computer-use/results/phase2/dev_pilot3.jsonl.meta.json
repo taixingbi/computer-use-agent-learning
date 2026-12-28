@@ -1,0 +1,27 @@
+{
+ "env": {
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "cpu_count": 10,
+  "mem_total_gib": 24.0,
+  "on_ac_power": true,
+  "date": "2026-12-27 22:51:11"
+ },
+ "model": "qwen/qwen3-vl-8b",
+ "variants": [
+  "B2",
+  "B3"
+ ],
+ "tasks": [
+  "dev_w2_solar",
+  "dev_kb_houseplant",
+  "dev_two_items",
+  "dev_counter",
+  "dev_no_results"
+ ],
+ "repeats": 1,
+ "max_steps": 20,
+ "temperature": 0.0,
+ "max_tokens": 400
+}

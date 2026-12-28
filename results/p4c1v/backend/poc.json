@@ -1,0 +1,1610 @@
+{
+ "backend": "llama.cpp llama-server (LM Studio engine extension 2.87.0)",
+ "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+ "model_bytes": 491400032,
+ "reps": 5,
+ "sizes": [
+  1024,
+  2048,
+  4096
+ ],
+ "n_predict": 16,
+ "rows": [
+  {
+   "n_tokens": 1024,
+   "rep": 0,
+   "warmup": true,
+   "recompute": {
+    "prompt_n": 1024,
+    "prompt_ms": 115.063,
+    "client_ms": 182.68724996596575
+   },
+   "save": {
+    "client_ms": 5.560833960771561,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_0.bin",
+     "n_saved": 1039,
+     "n_written": 12784488,
+     "timings": {
+      "save_ms": 5.257
+     }
+    },
+    "file_bytes": 12784488,
+    "proc_disk_written_mb": 12.1953125
+   },
+   "erase": {
+    "client_ms": 0.27841608971357346,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 1039
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 318.82936096191406,
+     "resident_mb": 836.125,
+     "disk_written_mb": 0.1875,
+     "disk_read_mb": 0.375
+    },
+    "after_prefill": {
+     "footprint_mb": 318.93873596191406,
+     "resident_mb": 836.234375,
+     "disk_written_mb": 0.1875,
+     "disk_read_mb": 0.375
+    },
+    "after_save": {
+     "footprint_mb": 319.15748596191406,
+     "resident_mb": 836.453125,
+     "disk_written_mb": 12.3828125,
+     "disk_read_mb": 0.3828125
+    },
+    "after_erase": {
+     "footprint_mb": 319.15748596191406,
+     "resident_mb": 836.453125,
+     "disk_written_mb": 12.3828125,
+     "disk_read_mb": 0.3828125
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 8.720125071704388,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_0.bin",
+     "n_restored": 1039,
+     "n_read": 12784488,
+     "timings": {
+      "restore_ms": 8.464
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.393,
+    "client_ms": 73.41720792464912
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 1024,
+   "rep": 1,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 1024,
+    "prompt_ms": 115.106,
+    "client_ms": 182.78070900123566
+   },
+   "save": {
+    "client_ms": 5.008250009268522,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_1.bin",
+     "n_saved": 1039,
+     "n_written": 12784488,
+     "timings": {
+      "save_ms": 4.751
+     }
+    },
+    "file_bytes": 12784488,
+    "proc_disk_written_mb": 12.1953125
+   },
+   "erase": {
+    "client_ms": 0.25995797477662563,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 1039
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 319.17311096191406,
+     "resident_mb": 836.484375,
+     "disk_written_mb": 12.3828125,
+     "disk_read_mb": 12.578125
+    },
+    "after_prefill": {
+     "footprint_mb": 319.17311096191406,
+     "resident_mb": 836.484375,
+     "disk_written_mb": 12.3828125,
+     "disk_read_mb": 12.578125
+    },
+    "after_save": {
+     "footprint_mb": 319.17311096191406,
+     "resident_mb": 836.484375,
+     "disk_written_mb": 24.578125,
+     "disk_read_mb": 12.58203125
+    },
+    "after_erase": {
+     "footprint_mb": 319.17311096191406,
+     "resident_mb": 836.484375,
+     "disk_written_mb": 24.578125,
+     "disk_read_mb": 12.58203125
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 8.594334009103477,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_1.bin",
+     "n_restored": 1039,
+     "n_read": 12784488,
+     "timings": {
+      "restore_ms": 8.386
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.345,
+    "client_ms": 73.6479590414092
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 1024,
+   "rep": 2,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 1024,
+    "prompt_ms": 115.197,
+    "client_ms": 183.30204207450151
+   },
+   "save": {
+    "client_ms": 1.9503749208524823,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_2.bin",
+     "n_saved": 1039,
+     "n_written": 12784488,
+     "timings": {
+      "save_ms": 1.665
+     }
+    },
+    "file_bytes": 12784488,
+    "proc_disk_written_mb": 12.1953125
+   },
+   "erase": {
+    "client_ms": 0.3006249899044633,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 1039
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 24.578125,
+     "disk_read_mb": 24.77734375
+    },
+    "after_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 24.578125,
+     "disk_read_mb": 24.77734375
+    },
+    "after_save": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 36.7734375,
+     "disk_read_mb": 24.77734375
+    },
+    "after_erase": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 36.7734375,
+     "disk_read_mb": 24.77734375
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 1.7301669577136636,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_2.bin",
+     "n_restored": 1039,
+     "n_read": 12784488,
+     "timings": {
+      "restore_ms": 1.524
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.217,
+    "client_ms": 73.28495802357793
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 1024,
+   "rep": 3,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 1024,
+    "prompt_ms": 115.102,
+    "client_ms": 183.02720796782523
+   },
+   "save": {
+    "client_ms": 5.384833086282015,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_3.bin",
+     "n_saved": 1039,
+     "n_written": 12784488,
+     "timings": {
+      "save_ms": 5.127
+     }
+    },
+    "file_bytes": 12784488,
+    "proc_disk_written_mb": 12.1953125
+   },
+   "erase": {
+    "client_ms": 0.2485410077497363,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 1039
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 36.7734375,
+     "disk_read_mb": 36.97265625
+    },
+    "after_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 36.7734375,
+     "disk_read_mb": 36.97265625
+    },
+    "after_save": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 48.96875,
+     "disk_read_mb": 36.98046875
+    },
+    "after_erase": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 48.96875,
+     "disk_read_mb": 36.98046875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 8.362291962839663,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_3.bin",
+     "n_restored": 1039,
+     "n_read": 12784488,
+     "timings": {
+      "restore_ms": 8.157
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.237,
+    "client_ms": 72.63341697398573
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 1024,
+   "rep": 4,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 1024,
+    "prompt_ms": 115.034,
+    "client_ms": 182.3718330124393
+   },
+   "save": {
+    "client_ms": 4.252957995049655,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_4.bin",
+     "n_saved": 1039,
+     "n_written": 12784488,
+     "timings": {
+      "save_ms": 4.021
+     }
+    },
+    "file_bytes": 12784488,
+    "proc_disk_written_mb": 12.1953125
+   },
+   "erase": {
+    "client_ms": 0.2946669701486826,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 1039
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 48.96875,
+     "disk_read_mb": 49.17578125
+    },
+    "after_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 48.96875,
+     "disk_read_mb": 49.17578125
+    },
+    "after_save": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 61.1640625,
+     "disk_read_mb": 49.1796875
+    },
+    "after_erase": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 61.1640625,
+     "disk_read_mb": 49.1796875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 1.8237089971080422,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_4.bin",
+     "n_restored": 1039,
+     "n_read": 12784488,
+     "timings": {
+      "restore_ms": 1.594
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.274,
+    "client_ms": 73.85404093656689
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 1024,
+   "rep": 5,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 1024,
+    "prompt_ms": 115.288,
+    "client_ms": 183.04450006689876
+   },
+   "save": {
+    "client_ms": 4.360042046755552,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_5.bin",
+     "n_saved": 1039,
+     "n_written": 12784488,
+     "timings": {
+      "save_ms": 4.12
+     }
+    },
+    "file_bytes": 12784488,
+    "proc_disk_written_mb": 12.1953125
+   },
+   "erase": {
+    "client_ms": 0.24754204787313938,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 1039
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 61.1640625,
+     "disk_read_mb": 61.375
+    },
+    "after_prefill": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 61.1640625,
+     "disk_read_mb": 61.375
+    },
+    "after_save": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 73.359375,
+     "disk_read_mb": 61.37890625
+    },
+    "after_erase": {
+     "footprint_mb": 319.18873596191406,
+     "resident_mb": 836.5,
+     "disk_written_mb": 73.359375,
+     "disk_read_mb": 61.37890625
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 1.7031249590218067,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_1024_5.bin",
+     "n_restored": 1039,
+     "n_read": 12784488,
+     "timings": {
+      "restore_ms": 1.513
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.222,
+    "client_ms": 73.05308303330094
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 2048,
+   "rep": 0,
+   "warmup": true,
+   "recompute": {
+    "prompt_n": 2048,
+    "prompt_ms": 250.476,
+    "client_ms": 344.9358328944072
+   },
+   "save": {
+    "client_ms": 9.03229194227606,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_0.bin",
+     "n_saved": 2063,
+     "n_written": 25383784,
+     "timings": {
+      "save_ms": 8.736
+     }
+    },
+    "file_bytes": 25383784,
+    "proc_disk_written_mb": 24.2109375
+   },
+   "erase": {
+    "client_ms": 0.3592920256778598,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 2063
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 319.29811096191406,
+     "resident_mb": 836.609375,
+     "disk_written_mb": 73.359375,
+     "disk_read_mb": 73.57421875
+    },
+    "after_prefill": {
+     "footprint_mb": 322.21998596191406,
+     "resident_mb": 839.578125,
+     "disk_written_mb": 73.421875,
+     "disk_read_mb": 73.57421875
+    },
+    "after_save": {
+     "footprint_mb": 322.68873596191406,
+     "resident_mb": 840.046875,
+     "disk_written_mb": 97.6328125,
+     "disk_read_mb": 73.5859375
+    },
+    "after_erase": {
+     "footprint_mb": 322.68873596191406,
+     "resident_mb": 840.046875,
+     "disk_written_mb": 97.6328125,
+     "disk_read_mb": 73.5859375
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 16.018667025491595,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_0.bin",
+     "n_restored": 2063,
+     "n_read": 25383784,
+     "timings": {
+      "restore_ms": 15.755
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.423,
+    "client_ms": 77.03737507108599
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 2048,
+   "rep": 1,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 2048,
+    "prompt_ms": 250.186,
+    "client_ms": 320.7222910132259
+   },
+   "save": {
+    "client_ms": 3.0446250457316637,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_1.bin",
+     "n_saved": 2063,
+     "n_written": 25383784,
+     "timings": {
+      "save_ms": 2.784
+     }
+    },
+    "file_bytes": 25383784,
+    "proc_disk_written_mb": 24.2109375
+   },
+   "erase": {
+    "client_ms": 0.3263329854235053,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 2063
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 322.73561096191406,
+     "resident_mb": 840.09375,
+     "disk_written_mb": 97.6328125,
+     "disk_read_mb": 97.796875
+    },
+    "after_prefill": {
+     "footprint_mb": 322.65748596191406,
+     "resident_mb": 840.015625,
+     "disk_written_mb": 97.6328125,
+     "disk_read_mb": 97.796875
+    },
+    "after_save": {
+     "footprint_mb": 322.65748596191406,
+     "resident_mb": 840.015625,
+     "disk_written_mb": 121.84375,
+     "disk_read_mb": 97.796875
+    },
+    "after_erase": {
+     "footprint_mb": 322.65748596191406,
+     "resident_mb": 840.015625,
+     "disk_written_mb": 121.84375,
+     "disk_read_mb": 97.796875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 16.040583956055343,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_1.bin",
+     "n_restored": 2063,
+     "n_read": 25383784,
+     "timings": {
+      "restore_ms": 15.837
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.527,
+    "client_ms": 76.1805420042947
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 2048,
+   "rep": 2,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 2048,
+    "prompt_ms": 250.126,
+    "client_ms": 320.60529198497534
+   },
+   "save": {
+    "client_ms": 3.2957500079646707,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_2.bin",
+     "n_saved": 2063,
+     "n_written": 25383784,
+     "timings": {
+      "save_ms": 3.029
+     }
+    },
+    "file_bytes": 25383784,
+    "proc_disk_written_mb": 24.2109375
+   },
+   "erase": {
+    "client_ms": 0.36349997390061617,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 2063
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 322.64186096191406,
+     "resident_mb": 840.0,
+     "disk_written_mb": 121.84375,
+     "disk_read_mb": 122.0078125
+    },
+    "after_prefill": {
+     "footprint_mb": 322.57936096191406,
+     "resident_mb": 839.9375,
+     "disk_written_mb": 121.84375,
+     "disk_read_mb": 122.0078125
+    },
+    "after_save": {
+     "footprint_mb": 322.57936096191406,
+     "resident_mb": 839.9375,
+     "disk_written_mb": 146.0546875,
+     "disk_read_mb": 122.0078125
+    },
+    "after_erase": {
+     "footprint_mb": 322.57936096191406,
+     "resident_mb": 839.9375,
+     "disk_written_mb": 146.0546875,
+     "disk_read_mb": 122.0078125
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 15.000375104136765,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_2.bin",
+     "n_restored": 2063,
+     "n_read": 25383784,
+     "timings": {
+      "restore_ms": 14.793
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.473,
+    "client_ms": 76.26583299133927
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 2048,
+   "rep": 3,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 2048,
+    "prompt_ms": 250.185,
+    "client_ms": 320.64879196695983
+   },
+   "save": {
+    "client_ms": 3.394083003513515,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_3.bin",
+     "n_saved": 2063,
+     "n_written": 25383784,
+     "timings": {
+      "save_ms": 3.136
+     }
+    },
+    "file_bytes": 25383784,
+    "proc_disk_written_mb": 24.2109375
+   },
+   "erase": {
+    "client_ms": 0.3208749694749713,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 2063
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 322.54811096191406,
+     "resident_mb": 839.90625,
+     "disk_written_mb": 146.0546875,
+     "disk_read_mb": 146.21875
+    },
+    "after_prefill": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 146.0546875,
+     "disk_read_mb": 146.21875
+    },
+    "after_save": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 170.265625,
+     "disk_read_mb": 146.21875
+    },
+    "after_erase": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 170.265625,
+     "disk_read_mb": 146.21875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 17.821333021856844,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_3.bin",
+     "n_restored": 2063,
+     "n_read": 25383784,
+     "timings": {
+      "restore_ms": 17.621
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.408,
+    "client_ms": 76.13691594451666
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 2048,
+   "rep": 4,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 2048,
+    "prompt_ms": 250.209,
+    "client_ms": 320.610124967061
+   },
+   "save": {
+    "client_ms": 3.3173339907079935,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_4.bin",
+     "n_saved": 2063,
+     "n_written": 25383784,
+     "timings": {
+      "save_ms": 3.059
+     }
+    },
+    "file_bytes": 25383784,
+    "proc_disk_written_mb": 24.2109375
+   },
+   "erase": {
+    "client_ms": 0.31116604804992676,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 2063
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 170.265625,
+     "disk_read_mb": 170.4296875
+    },
+    "after_prefill": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 170.265625,
+     "disk_read_mb": 170.4296875
+    },
+    "after_save": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 194.4765625,
+     "disk_read_mb": 170.4296875
+    },
+    "after_erase": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 194.4765625,
+     "disk_read_mb": 170.4296875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 19.185250042937696,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_4.bin",
+     "n_restored": 2063,
+     "n_read": 25383784,
+     "timings": {
+      "restore_ms": 18.968
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.368,
+    "client_ms": 76.81337499525398
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 2048,
+   "rep": 5,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 2048,
+    "prompt_ms": 250.399,
+    "client_ms": 321.06229197233915
+   },
+   "save": {
+    "client_ms": 5.680583068169653,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_5.bin",
+     "n_saved": 2063,
+     "n_written": 25383784,
+     "timings": {
+      "save_ms": 5.415
+     }
+    },
+    "file_bytes": 25383784,
+    "proc_disk_written_mb": 24.2109375
+   },
+   "erase": {
+    "client_ms": 0.32179197296500206,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 2063
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 194.4765625,
+     "disk_read_mb": 194.640625
+    },
+    "after_prefill": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 194.4765625,
+     "disk_read_mb": 194.640625
+    },
+    "after_save": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 218.6875,
+     "disk_read_mb": 194.64453125
+    },
+    "after_erase": {
+     "footprint_mb": 322.45436096191406,
+     "resident_mb": 839.8125,
+     "disk_written_mb": 218.6875,
+     "disk_read_mb": 194.64453125
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 16.742542036809027,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_2048_5.bin",
+     "n_restored": 2063,
+     "n_read": 25383784,
+     "timings": {
+      "restore_ms": 16.506
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 5.545,
+    "client_ms": 76.20050001423806
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 4096,
+   "rep": 0,
+   "warmup": true,
+   "recompute": {
+    "prompt_n": 4096,
+    "prompt_ms": 586.16,
+    "client_ms": 686.8238330353051
+   },
+   "save": {
+    "client_ms": 5.3270000498741865,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_0.bin",
+     "n_saved": 4111,
+     "n_written": 50582376,
+     "timings": {
+      "save_ms": 4.992
+     }
+    },
+    "file_bytes": 50582376,
+    "proc_disk_written_mb": 48.2421875
+   },
+   "erase": {
+    "client_ms": 0.43712498154491186,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 4111
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 322.64186096191406,
+     "resident_mb": 840.0,
+     "disk_written_mb": 218.6875,
+     "disk_read_mb": 218.85546875
+    },
+    "after_prefill": {
+     "footprint_mb": 327.04811096191406,
+     "resident_mb": 844.421875,
+     "disk_written_mb": 218.734375,
+     "disk_read_mb": 218.85546875
+    },
+    "after_save": {
+     "footprint_mb": 327.04811096191406,
+     "resident_mb": 844.421875,
+     "disk_written_mb": 266.9765625,
+     "disk_read_mb": 218.85546875
+    },
+    "after_erase": {
+     "footprint_mb": 327.04811096191406,
+     "resident_mb": 844.421875,
+     "disk_written_mb": 266.9765625,
+     "disk_read_mb": 218.85546875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 15.972667024470866,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_0.bin",
+     "n_restored": 4111,
+     "n_read": 50582376,
+     "timings": {
+      "restore_ms": 15.729
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 30.157,
+    "client_ms": 109.2118340311572
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 4096,
+   "rep": 1,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 4096,
+    "prompt_ms": 586.237,
+    "client_ms": 662.1254170313478
+   },
+   "save": {
+    "client_ms": 5.000957986339927,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_1.bin",
+     "n_saved": 4111,
+     "n_written": 50582376,
+     "timings": {
+      "save_ms": 4.688
+     }
+    },
+    "file_bytes": 50582376,
+    "proc_disk_written_mb": 48.2421875
+   },
+   "erase": {
+    "client_ms": 0.4695829702541232,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 4111
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 327.18873596191406,
+     "resident_mb": 844.625,
+     "disk_written_mb": 267.0234375,
+     "disk_read_mb": 267.109375
+    },
+    "after_prefill": {
+     "footprint_mb": 327.18873596191406,
+     "resident_mb": 844.625,
+     "disk_written_mb": 267.0234375,
+     "disk_read_mb": 267.109375
+    },
+    "after_save": {
+     "footprint_mb": 327.18873596191406,
+     "resident_mb": 844.625,
+     "disk_written_mb": 315.265625,
+     "disk_read_mb": 267.109375
+    },
+    "after_erase": {
+     "footprint_mb": 327.18873596191406,
+     "resident_mb": 844.625,
+     "disk_written_mb": 315.265625,
+     "disk_read_mb": 267.109375
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 18.67400004994124,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_1.bin",
+     "n_restored": 4111,
+     "n_read": 50582376,
+     "timings": {
+      "restore_ms": 18.439
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 6.043,
+    "client_ms": 82.00870896689594
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 4096,
+   "rep": 2,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 4096,
+    "prompt_ms": 589.188,
+    "client_ms": 713.3025409420952
+   },
+   "save": {
+    "client_ms": 19.151207990944386,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_2.bin",
+     "n_saved": 4111,
+     "n_written": 50582376,
+     "timings": {
+      "save_ms": 18.177
+     }
+    },
+    "file_bytes": 50582376,
+    "proc_disk_written_mb": 48.2421875
+   },
+   "erase": {
+    "client_ms": 1.098125008866191,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 4111
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 327.21998596191406,
+     "resident_mb": 844.65625,
+     "disk_written_mb": 315.265625,
+     "disk_read_mb": 315.3515625
+    },
+    "after_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 315.265625,
+     "disk_read_mb": 315.3515625
+    },
+    "after_save": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 363.5078125,
+     "disk_read_mb": 315.35546875
+    },
+    "after_erase": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 363.5078125,
+     "disk_read_mb": 315.35546875
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 16.01987495087087,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_2.bin",
+     "n_restored": 4111,
+     "n_read": 50582376,
+     "timings": {
+      "restore_ms": 15.588
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 7.56,
+    "client_ms": 100.83791695069522
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 4096,
+   "rep": 3,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 4096,
+    "prompt_ms": 586.434,
+    "client_ms": 662.1835000114515
+   },
+   "save": {
+    "client_ms": 7.030332926660776,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_3.bin",
+     "n_saved": 4111,
+     "n_written": 50582376,
+     "timings": {
+      "save_ms": 6.703
+     }
+    },
+    "file_bytes": 50582376,
+    "proc_disk_written_mb": 48.2421875
+   },
+   "erase": {
+    "client_ms": 0.4783329786732793,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 4111
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 363.5078125,
+     "disk_read_mb": 363.59765625
+    },
+    "after_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 363.5078125,
+     "disk_read_mb": 363.59765625
+    },
+    "after_save": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 411.75,
+     "disk_read_mb": 363.59765625
+    },
+    "after_erase": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 411.75,
+     "disk_read_mb": 363.59765625
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 21.91841695457697,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_3.bin",
+     "n_restored": 4111,
+     "n_read": 50582376,
+     "timings": {
+      "restore_ms": 21.699
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 6.093,
+    "client_ms": 82.1922910399735
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 4096,
+   "rep": 4,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 4096,
+    "prompt_ms": 586.168,
+    "client_ms": 662.2858330374584
+   },
+   "save": {
+    "client_ms": 7.089124992489815,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_4.bin",
+     "n_saved": 4111,
+     "n_written": 50582376,
+     "timings": {
+      "save_ms": 6.778
+     }
+    },
+    "file_bytes": 50582376,
+    "proc_disk_written_mb": 48.2421875
+   },
+   "erase": {
+    "client_ms": 0.473459018394351,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 4111
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 411.75,
+     "disk_read_mb": 411.83984375
+    },
+    "after_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 411.75,
+     "disk_read_mb": 411.83984375
+    },
+    "after_save": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 459.9921875,
+     "disk_read_mb": 411.84375
+    },
+    "after_erase": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 459.9921875,
+     "disk_read_mb": 411.84375
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 21.94612508174032,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_4.bin",
+     "n_restored": 4111,
+     "n_read": 50582376,
+     "timings": {
+      "restore_ms": 21.702
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 6.049,
+    "client_ms": 82.02191698364913
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  },
+  {
+   "n_tokens": 4096,
+   "rep": 5,
+   "warmup": false,
+   "recompute": {
+    "prompt_n": 4096,
+    "prompt_ms": 587.425,
+    "client_ms": 663.5824999539182
+   },
+   "save": {
+    "client_ms": 7.704374962486327,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_5.bin",
+     "n_saved": 4111,
+     "n_written": 50582376,
+     "timings": {
+      "save_ms": 7.367
+     }
+    },
+    "file_bytes": 50582376,
+    "proc_disk_written_mb": 48.2421875
+   },
+   "erase": {
+    "client_ms": 0.5637919530272484,
+    "resp": {
+     "id_slot": 0,
+     "n_erased": 4111
+    }
+   },
+   "mem": {
+    "before_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 459.9921875,
+     "disk_read_mb": 460.0859375
+    },
+    "after_prefill": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 459.9921875,
+     "disk_read_mb": 460.0859375
+    },
+    "after_save": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 508.234375,
+     "disk_read_mb": 460.0859375
+    },
+    "after_erase": {
+     "footprint_mb": 327.76686096191406,
+     "resident_mb": 845.203125,
+     "disk_written_mb": 508.234375,
+     "disk_read_mb": 460.0859375
+    },
+    "reclaimed_on_erase_mb": 0.0
+   },
+   "cold": {
+    "resident_before": 1.0,
+    "resident_after": 0.0
+   },
+   "restore": {
+    "client_ms": 23.34966603666544,
+    "resp": {
+     "id_slot": 0,
+     "filename": "s0_4096_5.bin",
+     "n_restored": 4111,
+     "n_read": 50582376,
+     "timings": {
+      "restore_ms": 23.095
+     }
+    }
+   },
+   "after_restore": {
+    "prompt_n": 1,
+    "prompt_ms": 6.047,
+    "client_ms": 84.12320795468986
+   },
+   "identical_tokens": true,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "isolation_identical": true,
+   "isolation_prompt_n": 1
+  }
+ ],
+ "amplification": {
+  "n_saves": 5,
+  "file_bytes": [
+   50582376,
+   50582376,
+   50582376,
+   50582376,
+   50582376
+  ],
+  "identical_files": true,
+  "proc_disk_written_mb": 241.2109375,
+  "amplification_vs_one_state": 5.000318688074281
+ },
+ "capacity": {
+  "n_ctx_per_slot": [
+   8192,
+   8192
+  ],
+  "server_args": {
+   "ctx": 16384,
+   "n_parallel": 2,
+   "cache_ram_mib": 0
+  }
+ },
+ "mem_idle": {
+  "footprint_mb": 305.37621307373047,
+  "resident_mb": 822.21875,
+  "disk_written_mb": 0.0,
+  "disk_read_mb": 0.0
+ },
+ "mem_end": {
+  "footprint_mb": 327.75123596191406,
+  "resident_mb": 845.1875,
+  "disk_written_mb": 749.4453125,
+  "disk_read_mb": 508.3359375
+ },
+ "isolation_reference_prompt_n": 1024,
+ "summary": {
+  "1024": {
+   "n": 5,
+   "recompute_prompt_ms_median": 115.106,
+   "save_client_ms_median": 4.360042046755552,
+   "save_server_ms_median": 4.12,
+   "restore_client_ms_median": 1.8237089971080422,
+   "restore_server_ms_median": 1.594,
+   "state_file_bytes_median": 12784488,
+   "proc_disk_written_mb_median": 12.1953125,
+   "after_restore_prompt_n": [
+    1
+   ],
+   "after_restore_prompt_ms_median": 5.237,
+   "identical_all": true,
+   "n_identical": 5,
+   "max_abs_dlogprob": 0.0041610002517700195,
+   "cold_verified": 5,
+   "reclaimed_on_erase_mb_median": 0.0,
+   "isolation_all": true,
+   "restore_over_recompute": 0.01584373531447572
+  },
+  "2048": {
+   "n": 5,
+   "recompute_prompt_ms_median": 250.186,
+   "save_client_ms_median": 3.3173339907079935,
+   "save_server_ms_median": 3.059,
+   "restore_client_ms_median": 16.742542036809027,
+   "restore_server_ms_median": 16.506,
+   "state_file_bytes_median": 25383784,
+   "proc_disk_written_mb_median": 24.2109375,
+   "after_restore_prompt_n": [
+    1
+   ],
+   "after_restore_prompt_ms_median": 5.473,
+   "identical_all": true,
+   "n_identical": 5,
+   "max_abs_dlogprob": 0.003814101219177246,
+   "cold_verified": 5,
+   "reclaimed_on_erase_mb_median": 0.0,
+   "isolation_all": true,
+   "restore_over_recompute": 0.06692037938497368
+  },
+  "4096": {
+   "n": 5,
+   "recompute_prompt_ms_median": 586.434,
+   "save_client_ms_median": 7.089124992489815,
+   "save_server_ms_median": 6.778,
+   "restore_client_ms_median": 21.91841695457697,
+   "restore_server_ms_median": 21.699,
+   "state_file_bytes_median": 50582376,
+   "proc_disk_written_mb_median": 48.2421875,
+   "after_restore_prompt_n": [
+    1
+   ],
+   "after_restore_prompt_ms_median": 6.049,
+   "identical_all": true,
+   "n_identical": 5,
+   "max_abs_dlogprob": 0.007875919342041016,
+   "cold_verified": 5,
+   "reclaimed_on_erase_mb_median": 0.0,
+   "isolation_all": true,
+   "restore_over_recompute": 0.037375760877740666
+  }
+ }
+}

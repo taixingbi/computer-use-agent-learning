@@ -1,0 +1,30 @@
+{
+ "dev": {
+  "file": "dev_protocol.json",
+  "sha256": "c6366c8dc2e8e3b97d72166c0b15eb423fd02cd7a2ae31d9fd992956c59d9f54",
+  "n_users": 20,
+  "types": {
+   "knowledge-update": 3,
+   "knowledge-update_abs": 3,
+   "multi-session": 2,
+   "multi-session_abs": 2,
+   "single-session-assistant": 2,
+   "single-session-user": 2,
+   "single-session-user_abs": 2,
+   "temporal-reasoning": 2,
+   "temporal-reasoning_abs": 2
+  }
+ },
+ "heldout": {
+  "file": "heldout_protocol.json",
+  "sha256": "139feee199c3bb6fff53e8725ec90585d5c61483129219dbb283f1b5c2350b03",
+  "n_users": 100,
+  "types": {
+   "knowledge-update": 20,
+   "multi-session": 20,
+   "single-session-assistant": 20,
+   "single-session-user": 20,
+   "temporal-reasoning": 20
+  }
+ }
+}

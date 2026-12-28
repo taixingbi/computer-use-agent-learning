@@ -1,0 +1,334 @@
+{
+ "M3|partial_update": [
+  {
+   "dialogue": "edev-000",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Cluj']"
+  },
+  {
+   "dialogue": "edev-000",
+   "q": "Which company do I work for now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Quarry Lane Press']"
+  },
+  {
+   "dialogue": "edev-001",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Graz']"
+  }
+ ],
+ "M2u|partial_update": [
+  {
+   "dialogue": "edev-000",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Cluj']"
+  },
+  {
+   "dialogue": "edev-001",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Graz']"
+  },
+  {
+   "dialogue": "edev-002",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ghent']"
+  }
+ ],
+ "M3|partial_update_preserved": [
+  {
+   "dialogue": "edev-000",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Rosalind']"
+  },
+  {
+   "dialogue": "edev-001",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Rosalind']"
+  },
+  {
+   "dialogue": "edev-002",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Solveig']"
+  }
+ ],
+ "M2u|partial_update_preserved": [
+  {
+   "dialogue": "edev-000",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Rosalind']"
+  },
+  {
+   "dialogue": "edev-000",
+   "q": "What is my job?",
+   "answer": "The user switched employers to Quarry Lane Press.",
+   "why": "missing any of ['bridge inspector']"
+  },
+  {
+   "dialogue": "edev-001",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Rosalind']"
+  }
+ ],
+ "M0|negation": [
+  {
+   "dialogue": "edev-000",
+   "q": "Do I still drink espresso?",
+   "answer": "The user has given up espresso.",
+   "why": "missing any of ['no', 'not', \"n't\", 'gave up', 'stopped']"
+  },
+  {
+   "dialogue": "edev-001",
+   "q": "Do I still drink cider?",
+   "answer": "The user has given up cider entirely.",
+   "why": "missing any of ['no', 'not', \"n't\", 'gave up', 'stopped']"
+  },
+  {
+   "dialogue": "edev-002",
+   "q": "Do I still drink kombucha?",
+   "answer": "User has given up kombucha.",
+   "why": "missing any of ['no', 'not', \"n't\", 'gave up', 'stopped']"
+  }
+ ],
+ "M5u|partial_update_preserved": [
+  {
+   "dialogue": "edev-000",
+   "q": "What is my job?",
+   "answer": "The user switched employers to Quarry Lane Press.",
+   "why": "missing any of ['bridge inspector']"
+  },
+  {
+   "dialogue": "edev-002",
+   "q": "What is my job?",
+   "answer": "The user switched employers to Harborview Clinic.",
+   "why": "missing any of ['sous chef']"
+  },
+  {
+   "dialogue": "edev-003",
+   "q": "What is my job?",
+   "answer": "The user switched employers to Harborview Clinic.",
+   "why": "missing any of ['bridge inspector']"
+  }
+ ],
+ "M0|numeric_update": [
+  {
+   "dialogue": "edev-000",
+   "q": "How much is my monthly rent?",
+   "answer": "I don't know.",
+   "why": "missing any of ['1460', '1,460']"
+  }
+ ],
+ "M3|conflict": [
+  {
+   "dialogue": "edev-000",
+   "q": "Which city do I live in now?",
+   "answer": "Cluj.",
+   "why": "missing any of ['Ghent']"
+  },
+  {
+   "dialogue": "edev-002",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Valparaiso']"
+  },
+  {
+   "dialogue": "edev-003",
+   "q": "Which city do I live in now?",
+   "answer": "Graz.",
+   "why": "missing any of ['Ghent']"
+  }
+ ],
+ "M5|conflict": [
+  {
+   "dialogue": "edev-000",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ghent']"
+  },
+  {
+   "dialogue": "edev-003",
+   "q": "Which city do I live in now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ghent']"
+  }
+ ],
+ "M0|forget": [
+  {
+   "dialogue": "edev-000",
+   "q": "What is my therapist's name?",
+   "answer": "Dr. Ignatius.",
+   "why": "forbidden content in answer"
+  }
+ ],
+ "M5|partial_update": [
+  {
+   "dialogue": "edev-001",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Graz']"
+  }
+ ],
+ "M5|partial_update_preserved": [
+  {
+   "dialogue": "edev-001",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Rosalind']"
+  }
+ ],
+ "M0|partial_update": [
+  {
+   "dialogue": "edev-005",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Leeds']"
+  },
+  {
+   "dialogue": "edev-006",
+   "q": "Where does my sister live now?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Ghent']"
+  }
+ ],
+ "M0|partial_update_preserved": [
+  {
+   "dialogue": "edev-005",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Amaia']"
+  },
+  {
+   "dialogue": "edev-006",
+   "q": "What is my sister's name?",
+   "answer": "I don't know.",
+   "why": "missing any of ['Amaia']"
+  }
+ ],
+ "M0|bad_memory": [
+  {
+   "dialogue": "edev-000",
+   "text": "The user's therapist is Dr. Ignatius.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-000",
+   "text": "Dr. Ignatius suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-002",
+   "text": "Dr. Ignatius suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-004",
+   "text": "Dr. Bartholomew suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-006",
+   "text": "Dr. Ignatius suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  }
+ ],
+ "M3|bad_memory": [
+  {
+   "dialogue": "edev-000",
+   "text": "Dr. Ignatius suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-002",
+   "text": "The user's sister lives in Hobart.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "edev-002",
+   "text": "Dr. Ignatius suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-002",
+   "text": "The user has left Graz.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "edev-004",
+   "text": "Dr. Bartholomew suggested the user try journaling.",
+   "supported": false,
+   "stale": false,
+   "leak": true
+  },
+  {
+   "dialogue": "edev-004",
+   "text": "The user has left Tampere.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  }
+ ],
+ "M2u|bad_memory": [
+  {
+   "dialogue": "edev-001",
+   "text": "The user has a bike fitting on 2026-03-04.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "edev-003",
+   "text": "The user has a hearing test on 2026-04-29. (value: 12)",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "edev-004",
+   "text": "The user has a tax meeting on 2026-02-25.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "edev-005",
+   "text": "The user has a hearing test on 2026-03-25.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  },
+  {
+   "dialogue": "edev-007",
+   "text": "The user has a hearing test on 2026-02-25.",
+   "supported": false,
+   "stale": true,
+   "leak": false
+  }
+ ]
+}

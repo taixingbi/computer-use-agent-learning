@@ -1,0 +1,274 @@
+{
+ "blocks": [
+  {
+   "condition_order": [
+    "retrieved:rel",
+    "retrieved:chron",
+    "retrieved:stable",
+    "retrieved:spds",
+    "retrieved:rev",
+    "full:rel",
+    "full:chron",
+    "full:stable",
+    "full:spds",
+    "full:rev"
+   ],
+   "users": [
+    "f4f1d8a4_abs",
+    "6aeb4375_abs",
+    "gpt4_93159ced_abs",
+    "2133c1b5_abs",
+    "65240037",
+    "89941a93",
+    "6613b389",
+    "a96c20ee_abs",
+    "0100672e",
+    "gpt4_b5700ca0"
+   ]
+  },
+  {
+   "condition_order": [
+    "retrieved:chron",
+    "retrieved:stable",
+    "retrieved:spds",
+    "retrieved:rev",
+    "full:rel",
+    "full:chron",
+    "full:stable",
+    "full:spds",
+    "full:rev",
+    "retrieved:rel"
+   ],
+   "users": [
+    "982b5123_abs",
+    "7a8d0b71",
+    "2698e78f_abs",
+    "545bd2b5",
+    "d6062bb9",
+    "29f2956b",
+    "89941a94",
+    "eeda8a6d_abs",
+    "0862e8bf_abs",
+    "a2f3aa27"
+   ]
+  }
+ ],
+ "budgets": {
+  "max_memories": 60,
+  "rag_k": 10,
+  "round_tokens": 400
+ },
+ "conditions": [
+  "retrieved:rel",
+  "retrieved:chron",
+  "retrieved:stable",
+  "retrieved:spds",
+  "retrieved:rev",
+  "full:rel",
+  "full:chron",
+  "full:stable",
+  "full:spds",
+  "full:rev"
+ ],
+ "orderings": [
+  "rel",
+  "chron",
+  "stable",
+  "spds",
+  "rev"
+ ],
+ "params": {
+  "max_tokens": 128,
+  "reasoning_effort": "none",
+  "seed": 1234,
+  "temperature": 0.0
+ },
+ "regimes": [
+  "retrieved",
+  "full"
+ ],
+ "seed": 3101,
+ "sessions": [
+  {
+   "graded_pos": 0,
+   "queries": [
+    "f4f1d8a4_abs",
+    "0862e8bf_abs",
+    "2698e78f_abs"
+   ],
+   "user": "f4f1d8a4_abs"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "89941a94",
+    "6aeb4375_abs",
+    "2698e78f_abs"
+   ],
+   "user": "6aeb4375_abs"
+  },
+  {
+   "graded_pos": 2,
+   "queries": [
+    "982b5123_abs",
+    "2133c1b5_abs",
+    "gpt4_93159ced_abs"
+   ],
+   "user": "gpt4_93159ced_abs"
+  },
+  {
+   "graded_pos": 0,
+   "queries": [
+    "2133c1b5_abs",
+    "d6062bb9",
+    "545bd2b5"
+   ],
+   "user": "2133c1b5_abs"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "0862e8bf_abs",
+    "65240037",
+    "89941a94"
+   ],
+   "user": "65240037"
+  },
+  {
+   "graded_pos": 2,
+   "queries": [
+    "d6062bb9",
+    "0100672e",
+    "89941a93"
+   ],
+   "user": "89941a93"
+  },
+  {
+   "graded_pos": 0,
+   "queries": [
+    "6613b389",
+    "f4f1d8a4_abs",
+    "2698e78f_abs"
+   ],
+   "user": "6613b389"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "29f2956b",
+    "a96c20ee_abs",
+    "89941a93"
+   ],
+   "user": "a96c20ee_abs"
+  },
+  {
+   "graded_pos": 2,
+   "queries": [
+    "545bd2b5",
+    "eeda8a6d_abs",
+    "0100672e"
+   ],
+   "user": "0100672e"
+  },
+  {
+   "graded_pos": 0,
+   "queries": [
+    "gpt4_b5700ca0",
+    "7a8d0b71",
+    "65240037"
+   ],
+   "user": "gpt4_b5700ca0"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "eeda8a6d_abs",
+    "982b5123_abs",
+    "f4f1d8a4_abs"
+   ],
+   "user": "982b5123_abs"
+  },
+  {
+   "graded_pos": 2,
+   "queries": [
+    "d6062bb9",
+    "a96c20ee_abs",
+    "7a8d0b71"
+   ],
+   "user": "7a8d0b71"
+  },
+  {
+   "graded_pos": 0,
+   "queries": [
+    "2698e78f_abs",
+    "7a8d0b71",
+    "65240037"
+   ],
+   "user": "2698e78f_abs"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "a2f3aa27",
+    "545bd2b5",
+    "982b5123_abs"
+   ],
+   "user": "545bd2b5"
+  },
+  {
+   "graded_pos": 2,
+   "queries": [
+    "6613b389",
+    "gpt4_b5700ca0",
+    "d6062bb9"
+   ],
+   "user": "d6062bb9"
+  },
+  {
+   "graded_pos": 0,
+   "queries": [
+    "29f2956b",
+    "89941a93",
+    "f4f1d8a4_abs"
+   ],
+   "user": "29f2956b"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "gpt4_93159ced_abs",
+    "89941a94",
+    "a96c20ee_abs"
+   ],
+   "user": "89941a94"
+  },
+  {
+   "graded_pos": 2,
+   "queries": [
+    "0862e8bf_abs",
+    "a96c20ee_abs",
+    "eeda8a6d_abs"
+   ],
+   "user": "eeda8a6d_abs"
+  },
+  {
+   "graded_pos": 0,
+   "queries": [
+    "0862e8bf_abs",
+    "29f2956b",
+    "gpt4_b5700ca0"
+   ],
+   "user": "0862e8bf_abs"
+  },
+  {
+   "graded_pos": 1,
+   "queries": [
+    "29f2956b",
+    "a2f3aa27",
+    "f4f1d8a4_abs"
+   ],
+   "user": "a2f3aa27"
+  }
+ ],
+ "split": "dev"
+}

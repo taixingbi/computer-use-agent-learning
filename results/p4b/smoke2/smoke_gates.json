@@ -1,0 +1,438 @@
+{
+ "gates": {
+  "S1_warmup_no_write": {
+   "pass": true,
+   "warmup_cached": [
+    0,
+    29
+   ],
+   "x_before": 2048,
+   "x_after_warmups": 2048,
+   "all_warmups_no_chunk": true,
+   "n_warmups": 11,
+   "warmup_token_reuse_values": [
+    7,
+    8,
+    29
+   ],
+   "warmup_prompt_tokens_max": 30
+  },
+  "S2_reload_empty_cache": {
+   "pass": true,
+   "x_after_reload_cached": 0,
+   "first_usage_after_reload": {
+    "log_ts": 1797900717.0,
+    "used_mib": 14.0,
+    "cap_mib": 30720.0,
+    "lifetime_evicted_mib": 0.0,
+    "records": 2
+   },
+   "reload": {
+    "unload": {
+     "rc": 0,
+     "wall_s": 0.7090921401977539
+    },
+    "load": {
+     "rc": 0,
+     "wall_s": 5.990051031112671
+    },
+    "runtime": [
+     {
+      "identifier": "google/gemma-4-e4b",
+      "modelKey": "google/gemma-4-e4b",
+      "type": "llm",
+      "contextLength": 32768,
+      "parallel": 1
+     },
+     {
+      "identifier": "text-embedding-nomic-embed-text-v1.5",
+      "modelKey": "text-embedding-nomic-embed-text-v1.5",
+      "type": "embedding",
+      "contextLength": 2048,
+      "parallel": null
+     }
+    ]
+   }
+  },
+  "S3_sentinel_cold_footprint": {
+   "pass": true,
+   "sentinel_token_reuse_values": [
+    5
+   ],
+   "first_cached": 0,
+   "repeat_cached": 2048,
+   "expected_repeat": 2048,
+   "chunks": 8,
+   "footprint_mib_inferred": 112.0,
+   "all_block_and_baseline_sentinels_no_chunk": true,
+   "n_sentinels": 6,
+   "usage_line_delta_between_sentinel_and_repeat": null
+  },
+  "S4_log_matching": {
+   "pass": true,
+   "client_requests": 79,
+   "aligned": 79,
+   "token_mismatch": 0,
+   "server_restore_lines_in_window": 79
+  },
+  "S5_residency_from_observed": {
+   "pass": true,
+   "synthetic_check": true,
+   "raw_log_recompute_max_abs_diff": {
+    "L2K-N1-ISO r1": 0.0,
+    "L2K-N2-RR r1": 0.0,
+    "L2K-N2-ZIPF r1": 0.0,
+    "L2K-N2-ZIPF r2": 0.0,
+    "L2K-N2-RR r2": 0.0,
+    "L2K-N1-ISO r2": 0.0,
+    "L8K-N2-RR r1": 0.0
+   }
+  },
+  "S6_counterbalanced_order": {
+   "pass": true,
+   "primary_plan_ok": true,
+   "primary_session_est_min": [
+    21.4,
+    21.6,
+    21.4
+   ],
+   "smoke_planned": [
+    [
+     "L2K-N1-ISO",
+     1
+    ],
+    [
+     "L2K-N2-RR",
+     1
+    ],
+    [
+     "L2K-N2-ZIPF",
+     1
+    ],
+    [
+     "L2K-N2-ZIPF",
+     2
+    ],
+    [
+     "L2K-N2-RR",
+     2
+    ],
+    [
+     "L2K-N1-ISO",
+     2
+    ],
+    [
+     "L8K-N2-RR",
+     1
+    ]
+   ],
+   "smoke_executed": [
+    [
+     "L2K-N1-ISO",
+     1
+    ],
+    [
+     "L2K-N2-RR",
+     1
+    ],
+    [
+     "L2K-N2-ZIPF",
+     1
+    ],
+    [
+     "L2K-N2-ZIPF",
+     2
+    ],
+    [
+     "L2K-N2-RR",
+     2
+    ],
+    [
+     "L2K-N1-ISO",
+     2
+    ],
+    [
+     "L8K-N2-RR",
+     1
+    ]
+   ]
+  },
+  "S7_safety_checks": {
+   "pass": true,
+   "guard_unit_scenarios": {
+    "thermal_critical": true,
+    "thermal_serious_twice": true,
+    "thermal_serious_once_ok": true,
+    "swap_growth": true,
+    "errors": true,
+    "failure_rate": true,
+    "elapsed_cap": true
+   },
+   "overcap_refused": "dispatch_guard",
+   "overcap_local_tokens": 11002,
+   "guard_checks": {
+    "n_checks": 80,
+    "n_requests": 80
+   },
+   "sentinel_flags": 3,
+   "blocks_with_sentinel": 3,
+   "pressure_max": 1,
+   "swap_growth_mb": 0.0,
+   "inflight_at_dispatch_values": [
+    0
+   ]
+  },
+  "S8_runtime_restored": {
+   "pass": true,
+   "lms_ps_after_restore": [
+    {
+     "identifier": "qwen/qwen3-vl-8b",
+     "modelKey": "qwen/qwen3-vl-8b",
+     "type": "llm",
+     "contextLength": 8192,
+     "parallel": 4
+    }
+   ]
+  }
+ },
+ "all_pass": true,
+ "runtime_at_start": {
+  "lms_ps": [
+   {
+    "identifier": "google/gemma-4-e4b",
+    "modelKey": "google/gemma-4-e4b",
+    "type": "llm",
+    "contextLength": 32768,
+    "parallel": 1
+   },
+   {
+    "identifier": "text-embedding-nomic-embed-text-v1.5",
+    "modelKey": "text-embedding-nomic-embed-text-v1.5",
+    "type": "embedding",
+    "contextLength": 2048,
+    "parallel": null
+   }
+  ],
+  "lms_version": "CLI commit: f2451dc"
+ },
+ "cool_baseline": {
+  "pk": 0.5287855083020632,
+  "pks": [
+   0.5185518087819219,
+   0.5293847560859853,
+   0.5287855083020632
+  ],
+  "block_sentinel_ratios": [
+   0.9979650405112552,
+   1.0009394901663902,
+   0.9943496080584708
+  ]
+ },
+ "token_level_reuse": {
+  "n_rows": 10,
+  "values": [
+   5,
+   7,
+   8,
+   29
+  ]
+ },
+ "cells": [
+  {
+   "mode": "dev-smoke",
+   "cell": "L2K-N1-ISO",
+   "rep": 1,
+   "sentinel": "ON",
+   "L": 2048,
+   "N": 1,
+   "pattern": "ISO",
+   "n_revisits": 7,
+   "n_sessions": 1,
+   "R_obs": 1.0,
+   "R_obs_ci": null,
+   "T_obs": 1.0,
+   "T_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "class_obs": "not_contended",
+   "R_pred": 1.0,
+   "T_pred": 1.0,
+   "class_pred": "not_contended",
+   "jain": 1.0,
+   "revisit_ttft_gm": 0.2542699916603702
+  },
+  {
+   "mode": "dev-smoke",
+   "cell": "L2K-N1-ISO",
+   "rep": 2,
+   "sentinel": "ON",
+   "L": 2048,
+   "N": 1,
+   "pattern": "ISO",
+   "n_revisits": 7,
+   "n_sessions": 1,
+   "R_obs": 1.0,
+   "R_obs_ci": null,
+   "T_obs": 1.0,
+   "T_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "class_obs": "not_contended",
+   "R_pred": 1.0,
+   "T_pred": 1.0,
+   "class_pred": "not_contended",
+   "jain": 1.0,
+   "revisit_ttft_gm": 0.26044483794209056
+  },
+  {
+   "mode": "dev-smoke",
+   "cell": "L2K-N2-RR",
+   "rep": 1,
+   "sentinel": "ON",
+   "L": 2048,
+   "N": 2,
+   "pattern": "RR",
+   "n_revisits": 6,
+   "n_sessions": 2,
+   "R_obs": 1.0,
+   "R_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "T_obs": 1.0209786348538523,
+   "T_obs_ci": [
+    0.9982193175717556,
+    1.0411168257341068
+   ],
+   "class_obs": "not_contended",
+   "R_pred": 1.0,
+   "T_pred": 1.0,
+   "class_pred": "not_contended",
+   "jain": 0.9999530790049083,
+   "revisit_ttft_gm": 0.25960422896970514
+  },
+  {
+   "mode": "dev-smoke",
+   "cell": "L2K-N2-RR",
+   "rep": 2,
+   "sentinel": "ON",
+   "L": 2048,
+   "N": 2,
+   "pattern": "RR",
+   "n_revisits": 6,
+   "n_sessions": 2,
+   "R_obs": 1.0,
+   "R_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "T_obs": 0.9859691744557695,
+   "T_obs_ci": [
+    0.9525296515639474,
+    1.0089256613918527
+   ],
+   "class_obs": "not_contended",
+   "R_pred": 1.0,
+   "T_pred": 1.0,
+   "class_pred": "not_contended",
+   "jain": 0.99993128591468,
+   "revisit_ttft_gm": 0.2567905818570297
+  },
+  {
+   "mode": "dev-smoke",
+   "cell": "L2K-N2-ZIPF",
+   "rep": 1,
+   "sentinel": "ON",
+   "L": 2048,
+   "N": 2,
+   "pattern": "ZIPF",
+   "n_revisits": 6,
+   "n_sessions": 2,
+   "R_obs": 1.0,
+   "R_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "T_obs": 0.9981719993316283,
+   "T_obs_ci": [
+    0.9805930613162814,
+    1.017860343012535
+   ],
+   "class_obs": "not_contended",
+   "R_pred": 1.0,
+   "T_pred": 1.0,
+   "class_pred": "not_contended",
+   "jain": 0.999996996568055,
+   "revisit_ttft_gm": 0.25380518594566814
+  },
+  {
+   "mode": "dev-smoke",
+   "cell": "L2K-N2-ZIPF",
+   "rep": 2,
+   "sentinel": "ON",
+   "L": 2048,
+   "N": 2,
+   "pattern": "ZIPF",
+   "n_revisits": 6,
+   "n_sessions": 2,
+   "R_obs": 1.0,
+   "R_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "T_obs": 0.9890657589789974,
+   "T_obs_ci": [
+    0.958918205752005,
+    1.0119283087985307
+   ],
+   "class_obs": "not_contended",
+   "R_pred": 1.0,
+   "T_pred": 1.0,
+   "class_pred": "not_contended",
+   "jain": 0.9999720653913252,
+   "revisit_ttft_gm": 0.2575970713113558
+  },
+  {
+   "mode": "dev-smoke",
+   "cell": "L8K-N2-RR",
+   "rep": 1,
+   "sentinel": "ON",
+   "L": 8192,
+   "N": 2,
+   "pattern": "RR",
+   "n_revisits": 6,
+   "n_sessions": 2,
+   "R_obs": 1.0,
+   "R_obs_ci": [
+    1.0,
+    1.0
+   ],
+   "T_obs": null,
+   "T_obs_ci": null,
+   "class_obs": "insufficient",
+   "R_pred": 1.0,
+   "T_pred": null,
+   "class_pred": "insufficient",
+   "jain": 0.9999693557764971,
+   "revisit_ttft_gm": 0.3207122419134515
+  }
+ ],
+ "h2_agreement_dev": {
+  "n": 56,
+  "agreement": 1.0,
+  "by_L": {
+   "2048": 1.0,
+   "8192": 1.0
+  },
+  "exact_token_agreement": 1.0,
+  "exact_by_L": {
+   "2048": 1.0,
+   "8192": 1.0
+  },
+  "differ_only_by_token_reuse": 0,
+  "shortfalls_unexplained": 0,
+  "unexpected_hits": 0
+ }
+}

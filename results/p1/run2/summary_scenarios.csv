@@ -1,0 +1,21 @@
+scenario,category,op_accuracy,state_ok,state_failures,answer_accuracy,e2e_pass,n_active,n_inactive,n_llm_calls,llm_prompt_tokens,llm_completion_tokens,llm_time_s
+s01,fact_extraction,1.0,True,,1.0,True,2,0,5,1195,198,9.096157499989204
+s02,fact_extraction,1.0,True,,1.0,True,2,0,4,1012,169,7.298183375998633
+s03,new_facts,1.0,True,,1.0,True,2,0,6,1459,159,7.198853333000443
+s04,new_facts,1.0,True,,0.0,False,1,0,3,705,100,4.388721417999477
+s05,duplicate,1.0,True,,1.0,True,1,0,5,1274,149,6.76798954300466
+s06,duplicate,1.0,True,,1.0,True,1,0,4,993,114,5.326774375003879
+s07,updated_fact,1.0,True,,1.0,True,1,1,5,1292,179,8.647907418002433
+s08,updated_fact,1.0,True,,1.0,True,1,1,6,1538,221,9.926065999003185
+s09,conflicting_fact,0.5,True,,1.0,False,2,0,5,1298,174,8.376714499005175
+s10,conflicting_fact,1.0,False,missing active '2',1.0,False,1,1,5,1286,182,8.59921608401055
+s11,temporal,1.0,True,,0.0,False,1,0,3,694,86,4.460275207988161
+s12,temporal,1.0,True,,1.0,True,1,0,3,740,140,6.5432796249951934
+s13,cross_session,1.0,True,,1.0,True,1,0,5,1329,119,6.178195708002022
+s14,cross_session,1.0,True,,1.0,True,2,0,5,1355,216,10.614684917993145
+s15,explicit_deletion,1.0,True,,1.0,True,0,1,5,1286,175,8.808374374995765
+s16,explicit_deletion,1.0,True,,1.0,True,0,1,5,1293,167,8.245933374011656
+s17,missing_evidence,1.0,True,,1.0,True,1,0,3,692,93,4.747998248996737
+s18,missing_evidence,1.0,True,,1.0,True,1,0,3,689,91,4.548117124999408
+s19,irrelevant,1.0,True,,1.0,True,0,0,3,754,33,1.7982022919968585
+s20,irrelevant,1.0,True,,1.0,True,4,0,10,2989,321,15.618457623990253

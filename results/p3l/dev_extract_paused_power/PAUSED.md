@@ -1,0 +1,1 @@
+Paused by the power guard at 13:57:34 (AC -> battery). User l2-00 complete on AC; l2-01 partial. Annotation then crashed on store-state-only rows (fixed: only request rows are aligned). Replaced by a full rerun in dev_extract.

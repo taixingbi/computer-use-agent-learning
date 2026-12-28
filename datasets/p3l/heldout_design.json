@@ -1,0 +1,62 @@
+{
+ "pool": "heldout",
+ "seeds": {
+  "l2": 7201,
+  "del": 7401,
+  "temporal": 7501,
+  "l3e": 7601
+ },
+ "n_users": {
+  "l2": 16,
+  "del": 16,
+  "temporal": 16,
+  "l3e": 16
+ },
+ "l2_strategies": [
+  "rebuild",
+  "patch",
+  "append",
+  "append_cb",
+  "retrieve",
+  "none"
+ ],
+ "l2_deletion_method": "prov",
+ "l2_k_raw": 2,
+ "l2_k_mem": 12,
+ "compaction": {
+  "period": 5,
+  "stale_budget": 200
+ },
+ "del_methods": [
+  "none",
+  "hash",
+  "prov",
+  "sem_llm",
+  "entity"
+ ],
+ "tau_llm": 0.67,
+ "tau_llm_source": "datasets/p3l/del_calibration.json",
+ "max_candidates": 20,
+ "del_k_raw": 4,
+ "del_k_derived": 1,
+ "temporal_arms": [
+  "gen_only",
+  "meta",
+  "resolver"
+ ],
+ "temporal_ambiguous": true,
+ "l3e_sizes": [
+  120
+ ],
+ "l3e_policies": [
+  "stable",
+  "hybrid",
+  "retrieve"
+ ],
+ "l3e_cfg": {
+  "k": 3,
+  "max_promote": 3
+ },
+ "lme": "datasets/p3l/lme_heldout.json",
+ "note": "Held-out synthetic design (P3-L freeze). Pools: synth_lifecycle POOLS['heldout'] + HELDOUT_VOCAB + held-out phrasings. Seeds never used before."
+}
