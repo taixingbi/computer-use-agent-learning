@@ -1,0 +1,51 @@
+# Protocol
+
+## 1. Question
+Re-running the root step and its dependents is published prior art (`LITERATURE_AUDIT.md`: REVISE, Agent-Kernel, EDGAR; RETRO in 2010). With the fault location supplied, it matches a restart at lower cost. That is a replication target here, not a claim. The open part is the diagnosis:
+
+- **Q1.** How does each recovery scope degrade when the diagnosed root is wrong?
+- **Q2.** What do practical detectors and localizers achieve on *natural* failures, compared with injected ones?
+- **Q3.** End to end, does selective recovery with a real diagnosis beat (a) a guarded full restart and (b) checking each handoff at once and retrying?
+
+## 2. Setup
+- **Tasks.** 12 workflow templates over simulated mail, calendar, contacts, files, ledger, shop, travel, to-do, board and chat. 4 are development templates, 8 are held-out templates. Seeds create new worlds.
+- **Agents.** One role agent per step, with its own tools and a typed handoff. Fixed decomposition, sequential execution. Model `qwen/qwen3-vl-8b` in LM Studio, native tool calls, temperature 0; every re-execution uses temperature 0.7.
+- **Gold.** Each step has an executable specification of the right outcome *for the inputs it received*. The first step that breaks its own specification is the root cause. The gold is used only for scoring and oracle arms.
+- **Success.** The final application state equals the gold state exactly, with nothing missing, extra or duplicated. Text messages are matched on recipient and required values.
+- **Irreversible effects** (mail, orders, chat) are never undone. Identical re-sends are deduplicated in every arm, restart included. A wrong message already sent counts as `residue`.
+
+## 3. Failures
+- **Natural:** whatever the model gets wrong with nothing injected.
+- **Injected,** once per run, only where the clean run is correct: `wrong_value` (another value the agent saw), `handoff_missing`, `handoff_wrong`, `stale_state` (acknowledged write lost), `tool_wrong_read`, `tool_silent_noop`, `incomplete` (last action skipped). Injected faults are transient: they do not recur on re-execution.
+
+Natural and injected results are never pooled.
+
+## 4. Detectors
+`none`; `final` (LLM on the final state); `det` (schema, write contract, read-back, repeated read, grounding); `sem` (LLM on each handoff); `both` (`det` or `sem`); `trace` (LLM on the whole trace, names a step). The diagnosis is the first flagged step.
+
+## 5. Recovery
+| Arm | Re-executes |
+|---|---|
+| `full` | everything |
+| `local` | the blamed step |
+| `suffix` | the blamed step and all later steps (checkpoint) |
+| `declared` | the blamed step and its handoff descendants |
+| `provenance` | the same, plus observed reads of written records |
+| `verified` | the blamed step, then only steps whose inputs or repeated reads changed (memoized replay, early cutoff) |
+| `probe` | as `verified`, but an unchanged outcome refutes the diagnosis and the next suspect is tried |
+| online `det` / `both` | checks each step at once and retries it once, before anything downstream runs |
+| oracle | `verified` from the true root, with the root's output replaced by the gold |
+
+Every arm except `full` and online runs from **every** possible blamed step.
+
+Costs are model calls, tokens and model seconds measured when a reply was first generated. Identical requests share one reply across arms (common random numbers), and each arm is charged for it.
+
+## 6. Analysis
+- Natural failures are the primary evidence for Q2 and Q3; injected faults are primary for Q1.
+- Rates carry denominators and Wilson 95% intervals. Paired comparisons use exact McNemar tests. Seeds of one template are not independent, so per-template results are reported too.
+- **Unnecessary steps** are re-executed steps whose outcome already matched the gold.
+
+## 7. Decision rule (fixed before held-out runs)
+- **GO:** on natural held-out failures, a selective arm with a *real* diagnosis has success no lower than `full`, costs at least 20% fewer tokens including detection, **and** is not matched by an online check-and-retry arm on both.
+- **CONDITIONAL GO:** that fails, but Q1 shows a large interaction between scope and diagnosis error (a success gap of at least 20 points between two standard scopes) that also appears with real diagnoses.
+- **NO-GO:** neither.

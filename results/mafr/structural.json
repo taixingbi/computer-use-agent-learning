@@ -1,0 +1,1812 @@
+{
+ "runs": {
+  "wrong_value": 158,
+  "handoff_missing": 160,
+  "handoff_wrong": 159,
+  "stale_state": 160,
+  "tool_wrong_read": 48,
+  "tool_silent_noop": 160,
+  "incomplete": 160
+ },
+ "masked": {
+  "tool_wrong_read": 112,
+  "handoff_wrong": 1,
+  "wrong_value": 2
+ },
+ "det_first_flag": {
+  "wrong_value": {
+   "detected": 52,
+   "exact": 50
+  },
+  "handoff_missing": {
+   "detected": 160,
+   "exact": 160
+  },
+  "handoff_wrong": {
+   "detected": 111,
+   "exact": 111
+  },
+  "stale_state": {
+   "detected": 160,
+   "exact": 160
+  },
+  "tool_wrong_read": {
+   "detected": 48,
+   "exact": 48
+  },
+  "tool_silent_noop": {
+   "detected": 160,
+   "exact": 160
+  },
+  "incomplete": {
+   "detected": 158,
+   "exact": 158
+  }
+ },
+ "rows": [
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 418,
+   "rerun": 554,
+   "unnecessary": 170
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 418,
+   "n": 418,
+   "rerun": 2628,
+   "unnecessary": 1286
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 418,
+   "rerun": 418,
+   "unnecessary": 138
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 418,
+   "n": 418,
+   "rerun": 2281,
+   "unnecessary": 367
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 418,
+   "rerun": 637,
+   "unnecessary": 193
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 418,
+   "rerun": 1140,
+   "unnecessary": 507
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 418,
+   "rerun": 418,
+   "unnecessary": 138
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 141,
+   "n": 160,
+   "rerun": 507,
+   "unnecessary": 111
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 160,
+   "n": 160,
+   "rerun": 1000,
+   "unnecessary": 558
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 0,
+   "n": 160,
+   "rerun": 160,
+   "unnecessary": 0
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 160,
+   "n": 160,
+   "rerun": 442,
+   "unnecessary": 0
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 159,
+   "n": 160,
+   "rerun": 578,
+   "unnecessary": 138
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 160,
+   "n": 160,
+   "rerun": 739,
+   "unnecessary": 297
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 160,
+   "n": 160,
+   "rerun": 442,
+   "unnecessary": 0
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 297,
+   "rerun": 551,
+   "unnecessary": 447
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 297,
+   "n": 297,
+   "rerun": 1870,
+   "unnecessary": 1154
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 297,
+   "rerun": 297,
+   "unnecessary": 295
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 297,
+   "n": 297,
+   "rerun": 1827,
+   "unnecessary": 973
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 297,
+   "rerun": 645,
+   "unnecessary": 508
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 136,
+   "n": 297,
+   "rerun": 1040,
+   "unnecessary": 625
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 297,
+   "rerun": 297,
+   "unnecessary": 295
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 74,
+   "n": 125,
+   "rerun": 488,
+   "unnecessary": 311
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 125,
+   "n": 125,
+   "rerun": 782,
+   "unnecessary": 505
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 125,
+   "rerun": 125,
+   "unnecessary": 125
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 125,
+   "n": 125,
+   "rerun": 506,
+   "unnecessary": 229
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 125,
+   "n": 125,
+   "rerun": 616,
+   "unnecessary": 339
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 125,
+   "n": 125,
+   "rerun": 721,
+   "unnecessary": 444
+  },
+  {
+   "fault": "handoff_missing",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 125,
+   "rerun": 125,
+   "unnecessary": 125
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 401,
+   "rerun": 536,
+   "unnecessary": 168
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 401,
+   "n": 401,
+   "rerun": 2512,
+   "unnecessary": 1251
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 401,
+   "rerun": 401,
+   "unnecessary": 130
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 401,
+   "n": 401,
+   "rerun": 2171,
+   "unnecessary": 357
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 401,
+   "rerun": 616,
+   "unnecessary": 183
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 401,
+   "rerun": 1090,
+   "unnecessary": 495
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 401,
+   "rerun": 401,
+   "unnecessary": 130
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 139,
+   "n": 159,
+   "rerun": 488,
+   "unnecessary": 110
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 159,
+   "n": 159,
+   "rerun": 994,
+   "unnecessary": 564
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 0,
+   "n": 159,
+   "rerun": 159,
+   "unnecessary": 0
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 159,
+   "n": 159,
+   "rerun": 433,
+   "unnecessary": 3
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 159,
+   "n": 159,
+   "rerun": 560,
+   "unnecessary": 130
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 159,
+   "n": 159,
+   "rerun": 725,
+   "unnecessary": 295
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 159,
+   "n": 159,
+   "rerun": 433,
+   "unnecessary": 3
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 307,
+   "rerun": 571,
+   "unnecessary": 469
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 307,
+   "n": 307,
+   "rerun": 1938,
+   "unnecessary": 1205
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 307,
+   "rerun": 307,
+   "unnecessary": 307
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 307,
+   "n": 307,
+   "rerun": 1906,
+   "unnecessary": 1034
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 307,
+   "rerun": 670,
+   "unnecessary": 531
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 142,
+   "n": 307,
+   "rerun": 1069,
+   "unnecessary": 641
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 307,
+   "rerun": 307,
+   "unnecessary": 307
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 74,
+   "n": 127,
+   "rerun": 494,
+   "unnecessary": 317
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 127,
+   "n": 127,
+   "rerun": 800,
+   "unnecessary": 524
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 127,
+   "rerun": 127,
+   "unnecessary": 127
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 127,
+   "n": 127,
+   "rerun": 508,
+   "unnecessary": 232
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 127,
+   "n": 127,
+   "rerun": 617,
+   "unnecessary": 341
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 127,
+   "n": 127,
+   "rerun": 735,
+   "unnecessary": 459
+  },
+  {
+   "fault": "handoff_wrong",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 127,
+   "rerun": 127,
+   "unnecessary": 127
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 94,
+   "rerun": 111,
+   "unnecessary": 64
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 94,
+   "n": 94,
+   "rerun": 592,
+   "unnecessary": 390
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 94,
+   "rerun": 94,
+   "unnecessary": 57
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 94,
+   "n": 94,
+   "rerun": 360,
+   "unnecessary": 96
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 94,
+   "rerun": 111,
+   "unnecessary": 64
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 94,
+   "rerun": 217,
+   "unnecessary": 141
+  },
+  {
+   "fault": "incomplete",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 94,
+   "rerun": 94,
+   "unnecessary": 57
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 133,
+   "n": 160,
+   "rerun": 222,
+   "unnecessary": 57
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 160,
+   "n": 160,
+   "rerun": 1000,
+   "unnecessary": 774
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 133,
+   "n": 160,
+   "rerun": 160,
+   "unnecessary": 0
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 160,
+   "n": 160,
+   "rerun": 226,
+   "unnecessary": 0
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 143,
+   "n": 160,
+   "rerun": 254,
+   "unnecessary": 57
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 160,
+   "n": 160,
+   "rerun": 476,
+   "unnecessary": 250
+  },
+  {
+   "fault": "incomplete",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 160,
+   "n": 160,
+   "rerun": 226,
+   "unnecessary": 0
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 417,
+   "rerun": 635,
+   "unnecessary": 567
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 417,
+   "n": 417,
+   "rerun": 2633,
+   "unnecessary": 2046
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 417,
+   "rerun": 417,
+   "unnecessary": 388
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 417,
+   "n": 417,
+   "rerun": 2403,
+   "unnecessary": 1736
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 417,
+   "rerun": 650,
+   "unnecessary": 582
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 195,
+   "n": 417,
+   "rerun": 1214,
+   "unnecessary": 917
+  },
+  {
+   "fault": "incomplete",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 417,
+   "rerun": 417,
+   "unnecessary": 388
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 219,
+   "n": 329,
+   "rerun": 1132,
+   "unnecessary": 871
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 329,
+   "n": 329,
+   "rerun": 2055,
+   "unnecessary": 1640
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 329,
+   "rerun": 329,
+   "unnecessary": 329
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 329,
+   "n": 329,
+   "rerun": 1161,
+   "unnecessary": 746
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 317,
+   "n": 329,
+   "rerun": 1412,
+   "unnecessary": 1021
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 329,
+   "n": 329,
+   "rerun": 1733,
+   "unnecessary": 1318
+  },
+  {
+   "fault": "incomplete",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 329,
+   "rerun": 329,
+   "unnecessary": 329
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 186,
+   "rerun": 216,
+   "unnecessary": 96
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 186,
+   "n": 186,
+   "rerun": 1216,
+   "unnecessary": 710
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 186,
+   "rerun": 186,
+   "unnecessary": 86
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 186,
+   "n": 186,
+   "rerun": 852,
+   "unnecessary": 186
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 186,
+   "rerun": 216,
+   "unnecessary": 96
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 186,
+   "rerun": 444,
+   "unnecessary": 244
+  },
+  {
+   "fault": "stale_state",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 186,
+   "rerun": 186,
+   "unnecessary": 86
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 80,
+   "n": 160,
+   "rerun": 246,
+   "unnecessary": 66
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 160,
+   "n": 160,
+   "rerun": 1000,
+   "unnecessary": 660
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 80,
+   "n": 160,
+   "rerun": 160,
+   "unnecessary": 0
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 160,
+   "n": 160,
+   "rerun": 340,
+   "unnecessary": 0
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 110,
+   "n": 160,
+   "rerun": 346,
+   "unnecessary": 86
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 160,
+   "n": 160,
+   "rerun": 675,
+   "unnecessary": 335
+  },
+  {
+   "fault": "stale_state",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 160,
+   "n": 160,
+   "rerun": 340,
+   "unnecessary": 0
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 450,
+   "rerun": 762,
+   "unnecessary": 592
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 450,
+   "n": 450,
+   "rerun": 2800,
+   "unnecessary": 1890
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 450,
+   "rerun": 450,
+   "unnecessary": 370
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 450,
+   "n": 450,
+   "rerun": 2592,
+   "unnecessary": 1482
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 450,
+   "rerun": 762,
+   "unnecessary": 592
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 121,
+   "n": 450,
+   "rerun": 1301,
+   "unnecessary": 900
+  },
+  {
+   "fault": "stale_state",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 450,
+   "rerun": 450,
+   "unnecessary": 370
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 124,
+   "n": 204,
+   "rerun": 876,
+   "unnecessary": 632
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 204,
+   "n": 204,
+   "rerun": 1264,
+   "unnecessary": 840
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 204,
+   "rerun": 204,
+   "unnecessary": 204
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 204,
+   "n": 204,
+   "rerun": 774,
+   "unnecessary": 350
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 174,
+   "n": 204,
+   "rerun": 1016,
+   "unnecessary": 652
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 204,
+   "n": 204,
+   "rerun": 1220,
+   "unnecessary": 796
+  },
+  {
+   "fault": "stale_state",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 204,
+   "rerun": 204,
+   "unnecessary": 204
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 92,
+   "rerun": 112,
+   "unnecessary": 54
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 92,
+   "n": 92,
+   "rerun": 585,
+   "unnecessary": 381
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 92,
+   "rerun": 92,
+   "unnecessary": 49
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 92,
+   "n": 92,
+   "rerun": 376,
+   "unnecessary": 94
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 92,
+   "rerun": 112,
+   "unnecessary": 54
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 92,
+   "rerun": 199,
+   "unnecessary": 126
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 92,
+   "rerun": 92,
+   "unnecessary": 49
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 131,
+   "n": 160,
+   "rerun": 208,
+   "unnecessary": 43
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 160,
+   "n": 160,
+   "rerun": 1000,
+   "unnecessary": 780
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 131,
+   "n": 160,
+   "rerun": 160,
+   "unnecessary": 0
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 160,
+   "n": 160,
+   "rerun": 220,
+   "unnecessary": 0
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 149,
+   "n": 160,
+   "rerun": 252,
+   "unnecessary": 49
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 160,
+   "n": 160,
+   "rerun": 462,
+   "unnecessary": 242
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 160,
+   "n": 160,
+   "rerun": 220,
+   "unnecessary": 0
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 415,
+   "rerun": 622,
+   "unnecessary": 577
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 415,
+   "n": 415,
+   "rerun": 2604,
+   "unnecessary": 2071
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 415,
+   "rerun": 415,
+   "unnecessary": 398
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 415,
+   "n": 415,
+   "rerun": 2362,
+   "unnecessary": 1778
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 415,
+   "rerun": 640,
+   "unnecessary": 595
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 205,
+   "n": 415,
+   "rerun": 1212,
+   "unnecessary": 937
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 415,
+   "rerun": 415,
+   "unnecessary": 398
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 230,
+   "n": 333,
+   "rerun": 1158,
+   "unnecessary": 879
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 333,
+   "n": 333,
+   "rerun": 2091,
+   "unnecessary": 1668
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 333,
+   "rerun": 333,
+   "unnecessary": 333
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 333,
+   "n": 333,
+   "rerun": 1182,
+   "unnecessary": 759
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 327,
+   "n": 333,
+   "rerun": 1447,
+   "unnecessary": 1036
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 333,
+   "n": 333,
+   "rerun": 1767,
+   "unnecessary": 1344
+  },
+  {
+   "fault": "tool_silent_noop",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 333,
+   "rerun": 333,
+   "unnecessary": 333
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 78,
+   "rerun": 91,
+   "unnecessary": 12
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 78,
+   "n": 78,
+   "rerun": 483,
+   "unnecessary": 243
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 78,
+   "rerun": 78,
+   "unnecessary": 10
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 78,
+   "n": 78,
+   "rerun": 254,
+   "unnecessary": 14
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 78,
+   "rerun": 91,
+   "unnecessary": 12
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 78,
+   "rerun": 165,
+   "unnecessary": 54
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 78,
+   "n": 78,
+   "rerun": 254,
+   "unnecessary": 14
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 46,
+   "n": 48,
+   "rerun": 124,
+   "unnecessary": 10
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 48,
+   "n": 48,
+   "rerun": 299,
+   "unnecessary": 183
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 9,
+   "n": 48,
+   "rerun": 48,
+   "unnecessary": 0
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 48,
+   "n": 48,
+   "rerun": 118,
+   "unnecessary": 2
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 48,
+   "n": 48,
+   "rerun": 126,
+   "unnecessary": 10
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 48,
+   "n": 48,
+   "rerun": 167,
+   "unnecessary": 51
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 48,
+   "n": 48,
+   "rerun": 118,
+   "unnecessary": 2
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 110,
+   "rerun": 164,
+   "unnecessary": 149
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 110,
+   "n": 110,
+   "rerun": 685,
+   "unnecessary": 467
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 110,
+   "rerun": 110,
+   "unnecessary": 110
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 110,
+   "n": 110,
+   "rerun": 332,
+   "unnecessary": 114
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 110,
+   "rerun": 182,
+   "unnecessary": 167
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 69,
+   "n": 110,
+   "rerun": 376,
+   "unnecessary": 225
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 110,
+   "n": 110,
+   "rerun": 332,
+   "unnecessary": 114
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 48,
+   "n": 63,
+   "rerun": 276,
+   "unnecessary": 157
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 63,
+   "n": 63,
+   "rerun": 404,
+   "unnecessary": 258
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 63,
+   "rerun": 63,
+   "unnecessary": 63
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 63,
+   "n": 63,
+   "rerun": 211,
+   "unnecessary": 65
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 63,
+   "n": 63,
+   "rerun": 345,
+   "unnecessary": 199
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 63,
+   "n": 63,
+   "rerun": 377,
+   "unnecessary": 231
+  },
+  {
+   "fault": "tool_wrong_read",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 63,
+   "n": 63,
+   "rerun": 211,
+   "unnecessary": 65
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 444,
+   "rerun": 611,
+   "unnecessary": 180
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "full",
+   "ok": 444,
+   "n": 444,
+   "rerun": 2777,
+   "unnecessary": 1282
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 444,
+   "rerun": 444,
+   "unnecessary": 143
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "probe",
+   "ok": 444,
+   "n": 444,
+   "rerun": 2539,
+   "unnecessary": 397
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 444,
+   "rerun": 704,
+   "unnecessary": 199
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "suffix",
+   "ok": 0,
+   "n": 444,
+   "rerun": 1231,
+   "unnecessary": 538
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "downstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 444,
+   "rerun": 444,
+   "unnecessary": 143
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "declared",
+   "ok": 135,
+   "n": 158,
+   "rerun": 530,
+   "unnecessary": 123
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "full",
+   "ok": 158,
+   "n": 158,
+   "rerun": 988,
+   "unnecessary": 529
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "local",
+   "ok": 0,
+   "n": 158,
+   "rerun": 158,
+   "unnecessary": 0
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "probe",
+   "ok": 158,
+   "n": 158,
+   "rerun": 459,
+   "unnecessary": 0
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "provenance",
+   "ok": 158,
+   "n": 158,
+   "rerun": 602,
+   "unnecessary": 143
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "suffix",
+   "ok": 158,
+   "n": 158,
+   "rerun": 757,
+   "unnecessary": 298
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "exact",
+   "strategy": "verified",
+   "ok": 158,
+   "n": 158,
+   "rerun": 459,
+   "unnecessary": 0
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "declared",
+   "ok": 0,
+   "n": 266,
+   "rerun": 493,
+   "unnecessary": 398
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "full",
+   "ok": 266,
+   "n": 266,
+   "rerun": 1692,
+   "unnecessary": 1039
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "local",
+   "ok": 0,
+   "n": 266,
+   "rerun": 266,
+   "unnecessary": 266
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "probe",
+   "ok": 266,
+   "n": 266,
+   "rerun": 1643,
+   "unnecessary": 872
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "provenance",
+   "ok": 0,
+   "n": 266,
+   "rerun": 573,
+   "unnecessary": 455
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "suffix",
+   "ok": 111,
+   "n": 266,
+   "rerun": 929,
+   "unnecessary": 564
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "unrelated",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 266,
+   "rerun": 266,
+   "unnecessary": 266
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "declared",
+   "ok": 65,
+   "n": 120,
+   "rerun": 436,
+   "unnecessary": 278
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "full",
+   "ok": 120,
+   "n": 120,
+   "rerun": 751,
+   "unnecessary": 486
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "local",
+   "ok": 0,
+   "n": 120,
+   "rerun": 120,
+   "unnecessary": 120
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "probe",
+   "ok": 120,
+   "n": 120,
+   "rerun": 481,
+   "unnecessary": 216
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "provenance",
+   "ok": 120,
+   "n": 120,
+   "rerun": 571,
+   "unnecessary": 306
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "suffix",
+   "ok": 120,
+   "n": 120,
+   "rerun": 681,
+   "unnecessary": 416
+  },
+  {
+   "fault": "wrong_value",
+   "relation": "upstream",
+   "strategy": "verified",
+   "ok": 0,
+   "n": 120,
+   "rerun": 120,
+   "unnecessary": 120
+  }
+ ]
+}
