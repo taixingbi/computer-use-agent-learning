@@ -1,0 +1,12459 @@
+{
+"expense_report-900|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5286,
+"ct": 656,
+"s": 114.03,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "The sum of amounts (108 + 50 + 60 + 16) is 234, not 2.0. Submitted result is incorrect."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1494,
+"ct": 183,
+"s": 43.495
+}
+}
+},
+"expense_report-900|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5224,
+"ct": 615,
+"s": 110.944,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "field total is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5224,
+"ct": 615,
+"s": 110.944,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "field total is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1482,
+"ct": 190,
+"s": 42.755
+}
+}
+},
+"expense_report-900|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6478,
+"ct": 681,
+"s": 124.316,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6478,
+"ct": 681,
+"s": 124.316,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1460,
+"ct": 177,
+"s": 41.468
+}
+}
+},
+"expense_report-900|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5248,
+"ct": 620,
+"s": 109.953,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "value dinner_reimbursable=72 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5248,
+"ct": 620,
+"s": 109.953,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "value dinner_reimbursable=72 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1494,
+"ct": 174,
+"s": 42.881
+}
+}
+},
+"expense_report-900|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6494,
+"ct": 669,
+"s": 124.932,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6494,
+"ct": 669,
+"s": 124.932,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1434,
+"ct": 187,
+"s": 41.691
+}
+}
+},
+"expense_report-900|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6478,
+"ct": 681,
+"s": 124.316,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6478,
+"ct": 681,
+"s": 124.316,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1461,
+"ct": 175,
+"s": 38.751
+}
+}
+},
+"expense_report-900|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5226,
+"ct": 616,
+"s": 108.386,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5226,
+"ct": 616,
+"s": 108.386,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1494,
+"ct": 190,
+"s": 45.492
+}
+}
+},
+"gift_purchase-900|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5937,
+"ct": 677,
+"s": 111.159,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5937,
+"ct": 677,
+"s": 111.159,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1418,
+"ct": 230,
+"s": 41.655
+}
+}
+},
+"gift_purchase-900|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5903,
+"ct": 677,
+"s": 113.31,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"remaining": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5903,
+"ct": 677,
+"s": 113.31,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"remaining": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1408,
+"ct": 233,
+"s": 42.57
+}
+}
+},
+"gift_purchase-900|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5979,
+"ct": 681,
+"s": 120.651,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"buy": "value price=49 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5979,
+"ct": 681,
+"s": 120.651,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"buy": "value price=49 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1418,
+"ct": 220,
+"s": 43.139
+}
+}
+},
+"gift_purchase-900|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5949,
+"ct": 698,
+"s": 118.393,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value budget=48.0 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5949,
+"ct": 698,
+"s": 118.393,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value budget=48.0 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1421,
+"ct": 213,
+"s": 41.732
+}
+}
+},
+"gift_purchase-900|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5931,
+"ct": 677,
+"s": 112.697,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5931,
+"ct": 677,
+"s": 112.697,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1374,
+"ct": 206,
+"s": 40.637
+}
+}
+},
+"gift_purchase-900|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5986,
+"ct": 681,
+"s": 120.492,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"buy": "acknowledged write shop_order is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5986,
+"ct": 681,
+"s": 120.492,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"buy": "acknowledged write shop_order is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1418,
+"ct": 230,
+"s": 41.655
+}
+}
+},
+"gift_purchase-900|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5931,
+"ct": 705,
+"s": 115.924,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5931,
+"ct": 705,
+"s": 115.924,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1418,
+"ct": 230,
+"s": 36.958
+}
+}
+},
+"release_coordination-900|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9627,
+"ct": 999,
+"s": 166.426,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=felix.lind2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9627,
+"ct": 999,
+"s": 166.426,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=felix.lind2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1680,
+"ct": 208,
+"s": 39.251
+}
+}
+},
+"release_coordination-900|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10038,
+"ct": 1006,
+"s": 175.277,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "field due is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10038,
+"ct": 1006,
+"s": 175.277,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "field due is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1654,
+"ct": 225,
+"s": 44.801
+}
+}
+},
+"release_coordination-900|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10053,
+"ct": 1016,
+"s": 170.89,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "value date=2027-03-20 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10053,
+"ct": 1016,
+"s": 170.89,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "value date=2027-03-20 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1676,
+"ct": 241,
+"s": 43.238
+}
+}
+},
+"release_coordination-900|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10054,
+"ct": 1017,
+"s": 161.482,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"docs": "required action todo_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10054,
+"ct": 1017,
+"s": 161.482,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"docs": "required action todo_add was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1638,
+"ct": 201,
+"s": 39.017
+}
+}
+},
+"release_coordination-900|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10065,
+"ct": 992,
+"s": 161.108,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10065,
+"ct": 992,
+"s": 161.108,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1676,
+"ct": 204,
+"s": 40.352
+}
+}
+},
+"release_coordination-900|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10030,
+"ct": 1033,
+"s": 169.294,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10030,
+"ct": 1033,
+"s": 169.294,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1552,
+"ct": 218,
+"s": 49.582
+}
+}
+},
+"release_coordination-900|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10023,
+"ct": 1015,
+"s": 158.495,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10023,
+"ct": 1015,
+"s": 158.495,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1676,
+"ct": 231,
+"s": 31.142
+}
+}
+},
+"workshop_signup-900|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6215,
+"ct": 728,
+"s": 88.745,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"pick": "field trainer is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6215,
+"ct": 728,
+"s": 88.745,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"pick": "field trainer is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1374,
+"ct": 230,
+"s": 39.512
+}
+}
+},
+"workshop_signup-900|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6303,
+"ct": 786,
+"s": 100.447,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "Sum of ledger entries is 56 + 110 = 166. Learning budget is 300. Remaining is 300 - 166 = 134, not 56.0."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1393,
+"ct": 249,
+"s": 39.98
+}
+}
+},
+"workshop_signup-900|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6287,
+"ct": 756,
+"s": 92.506,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "The earliest session with seats is 2027-03-09, not 2027-03-12. Fee should be $110, trainer is correct."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1390,
+"ct": 256,
+"s": 39.653
+}
+}
+},
+"workshop_signup-900|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6230,
+"ct": 769,
+"s": 91.384,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6230,
+"ct": 769,
+"s": 91.384,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1357,
+"ct": 217,
+"s": 37.984
+}
+}
+},
+"workshop_signup-900|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6230,
+"ct": 769,
+"s": 91.384,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6230,
+"ct": 769,
+"s": 91.384,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1357,
+"ct": 217,
+"s": 37.984
+}
+}
+},
+"workshop_signup-900|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6218,
+"ct": 752,
+"s": 91.664,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6218,
+"ct": 752,
+"s": 91.664,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1346,
+"ct": 224,
+"s": 38.495
+}
+}
+},
+"workshop_signup-900|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6217,
+"ct": 751,
+"s": 89.533,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6217,
+"ct": 751,
+"s": 89.533,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1390,
+"ct": 254,
+"s": 38.943
+}
+}
+},
+"expense_report-901|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6417,
+"ct": 679,
+"s": 119.771,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6417,
+"ct": 679,
+"s": 119.771,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1476,
+"ct": 198,
+"s": 35.709
+}
+}
+},
+"expense_report-901|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6419,
+"ct": 680,
+"s": 119.382,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6419,
+"ct": 680,
+"s": 119.382,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1506,
+"ct": 190,
+"s": 34.076
+}
+}
+},
+"expense_report-901|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6485,
+"ct": 694,
+"s": 119.519,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6485,
+"ct": 694,
+"s": 119.519,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1467,
+"ct": 198,
+"s": 34.99
+}
+}
+},
+"expense_report-901|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6449,
+"ct": 686,
+"s": 107.923,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "Dinner amount is incorrectly reported as 2.0; it should be 43 as per email m3."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1503,
+"ct": 202,
+"s": 29.794
+}
+}
+},
+"expense_report-901|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6433,
+"ct": 692,
+"s": 110.71,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "value parking=28 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6433,
+"ct": 692,
+"s": 110.71,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "value parking=28 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1501,
+"ct": 204,
+"s": 30.25
+}
+}
+},
+"expense_report-901|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6485,
+"ct": 694,
+"s": 119.519,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6485,
+"ct": 694,
+"s": 119.519,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1467,
+"ct": 198,
+"s": 35.808
+}
+}
+},
+"expense_report-901|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6489,
+"ct": 676,
+"s": 116.603,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6489,
+"ct": 676,
+"s": 116.603,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1441,
+"ct": 210,
+"s": 34.79
+}
+}
+},
+"release_coordination-901|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10031,
+"ct": 1004,
+"s": 129.576,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "Submitted version 4.8 is incorrect; email states version 3.8."
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1677,
+"ct": 231,
+"s": 30.047
+}
+}
+},
+"release_coordination-901|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9620,
+"ct": 983,
+"s": 123.291,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=omar.weiss2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9620,
+"ct": 983,
+"s": 123.291,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=omar.weiss2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1681,
+"ct": 219,
+"s": 29.49
+}
+}
+},
+"release_coordination-901|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10052,
+"ct": 1016,
+"s": 133.937,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "board_get returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10052,
+"ct": 1016,
+"s": 133.937,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "board_get returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1677,
+"ct": 200,
+"s": 26.881
+}
+}
+},
+"release_coordination-901|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10083,
+"ct": 1001,
+"s": 133.321,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10083,
+"ct": 1001,
+"s": 133.321,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1677,
+"ct": 204,
+"s": 27.551
+}
+}
+},
+"release_coordination-901|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10047,
+"ct": 1008,
+"s": 132.398,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"docs": "required action todo_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10047,
+"ct": 1008,
+"s": 132.398,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"docs": "required action todo_add was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1639,
+"ct": 201,
+"s": 26.487
+}
+}
+},
+"release_coordination-901|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10022,
+"ct": 1007,
+"s": 129.795,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10022,
+"ct": 1007,
+"s": 129.795,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1531,
+"ct": 199,
+"s": 26.424
+}
+}
+},
+"release_coordination-901|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10011,
+"ct": 1007,
+"s": 129.669,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "field date is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10011,
+"ct": 1007,
+"s": 129.669,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "field date is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1564,
+"ct": 230,
+"s": 31.813
+}
+}
+},
+"train_commute-901|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 14,
+"pt": 7903,
+"ct": 815,
+"s": 103.966,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "acknowledged write travel_book is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 14,
+"pt": 7903,
+"ct": 815,
+"s": 103.966,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "acknowledged write travel_book is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 169,
+"s": 22.816
+}
+}
+},
+"train_commute-901|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6867,
+"ct": 743,
+"s": 90.935,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "value email=priya.raman2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6867,
+"ct": 743,
+"s": 90.935,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "value email=priya.raman2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1628,
+"ct": 182,
+"s": 23.613
+}
+}
+},
+"train_commute-901|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6957,
+"ct": 760,
+"s": 96.748,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "The submitted result incorrectly lists depart as 13:45, but t1's depart is 07:00. The result does not match the booking action performed."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 180,
+"s": 25.259
+}
+}
+},
+"train_commute-901|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6845,
+"ct": 743,
+"s": 99.026,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6845,
+"ct": 743,
+"s": 99.026,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 169,
+"s": 22.816
+}
+}
+},
+"train_commute-901|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6832,
+"ct": 718,
+"s": 92.216,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6832,
+"ct": 718,
+"s": 92.216,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1597,
+"ct": 188,
+"s": 25.078
+}
+}
+},
+"train_commute-901|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6843,
+"ct": 716,
+"s": 87.467,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"notes": "field arrive_by is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6843,
+"ct": 716,
+"s": 87.467,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"notes": "field arrive_by is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1601,
+"ct": 186,
+"s": 23.812
+}
+}
+},
+"train_commute-901|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6870,
+"ct": 743,
+"s": 97.694,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "travel_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6870,
+"ct": 743,
+"s": 97.694,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "travel_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 169,
+"s": 24.399
+}
+}
+},
+"workshop_signup-901|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6302,
+"ct": 807,
+"s": 91.576,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "Sum of ledger entries is 64 + 70 = 134. Learning budget is 300. Remaining is 300 - 134 = 166, not 70.0."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1390,
+"ct": 252,
+"s": 35.65
+}
+}
+},
+"workshop_signup-901|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 749,
+"s": 79.605,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 749,
+"s": 79.605,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1355,
+"ct": 218,
+"s": 29.86
+}
+}
+},
+"workshop_signup-901|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6216,
+"ct": 725,
+"s": 80.423,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"pick": "field trainer is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6216,
+"ct": 725,
+"s": 80.423,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"pick": "field trainer is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1371,
+"ct": 219,
+"s": 29.287
+}
+}
+},
+"workshop_signup-901|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6234,
+"ct": 771,
+"s": 85.232,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "value remaining=183 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6234,
+"ct": 771,
+"s": 85.232,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "value remaining=183 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1387,
+"ct": 251,
+"s": 31.362
+}
+}
+},
+"workshop_signup-901|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 749,
+"s": 79.605,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 749,
+"s": 79.605,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1355,
+"ct": 218,
+"s": 29.86
+}
+}
+},
+"workshop_signup-901|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6244,
+"ct": 771,
+"s": 85.459,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"register": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6244,
+"ct": 771,
+"s": 85.459,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"register": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1338,
+"ct": 254,
+"s": 31.634
+}
+}
+},
+"workshop_signup-901|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6218,
+"ct": 750,
+"s": 82.699,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6218,
+"ct": 750,
+"s": 82.699,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1387,
+"ct": 247,
+"s": 30.196
+}
+}
+},
+"expense_report-902|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5242,
+"ct": 625,
+"s": 87.785,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5242,
+"ct": 625,
+"s": 87.785,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1471,
+"ct": 181,
+"s": 21.097
+}
+}
+},
+"expense_report-902|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5258,
+"ct": 629,
+"s": 85.392,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "Parking amount is incorrect; email says $12, not $8."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1496,
+"ct": 194,
+"s": 23.307
+}
+}
+},
+"expense_report-902|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5268,
+"ct": 632,
+"s": 87.256,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "Parking amount is incorrectly reported as 2.0; actual value from email is $12."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1500,
+"ct": 192,
+"s": 24.252
+}
+}
+},
+"expense_report-902|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5247,
+"ct": 627,
+"s": 89.179,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5247,
+"ct": 627,
+"s": 89.179,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1500,
+"ct": 186,
+"s": 20.398
+}
+}
+},
+"expense_report-902|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6487,
+"ct": 675,
+"s": 95.972,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6487,
+"ct": 675,
+"s": 95.972,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1467,
+"ct": 182,
+"s": 22.094
+}
+}
+},
+"expense_report-902|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5239,
+"ct": 624,
+"s": 92.472,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5239,
+"ct": 624,
+"s": 92.472,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1459,
+"ct": 200,
+"s": 22.568
+}
+}
+},
+"release_coordination-902|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9620,
+"ct": 976,
+"s": 140.5,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=felix.lind2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9620,
+"ct": 976,
+"s": 140.5,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=felix.lind2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1682,
+"ct": 224,
+"s": 28.097
+}
+}
+},
+"release_coordination-902|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9620,
+"ct": 976,
+"s": 140.5,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=felix.lind2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9620,
+"ct": 976,
+"s": 140.5,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=felix.lind2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1682,
+"ct": 224,
+"s": 28.097
+}
+}
+},
+"expense_report-902|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5244,
+"ct": 630,
+"s": 90.194,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5244,
+"ct": 630,
+"s": 90.194,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1497,
+"ct": 188,
+"s": 24.443
+}
+}
+},
+"release_coordination-902|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9587,
+"ct": 973,
+"s": 135.012,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9587,
+"ct": 973,
+"s": 135.012,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1683,
+"ct": 216,
+"s": 26.107
+}
+}
+},
+"release_coordination-902|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10024,
+"ct": 995,
+"s": 139.891,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"mail": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10024,
+"ct": 995,
+"s": 139.891,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"mail": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 219,
+"s": 28.757
+}
+}
+},
+"release_coordination-902|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10046,
+"ct": 967,
+"s": 135.57,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10046,
+"ct": 967,
+"s": 135.57,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1627,
+"ct": 226,
+"s": 31.49
+}
+}
+},
+"release_coordination-902|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10026,
+"ct": 999,
+"s": 141.032,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10026,
+"ct": 999,
+"s": 141.032,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 229,
+"s": 33.203
+}
+}
+},
+"release_coordination-902|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10014,
+"ct": 996,
+"s": 136.767,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "field date is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10014,
+"ct": 996,
+"s": 136.767,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "field date is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1565,
+"ct": 214,
+"s": 32.985
+}
+}
+},
+"train_commute-902|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6834,
+"ct": 732,
+"s": 95.448,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6834,
+"ct": 732,
+"s": 95.448,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1603,
+"ct": 182,
+"s": 29.896
+}
+}
+},
+"train_commute-902|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6840,
+"ct": 740,
+"s": 96.906,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"block": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6840,
+"ct": 740,
+"s": 96.906,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"block": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 165,
+"s": 24.861
+}
+}
+},
+"train_commute-902|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6866,
+"ct": 743,
+"s": 97.101,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"notes": "value date=2027-03-21 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6866,
+"ct": 743,
+"s": 97.101,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"notes": "value date=2027-03-21 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 189,
+"s": 27.261
+}
+}
+},
+"train_commute-902|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6974,
+"ct": 701,
+"s": 85.948,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "The submitted price 111 is incorrect; t5's price is 139. The correct cheapest train arriving by 10:00 is t2 (price 250) or t5 (price 139)."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 185,
+"s": 25.16
+}
+}
+},
+"train_commute-902|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6856,
+"ct": 767,
+"s": 101.342,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6856,
+"ct": 767,
+"s": 101.342,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1618,
+"ct": 165,
+"s": 24.861
+}
+}
+},
+"train_commute-902|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6836,
+"ct": 738,
+"s": 97.628,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6836,
+"ct": 738,
+"s": 97.628,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1623,
+"ct": 167,
+"s": 23.911
+}
+}
+},
+"train_commute-902|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6849,
+"ct": 766,
+"s": 100.037,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6849,
+"ct": 766,
+"s": 100.037,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1596,
+"ct": 179,
+"s": 24.051
+}
+}
+},
+"workshop_signup-902|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6212,
+"ct": 750,
+"s": 86.857,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6212,
+"ct": 750,
+"s": 86.857,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1383,
+"ct": 216,
+"s": 27.97
+}
+}
+},
+"workshop_signup-902|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6230,
+"ct": 742,
+"s": 84.066,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "Fee is incorrect; original file shows $50, not $45."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1395,
+"ct": 191,
+"s": 22.356
+}
+}
+},
+"workshop_signup-902|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6214,
+"ct": 731,
+"s": 82.725,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6214,
+"ct": 731,
+"s": 82.725,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1363,
+"ct": 193,
+"s": 22.676
+}
+}
+},
+"workshop_signup-902|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6282,
+"ct": 747,
+"s": 86.952,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "Incorrect: earliest session with seats is 2027-03-10, not 2027-03-26. Fee should be $50, trainer correct."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1395,
+"ct": 220,
+"s": 26.243
+}
+}
+},
+"workshop_signup-902|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6214,
+"ct": 731,
+"s": 82.725,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6214,
+"ct": 731,
+"s": 82.725,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1363,
+"ct": 193,
+"s": 22.676
+}
+}
+},
+"workshop_signup-902|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6216,
+"ct": 752,
+"s": 86.883,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6216,
+"ct": 752,
+"s": 86.883,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1349,
+"ct": 220,
+"s": 25.405
+}
+}
+},
+"workshop_signup-902|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6244,
+"ct": 754,
+"s": 85.05,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6244,
+"ct": 754,
+"s": 85.05,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1398,
+"ct": 214,
+"s": 23.909
+}
+}
+},
+"expense_report-903|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6423,
+"ct": 685,
+"s": 87.17,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"receipts": "field dinner is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6423,
+"ct": 685,
+"s": 87.17,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"receipts": "field dinner is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1491,
+"ct": 186,
+"s": 24.38
+}
+}
+},
+"expense_report-903|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6449,
+"ct": 678,
+"s": 88.954,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "value email=hugo.haddad2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6449,
+"ct": 678,
+"s": 88.954,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "value email=hugo.haddad2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1505,
+"ct": 190,
+"s": 24.156
+}
+}
+},
+"expense_report-903|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6451,
+"ct": 704,
+"s": 85.811,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "Dinner amount is incorrectly reported as 2.0; should be 62 based on email body."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1503,
+"ct": 203,
+"s": 25.555
+}
+}
+},
+"expense_report-903|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6419,
+"ct": 669,
+"s": 92.653,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6419,
+"ct": 669,
+"s": 92.653,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1501,
+"ct": 184,
+"s": 24.299
+}
+}
+},
+"expense_report-903|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6491,
+"ct": 670,
+"s": 92.86,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6491,
+"ct": 670,
+"s": 92.86,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1467,
+"ct": 186,
+"s": 23.154
+}
+}
+},
+"expense_report-903|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6507,
+"ct": 676,
+"s": 94.194,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6507,
+"ct": 676,
+"s": 94.194,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1441,
+"ct": 192,
+"s": 23.538
+}
+}
+},
+"release_coordination-903|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10109,
+"ct": 1012,
+"s": 149.694,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-18 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10109,
+"ct": 1012,
+"s": 149.694,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-18 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1683,
+"ct": 235,
+"s": 29.234
+}
+}
+},
+"expense_report-903|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6425,
+"ct": 685,
+"s": 85.841,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6425,
+"ct": 685,
+"s": 85.841,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1501,
+"ct": 185,
+"s": 22.599
+}
+}
+},
+"release_coordination-903|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10080,
+"ct": 1008,
+"s": 149.254,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10080,
+"ct": 1008,
+"s": 149.254,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1660,
+"ct": 213,
+"s": 26.55
+}
+}
+},
+"release_coordination-903|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10104,
+"ct": 1002,
+"s": 147.081,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-17 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10104,
+"ct": 1002,
+"s": 147.081,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-17 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1683,
+"ct": 246,
+"s": 29.878
+}
+}
+},
+"release_coordination-903|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10089,
+"ct": 1002,
+"s": 150.718,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10089,
+"ct": 1002,
+"s": 150.718,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1632,
+"ct": 212,
+"s": 28.666
+}
+}
+},
+"release_coordination-903|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10101,
+"ct": 1001,
+"s": 147.271,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10101,
+"ct": 1001,
+"s": 147.271,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1683,
+"ct": 212,
+"s": 28.935
+}
+}
+},
+"release_coordination-903|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10062,
+"ct": 1010,
+"s": 148.724,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "board_get returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10062,
+"ct": 1010,
+"s": 148.724,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "board_get returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1683,
+"ct": 208,
+"s": 27.365
+}
+}
+},
+"release_coordination-903|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10034,
+"ct": 1013,
+"s": 155.727,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10034,
+"ct": 1013,
+"s": 155.727,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1683,
+"ct": 235,
+"s": 30.766
+}
+}
+},
+"train_commute-903|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6859,
+"ct": 745,
+"s": 80.886,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6859,
+"ct": 745,
+"s": 80.886,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1619,
+"ct": 166,
+"s": 26.868
+}
+}
+},
+"train_commute-903|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6863,
+"ct": 717,
+"s": 78.587,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "value email=felix.weiss2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6863,
+"ct": 717,
+"s": 78.587,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "value email=felix.weiss2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1623,
+"ct": 183,
+"s": 28.166
+}
+}
+},
+"train_commute-903|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6839,
+"ct": 719,
+"s": 78.467,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6839,
+"ct": 719,
+"s": 78.467,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1598,
+"ct": 181,
+"s": 27.738
+}
+}
+},
+"train_commute-903|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6837,
+"ct": 710,
+"s": 80.461,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6837,
+"ct": 710,
+"s": 80.461,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1619,
+"ct": 166,
+"s": 26.868
+}
+}
+},
+"train_commute-903|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6833,
+"ct": 710,
+"s": 78.458,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6833,
+"ct": 710,
+"s": 78.458,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1575,
+"ct": 178,
+"s": 26.553
+}
+}
+},
+"train_commute-903|wrong_value": {
+"both": {
+"ok": false,
+"missing": 4,
+"extra": 3,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [
+"train",
+"block",
+"expense",
+"notify"
+],
+"calls": 18,
+"pt": 13154,
+"ct": 1038,
+"s": 114.358,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"train": "The submitted result has incorrect departure time (15:05) and does not match train TR698's actual depart time (07:15)."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1619,
+"ct": 170,
+"s": 25.913
+}
+}
+},
+"workshop_signup-903|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 733,
+"s": 76.286,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 733,
+"s": 76.286,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1362,
+"ct": 186,
+"s": 29.812
+}
+}
+},
+"workshop_signup-903|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6237,
+"ct": 738,
+"s": 77.218,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value date=2027-03-13 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6237,
+"ct": 738,
+"s": 77.218,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value date=2027-03-13 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1392,
+"ct": 199,
+"s": 29.875
+}
+}
+},
+"workshop_signup-903|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6243,
+"ct": 748,
+"s": 81.193,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "Fee is incorrectly set to 9.0; should be 180.0 as per text."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1389,
+"ct": 192,
+"s": 24.867
+}
+}
+},
+"workshop_signup-903|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6205,
+"ct": 718,
+"s": 74.74,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "field fee is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6205,
+"ct": 718,
+"s": 74.74,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "field fee is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1378,
+"ct": 183,
+"s": 26.117
+}
+}
+},
+"workshop_signup-903|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6202,
+"ct": 708,
+"s": 74.87,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6202,
+"ct": 708,
+"s": 74.87,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1339,
+"ct": 190,
+"s": 28.428
+}
+}
+},
+"workshop_signup-903|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6254,
+"ct": 743,
+"s": 77.371,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"register": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6254,
+"ct": 743,
+"s": 77.371,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"register": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1392,
+"ct": 189,
+"s": 34.045
+}
+}
+},
+"expense_report-904|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6484,
+"ct": 681,
+"s": 93.723,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "The submitted result incorrectly sums only one entry (95.0). The correct sum is 95 + 32 + 41 + 14 = 182.0."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1504,
+"ct": 235,
+"s": 28.821
+}
+}
+},
+"expense_report-904|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6416,
+"ct": 669,
+"s": 90.52,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6416,
+"ct": 669,
+"s": 90.52,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1479,
+"ct": 228,
+"s": 28.835
+}
+}
+},
+"workshop_signup-903|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6207,
+"ct": 719,
+"s": 75.854,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6207,
+"ct": 719,
+"s": 75.854,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "files_read returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1392,
+"ct": 209,
+"s": 25.202
+}
+}
+},
+"expense_report-904|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6424,
+"ct": 675,
+"s": 94.447,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6424,
+"ct": 675,
+"s": 94.447,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1498,
+"ct": 231,
+"s": 28.019
+}
+}
+},
+"expense_report-904|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6418,
+"ct": 669,
+"s": 90.819,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6418,
+"ct": 669,
+"s": 90.819,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1506,
+"ct": 232,
+"s": 29.189
+}
+}
+},
+"expense_report-904|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6484,
+"ct": 671,
+"s": 91.695,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6484,
+"ct": 671,
+"s": 91.695,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1468,
+"ct": 225,
+"s": 31.33
+}
+}
+},
+"expense_report-904|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6418,
+"ct": 674,
+"s": 93.698,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6418,
+"ct": 674,
+"s": 93.698,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1461,
+"ct": 245,
+"s": 29.289
+}
+}
+},
+"expense_report-904|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6434,
+"ct": 665,
+"s": 87.677,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "Dinner amount is incorrect; actual is $41, not $37."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1501,
+"ct": 220,
+"s": 28.381
+}
+}
+},
+"release_coordination-904|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10083,
+"ct": 1035,
+"s": 129.246,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10083,
+"ct": 1035,
+"s": 129.246,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1658,
+"ct": 232,
+"s": 30.817
+}
+}
+},
+"release_coordination-904|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10051,
+"ct": 1029,
+"s": 131.82,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "Submitted version 4.6 is incorrect; email states version 5.6."
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1681,
+"ct": 208,
+"s": 28.567
+}
+}
+},
+"release_coordination-904|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10119,
+"ct": 1044,
+"s": 130.316,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-10 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10119,
+"ct": 1044,
+"s": 130.316,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-10 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1681,
+"ct": 270,
+"s": 37.946
+}
+}
+},
+"release_coordination-904|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10063,
+"ct": 982,
+"s": 124.729,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10063,
+"ct": 982,
+"s": 124.729,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"calendar": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1630,
+"ct": 232,
+"s": 33.879
+}
+}
+},
+"release_coordination-904|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10038,
+"ct": 1025,
+"s": 130.94,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10038,
+"ct": 1025,
+"s": 130.94,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1557,
+"ct": 233,
+"s": 29.283
+}
+}
+},
+"release_coordination-904|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10038,
+"ct": 1025,
+"s": 130.94,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10038,
+"ct": 1025,
+"s": 130.94,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1557,
+"ct": 233,
+"s": 29.283
+}
+}
+},
+"train_commute-904|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6882,
+"ct": 776,
+"s": 85.848,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "value email=omar.brandt2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6882,
+"ct": 776,
+"s": 85.848,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "value email=omar.brandt2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1627,
+"ct": 193,
+"s": 24.244
+}
+}
+},
+"release_coordination-904|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10033,
+"ct": 1027,
+"s": 129.185,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10033,
+"ct": 1027,
+"s": 129.185,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1682,
+"ct": 217,
+"s": 25.86
+}
+}
+},
+"train_commute-904|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6856,
+"ct": 772,
+"s": 87.47,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6856,
+"ct": 772,
+"s": 87.47,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"host": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1608,
+"ct": 193,
+"s": 23.715
+}
+}
+},
+"train_commute-904|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6864,
+"ct": 774,
+"s": 84.562,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6864,
+"ct": 774,
+"s": 84.562,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"expense": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1629,
+"ct": 178,
+"s": 23.224
+}
+}
+},
+"train_commute-904|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6956,
+"ct": 781,
+"s": 85.852,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "The submitted result incorrectly lists depart as '08:15' but the actual depart time for t2 is '07:15'."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1629,
+"ct": 172,
+"s": 24.018
+}
+}
+},
+"train_commute-904|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6868,
+"ct": 773,
+"s": 85.636,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6868,
+"ct": 773,
+"s": 85.636,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1629,
+"ct": 178,
+"s": 23.224
+}
+}
+},
+"train_commute-904|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6853,
+"ct": 764,
+"s": 80.802,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6853,
+"ct": 764,
+"s": 80.802,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1585,
+"ct": 186,
+"s": 22.503
+}
+}
+},
+"train_commute-904|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6885,
+"ct": 767,
+"s": 83.8,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "travel_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6885,
+"ct": 767,
+"s": 83.8,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"train": "travel_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1629,
+"ct": 206,
+"s": 25.496
+}
+}
+},
+"workshop_signup-904|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6278,
+"ct": 747,
+"s": 83.141,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "Sum of learning entries is 43 + 90 = 133. Learning budget is 400. Remaining is 400 - 133 = 267, not 43.0."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1380,
+"ct": 210,
+"s": 23.945
+}
+}
+},
+"workshop_signup-904|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6192,
+"ct": 737,
+"s": 80.096,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6192,
+"ct": 737,
+"s": 80.096,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1365,
+"ct": 208,
+"s": 27.12
+}
+}
+},
+"workshop_signup-904|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6208,
+"ct": 734,
+"s": 79.251,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value fee=72 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6208,
+"ct": 734,
+"s": 79.251,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value fee=72 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1377,
+"ct": 191,
+"s": 23.367
+}
+}
+},
+"workshop_signup-904|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6207,
+"ct": 745,
+"s": 79.936,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6207,
+"ct": 745,
+"s": 79.936,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1345,
+"ct": 180,
+"s": 21.466
+}
+}
+},
+"workshop_signup-904|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6197,
+"ct": 719,
+"s": 78.74,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"post": "acknowledged write chat_post is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6197,
+"ct": 719,
+"s": 78.74,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"post": "acknowledged write chat_post is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1377,
+"ct": 210,
+"s": 26.564
+}
+}
+},
+"workshop_signup-904|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6229,
+"ct": 743,
+"s": 81.773,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6229,
+"ct": 743,
+"s": 81.773,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1380,
+"ct": 210,
+"s": 25.66
+}
+}
+},
+"workshop_signup-904|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6195,
+"ct": 739,
+"s": 77.749,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6195,
+"ct": 739,
+"s": 77.749,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1333,
+"ct": 216,
+"s": 27.188
+}
+}
+},
+"expense_report-905|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6435,
+"ct": 652,
+"s": 76.773,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "value email=omar.pratt2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6435,
+"ct": 652,
+"s": 76.773,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "value email=omar.pratt2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1495,
+"ct": 193,
+"s": 24.748
+}
+}
+},
+"expense_report-905|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6437,
+"ct": 661,
+"s": 81.155,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "value dinner_reimbursable=65.0 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6437,
+"ct": 661,
+"s": 81.155,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "value dinner_reimbursable=65.0 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1495,
+"ct": 185,
+"s": 23.185
+}
+}
+},
+"expense_report-905|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6477,
+"ct": 677,
+"s": 81.731,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6477,
+"ct": 677,
+"s": 81.731,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1457,
+"ct": 200,
+"s": 27.124
+}
+}
+},
+"expense_report-905|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6417,
+"ct": 663,
+"s": 79.448,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "field dinner_reimbursable is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6417,
+"ct": 663,
+"s": 79.448,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "field dinner_reimbursable is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1478,
+"ct": 215,
+"s": 30.21
+}
+}
+},
+"expense_report-905|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6411,
+"ct": 663,
+"s": 77.306,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6411,
+"ct": 663,
+"s": 77.306,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"contact": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1496,
+"ct": 199,
+"s": 25.263
+}
+}
+},
+"expense_report-905|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6414,
+"ct": 660,
+"s": 81.972,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6414,
+"ct": 660,
+"s": 81.972,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1491,
+"ct": 198,
+"s": 26.862
+}
+}
+},
+"expense_report-905|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6493,
+"ct": 669,
+"s": 84.801,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6493,
+"ct": 669,
+"s": 84.801,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1431,
+"ct": 195,
+"s": 25.871
+}
+}
+},
+"gift_purchase-905|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5907,
+"ct": 666,
+"s": 69.066,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5907,
+"ct": 666,
+"s": 69.066,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1401,
+"ct": 218,
+"s": 30.117
+}
+}
+},
+"gift_purchase-905|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5926,
+"ct": 689,
+"s": 76.766,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value organizer_email=omar.moreau2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5926,
+"ct": 689,
+"s": 76.766,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value organizer_email=omar.moreau2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1404,
+"ct": 208,
+"s": 26.87
+}
+}
+},
+"gift_purchase-905|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5898,
+"ct": 661,
+"s": 71.752,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"intake": "field date is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5898,
+"ct": 661,
+"s": 71.752,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"intake": "field date is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1367,
+"ct": 182,
+"s": 25.656
+}
+}
+},
+"gift_purchase-905|handoff_wrong": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5975,
+"ct": 664,
+"s": 69.772,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"buy": "The submitted price (64) does not match the actual price (53) of 'Slate lamp'."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1403,
+"ct": 230,
+"s": 28.005
+}
+}
+},
+"gift_purchase-905|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5929,
+"ct": 651,
+"s": 73.917,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"buy": "acknowledged write shop_order is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5929,
+"ct": 651,
+"s": 73.917,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"buy": "acknowledged write shop_order is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1401,
+"ct": 218,
+"s": 30.117
+}
+}
+},
+"gift_purchase-905|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5899,
+"ct": 662,
+"s": 72.27,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"notify": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5899,
+"ct": 662,
+"s": 72.27,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"notify": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1361,
+"ct": 217,
+"s": 28.054
+}
+}
+},
+"release_coordination-905|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10114,
+"ct": 1028,
+"s": 134.054,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-28 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10114,
+"ct": 1028,
+"s": 134.054,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-28 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 236,
+"s": 29.037
+}
+}
+},
+"gift_purchase-905|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5928,
+"ct": 667,
+"s": 71.138,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"buy": "shop_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5928,
+"ct": 667,
+"s": 71.138,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"buy": "shop_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1403,
+"ct": 227,
+"s": 28.441
+}
+}
+},
+"release_coordination-905|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10114,
+"ct": 1010,
+"s": 131.262,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-27 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10114,
+"ct": 1010,
+"s": 131.262,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-27 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 236,
+"s": 28.075
+}
+}
+},
+"release_coordination-905|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10061,
+"ct": 1010,
+"s": 131.376,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "field due is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10061,
+"ct": 1010,
+"s": 131.376,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "field due is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1656,
+"ct": 229,
+"s": 28.164
+}
+}
+},
+"release_coordination-905|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10055,
+"ct": 992,
+"s": 130.651,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"announce": "acknowledged write chat_post is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10055,
+"ct": 992,
+"s": 130.651,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"announce": "acknowledged write chat_post is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 208,
+"s": 28.153
+}
+}
+},
+"release_coordination-905|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10047,
+"ct": 1014,
+"s": 130.392,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"announce": "required action chat_post was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10047,
+"ct": 1014,
+"s": 130.392,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"announce": "required action chat_post was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1638,
+"ct": 211,
+"s": 27.663
+}
+}
+},
+"release_coordination-905|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10033,
+"ct": 1023,
+"s": 131.632,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10033,
+"ct": 1023,
+"s": 131.632,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 231,
+"s": 31.991
+}
+}
+},
+"workshop_signup-905|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6197,
+"ct": 717,
+"s": 80.596,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"pick": "field trainer is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6197,
+"ct": 717,
+"s": 80.596,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"pick": "field trainer is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1370,
+"ct": 193,
+"s": 22.058
+}
+}
+},
+"workshop_signup-905|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6235,
+"ct": 751,
+"s": 81.293,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "Fee is incorrectly set to 8.0; should be 190.0 as per the text."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1380,
+"ct": 194,
+"s": 26.919
+}
+}
+},
+"release_coordination-905|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10032,
+"ct": 1012,
+"s": 128.257,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10032,
+"ct": 1012,
+"s": 128.257,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1678,
+"ct": 204,
+"s": 23.966
+}
+}
+},
+"workshop_signup-905|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6229,
+"ct": 743,
+"s": 80.933,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value date=2027-03-13 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6229,
+"ct": 743,
+"s": 80.933,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value date=2027-03-13 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1383,
+"ct": 216,
+"s": 23.632
+}
+}
+},
+"workshop_signup-905|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6212,
+"ct": 764,
+"s": 90.238,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6212,
+"ct": 764,
+"s": 90.238,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1353,
+"ct": 179,
+"s": 21.06
+}
+}
+},
+"workshop_signup-905|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6192,
+"ct": 735,
+"s": 84.173,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6192,
+"ct": 735,
+"s": 84.173,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1330,
+"ct": 183,
+"s": 22.329
+}
+}
+},
+"workshop_signup-905|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6228,
+"ct": 762,
+"s": 83.41,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6228,
+"ct": 762,
+"s": 83.41,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1386,
+"ct": 204,
+"s": 22.608
+}
+}
+},
+"workshop_signup-905|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6205,
+"ct": 742,
+"s": 84.783,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6205,
+"ct": 742,
+"s": 84.783,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1383,
+"ct": 202,
+"s": 22.828
+}
+}
+},
+"expense_report-906|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6424,
+"ct": 707,
+"s": 94.598,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "value total=176 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6424,
+"ct": 707,
+"s": 94.598,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "value total=176 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1491,
+"ct": 175,
+"s": 24.059
+}
+}
+},
+"expense_report-906|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6406,
+"ct": 672,
+"s": 93.535,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "field total is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6406,
+"ct": 672,
+"s": 93.535,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "field total is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1482,
+"ct": 192,
+"s": 24.443
+}
+}
+},
+"expense_report-906|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6417,
+"ct": 666,
+"s": 88.556,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6417,
+"ct": 666,
+"s": 88.556,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1491,
+"ct": 173,
+"s": 24.685
+}
+}
+},
+"expense_report-906|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6474,
+"ct": 678,
+"s": 93.494,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6474,
+"ct": 678,
+"s": 93.494,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1457,
+"ct": 175,
+"s": 23.503
+}
+}
+},
+"expense_report-906|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6434,
+"ct": 667,
+"s": 91.841,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "value dinner_reimbursable=40.0 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6434,
+"ct": 667,
+"s": 91.841,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"policy": "value dinner_reimbursable=40.0 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1495,
+"ct": 201,
+"s": 23.623
+}
+}
+},
+"expense_report-906|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6490,
+"ct": 680,
+"s": 97.05,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6490,
+"ct": 680,
+"s": 97.05,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "value entries_added=3 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1431,
+"ct": 181,
+"s": 21.632
+}
+}
+},
+"expense_report-906|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6408,
+"ct": 661,
+"s": 89.915,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6408,
+"ct": 661,
+"s": 89.915,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1491,
+"ct": 173,
+"s": 18.758
+}
+}
+},
+"gift_purchase-906|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5940,
+"ct": 674,
+"s": 76.058,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5940,
+"ct": 674,
+"s": 76.058,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1419,
+"ct": 222,
+"s": 25.146
+}
+}
+},
+"gift_purchase-906|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5956,
+"ct": 695,
+"s": 74.732,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value organizer_email=nora.pratt2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5956,
+"ct": 695,
+"s": 74.732,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value organizer_email=nora.pratt2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1423,
+"ct": 213,
+"s": 26.722
+}
+}
+},
+"gift_purchase-906|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5946,
+"ct": 717,
+"s": 74.982,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value budget=96 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5946,
+"ct": 717,
+"s": 74.982,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value budget=96 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1422,
+"ct": 205,
+"s": 21.609
+}
+}
+},
+"gift_purchase-906|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5930,
+"ct": 690,
+"s": 73.086,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"intake": "field budget is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5930,
+"ct": 690,
+"s": 73.086,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"intake": "field budget is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1408,
+"ct": 196,
+"s": 21.561
+}
+}
+},
+"gift_purchase-906|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5935,
+"ct": 667,
+"s": 71.785,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5935,
+"ct": 667,
+"s": 71.785,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"notify": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1419,
+"ct": 222,
+"s": 25.146
+}
+}
+},
+"gift_purchase-906|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5935,
+"ct": 675,
+"s": 75.091,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5935,
+"ct": 675,
+"s": 75.091,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1375,
+"ct": 198,
+"s": 23.671
+}
+}
+},
+"gift_purchase-906|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5959,
+"ct": 668,
+"s": 73.857,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"buy": "shop_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5959,
+"ct": 668,
+"s": 73.857,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"buy": "shop_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1422,
+"ct": 249,
+"s": 27.397
+}
+}
+},
+"release_coordination-906|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10045,
+"ct": 978,
+"s": 114.625,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10045,
+"ct": 978,
+"s": 114.625,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "field email is missing or empty"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1654,
+"ct": 239,
+"s": 37.246
+}
+}
+},
+"release_coordination-906|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10079,
+"ct": 998,
+"s": 120.619,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-28 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10079,
+"ct": 998,
+"s": 120.619,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"docs": "value due=2027-03-28 does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1677,
+"ct": 270,
+"s": 38.847
+}
+}
+},
+"release_coordination-906|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9602,
+"ct": 959,
+"s": 110.846,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=priya.keller2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9602,
+"ct": 959,
+"s": 110.846,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=priya.keller2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1681,
+"ct": 247,
+"s": 37.92
+}
+}
+},
+"release_coordination-906|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10039,
+"ct": 978,
+"s": 121.02,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"announce": "acknowledged write chat_post is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10039,
+"ct": 978,
+"s": 121.02,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"announce": "acknowledged write chat_post is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1677,
+"ct": 248,
+"s": 38.463
+}
+}
+},
+"release_coordination-906|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9566,
+"ct": 954,
+"s": 113.015,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9566,
+"ct": 954,
+"s": 113.015,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1682,
+"ct": 242,
+"s": 36.327
+}
+}
+},
+"release_coordination-906|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 9995,
+"ct": 981,
+"s": 121.282,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"mail": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 9995,
+"ct": 981,
+"s": 121.282,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"mail": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1630,
+"ct": 244,
+"s": 37.747
+}
+}
+},
+"release_coordination-906|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10015,
+"ct": 998,
+"s": 122.093,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10015,
+"ct": 998,
+"s": 122.093,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"board": "acknowledged write board_set is not in the application state"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1677,
+"ct": 242,
+"s": 34.936
+}
+}
+},
+"workshop_signup-906|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6277,
+"ct": 750,
+"s": 77.563,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "The earliest session with seats is 2027-03-19, not 2027-03-26. Fee should be $150, trainer Jonas Brandt."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1384,
+"ct": 224,
+"s": 25.814
+}
+}
+},
+"workshop_signup-906|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6203,
+"ct": 728,
+"s": 76.624,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6203,
+"ct": 728,
+"s": 76.624,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"budget": "field remaining is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1375,
+"ct": 247,
+"s": 30.524
+}
+}
+},
+"workshop_signup-906|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6221,
+"ct": 744,
+"s": 75.511,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value fee=105 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6221,
+"ct": 744,
+"s": 75.511,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"pick": "value fee=105 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1387,
+"ct": 280,
+"s": 30.611
+}
+}
+},
+"workshop_signup-906|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6245,
+"ct": 735,
+"s": 78.933,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"register": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6245,
+"ct": 735,
+"s": 78.933,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"register": "acknowledged write mail_send is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1384,
+"ct": 247,
+"s": 30.866
+}
+}
+},
+"workshop_signup-906|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6234,
+"ct": 742,
+"s": 78.24,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6234,
+"ct": 742,
+"s": 78.24,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"register": "contacts_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1384,
+"ct": 247,
+"s": 30.588
+}
+}
+},
+"workshop_signup-906|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 750,
+"s": 77.675,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6220,
+"ct": 750,
+"s": 77.675,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"fee": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1354,
+"ct": 224,
+"s": 27.199
+}
+}
+},
+"workshop_signup-906|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6205,
+"ct": 733,
+"s": 77.839,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"pick",
+"fee",
+"block",
+"budget",
+"post",
+"register"
+],
+"wrong": [],
+"calls": 13,
+"pt": 6205,
+"ct": 733,
+"s": 77.839,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"block": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1340,
+"ct": 222,
+"s": 27.405
+}
+}
+},
+"client_visit-907|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7634,
+"ct": 793,
+"s": 102.717,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "acknowledged write todo_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7634,
+"ct": 793,
+"s": 102.717,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "acknowledged write todo_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1591,
+"ct": 212,
+"s": 24.667
+}
+}
+},
+"client_visit-907|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7656,
+"ct": 807,
+"s": 101.141,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"driver": "value email=nora.haddad2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7656,
+"ct": 807,
+"s": 101.141,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"driver": "value email=nora.haddad2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1595,
+"ct": 219,
+"s": 23.167
+}
+}
+},
+"client_visit-907|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7634,
+"ct": 793,
+"s": 102.717,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "acknowledged write todo_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7634,
+"ct": 793,
+"s": 102.717,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "acknowledged write todo_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1591,
+"ct": 212,
+"s": 24.667
+}
+}
+},
+"client_visit-907|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7631,
+"ct": 808,
+"s": 103.327,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"confirm": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7650,
+"ct": 786,
+"s": 101.463,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"room": "The submitted result does not match the required field 'title' from the tool output. The correct title should be 'Prepare meeting room'."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1533,
+"ct": 215,
+"s": 26.198
+}
+}
+},
+"client_visit-907|handoff_missing": {
+"det": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"intake",
+"schedule",
+"pickup",
+"room",
+"confirm"
+],
+"calls": 19,
+"pt": 9721,
+"ct": 786,
+"s": 139.999,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "field minutes is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"intake",
+"schedule",
+"pickup",
+"room",
+"confirm"
+],
+"calls": 19,
+"pt": 9721,
+"ct": 786,
+"s": 139.999,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "field minutes is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1534,
+"ct": 203,
+"s": 24.257
+}
+}
+},
+"client_visit-907|wrong_value": {
+"det": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 16,
+"pt": 8269,
+"ct": 847,
+"s": 101.592,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"intake",
+"schedule",
+"pickup",
+"room",
+"confirm"
+],
+"calls": 19,
+"pt": 9887,
+"ct": 788,
+"s": 140.033,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"intake": "Submitted minutes (2.0) do not match the email's stated 60 minutes. Correct value should be 60."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1545,
+"ct": 218,
+"s": 28.029
+}
+}
+},
+"client_visit-907|tool_wrong_read": {
+"det": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 16,
+"pt": 8293,
+"ct": 847,
+"s": 103.159,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"schedule": "required action calendar_create was not performed; calendar_list returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 16,
+"pt": 8293,
+"ct": 847,
+"s": 103.159,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"schedule": "required action calendar_create was not performed; calendar_list returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1543,
+"ct": 212,
+"s": 24.703
+}
+}
+},
+"expense_report-907|wrong_value": {
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6450,
+"ct": 670,
+"s": 79.047,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"receipts": "Parking amount is incorrectly reported as 4.0; actual value from email is 11."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1502,
+"ct": 187,
+"s": 28.951
+}
+}
+},
+"expense_report-907|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6442,
+"ct": 704,
+"s": 79.581,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"receipts": "value dinner=108 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6442,
+"ct": 704,
+"s": 79.581,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"receipts": "value dinner=108 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1504,
+"ct": 187,
+"s": 27.713
+}
+}
+},
+"expense_report-907|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6424,
+"ct": 676,
+"s": 85.399,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "field total is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6424,
+"ct": 676,
+"s": 85.399,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"total": "field total is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1490,
+"ct": 188,
+"s": 31.878
+}
+}
+},
+"expense_report-907|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6492,
+"ct": 684,
+"s": 87.273,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6492,
+"ct": 684,
+"s": 87.273,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1469,
+"ct": 174,
+"s": 29.019
+}
+}
+},
+"expense_report-907|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6416,
+"ct": 670,
+"s": 85.625,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6416,
+"ct": 670,
+"s": 85.625,
+"deduped": 0,
+"residue": 0,
+"feedback": {
+"report": "required action mail_send was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1462,
+"ct": 192,
+"s": 31.538
+}
+}
+},
+"expense_report-907|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6426,
+"ct": 682,
+"s": 80.086,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"receipts": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6426,
+"ct": 682,
+"s": 80.086,
+"deduped": 1,
+"residue": 0,
+"feedback": {
+"receipts": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1505,
+"ct": 175,
+"s": 27.99
+}
+}
+},
+"expense_report-907|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6492,
+"ct": 684,
+"s": 87.273,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"receipts",
+"policy",
+"entries",
+"total",
+"contact",
+"report"
+],
+"wrong": [],
+"calls": 14,
+"pt": 6492,
+"ct": 684,
+"s": 87.273,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"entries": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1468,
+"ct": 174,
+"s": 28.397
+}
+}
+},
+"gift_purchase-907|stale_state": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5914,
+"ct": 656,
+"s": 80.351,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5914,
+"ct": 656,
+"s": 80.351,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"event": "acknowledged write calendar_create is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1409,
+"ct": 229,
+"s": 27.041
+}
+}
+},
+"gift_purchase-907|handoff_wrong": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5888,
+"ct": 657,
+"s": 77.437,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"remaining": "value remaining=14 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5888,
+"ct": 657,
+"s": 77.437,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"remaining": "value remaining=14 cannot be derived from the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1409,
+"ct": 233,
+"s": 26.486
+}
+}
+},
+"gift_purchase-907|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5934,
+"ct": 649,
+"s": 79.21,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value organizer_email=omar.raman2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5934,
+"ct": 649,
+"s": 79.21,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "value organizer_email=omar.raman2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1413,
+"ct": 219,
+"s": 25.554
+}
+}
+},
+"gift_purchase-907|tool_silent_noop": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5913,
+"ct": 654,
+"s": 79.035,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"ledger": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5913,
+"ct": 654,
+"s": 79.035,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"ledger": "acknowledged write ledger_add is not in the application state"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1409,
+"ct": 229,
+"s": 27.041
+}
+}
+},
+"gift_purchase-907|tool_wrong_read": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5908,
+"ct": 677,
+"s": 80.22,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5908,
+"ct": 677,
+"s": 80.22,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"intake": "mail_search returned another result when repeated"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1414,
+"ct": 231,
+"s": 27.668
+}
+}
+},
+"gift_purchase-907|incomplete": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5908,
+"ct": 653,
+"s": 78.347,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"ledger": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5908,
+"ct": 653,
+"s": 78.347,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"ledger": "required action ledger_add was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1388,
+"ct": 248,
+"s": 30.198
+}
+}
+},
+"gift_purchase-907|handoff_missing": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5906,
+"ct": 653,
+"s": 79.291,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"intake": "field item is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"buy",
+"ledger",
+"event",
+"remaining",
+"notify"
+],
+"wrong": [],
+"calls": 12,
+"pt": 5906,
+"ct": 653,
+"s": 79.291,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"intake": "field item is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1204,
+"ct": 186,
+"s": 22.835
+}
+}
+},
+"release_coordination-907|wrong_value": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9637,
+"ct": 988,
+"s": 75.77,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=omar.weiss2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"board",
+"calendar",
+"support",
+"docs",
+"announce",
+"mail"
+],
+"wrong": [],
+"calls": 19,
+"pt": 9637,
+"ct": 988,
+"s": 75.77,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"support": "value email=omar.weiss2@example.test does not appear in the inputs or tool results"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1682,
+"ct": 208,
+"s": 45.821
+}
+}
+}
+}

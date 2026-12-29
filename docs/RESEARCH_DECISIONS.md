@@ -1365,3 +1365,18 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 - the R3 total device writes are 105.6 GB decimal (98.4 GiB), not the "98 GB" in the R3 completion message.
 
 **Paper A:** status unchanged: draft v0.3 **ARCHIVED / NOT SUBMITTED** (D32). **Both papers are closed.** Nothing pushed or submitted.
+
+## D38 (2026-12-29): Multi-agent failure detection, diagnosis and recovery: NO-GO for selective recovery
+
+**Scope.** New, separate track in `research/multi-agent-recovery/` (8-hour study, local Qwen3-VL-8B, simulated applications). It shares no claims with Papers A or B. MyPCBench was assessed but not run.
+
+**Decision.** NO-GO for dependency-aware selective recovery as a contribution. The frozen rule's GO condition failed. Its CONDITIONAL GO clause can be argued to hold only for whole-trace LLM diagnoses of injected faults; the decision deliberately does not rely on that.
+
+**Evidence** (`research/multi-agent-recovery/docs/REPORT.md`):
+- natural failures, 31 of 64 runs: restart 2/31, restart + feedback 12/31 (post hoc control), selective + feedback 13/31, per-step check and retry 13/31 with fewer tokens and no wrong irreversible effect left;
+- injected failures, 209: restart and correctly aimed selective recovery both 209/209, selective with 61% fewer tokens (published result, replicated);
+- plausible wrong choices, 19 of the 31 natural failures: 1/19 repaired by per-step check and retry.
+
+**Limits.** The first held-out run was discarded for two harness defects, so the held-out templates had been seen when the harness was fixed. 12 of the 13 natural repairs come from two templates.
+
+**Next, only if the track continues:** detection of plausible wrong choices in natural failures, on new templates and at least two models, with the stop rule in the report.
