@@ -1397,3 +1397,9 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** One executor; retries, Gemma as executor and the three-vote control were not run; small synthetic sample; 10 executor runs were invalidated and rerun before any verifier result.
 
 **Next.** Stop. Two narrow questions with stop rules are in section 11 of the report.
+
+## D40 (2026-12-29): Multi-agent failure recovery track archived; single-agent computer-use study opened
+
+**Decision.** The multi-agent track (`research/multi-agent-recovery/`) is archived as NO-GO after D38 and D39. Its code, data, reports, negative results and reproduction steps stay unchanged. No completed recovery or cross-agent verification experiment is repeated.
+
+**Opened.** `research/computer-use-agent-learning/`: does a small local model used as a single computer-use agent have a measurable, trainable capability gap? Eight-hour study, no model training. It shares no claims with earlier tracks.

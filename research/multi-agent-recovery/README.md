@@ -1,5 +1,7 @@
 # Multi-agent failure detection, diagnosis and recovery
 
+> **ARCHIVED 2026-12-29 (D40): NO-GO / complete.** Decisions D38 and D39 stand. Code, data, reports, negative results and reproduction steps are kept unchanged; no further experiments are planned. The active study is `../computer-use-agent-learning/`.
+
 When one agent in a workflow makes a mistake, can the system find it and repair only what depended on it? This track tests that on simulated cross-application office tasks with a local 8B model.
 
 **Two studies, both NO-GO.** Next steps are in `docs/ROADMAP.md`.

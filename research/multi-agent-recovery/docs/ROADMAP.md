@@ -1,5 +1,7 @@
 # Roadmap
 
+**Track archived 2026-12-29 (D40).** Both studies ended NO-GO (D38, D39). Nothing below is scheduled.
+
 | Phase | Status | Outcome |
 |---|---|---|
 | 0 Asset audit, literature | Done | Selective re-execution already published |
