@@ -1,7 +1,7 @@
 """Turn-taking on a model server shared with another project. Changes when calls run, never what they contain.
 
-While another benchmark process exists, this one works in turns of TURN seconds, then closes every connection and stays off until the
-other has had the server for TURN seconds or has ended. It resumes only when no foreign client was connected for CLEAR seconds, which
+While another benchmark process exists, this one works in turns of TURN seconds (plus draining and a model swap), then closes every connection and stays off until the
+other has had the server for REST seconds or has ended. It resumes only when no foreign client was connected for CLEAR seconds, which
 is the gap between two paired runs of the other program. During a turn an open socket shows the other program that the server is taken.
 """
 from __future__ import annotations
@@ -14,8 +14,8 @@ import time
 
 import psutil
 
-PORT, TURN, CLEAR = 1234, 1200, 7
-OTHER = os.environ.get("CAV_OTHER", "benchmarks.")
+PORT, TURN, REST, CLEAR = 1234, 1080, 1200, 7
+OTHER = ("benchmarks.phase5a.run", "benchmarks.phase5a.webarena_run")   # the only programs of the other project that use the model
 
 
 def foreign():
@@ -32,7 +32,7 @@ def foreign():
 def other_alive():
     for p in psutil.process_iter(["cmdline"]):
         c = p.info["cmdline"] or []
-        if any("python" in x.lower() for x in c[:1]) and "-m" in c and any(x.startswith(OTHER) for x in c):
+        if any("python" in x.lower() for x in c[:1]) and "-m" in c and any(x in OTHER for x in c):
             return True
     return False
 
@@ -114,7 +114,7 @@ class Turns:
                 return
             self.release()
             t = time.time()
-            while not self.stop and other_alive() and time.time() - t < TURN:
+            while not self.stop and other_alive() and time.time() - t < REST:
                 time.sleep(3)
 
     def close(self):
