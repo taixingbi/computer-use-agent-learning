@@ -128,7 +128,7 @@ def label_step(task, recs, k):
     lost = sorted(set(lost))
     # "lost" only if nothing the agent violated was visible to it; one visible violation is enough for a local check
     gone = len(lost) == len(direct)
-    return {"ok": False, "kind": "lost" if gone else "visible", "cons": [c.id for c in direct], "types": [c.type for c in direct], "lost": lost, "root": (src or a) if gone else a}
+    return {"ok": False, "kind": "lost" if gone else "visible", "cons": [c.id for c in direct], "types": [c.type for c in direct], "lost": lost, "root": (src or (COORD if task.coord_tools else a)) if gone else a}   # nobody had it: the coordinator failed to look it up
 
 
 def label_run(task, recs):
