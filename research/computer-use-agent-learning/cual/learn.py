@@ -34,7 +34,7 @@ def build(runs, llm):
     for r in sorted(good, key=lambda r: (-task_of(r).tags["apps"], len(compact(r)))):      # one per family, most applications first
         if r["family"] not in fams and len(demos) < 2 and len(compact(r)) < 6000:
             fams.add(r["family"])
-            demos.append(f"### Request: {task_of(r).request}\n{compact(r)}\nAll parts done, finished.")
+            demos.append(f"### Request: {task_of(r).request}\n{compact(r, say=450)}\nAll parts done, finished.")
     ls = [llm.chat([{"role": "user", "content": LESSON.format(req=task_of(r).request, trace=compact(r)[:7000], bad=failed(r))}], max_tokens=120)["text"].strip() for r in b0 if not r["ok"]]
     merged = llm.chat([{"role": "user", "content": MERGE.format(l="\n".join(f"- {x}" for x in ls))}], max_tokens=500)["text"].strip()
     return {"demos": "\n\n".join(demos), "demo_families": sorted(fams), "lessons": merged, "raw_lessons": ls}

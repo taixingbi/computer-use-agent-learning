@@ -5,7 +5,7 @@ import json
 import re
 import sqlite3
 
-from .env import Env, TOOLS, grade, schemas
+from .env import Env, TOOLS, WRITES, grade, schemas
 from .tasks import facts, gold_writes
 
 MAX_STEPS = 28
@@ -20,6 +20,7 @@ BASE = ("You operate the user's applications through tools. Complete the user's 
 B1 = """
 Work carefully:
 - First find every record the request depends on. Read emails and files in full. If a search returns nothing, use fewer or other keywords.
+- Never assume or invent a value. If you need a time, an address, a limit or an amount that you have not seen, look it up first (calendar, contacts, files, mail).
 - A later message or a correction replaces an earlier one. Skip what is already done or recorded.
 - Before you change anything, compare all candidates against every condition in the request, one by one, and do the arithmetic explicitly. Drop a candidate as soon as one condition fails. Only then choose the best of the remaining ones.
 - For times, check each existing event's start and end against the candidate.
@@ -165,6 +166,13 @@ def run(llm, task, arm="B0", extra=None, temperature=0.0, seed=0, feedback=None)
     return result(task, arm, env, cost, trace, end)
 
 
+def retry_note(r):
+    """Feedback for a second attempt at the same task: what was done and which conditions failed, never the right answer."""
+    from .learn import failed
+    w = [f"- {c['name']} {json.dumps(c['args'], ensure_ascii=False)}" for t in r["trace"] for c in t["calls"] if c["name"] in WRITES and c["res"].get("ok")]
+    return "An earlier attempt at this same task failed; everything it did was undone. It did:\n" + ("\n".join(w) or "- nothing") + "\nConditions that were not met afterwards:\n" + failed(r)
+
+
 def result(task, arm, env, cost, trace, end):
     g = grade(env)
     return {"task": task.id, "family": task.family, "arm": arm, "ok": all(g.values()), "grades": g, "end": end, "steps": sum(len(t["calls"]) for t in trace), "turns": len(trace), "pt": sum(r["pt"] for r in cost), "ct": sum(r["ct"] for r in cost),
@@ -173,7 +181,6 @@ def result(task, arm, env, cost, trace, end):
 
 def decide(llm, task, temperature=0.0, seed=0, max_tokens=1500):
     """No environment: all records are given and the model lists the changes. Graded by executing them in a fresh environment."""
-    from .env import WRITES
     sigs = "\n".join(f"- {n}({', '.join(k + ('?' if k in o else '') for k in p)}): {d}" for n, (d, p, o, _) in TOOLS.items() if n in WRITES)
     r = llm.chat([{"role": "system", "content": DEC.format(sigs=sigs)}, {"role": "user", "content": f"Today is {task.today}. Request: {task.request}\n\nRecords:\n" + "\n".join(facts(task))}], temperature=temperature, seed=seed, max_tokens=max_tokens)
     env, end, calls = Env(task), "finish", []

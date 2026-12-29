@@ -162,3 +162,14 @@ def test_paired_analysis():
     R = mk("B0", [0, 0, 1, 1]) + mk("B1", [1, 1, 1, 0])
     p = analyze.paired(R, "m", "B1", "B0")
     assert (p["wins"], p["losses"], p["n"]) == (2, 1, 4) and p["diff"] == 25.0
+
+
+def test_retry_note_hides_the_answer():
+    for fam in FAMS:
+        t = tasks.make(fam, 0)
+        r, _ = run(t, [[("finish", {"summary": "x"})]])
+        n = agent.retry_note(r)
+        assert "nothing" in n
+        for c, a in tasks.gold_writes(t):
+            for k in ("product_id", "option_id", "start", "to"):
+                assert str(a.get(k, "@@")) not in n or str(a[k]) in t.request

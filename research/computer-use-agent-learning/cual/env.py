@@ -6,13 +6,10 @@ attribution need no model. Matching helpers come from ../multi-agent-recovery/ma
 from __future__ import annotations
 
 import copy
-import os
 import re
-import sys
 from dataclasses import dataclass, field
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "multi-agent-recovery"))
-from mafr.world import _num, norm, toks  # noqa: E402
+from mafr.world import _num, norm, toks
 
 COLLS = ("contacts", "mail", "files", "events", "ledger", "products", "options", "todos", "sent", "orders", "bookings", "payments")
 S, N, I = "string", "number", "integer"
