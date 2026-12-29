@@ -63,3 +63,6 @@ A hypothesis **holds** if recall rises by at least 10 points with a 95% interval
 - **NO-GO:** neither reaches 10 points pooled; or the gain is already matched by CLG or F.
 
 Order, one model loaded at a time: Qwen executor, Qwen verifier, Qwen online; Gemma development check, Gemma executor, verifier, online; then each model verifies the other's runs with G, GS, CLG, CL and the formal checks. G3 runs only if time remains. Online arms: contract (completeness only), G, CLG, CL, F, FS. New model runs stop at 15:00 EST. After this point nothing in `cav/` that affects results changes; a critical defect invalidates the affected runs and is documented.
+
+## 9. Amendment, before any held-out result (2026-12-29, 09:21 EST)
+Another project was found to be using the same model server since 08:16. The held-out run was stopped after less than a minute, before any task finished. The runner now takes turns of at most 20 minutes with that project (`cav/turns.py`). This changes when calls are made, not their content. Because development calls overlapped with the other project, latencies from development are not reported.

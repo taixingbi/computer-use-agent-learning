@@ -19,7 +19,7 @@ import psutil
 
 from mafr.llm import LLM, MODEL
 
-from . import engine as G, tasks as T, verify as V
+from . import engine as G, tasks as T, turns, verify as V
 
 
 def load(path):
@@ -91,6 +91,7 @@ def main():
     p.add_argument("--modes", default="L,G,GS,GSDC,CLG,CL,G3")
     p.add_argument("--no-whole", action="store_true")
     p.add_argument("--methods", default="contract,L,G,GS,F,FS")
+    p.add_argument("--swap", action="store_true", help="load MAFR_MODEL for each turn and restore the default model before giving the server up")
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--deadline", type=float, default=1e9, help="minutes")
     a = p.parse_args()
@@ -103,6 +104,14 @@ def main():
         jobs = [r for r in load(a.runs) if r["id"] not in done and "harness_error" not in r]
     fn = {"exec": do_exec, "verify": do_verify, "online": do_online}[a.mode]
     llm = LLM(os.path.join(os.path.dirname(a.out), f"cache_{MODEL.split('/')[-1]}.sqlite"))
+    take, give = turns.swap(MODEL) if a.swap else (None, None)
+    gate = turns.Turns(take, give)
+    post = llm._post
+
+    def gated(body):
+        with gate:
+            return post(body)
+    llm._post = gated
     lock, t0, n = threading.Lock(), time.time(), [0]
 
     def go(j):
@@ -121,6 +130,8 @@ def main():
 
     with ThreadPoolExecutor(a.workers) as ex:
         list(ex.map(go, jobs))
+    gate.close()
+    print(f"waited for the server {gate.waited:.0f}s", flush=True)
 
 
 if __name__ == "__main__":
