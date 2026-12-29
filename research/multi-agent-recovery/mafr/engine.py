@@ -106,9 +106,23 @@ class Injector:
         return hit
 
 
+def text_calls(text, names):
+    """Tool calls the model wrote as plain text ('submit\\n{...}'): a known tool name followed by one valid JSON object."""
+    out, pos = [], 0
+    for m in re.finditer(r"(?<![\w.])(" + "|".join(map(re.escape, names)) + r")\s*\(?\s*(?=\{)", text):
+        if m.start() < pos:
+            continue
+        try:
+            a, pos = json.JSONDecoder().raw_decode(text, m.end())
+        except ValueError:
+            continue
+        out.append({"name": m.group(1), "args": json.dumps(a)})
+    return out
+
+
 def agent_loop(llm, world, node_id, system, user, tools, out, inj, temperature=0.0, seed=0, ghosts=None, max_turns=MAX_TURNS):
     rec = {"node": node_id, "reads": [], "writes": [], "handoff": None, "calls": 0, "pt": 0, "ct": 0, "s": 0.0, "status": "turn_limit",
-           "deduped": 0, "superseded": 0}
+           "deduped": 0, "superseded": 0, "text_calls": 0}
     n0 = len(world.log)
     schema = [with_thought(copy.deepcopy(tool_schema(t))) if t in WRITES else tool_schema(t) for t in tools] + [with_thought(submit_schema(out))]
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
@@ -117,6 +131,9 @@ def agent_loop(llm, world, node_id, system, user, tools, out, inj, temperature=0
         rec["calls"] += 1
         for k in ("pt", "ct", "s"):
             rec[k] += r[k]
+        if not r["calls"]:
+            r = {**r, "calls": text_calls(r["text"], list(tools) + ["submit"])}
+            rec["text_calls"] += len(r["calls"])
         if not r["calls"]:
             msgs += [{"role": "assistant", "content": r["text"] or "(empty)"}, {"role": "user", "content": "Continue with a tool call; call submit when the step is finished."}]
             continue
@@ -146,11 +163,23 @@ def agent_loop(llm, world, node_id, system, user, tools, out, inj, temperature=0
     return rec
 
 
+MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+
+def canon_text(t):
+    """Append the ISO form of dates ('March 19, 2027', '19 Mar') and the 24-hour form of times ('1:00 PM') to a message."""
+    mon, add = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?", []
+    for p, mi, di, yi in ((rf"\b{mon}\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?:,?\s*(\d{{4}}))?", 1, 2, 3), (rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?{mon}(?:,?\s*(\d{{4}}))?", 2, 1, 3)):
+        add += [f"{m[yi] or 2027}-{MONTHS.index(m[mi].lower()) + 1:02d}-{int(m[di]):02d}" for m in re.finditer(p, t, re.I)]
+    add += [f"{int(m[1]) % 12 + (12 if m[3].lower() == 'p' else 0):02d}:{m[2] or '00'}" for m in re.finditer(r"\b(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b", t, re.I)]
+    return " ".join([t, *add])
+
+
 def crit(coll, rec):
     """What makes two released effects 'the same effect': target plus every number, date, time and address in the text."""
     if coll == "orders":
         return (rec["product_id"], rec["quantity"])
-    txt = f"{rec.get('subject', '')} {rec.get('body', '')} {rec.get('text', '')}"
+    txt = canon_text(f"{rec.get('subject', '')} {rec.get('body', '')} {rec.get('text', '')}")
     return (norm(rec.get("to") or rec.get("channel")), tuple(sorted(set(re.findall(r"\d[\d.,:-]*\d|\d", txt)))))
 
 
@@ -323,7 +352,7 @@ def match(gold, e):
     for k, v in gold["fields"].items():
         if norm(e["id"] if k == "_id" else e["after"].get(k)) != norm(v):
             return False
-    txt = f"{e['after'].get('subject', '')} {e['after'].get('body', '')} {e['after'].get('text', '')}"
+    txt = canon_text(f"{e['after'].get('subject', '')} {e['after'].get('body', '')} {e['after'].get('text', '')}")
     nums, low = {norm(x) for x in re.findall(r"\d[\d,]*\.\d+|\d[\d,]*\d|\d", txt)}, re.sub(r"\s+", " ", txt.lower())
     for c in gold["contains"]:
         n = norm(c)

@@ -92,3 +92,19 @@ def test_probe_repairs_from_any_wrong_diagnosis_but_early_cutoff_does_not():
     assert E.score(t, E.recover(None, t, recs, "intake", "provenance")[1], ge)["ok"]
     for n in t.nodes:
         assert E.score(t, E.probe(None, t, recs, n.id)[1], ge)["ok"], n.id
+
+
+def test_text_tool_calls_are_parsed():
+    f = E.text_calls
+    assert f('The cap is $60.\n\nsubmit\n{"thought": "x {y}", "v": 60}', ["submit"]) == [{"name": "submit", "args": '{"thought": "x {y}", "v": 60}'}]
+    assert f('submit({"v": 1})', ["submit"])[0]["args"] == '{"v": 1}'
+    assert f("I will submit the result later.", ["submit"]) == []
+    assert f('submit {"v": ', ["submit"]) == []
+    assert f('mail_send {"to": "a"}', ["submit"]) == []
+
+
+def test_message_dates_and_times_in_words():
+    g = {"coll": "posts", "fields": {"channel": "general"}, "contains": ["2027-03-19", "13:00"]}
+    ok = lambda text: E.match(g, {"coll": "posts", "id": "p", "after": {"channel": "general", "text": text}})
+    assert ok("On March 19, 2027 at 1:00 PM") and ok("19 Mar 2027, 13:00") and ok("2027-03-19 13:00") and ok("March 19th at 1 pm")
+    assert not ok("On March 18, 2027 at 1:00 PM") and not ok("March 19, 2027 at 1:00 AM") and not ok("March 19, 2026 at 13:00")

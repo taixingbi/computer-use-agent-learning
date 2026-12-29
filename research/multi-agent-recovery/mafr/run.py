@@ -23,7 +23,7 @@ RETRY_T = 0.7
 
 
 def slim(r):
-    return {k: r[k] for k in ("node", "inputs", "reads", "writes", "handoff", "effects", "calls", "pt", "ct", "s", "status", "local_ok", "local_why") if k in r}
+    return {k: r[k] for k in ("node", "inputs", "reads", "writes", "handoff", "effects", "calls", "pt", "ct", "s", "status", "local_ok", "local_why", "text_calls") if k in r}
 
 
 def outcome(task, gold, new, world, c):

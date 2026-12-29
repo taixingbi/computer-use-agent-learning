@@ -65,3 +65,12 @@ Held-out plan, sized from the measured rate of about 30 model calls per minute:
 - **Natural:** 8 held-out templates x seeds 900-907 = 64 tasks, with single-agent runs, all detectors and all recovery arms, one re-execution draw.
 - **Injected:** the same tasks, 7 fault kinds, only where the clean run is correct; processed in seed order until a fixed deadline of 00:50 EST. Units not started by then are reported as not run.
 - Nothing in `mafr/` that affects results changes after this point. Any harness defect found later is documented with its effect.
+
+## 9. Amendment after a held-out run was seen (2026-12-28, 22:58 EST)
+The first held-out natural run was stopped at 58 of 64 tasks and is **not used for any result** (`results/mafr/invalid_first_heldout/`). An audit of its failures against the raw replies found two harness defects:
+1. **Dropped answers.** The model often wrote `submit {...}` as plain text instead of a native tool call. The harness ignored it, so finished steps, many of them correct, counted as "no handoff". A known tool name followed by one valid JSON object is now executed as a call, for multi-agent and single-agent runs alike.
+2. **Over-strict message check.** Messages had to contain dates as `2027-03-19`; "March 19, 2027" was scored as wrong. Dates and 12-hour times in words are now recognised.
+
+Both fixes are generic and unit-tested. Agents, prompts, tasks, tools, detectors, recovery arms, metrics and the decision rule are unchanged. The same tasks (seeds 900-907) are run again. **Consequence:** the held-out templates were no longer unseen when the harness was corrected, so these results are weaker evidence than a clean held-out run. Contact search is substring-only and often returns nothing for wordy queries; this was left as it is, because the resulting failures are real agent failures.
+
+New cutoff for starting injected units: 01:05 EST.
