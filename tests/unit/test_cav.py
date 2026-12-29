@@ -206,3 +206,13 @@ def test_only_gemma_requests_switch_reasoning_off(tmp_path):
             return {"choices": [{"message": {"content": "x"}}]}
         LLM(str(tmp_path / f"{len(model)}.sqlite"), model=model, transport=post).chat([{"role": "user", "content": "hi"}])
         assert got[0].get("reasoning_effort") == want
+
+
+def test_control_skips_checks_that_cannot_be_evaluated():
+    from cav import control as C
+    t = T.make("same_name", 100, "heldout")
+    recs = C.correct_recs(t)
+    ft = V.formal_task(t, [{"text": "title", "slots": ["todo"], "check": {"left": ["title"], "op": "==", "right": "x"}}])
+    assert ft.cons and V.formal_step(ft, t, recs, 0)["F"] is None
+    assert V.formal_step(ft, t, recs, 0)["FS"]                          # the documented defect of the frozen solver check
+    assert V.formal_step(C.skipping(ft), t, recs, 0)["FS"] is None

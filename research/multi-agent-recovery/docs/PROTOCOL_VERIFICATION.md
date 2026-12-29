@@ -79,3 +79,8 @@ Another project was found to be using the same model server since 08:16. The hel
 **Rerun and root label (11:50 EST, no verifier result read).** The rerun changed 12 runs (the 10 above and 2 whose coordinator recovered by itself); the other 36 are identical. All coordinators now delegate. In four `stale_date` runs the coordinator never found the email that corrects the date, and the root label blamed the venue agent, which had no tool to find it. If no agent held the missing fact and the coordinator has lookup tools, the root is now the coordinator. This affects localization only, not detection.
 
 **Gemma development check (13:20 EST).** 18 of 20 verdicts on three development runs were cut off, because Gemma reasons before each reply and used up the token limit. Its reasoning mode is now off (`reasoning_effort: "none"`); prompts and limits are unchanged, and Qwen requests are unchanged. The failed check is in `results/cav/dev_v1/gemma_thinking.jsonl`. No held-out run had been verified by Gemma.
+
+## 11. After the held-out results (2026-12-29, 15:05 EST)
+- **Completed:** Qwen verifier, all modes, 48 runs; Gemma verifier with G, GS, CLG, CL and formal checks, 48 runs. **Not run:** Gemma as executor, online retries, G3, reverse cross-verification. Model runs ended at 15:01.
+- **Critical defect in FS,** found while auditing results: checks that cannot be evaluated are skipped by F but count as violated in the solver of FS. The affected comparison (H2 as frozen: +17.1 points pooled) is invalid. The frozen code is unchanged; `cav/control.py` measures the defect on known-correct steps and scores a corrected version (+9.2). The correction is post hoc.
+- **Post hoc analyses,** labelled so in the report: `cav/control.py`, `cav/sensitivity.py`.

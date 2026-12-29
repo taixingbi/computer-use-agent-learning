@@ -1380,3 +1380,20 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** The first held-out run was discarded for two harness defects, so the held-out templates had been seen when the harness was fixed. 12 of the 13 natural repairs come from two templates.
 
 **Next, only if the track continues:** detection of plausible wrong choices in natural failures, on new templates and at least two models, with the stop rule in the report.
+
+## D39 (2026-12-29): Cross-agent semantic failure detection and constraint verification: NO-GO
+
+**Scope.** Follow-up to D38 in `research/multi-agent-recovery/cav/` (8-hour study, local models, simulated applications, natural failures only). MyPCBench was not run. D38 is unchanged.
+
+**Decision.** NO-GO for cross-agent verification as a contribution.
+
+**Evidence** (`research/multi-agent-recovery/docs/REPORT_VERIFICATION.md`; 48 held-out tasks in 8 new families, 38 wrong steps, 46 correct steps, executor Qwen3-VL-8B):
+- **Cross-agent information (H1):** per-constraint verification caught 20 against 15 of 38 with Qwen as verifier, and 16 against 16 with Gemma. Pooled +6.6 points (95% interval -1.4 to +15.3); required 10.
+- **Dead-end solver (H2):** +17.1 points pooled as frozen, which would have met the rule for CONDITIONAL GO. A scoring defect found after the results produced 6 of its 13 extra detections; without them +9.2 points (1.6 to 17.9), 6 of 7 from one family. **The decision treats the frozen number as invalid under the protocol's defect clause.** This correction is post hoc and the miss is narrow.
+- 27 of 38 failures break a constraint on one agent's own result.
+- A single agent solved 21 of 48 tasks, the team 10.
+- **Literature:** the main method claims are published; a comparison on natural failures was not found in about 20 searches.
+
+**Limits.** One executor; retries, Gemma as executor and the three-vote control were not run; small synthetic sample; 10 executor runs were invalidated and rerun before any verifier result.
+
+**Next.** Stop. Two narrow questions with stop rules are in section 11 of the report.

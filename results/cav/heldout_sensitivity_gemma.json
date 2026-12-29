@@ -1,0 +1,809 @@
+{
+ "joint": {
+  "joint_only": {
+   "n": 11,
+   "G": 7,
+   "GS": 7,
+   "CLG": 2,
+   "CL": 2,
+   "F": 1,
+   "FS": 3
+  },
+  "single_step": {
+   "n": 27,
+   "G": 17,
+   "GS": 15,
+   "CLG": 14,
+   "CL": 14,
+   "F": 9,
+   "FS": 18
+  },
+  "F_own_step_constraints": {
+   "recall": [
+    9,
+    38
+   ],
+   "fpr": [
+    1,
+    46
+   ]
+  },
+  "only_cross_agent_llm_caught": [],
+  "missed_by_all": [
+   "stale_date-101 lost",
+   "portland-102 lookahead",
+   "portland-103 lookahead",
+   "stale_date-103 lost",
+   "two_interviews-105 visible",
+   "stale_date-104 lost",
+   "stale_date-105 lost"
+  ]
+ },
+ "frozen": {
+  "failures": 38,
+  "correct": 46,
+  "changed": [],
+  "methods": {
+   "G": {
+    "recall": [
+     24,
+     38
+    ],
+    "fpr": [
+     6,
+     46
+    ]
+   },
+   "GS": {
+    "recall": [
+     22,
+     38
+    ],
+    "fpr": [
+     6,
+     46
+    ]
+   },
+   "CLG": {
+    "recall": [
+     16,
+     38
+    ],
+    "fpr": [
+     5,
+     46
+    ]
+   },
+   "CL": {
+    "recall": [
+     16,
+     38
+    ],
+    "fpr": [
+     3,
+     46
+    ]
+   },
+   "F": {
+    "recall": [
+     10,
+     38
+    ],
+    "fpr": [
+     1,
+     46
+    ]
+   },
+   "FS": {
+    "recall": [
+     21,
+     38
+    ],
+    "fpr": [
+     3,
+     46
+    ]
+   },
+   "F|G": {
+    "recall": [
+     26,
+     38
+    ],
+    "fpr": [
+     7,
+     46
+    ]
+   },
+   "F|CLG": {
+    "recall": [
+     20,
+     38
+    ],
+    "fpr": [
+     6,
+     46
+    ]
+   },
+   "FS|G": {
+    "recall": [
+     31,
+     38
+    ],
+    "fpr": [
+     7,
+     46
+    ]
+   },
+   "FS|CLG": {
+    "recall": [
+     24,
+     38
+    ],
+    "fpr": [
+     8,
+     46
+    ]
+   },
+   "FS|CL": {
+    "recall": [
+     25,
+     38
+    ],
+    "fpr": [
+     6,
+     46
+    ]
+   }
+  },
+  "compare": {
+   "CL - CLG": {
+    "recall_diff": 0.0,
+    "recall_ci": [
+     -0.125,
+     0.125
+    ],
+    "fpr_diff": -0.043,
+    "fpr_ci": [
+     -0.104,
+     0.0
+    ],
+    "mcnemar_failures": [
+     3,
+     3,
+     1.0
+    ]
+   },
+   "GS - G": {
+    "recall_diff": -0.053,
+    "recall_ci": [
+     -0.135,
+     0.0
+    ],
+    "fpr_diff": 0.0,
+    "fpr_ci": [
+     -0.087,
+     0.082
+    ],
+    "mcnemar_failures": [
+     0,
+     2,
+     0.5
+    ]
+   },
+   "FS - F": {
+    "recall_diff": 0.289,
+    "recall_ci": [
+     0.147,
+     0.432
+    ],
+    "fpr_diff": 0.043,
+    "fpr_ci": [
+     0.0,
+     0.143
+    ],
+    "mcnemar_failures": [
+     11,
+     0,
+     0.0009765625
+    ]
+   },
+   "CL - F": {
+    "recall_diff": 0.158,
+    "recall_ci": [
+     -0.029,
+     0.343
+    ],
+    "fpr_diff": 0.043,
+    "fpr_ci": [
+     -0.036,
+     0.138
+    ],
+    "mcnemar_failures": [
+     10,
+     4,
+     0.1795654296875
+    ]
+   }
+  }
+ },
+ "title": {
+  "failures": 40,
+  "correct": 41,
+  "changed": [
+   "room_meeting-100/calendar",
+   "room_meeting-100/mail",
+   "room_meeting-102/calendar",
+   "room_meeting-102/mail",
+   "room_meeting-104/calendar",
+   "room_meeting-104/mail"
+  ],
+  "methods": {
+   "G": {
+    "recall": [
+     25,
+     40
+    ],
+    "fpr": [
+     2,
+     41
+    ]
+   },
+   "GS": {
+    "recall": [
+     23,
+     40
+    ],
+    "fpr": [
+     3,
+     41
+    ]
+   },
+   "CLG": {
+    "recall": [
+     16,
+     40
+    ],
+    "fpr": [
+     5,
+     41
+    ]
+   },
+   "CL": {
+    "recall": [
+     16,
+     40
+    ],
+    "fpr": [
+     3,
+     41
+    ]
+   },
+   "F": {
+    "recall": [
+     9,
+     40
+    ],
+    "fpr": [
+     1,
+     41
+    ]
+   },
+   "FS": {
+    "recall": [
+     21,
+     40
+    ],
+    "fpr": [
+     1,
+     41
+    ]
+   },
+   "F|G": {
+    "recall": [
+     27,
+     40
+    ],
+    "fpr": [
+     3,
+     41
+    ]
+   },
+   "F|CLG": {
+    "recall": [
+     19,
+     40
+    ],
+    "fpr": [
+     6,
+     41
+    ]
+   },
+   "FS|G": {
+    "recall": [
+     32,
+     40
+    ],
+    "fpr": [
+     3,
+     41
+    ]
+   },
+   "FS|CLG": {
+    "recall": [
+     24,
+     40
+    ],
+    "fpr": [
+     6,
+     41
+    ]
+   },
+   "FS|CL": {
+    "recall": [
+     25,
+     40
+    ],
+    "fpr": [
+     4,
+     41
+    ]
+   }
+  },
+  "compare": {
+   "CL - CLG": {
+    "recall_diff": 0.0,
+    "recall_ci": [
+     -0.118,
+     0.119
+    ],
+    "fpr_diff": -0.049,
+    "fpr_ci": [
+     -0.115,
+     0.0
+    ],
+    "mcnemar_failures": [
+     3,
+     3,
+     1.0
+    ]
+   },
+   "GS - G": {
+    "recall_diff": -0.05,
+    "recall_ci": [
+     -0.15,
+     0.049
+    ],
+    "fpr_diff": 0.024,
+    "fpr_ci": [
+     0.0,
+     0.074
+    ],
+    "mcnemar_failures": [
+     1,
+     3,
+     0.625
+    ]
+   },
+   "FS - F": {
+    "recall_diff": 0.3,
+    "recall_ci": [
+     0.158,
+     0.444
+    ],
+    "fpr_diff": 0.0,
+    "fpr_ci": [
+     0.0,
+     0.0
+    ],
+    "mcnemar_failures": [
+     12,
+     0,
+     0.00048828125
+    ]
+   },
+   "CL - F": {
+    "recall_diff": 0.175,
+    "recall_ci": [
+     0.0,
+     0.341
+    ],
+    "fpr_diff": 0.049,
+    "fpr_ci": [
+     -0.043,
+     0.15
+    ],
+    "mcnemar_failures": [
+     10,
+     3,
+     0.09228515625
+    ]
+   }
+  }
+ },
+ "lucky": {
+  "failures": 38,
+  "correct": 44,
+  "changed": [
+   "stale_date-100/venue",
+   "stale_date-102/venue"
+  ],
+  "methods": {
+   "G": {
+    "recall": [
+     24,
+     38
+    ],
+    "fpr": [
+     4,
+     44
+    ]
+   },
+   "GS": {
+    "recall": [
+     22,
+     38
+    ],
+    "fpr": [
+     4,
+     44
+    ]
+   },
+   "CLG": {
+    "recall": [
+     16,
+     38
+    ],
+    "fpr": [
+     3,
+     44
+    ]
+   },
+   "CL": {
+    "recall": [
+     16,
+     38
+    ],
+    "fpr": [
+     1,
+     44
+    ]
+   },
+   "F": {
+    "recall": [
+     10,
+     38
+    ],
+    "fpr": [
+     1,
+     44
+    ]
+   },
+   "FS": {
+    "recall": [
+     21,
+     38
+    ],
+    "fpr": [
+     3,
+     44
+    ]
+   },
+   "F|G": {
+    "recall": [
+     26,
+     38
+    ],
+    "fpr": [
+     5,
+     44
+    ]
+   },
+   "F|CLG": {
+    "recall": [
+     20,
+     38
+    ],
+    "fpr": [
+     4,
+     44
+    ]
+   },
+   "FS|G": {
+    "recall": [
+     31,
+     38
+    ],
+    "fpr": [
+     5,
+     44
+    ]
+   },
+   "FS|CLG": {
+    "recall": [
+     24,
+     38
+    ],
+    "fpr": [
+     6,
+     44
+    ]
+   },
+   "FS|CL": {
+    "recall": [
+     25,
+     38
+    ],
+    "fpr": [
+     4,
+     44
+    ]
+   }
+  },
+  "compare": {
+   "CL - CLG": {
+    "recall_diff": 0.0,
+    "recall_ci": [
+     -0.125,
+     0.125
+    ],
+    "fpr_diff": -0.045,
+    "fpr_ci": [
+     -0.109,
+     0.0
+    ],
+    "mcnemar_failures": [
+     3,
+     3,
+     1.0
+    ]
+   },
+   "GS - G": {
+    "recall_diff": -0.053,
+    "recall_ci": [
+     -0.135,
+     0.0
+    ],
+    "fpr_diff": 0.0,
+    "fpr_ci": [
+     -0.091,
+     0.087
+    ],
+    "mcnemar_failures": [
+     0,
+     2,
+     0.5
+    ]
+   },
+   "FS - F": {
+    "recall_diff": 0.289,
+    "recall_ci": [
+     0.147,
+     0.432
+    ],
+    "fpr_diff": 0.045,
+    "fpr_ci": [
+     0.0,
+     0.15
+    ],
+    "mcnemar_failures": [
+     11,
+     0,
+     0.0009765625
+    ]
+   },
+   "CL - F": {
+    "recall_diff": 0.158,
+    "recall_ci": [
+     -0.029,
+     0.343
+    ],
+    "fpr_diff": 0.0,
+    "fpr_ci": [
+     -0.065,
+     0.064
+    ],
+    "mcnemar_failures": [
+     10,
+     4,
+     0.1795654296875
+    ]
+   }
+  }
+ },
+ "both": {
+  "failures": 40,
+  "correct": 39,
+  "changed": [
+   "room_meeting-100/calendar",
+   "room_meeting-100/mail",
+   "stale_date-100/venue",
+   "room_meeting-102/calendar",
+   "room_meeting-102/mail",
+   "stale_date-102/venue",
+   "room_meeting-104/calendar",
+   "room_meeting-104/mail"
+  ],
+  "methods": {
+   "G": {
+    "recall": [
+     25,
+     40
+    ],
+    "fpr": [
+     0,
+     39
+    ]
+   },
+   "GS": {
+    "recall": [
+     23,
+     40
+    ],
+    "fpr": [
+     1,
+     39
+    ]
+   },
+   "CLG": {
+    "recall": [
+     16,
+     40
+    ],
+    "fpr": [
+     3,
+     39
+    ]
+   },
+   "CL": {
+    "recall": [
+     16,
+     40
+    ],
+    "fpr": [
+     1,
+     39
+    ]
+   },
+   "F": {
+    "recall": [
+     9,
+     40
+    ],
+    "fpr": [
+     1,
+     39
+    ]
+   },
+   "FS": {
+    "recall": [
+     21,
+     40
+    ],
+    "fpr": [
+     1,
+     39
+    ]
+   },
+   "F|G": {
+    "recall": [
+     27,
+     40
+    ],
+    "fpr": [
+     1,
+     39
+    ]
+   },
+   "F|CLG": {
+    "recall": [
+     19,
+     40
+    ],
+    "fpr": [
+     4,
+     39
+    ]
+   },
+   "FS|G": {
+    "recall": [
+     32,
+     40
+    ],
+    "fpr": [
+     1,
+     39
+    ]
+   },
+   "FS|CLG": {
+    "recall": [
+     24,
+     40
+    ],
+    "fpr": [
+     4,
+     39
+    ]
+   },
+   "FS|CL": {
+    "recall": [
+     25,
+     40
+    ],
+    "fpr": [
+     2,
+     39
+    ]
+   }
+  },
+  "compare": {
+   "CL - CLG": {
+    "recall_diff": 0.0,
+    "recall_ci": [
+     -0.118,
+     0.119
+    ],
+    "fpr_diff": -0.051,
+    "fpr_ci": [
+     -0.121,
+     0.0
+    ],
+    "mcnemar_failures": [
+     3,
+     3,
+     1.0
+    ]
+   },
+   "GS - G": {
+    "recall_diff": -0.05,
+    "recall_ci": [
+     -0.15,
+     0.049
+    ],
+    "fpr_diff": 0.026,
+    "fpr_ci": [
+     0.0,
+     0.079
+    ],
+    "mcnemar_failures": [
+     1,
+     3,
+     0.625
+    ]
+   },
+   "FS - F": {
+    "recall_diff": 0.3,
+    "recall_ci": [
+     0.158,
+     0.444
+    ],
+    "fpr_diff": 0.0,
+    "fpr_ci": [
+     0.0,
+     0.0
+    ],
+    "mcnemar_failures": [
+     12,
+     0,
+     0.00048828125
+    ]
+   },
+   "CL - F": {
+    "recall_diff": 0.175,
+    "recall_ci": [
+     0.0,
+     0.341
+    ],
+    "fpr_diff": 0.0,
+    "fpr_ci": [
+     -0.083,
+     0.068
+    ],
+    "mcnemar_failures": [
+     10,
+     3,
+     0.09228515625
+    ]
+   }
+  }
+ }
+}
