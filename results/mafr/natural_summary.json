@@ -1,0 +1,2117 @@
+{
+ "harness_errors": [],
+ "skipped": {},
+ "natural": {
+  "n": 64,
+  "success": {
+   "k": 33,
+   "n": 64,
+   "rate": 0.516,
+   "ci": [
+    0.396,
+    0.634
+   ]
+  },
+  "root_labelled_failures": 31,
+  "masked_faults": 0,
+  "unlabelled_failures": [],
+  "propagation": {
+   "mean_contaminated_other_steps": 2.52,
+   "runs_with_propagation": {
+    "k": 31,
+    "n": 31,
+    "rate": 1.0,
+    "ci": [
+     0.89,
+     1.0
+    ]
+   }
+  },
+  "groups": {
+   "gift_purchase": {
+    "success": {
+     "k": 4,
+     "n": 8,
+     "rate": 0.5,
+     "ci": [
+      0.215,
+      0.785
+     ]
+    },
+    "contaminated": 3.0
+   },
+   "release_coordination": {
+    "success": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci": [
+      0.676,
+      1.0
+     ]
+    },
+    "contaminated": null
+   },
+   "interview_loop": {
+    "success": {
+     "k": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.324
+     ]
+    },
+    "contaminated": 3.38
+   },
+   "train_commute": {
+    "success": {
+     "k": 4,
+     "n": 8,
+     "rate": 0.5,
+     "ci": [
+      0.215,
+      0.785
+     ]
+    },
+    "contaminated": 3.0
+   },
+   "workshop_signup": {
+    "success": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci": [
+      0.676,
+      1.0
+     ]
+    },
+    "contaminated": null
+   },
+   "expense_report": {
+    "success": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci": [
+      0.676,
+      1.0
+     ]
+    },
+    "contaminated": null
+   },
+   "client_visit": {
+    "success": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci": [
+      0.022,
+      0.471
+     ]
+    },
+    "contaminated": 1.57
+   },
+   "bill_split": {
+    "success": {
+     "k": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.324
+     ]
+    },
+    "contaminated": 2.0
+   }
+  },
+  "roots": {
+   "bill_split.members: field count: 0 != 3": 8,
+   "interview_loop.interviewer: no handoff": 4,
+   "client_visit.schedule: field end: '15:00' != '14:00'": 2,
+   "client_visit.schedule: field end: '17:00' != '16:00'": 2,
+   "train_commute.train: field code: 'TR672' != 'TR572'": 1,
+   "client_visit.schedule: field end: '15:00' != '13:00'": 1,
+   "gift_purchase.buy: field price: 51 != 37": 1,
+   "interview_loop.technical: field start: '13:00' != '10:00'": 1,
+   "gift_purchase.buy: field price: 57 != 34": 1,
+   "client_visit.schedule: field end: '14:00' != '11:00'": 1,
+   "interview_loop.technical: field start: '13:00' != '11:00'": 1,
+   "gift_purchase.buy: field price: 49 != 32": 1,
+   "interview_loop.technical: field start: '12:00' != '11:00'": 1,
+   "gift_purchase.buy: field price: 42 != 33": 1,
+   "client_visit.schedule: field end: '17:00' != '15:00'": 1,
+   "interview_loop.technical: field start: '11:00' != '10:00'": 1,
+   "train_commute.train: field code: 'TR308' != 'TR232'": 1,
+   "train_commute.train: field code: 'TR290' != 'TR635'": 1,
+   "train_commute.train: field code: 'TR777' != 'TR425'": 1
+  },
+  "single_vs_multi": {
+   "natural": {
+    "single": {
+     "k": 31,
+     "n": 64,
+     "rate": 0.484,
+     "ci": [
+      0.366,
+      0.604
+     ]
+    },
+    "multi": {
+     "k": 33,
+     "n": 64,
+     "rate": 0.516,
+     "ci": [
+      0.396,
+      0.634
+     ]
+    },
+    "single_tokens": 22742.78,
+    "multi_tokens": 8271.41,
+    "paired": [
+     8,
+     10,
+     0.8145294189453125
+    ]
+   }
+  },
+  "detection": {
+   "det": {
+    "recall": {
+     "k": 19,
+     "n": 31,
+     "rate": 0.613,
+     "ci": [
+      0.438,
+      0.763
+     ]
+    },
+    "false_positive_rate": {
+     "k": 0,
+     "n": 33,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.104
+     ]
+    },
+    "precision": {
+     "k": 19,
+     "n": 19,
+     "rate": 1.0,
+     "ci": [
+      0.832,
+      1.0
+     ]
+    },
+    "tokens": 0.0,
+    "model_s": 0.0,
+    "localized_of_all_failures": {
+     "k": 15,
+     "n": 31,
+     "rate": 0.484,
+     "ci": [
+      0.32,
+      0.652
+     ]
+    },
+    "latency_steps": 0.42,
+    "blame": {
+     "exact": 15,
+     "none": 12,
+     "unrelated": 4
+    }
+   },
+   "sem": {
+    "recall": {
+     "k": 17,
+     "n": 31,
+     "rate": 0.548,
+     "ci": [
+      0.378,
+      0.708
+     ]
+    },
+    "false_positive_rate": {
+     "k": 1,
+     "n": 33,
+     "rate": 0.03,
+     "ci": [
+      0.005,
+      0.153
+     ]
+    },
+    "precision": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.944,
+     "ci": [
+      0.742,
+      0.99
+     ]
+    },
+    "tokens": 1744.05,
+    "model_s": 31.25,
+    "localized_of_all_failures": {
+     "k": 1,
+     "n": 31,
+     "rate": 0.032,
+     "ci": [
+      0.006,
+      0.162
+     ]
+    },
+    "latency_steps": 1.94,
+    "blame": {
+     "none": 14,
+     "unrelated": 8,
+     "downstream": 8,
+     "exact": 1
+    }
+   },
+   "both": {
+    "recall": {
+     "k": 24,
+     "n": 31,
+     "rate": 0.774,
+     "ci": [
+      0.602,
+      0.886
+     ]
+    },
+    "false_positive_rate": {
+     "k": 1,
+     "n": 33,
+     "rate": 0.03,
+     "ci": [
+      0.005,
+      0.153
+     ]
+    },
+    "precision": {
+     "k": 24,
+     "n": 25,
+     "rate": 0.96,
+     "ci": [
+      0.805,
+      0.993
+     ]
+    },
+    "tokens": 1744.05,
+    "model_s": 31.25,
+    "localized_of_all_failures": {
+     "k": 16,
+     "n": 31,
+     "rate": 0.516,
+     "ci": [
+      0.348,
+      0.68
+     ]
+    },
+    "latency_steps": 0.83,
+    "blame": {
+     "exact": 16,
+     "none": 7,
+     "unrelated": 8
+    }
+   },
+   "final": {
+    "recall": {
+     "k": 7,
+     "n": 31,
+     "rate": 0.226,
+     "ci": [
+      0.114,
+      0.398
+     ]
+    },
+    "false_positive_rate": {
+     "k": 4,
+     "n": 33,
+     "rate": 0.121,
+     "ci": [
+      0.048,
+      0.273
+     ]
+    },
+    "precision": {
+     "k": 7,
+     "n": 11,
+     "rate": 0.636,
+     "ci": [
+      0.354,
+      0.848
+     ]
+    },
+    "tokens": 450.23,
+    "model_s": 7.12
+   },
+   "trace": {
+    "recall": {
+     "k": 17,
+     "n": 31,
+     "rate": 0.548,
+     "ci": [
+      0.378,
+      0.708
+     ]
+    },
+    "false_positive_rate": {
+     "k": 10,
+     "n": 33,
+     "rate": 0.303,
+     "ci": [
+      0.174,
+      0.473
+     ]
+    },
+    "precision": {
+     "k": 17,
+     "n": 27,
+     "rate": 0.63,
+     "ci": [
+      0.442,
+      0.785
+     ]
+    },
+    "tokens": 1054.12,
+    "model_s": 8.52,
+    "localized_of_all_failures": {
+     "k": 11,
+     "n": 31,
+     "rate": 0.355,
+     "ci": [
+      0.211,
+      0.531
+     ]
+    },
+    "latency_steps": 0.94,
+    "blame": {
+     "exact": 11,
+     "none": 14,
+     "unrelated": 4,
+     "downstream": 2
+    }
+   }
+  },
+  "recovery": {
+   "runs": 31,
+   "draws": 31,
+   "true_root": {
+    "full": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 6.26,
+     "unnecessary": 2.74,
+     "tokens": 8440.61,
+     "model_s": 118.07,
+     "residue_runs": 11,
+     "dedup_runs": 24
+    },
+    "local": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.0,
+     "unnecessary": 0.0,
+     "tokens": 1999.48,
+     "model_s": 24.96,
+     "residue_runs": 1,
+     "dedup_runs": 3
+    },
+    "suffix": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 5.0,
+     "unnecessary": 1.48,
+     "tokens": 6658.32,
+     "model_s": 93.93,
+     "residue_runs": 10,
+     "dedup_runs": 24
+    },
+    "declared": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 3.26,
+     "unnecessary": 0.1,
+     "tokens": 4347.06,
+     "model_s": 61.24,
+     "residue_runs": 9,
+     "dedup_runs": 24
+    },
+    "provenance": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 3.39,
+     "unnecessary": 0.13,
+     "tokens": 4643.48,
+     "model_s": 64.67,
+     "residue_runs": 10,
+     "dedup_runs": 24
+    },
+    "verified": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 1.29,
+     "unnecessary": 0.03,
+     "tokens": 2282.03,
+     "model_s": 29.51,
+     "residue_runs": 4,
+     "dedup_runs": 3
+    },
+    "probe": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 5.06,
+     "unnecessary": 1.68,
+     "tokens": 6973.06,
+     "model_s": 97.81,
+     "residue_runs": 11,
+     "dedup_runs": 22
+    },
+    "fallback": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 4.77,
+     "unnecessary": 1.29,
+     "tokens": 6437.26,
+     "model_s": 90.32,
+     "residue_runs": 10,
+     "dedup_runs": 23
+    },
+    "oracle_repair": {
+     "k": 27,
+     "n": 31,
+     "rate": 0.871,
+     "ci": [
+      0.711,
+      0.949
+     ],
+     "steps": 3.29,
+     "unnecessary": 0.03,
+     "tokens": 2809.06,
+     "model_s": 41.29,
+     "residue_runs": 31,
+     "dedup_runs": 0
+    },
+    "in_place": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 1.58,
+     "unnecessary": 0.06,
+     "tokens": 2731.32,
+     "model_s": 35.52,
+     "residue_runs": 7,
+     "dedup_runs": 3
+    },
+    "oracle_feedback": {
+     "k": 15,
+     "n": 31,
+     "rate": 0.484,
+     "ci": [
+      0.32,
+      0.652
+     ],
+     "steps": 2.42,
+     "unnecessary": 0.0,
+     "tokens": 4104.58,
+     "model_s": 51.58,
+     "residue_runs": 19,
+     "dedup_runs": 2
+    }
+   },
+   "by_blame": {
+    "unrelated": {
+     "local": {
+      "k": 0,
+      "n": 70,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.052
+      ],
+      "steps": 1.0,
+      "unnecessary": 0.89,
+      "tokens": 1299.36,
+      "model_s": 19.16,
+      "residue_runs": 0,
+      "dedup_runs": 4
+     },
+     "suffix": {
+      "k": 0,
+      "n": 70,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.052
+      ],
+      "steps": 3.34,
+      "unnecessary": 1.71,
+      "tokens": 4452.63,
+      "model_s": 65.51,
+      "residue_runs": 9,
+      "dedup_runs": 49
+     },
+     "declared": {
+      "k": 0,
+      "n": 70,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.052
+      ],
+      "steps": 2.19,
+      "unnecessary": 1.44,
+      "tokens": 2700.8,
+      "model_s": 41.0,
+      "residue_runs": 6,
+      "dedup_runs": 34
+     },
+     "provenance": {
+      "k": 0,
+      "n": 70,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.052
+      ],
+      "steps": 2.24,
+      "unnecessary": 1.5,
+      "tokens": 2826.96,
+      "model_s": 43.0,
+      "residue_runs": 7,
+      "dedup_runs": 34
+     },
+     "verified": {
+      "k": 0,
+      "n": 70,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.052
+      ],
+      "steps": 1.01,
+      "unnecessary": 0.9,
+      "tokens": 1314.57,
+      "model_s": 19.39,
+      "residue_runs": 1,
+      "dedup_runs": 4
+     },
+     "probe": {
+      "k": 2,
+      "n": 70,
+      "rate": 0.029,
+      "ci": [
+       0.008,
+       0.098
+      ],
+      "steps": 5.39,
+      "unnecessary": 2.54,
+      "tokens": 7362.9,
+      "model_s": 105.56,
+      "residue_runs": 26,
+      "dedup_runs": 49
+     },
+     "fallback": {
+      "k": 0,
+      "n": 70,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.052
+      ],
+      "steps": 3.27,
+      "unnecessary": 1.71,
+      "tokens": 4334.57,
+      "model_s": 64.12,
+      "residue_runs": 9,
+      "dedup_runs": 46
+     }
+    },
+    "exact": {
+     "local": {
+      "k": 0,
+      "n": 31,
+      "rate": 0.0,
+      "ci": [
+       -0.0,
+       0.11
+      ],
+      "steps": 1.0,
+      "unnecessary": 0.0,
+      "tokens": 1999.48,
+      "model_s": 24.96,
+      "residue_runs": 1,
+      "dedup_runs": 3
+     },
+     "suffix": {
+      "k": 2,
+      "n": 31,
+      "rate": 0.065,
+      "ci": [
+       0.018,
+       0.207
+      ],
+      "steps": 5.0,
+      "unnecessary": 1.48,
+      "tokens": 6658.32,
+      "model_s": 93.93,
+      "residue_runs": 10,
+      "dedup_runs": 24
+     },
+     "declared": {
+      "k": 2,
+      "n": 31,
+      "rate": 0.065,
+      "ci": [
+       0.018,
+       0.207
+      ],
+      "steps": 3.26,
+      "unnecessary": 0.1,
+      "tokens": 4347.06,
+      "model_s": 61.24,
+      "residue_runs": 9,
+      "dedup_runs": 24
+     },
+     "provenance": {
+      "k": 2,
+      "n": 31,
+      "rate": 0.065,
+      "ci": [
+       0.018,
+       0.207
+      ],
+      "steps": 3.39,
+      "unnecessary": 0.13,
+      "tokens": 4643.48,
+      "model_s": 64.67,
+      "residue_runs": 10,
+      "dedup_runs": 24
+     },
+     "verified": {
+      "k": 2,
+      "n": 31,
+      "rate": 0.065,
+      "ci": [
+       0.018,
+       0.207
+      ],
+      "steps": 1.29,
+      "unnecessary": 0.03,
+      "tokens": 2282.03,
+      "model_s": 29.51,
+      "residue_runs": 4,
+      "dedup_runs": 3
+     },
+     "probe": {
+      "k": 2,
+      "n": 31,
+      "rate": 0.065,
+      "ci": [
+       0.018,
+       0.207
+      ],
+      "steps": 5.06,
+      "unnecessary": 1.68,
+      "tokens": 6973.06,
+      "model_s": 97.81,
+      "residue_runs": 11,
+      "dedup_runs": 22
+     },
+     "fallback": {
+      "k": 2,
+      "n": 31,
+      "rate": 0.065,
+      "ci": [
+       0.018,
+       0.207
+      ],
+      "steps": 4.77,
+      "unnecessary": 1.29,
+      "tokens": 6437.26,
+      "model_s": 90.32,
+      "residue_runs": 10,
+      "dedup_runs": 23
+     }
+    },
+    "downstream": {
+     "local": {
+      "k": 0,
+      "n": 74,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.049
+      ],
+      "steps": 1.0,
+      "unnecessary": 0.05,
+      "tokens": 1056.05,
+      "model_s": 16.62,
+      "residue_runs": 3,
+      "dedup_runs": 39
+     },
+     "suffix": {
+      "k": 0,
+      "n": 74,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.049
+      ],
+      "steps": 2.7,
+      "unnecessary": 0.85,
+      "tokens": 3051.76,
+      "model_s": 46.54,
+      "residue_runs": 9,
+      "dedup_runs": 67
+     },
+     "declared": {
+      "k": 0,
+      "n": 74,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.049
+      ],
+      "steps": 1.22,
+      "unnecessary": 0.05,
+      "tokens": 1383.01,
+      "model_s": 21.14,
+      "residue_runs": 8,
+      "dedup_runs": 50
+     },
+     "provenance": {
+      "k": 0,
+      "n": 74,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.049
+      ],
+      "steps": 1.22,
+      "unnecessary": 0.05,
+      "tokens": 1383.01,
+      "model_s": 21.14,
+      "residue_runs": 8,
+      "dedup_runs": 50
+     },
+     "verified": {
+      "k": 0,
+      "n": 74,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.049
+      ],
+      "steps": 1.05,
+      "unnecessary": 0.05,
+      "tokens": 1169.11,
+      "model_s": 18.01,
+      "residue_runs": 7,
+      "dedup_runs": 39
+     },
+     "probe": {
+      "k": 6,
+      "n": 74,
+      "rate": 0.081,
+      "ci": [
+       0.038,
+       0.166
+      ],
+      "steps": 5.22,
+      "unnecessary": 1.77,
+      "tokens": 7205.53,
+      "model_s": 99.87,
+      "residue_runs": 25,
+      "dedup_runs": 61
+     },
+     "fallback": {
+      "k": 0,
+      "n": 74,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.049
+      ],
+      "steps": 2.49,
+      "unnecessary": 0.68,
+      "tokens": 2785.28,
+      "model_s": 42.81,
+      "residue_runs": 9,
+      "dedup_runs": 65
+     }
+    },
+    "upstream": {
+     "local": {
+      "k": 0,
+      "n": 19,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.168
+      ],
+      "steps": 1.0,
+      "unnecessary": 1.0,
+      "tokens": 1407.74,
+      "model_s": 16.72,
+      "residue_runs": 0,
+      "dedup_runs": 0
+     },
+     "suffix": {
+      "k": 2,
+      "n": 19,
+      "rate": 0.105,
+      "ci": [
+       0.029,
+       0.314
+      ],
+      "steps": 6.21,
+      "unnecessary": 2.37,
+      "tokens": 8555.37,
+      "model_s": 116.12,
+      "residue_runs": 6,
+      "dedup_runs": 16
+     },
+     "declared": {
+      "k": 2,
+      "n": 19,
+      "rate": 0.105,
+      "ci": [
+       0.029,
+       0.314
+      ],
+      "steps": 5.63,
+      "unnecessary": 2.0,
+      "tokens": 7405.74,
+      "model_s": 104.2,
+      "residue_runs": 6,
+      "dedup_runs": 16
+     },
+     "provenance": {
+      "k": 2,
+      "n": 19,
+      "rate": 0.105,
+      "ci": [
+       0.029,
+       0.314
+      ],
+      "steps": 5.63,
+      "unnecessary": 2.0,
+      "tokens": 7405.74,
+      "model_s": 104.2,
+      "residue_runs": 6,
+      "dedup_runs": 16
+     },
+     "verified": {
+      "k": 0,
+      "n": 19,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.168
+      ],
+      "steps": 1.0,
+      "unnecessary": 1.0,
+      "tokens": 1407.74,
+      "model_s": 16.72,
+      "residue_runs": 0,
+      "dedup_runs": 0
+     },
+     "probe": {
+      "k": 2,
+      "n": 19,
+      "rate": 0.105,
+      "ci": [
+       0.029,
+       0.314
+      ],
+      "steps": 5.42,
+      "unnecessary": 2.0,
+      "tokens": 7297.11,
+      "model_s": 100.53,
+      "residue_runs": 6,
+      "dedup_runs": 14
+     },
+     "fallback": {
+      "k": 2,
+      "n": 19,
+      "rate": 0.105,
+      "ci": [
+       0.029,
+       0.314
+      ],
+      "steps": 6.21,
+      "unnecessary": 2.37,
+      "tokens": 8555.37,
+      "model_s": 116.12,
+      "residue_runs": 6,
+      "dedup_runs": 16
+     }
+    }
+   },
+   "policy": {
+    "det/full": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 3.94,
+     "unnecessary": 1.77,
+     "tokens": 5564.1,
+     "model_s": 77.72,
+     "residue_runs": 8,
+     "dedup_runs": 15
+    },
+    "det/local": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.61,
+     "unnecessary": 0.0,
+     "tokens": 1384.35,
+     "model_s": 15.94,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    },
+    "det/suffix": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.81,
+     "unnecessary": 0.87,
+     "tokens": 3745.29,
+     "model_s": 53.2,
+     "residue_runs": 6,
+     "dedup_runs": 15
+    },
+    "det/declared": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.84,
+     "unnecessary": 0.03,
+     "tokens": 2746.74,
+     "model_s": 37.19,
+     "residue_runs": 6,
+     "dedup_runs": 15
+    },
+    "det/provenance": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.84,
+     "unnecessary": 0.03,
+     "tokens": 2746.74,
+     "model_s": 37.19,
+     "residue_runs": 6,
+     "dedup_runs": 15
+    },
+    "det/verified": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.65,
+     "unnecessary": 0.0,
+     "tokens": 1419.94,
+     "model_s": 16.4,
+     "residue_runs": 1,
+     "dedup_runs": 0
+    },
+    "det/probe": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.84,
+     "unnecessary": 0.9,
+     "tokens": 4167.45,
+     "model_s": 58.58,
+     "residue_runs": 8,
+     "dedup_runs": 14
+    },
+    "det/fallback": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.71,
+     "unnecessary": 0.81,
+     "tokens": 3648.45,
+     "model_s": 51.7,
+     "residue_runs": 6,
+     "dedup_runs": 14
+    },
+    "det/verified+fb": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 1.71,
+     "unnecessary": 0.0,
+     "tokens": 3084.94,
+     "model_s": 39.83,
+     "residue_runs": 18,
+     "dedup_runs": 0
+    },
+    "det/probe+fb": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 1.71,
+     "unnecessary": 0.0,
+     "tokens": 3084.94,
+     "model_s": 39.83,
+     "residue_runs": 18,
+     "dedup_runs": 0
+    },
+    "det/fallback+fb": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 1.71,
+     "unnecessary": 0.0,
+     "tokens": 3084.94,
+     "model_s": 39.83,
+     "residue_runs": 18,
+     "dedup_runs": 0
+    },
+    "det/set": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 1.71,
+     "unnecessary": 0.0,
+     "tokens": 3104.1,
+     "model_s": 39.72,
+     "residue_runs": 18,
+     "dedup_runs": 0
+    },
+    "sem/full": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 3.32,
+     "unnecessary": 1.65,
+     "tokens": 5796.61,
+     "model_s": 91.26,
+     "residue_runs": 7,
+     "dedup_runs": 12
+    },
+    "sem/local": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.55,
+     "unnecessary": 0.23,
+     "tokens": 2199.55,
+     "model_s": 39.85,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    },
+    "sem/suffix": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.71,
+     "unnecessary": 0.77,
+     "tokens": 3663.52,
+     "model_s": 62.41,
+     "residue_runs": 5,
+     "dedup_runs": 12
+    },
+    "sem/declared": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.9,
+     "unnecessary": 0.23,
+     "tokens": 2812.39,
+     "model_s": 48.54,
+     "residue_runs": 4,
+     "dedup_runs": 5
+    },
+    "sem/provenance": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.9,
+     "unnecessary": 0.23,
+     "tokens": 2812.39,
+     "model_s": 48.54,
+     "residue_runs": 4,
+     "dedup_runs": 5
+    },
+    "sem/verified": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.65,
+     "unnecessary": 0.23,
+     "tokens": 2435.26,
+     "model_s": 42.77,
+     "residue_runs": 3,
+     "dedup_runs": 0
+    },
+    "sem/probe": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.39,
+     "unnecessary": 1.06,
+     "tokens": 4710.32,
+     "model_s": 75.8,
+     "residue_runs": 7,
+     "dedup_runs": 10
+    },
+    "sem/fallback": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.48,
+     "unnecessary": 0.58,
+     "tokens": 3427.19,
+     "model_s": 58.47,
+     "residue_runs": 5,
+     "dedup_runs": 11
+    },
+    "sem/verified+fb": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.68,
+     "unnecessary": 0.23,
+     "tokens": 2582.9,
+     "model_s": 42.53,
+     "residue_runs": 2,
+     "dedup_runs": 0
+    },
+    "sem/probe+fb": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.58,
+     "unnecessary": 1.19,
+     "tokens": 4975.71,
+     "model_s": 79.14,
+     "residue_runs": 6,
+     "dedup_runs": 11
+    },
+    "sem/fallback+fb": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.58,
+     "unnecessary": 0.68,
+     "tokens": 3613.87,
+     "model_s": 60.72,
+     "residue_runs": 4,
+     "dedup_runs": 12
+    },
+    "sem/set": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.68,
+     "unnecessary": 0.23,
+     "tokens": 2561.35,
+     "model_s": 42.3,
+     "residue_runs": 2,
+     "dedup_runs": 0
+    },
+    "both/full": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 4.9,
+     "unnecessary": 2.29,
+     "tokens": 8628.26,
+     "model_s": 127.81,
+     "residue_runs": 9,
+     "dedup_runs": 19
+    },
+    "both/local": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.77,
+     "unnecessary": 0.13,
+     "tokens": 3361.84,
+     "model_s": 51.4,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    },
+    "both/suffix": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 3.23,
+     "unnecessary": 1.03,
+     "tokens": 5995.58,
+     "model_s": 92.82,
+     "residue_runs": 6,
+     "dedup_runs": 20
+    },
+    "both/declared": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.1,
+     "unnecessary": 0.16,
+     "tokens": 4826.55,
+     "model_s": 74.06,
+     "residue_runs": 6,
+     "dedup_runs": 16
+    },
+    "both/provenance": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.1,
+     "unnecessary": 0.16,
+     "tokens": 4826.55,
+     "model_s": 74.06,
+     "residue_runs": 6,
+     "dedup_runs": 16
+    },
+    "both/verified": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.81,
+     "unnecessary": 0.13,
+     "tokens": 3397.42,
+     "model_s": 51.86,
+     "residue_runs": 1,
+     "dedup_runs": 0
+    },
+    "both/probe": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 3.77,
+     "unnecessary": 1.39,
+     "tokens": 7204.42,
+     "model_s": 108.37,
+     "residue_runs": 9,
+     "dedup_runs": 18
+    },
+    "both/fallback": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 3.13,
+     "unnecessary": 0.97,
+     "tokens": 5898.74,
+     "model_s": 91.31,
+     "residue_runs": 6,
+     "dedup_runs": 19
+    },
+    "both/verified+fb": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 1.97,
+     "unnecessary": 0.13,
+     "tokens": 5398.65,
+     "model_s": 77.77,
+     "residue_runs": 19,
+     "dedup_runs": 0
+    },
+    "both/probe+fb": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 2.58,
+     "unnecessary": 0.42,
+     "tokens": 6293.65,
+     "model_s": 89.89,
+     "residue_runs": 20,
+     "dedup_runs": 3
+    },
+    "both/fallback+fb": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 2.1,
+     "unnecessary": 0.13,
+     "tokens": 5543.32,
+     "model_s": 80.23,
+     "residue_runs": 19,
+     "dedup_runs": 4
+    },
+    "both/set": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 2.06,
+     "unnecessary": 0.23,
+     "tokens": 5498.39,
+     "model_s": 79.95,
+     "residue_runs": 19,
+     "dedup_runs": 0
+    },
+    "both/verified+escalate": {
+     "k": 11,
+     "n": 31,
+     "rate": 0.355,
+     "ci": [
+      0.211,
+      0.531
+     ],
+     "steps": 3.06,
+     "unnecessary": 0.52,
+     "tokens": 7837.03,
+     "model_s": 110.67,
+     "residue_runs": 14,
+     "dedup_runs": 5
+    },
+    "trace/full": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 3.55,
+     "unnecessary": 1.52,
+     "tokens": 6143.06,
+     "model_s": 79.16,
+     "residue_runs": 6,
+     "dedup_runs": 13
+    },
+    "trace/local": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.55,
+     "unnecessary": 0.0,
+     "tokens": 2020.61,
+     "model_s": 20.53,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    },
+    "trace/suffix": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.23,
+     "unnecessary": 0.68,
+     "tokens": 3831.84,
+     "model_s": 48.77,
+     "residue_runs": 4,
+     "dedup_runs": 13
+    },
+    "trace/declared": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.42,
+     "unnecessary": 0.0,
+     "tokens": 2994.06,
+     "model_s": 35.54,
+     "residue_runs": 4,
+     "dedup_runs": 9
+    },
+    "trace/provenance": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.42,
+     "unnecessary": 0.0,
+     "tokens": 2994.06,
+     "model_s": 35.54,
+     "residue_runs": 4,
+     "dedup_runs": 9
+    },
+    "trace/verified": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 0.55,
+     "unnecessary": 0.0,
+     "tokens": 2020.61,
+     "model_s": 20.53,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    },
+    "trace/probe": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.55,
+     "unnecessary": 0.84,
+     "tokens": 4709.58,
+     "model_s": 60.31,
+     "residue_runs": 6,
+     "dedup_runs": 11
+    },
+    "trace/fallback": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 2.16,
+     "unnecessary": 0.65,
+     "tokens": 3763.97,
+     "model_s": 47.93,
+     "residue_runs": 4,
+     "dedup_runs": 11
+    },
+    "trace/verified+fb": {
+     "k": 4,
+     "n": 31,
+     "rate": 0.129,
+     "ci": [
+      0.051,
+      0.289
+     ],
+     "steps": 1.16,
+     "unnecessary": 0.0,
+     "tokens": 3285.26,
+     "model_s": 35.5,
+     "residue_runs": 9,
+     "dedup_runs": 0
+    },
+    "trace/probe+fb": {
+     "k": 4,
+     "n": 31,
+     "rate": 0.129,
+     "ci": [
+      0.051,
+      0.289
+     ],
+     "steps": 2.32,
+     "unnecessary": 0.48,
+     "tokens": 5283.13,
+     "model_s": 62.0,
+     "residue_runs": 10,
+     "dedup_runs": 7
+    },
+    "trace/fallback+fb": {
+     "k": 4,
+     "n": 31,
+     "rate": 0.129,
+     "ci": [
+      0.051,
+      0.289
+     ],
+     "steps": 1.74,
+     "unnecessary": 0.23,
+     "tokens": 3943.9,
+     "model_s": 45.34,
+     "residue_runs": 10,
+     "dedup_runs": 7
+    },
+    "final/full": {
+     "k": 0,
+     "n": 31,
+     "rate": 0.0,
+     "ci": [
+      -0.0,
+      0.11
+     ],
+     "steps": 1.35,
+     "unnecessary": 0.68,
+     "tokens": 1841.77,
+     "model_s": 29.41,
+     "residue_runs": 3,
+     "dedup_runs": 4
+    },
+    "always/full": {
+     "k": 2,
+     "n": 31,
+     "rate": 0.065,
+     "ci": [
+      0.018,
+      0.207
+     ],
+     "steps": 6.26,
+     "unnecessary": 2.74,
+     "tokens": 8440.61,
+     "model_s": 118.07,
+     "residue_runs": 11,
+     "dedup_runs": 24
+    },
+    "online/det": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 0.61,
+     "unnecessary": 0.0,
+     "tokens": 1656.16,
+     "model_s": 18.5,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    },
+    "online/both": {
+     "k": 13,
+     "n": 31,
+     "rate": 0.419,
+     "ci": [
+      0.264,
+      0.592
+     ],
+     "steps": 1.0,
+     "unnecessary": 0.23,
+     "tokens": 4152.84,
+     "model_s": 58.53,
+     "residue_runs": 0,
+     "dedup_runs": 0
+    }
+   },
+   "paired_vs_always_full": {
+    "det/full": [
+     0,
+     2,
+     0.5
+    ],
+    "det/local": [
+     0,
+     2,
+     0.5
+    ],
+    "det/suffix": [
+     0,
+     2,
+     0.5
+    ],
+    "det/declared": [
+     0,
+     2,
+     0.5
+    ],
+    "det/provenance": [
+     0,
+     2,
+     0.5
+    ],
+    "det/verified": [
+     0,
+     2,
+     0.5
+    ],
+    "det/probe": [
+     0,
+     2,
+     0.5
+    ],
+    "det/fallback": [
+     0,
+     2,
+     0.5
+    ],
+    "det/verified+fb": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "det/probe+fb": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "det/fallback+fb": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "det/set": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "sem/full": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/local": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/suffix": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/declared": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/provenance": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/verified": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/probe": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/fallback": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/verified+fb": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/probe+fb": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/fallback+fb": [
+     0,
+     2,
+     0.5
+    ],
+    "sem/set": [
+     0,
+     2,
+     0.5
+    ],
+    "both/full": [
+     0,
+     2,
+     0.5
+    ],
+    "both/local": [
+     0,
+     2,
+     0.5
+    ],
+    "both/suffix": [
+     0,
+     2,
+     0.5
+    ],
+    "both/declared": [
+     0,
+     2,
+     0.5
+    ],
+    "both/provenance": [
+     0,
+     2,
+     0.5
+    ],
+    "both/verified": [
+     0,
+     2,
+     0.5
+    ],
+    "both/probe": [
+     0,
+     2,
+     0.5
+    ],
+    "both/fallback": [
+     0,
+     2,
+     0.5
+    ],
+    "both/verified+fb": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "both/probe+fb": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "both/fallback+fb": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "both/set": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "both/verified+escalate": [
+     11,
+     2,
+     0.0224609375
+    ],
+    "trace/full": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/local": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/suffix": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/declared": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/provenance": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/verified": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/probe": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/fallback": [
+     0,
+     2,
+     0.5
+    ],
+    "trace/verified+fb": [
+     4,
+     2,
+     0.6875
+    ],
+    "trace/probe+fb": [
+     4,
+     2,
+     0.6875
+    ],
+    "trace/fallback+fb": [
+     4,
+     2,
+     0.6875
+    ],
+    "final/full": [
+     0,
+     2,
+     0.5
+    ],
+    "always/full": [
+     0,
+     0,
+     1.0
+    ],
+    "online/det": [
+     13,
+     2,
+     0.00738525390625
+    ],
+    "online/both": [
+     13,
+     2,
+     0.00738525390625
+    ]
+   },
+   "paired_probe_vs_verified": {
+    "det": [
+     0,
+     0,
+     1.0
+    ],
+    "sem": [
+     0,
+     0,
+     1.0
+    ],
+    "both": [
+     0,
+     0,
+     1.0
+    ],
+    "trace": [
+     0,
+     0,
+     1.0
+    ]
+   }
+  },
+  "system": {
+   "no verification": {
+    "k": 33,
+    "n": 64,
+    "rate": 0.516,
+    "ci": [
+     0.396,
+     0.634
+    ],
+    "tokens": 8271.41
+   },
+   "online det": {
+    "k": 46,
+    "n": 64,
+    "rate": 0.719,
+    "ci": [
+     0.599,
+     0.814
+    ],
+    "tokens": 9073.61
+   },
+   "end-of-run det -> verified+fb": {
+    "k": 46,
+    "n": 64,
+    "rate": 0.719,
+    "ci": [
+     0.599,
+     0.814
+    ],
+    "tokens": 9765.67
+   },
+   "online both": {
+    "k": 46,
+    "n": 64,
+    "rate": 0.719,
+    "ci": [
+     0.599,
+     0.814
+    ],
+    "tokens": 11191.8
+   },
+   "end-of-run both -> verified+fb": {
+    "k": 46,
+    "n": 64,
+    "rate": 0.719,
+    "ci": [
+     0.599,
+     0.814
+    ],
+    "tokens": 11795.23
+   }
+  }
+ }
+}

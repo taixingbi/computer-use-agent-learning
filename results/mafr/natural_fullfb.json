@@ -1,0 +1,1398 @@
+{
+"interview_loop-900|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10340,
+"ct": 1072,
+"s": 186.232,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10340,
+"ct": 1072,
+"s": 186.232,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1813,
+"ct": 236,
+"s": 52.291
+}
+}
+},
+"train_commute-900|natural": {},
+"client_visit-901|natural": {
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 15,
+"pt": 7656,
+"ct": 828,
+"s": 146.053,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "The submitted result does not match the required output format. It should include the title field as per the tool's output, not a generic message."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1566,
+"ct": 190,
+"s": 43.069
+}
+}
+},
+"interview_loop-901|natural": {
+"det": {
+"ok": false,
+"missing": 2,
+"extra": 2,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"culture",
+"confirm"
+],
+"calls": 20,
+"pt": 10338,
+"ct": 1130,
+"s": 163.114,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 2,
+"extra": 2,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"culture",
+"confirm"
+],
+"calls": 20,
+"pt": 10338,
+"ct": 1130,
+"s": 163.114,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1809,
+"ct": 241,
+"s": 33.308
+}
+}
+},
+"gift_purchase-901|natural": {},
+"client_visit-900|natural": {
+"det": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 15,
+"pt": 7701,
+"ct": 857,
+"s": 136.565,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 15,
+"pt": 7701,
+"ct": 857,
+"s": 136.565,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1535,
+"ct": 221,
+"s": 36.456
+}
+}
+},
+"interview_loop-902|natural": {
+"det": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"culture",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10533,
+"ct": 1068,
+"s": 153.12,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"culture",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10533,
+"ct": 1068,
+"s": 153.12,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1914,
+"ct": 228,
+"s": 31.125
+}
+}
+},
+"gift_purchase-902|natural": {},
+"client_visit-902|natural": {
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 15,
+"pt": 7658,
+"ct": 810,
+"s": 99.095,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "The submitted result does not match the required field 'title' from the tool output. The correct title should be 'Prepare meeting room'."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1574,
+"ct": 209,
+"s": 25.691
+}
+}
+},
+"bill_split-900|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7853,
+"ct": 855,
+"s": 158.29,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7853,
+"ct": 855,
+"s": 158.29,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 194,
+"s": 37.202
+}
+}
+},
+"bill_split-901|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7847,
+"ct": 858,
+"s": 111.036,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7847,
+"ct": 858,
+"s": 111.036,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 172,
+"s": 30.786
+}
+}
+},
+"interview_loop-903|natural": {
+"det": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10568,
+"ct": 1094,
+"s": 150.083,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10568,
+"ct": 1094,
+"s": 150.083,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1909,
+"ct": 233,
+"s": 31.319
+}
+}
+},
+"gift_purchase-903|natural": {},
+"bill_split-902|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7842,
+"ct": 852,
+"s": 118.443,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7842,
+"ct": 852,
+"s": 118.443,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 170,
+"s": 28.144
+}
+}
+},
+"interview_loop-904|natural": {
+"det": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10577,
+"ct": 1156,
+"s": 156.946,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10577,
+"ct": 1156,
+"s": 156.946,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1915,
+"ct": 236,
+"s": 33.156
+}
+}
+},
+"gift_purchase-904|natural": {},
+"client_visit-903|natural": {
+"det": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 15,
+"pt": 7663,
+"ct": 817,
+"s": 103.897,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 15,
+"pt": 7663,
+"ct": 817,
+"s": 103.897,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1541,
+"ct": 203,
+"s": 26.52
+}
+}
+},
+"client_visit-905|natural": {
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 2,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"pickup",
+"confirm"
+],
+"calls": 14,
+"pt": 6841,
+"ct": 740,
+"s": 93.104,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"room": "The submitted result does not match the required field 'title' from the tool output. The correct title should be 'Prepare meeting room'."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1575,
+"ct": 208,
+"s": 22.579
+}
+}
+},
+"interview_loop-905|natural": {
+"det": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"culture",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10543,
+"ct": 1086,
+"s": 149.571,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": false,
+"missing": 4,
+"extra": 4,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [
+"technical",
+"culture",
+"brief",
+"confirm"
+],
+"calls": 20,
+"pt": 10543,
+"ct": 1086,
+"s": 149.571,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1914,
+"ct": 218,
+"s": 30.886
+}
+}
+},
+"train_commute-905|natural": {},
+"client_visit-904|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7678,
+"ct": 832,
+"s": 115.808,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [],
+"calls": 15,
+"pt": 7678,
+"ct": 832,
+"s": 115.808,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"schedule": "required action calendar_create was not performed"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1527,
+"ct": 208,
+"s": 30.361
+}
+}
+},
+"bill_split-904|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7834,
+"ct": 864,
+"s": 118.015,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7834,
+"ct": 864,
+"s": 118.015,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 194,
+"s": 36.489
+}
+}
+},
+"bill_split-903|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7836,
+"ct": 832,
+"s": 116.421,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7836,
+"ct": 832,
+"s": 116.421,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 173,
+"s": 32.466
+}
+}
+},
+"interview_loop-906|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10329,
+"ct": 1045,
+"s": 139.641,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10329,
+"ct": 1045,
+"s": 139.641,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1811,
+"ct": 270,
+"s": 36.119
+}
+}
+},
+"train_commute-906|natural": {
+"both": {
+"ok": false,
+"missing": 3,
+"extra": 3,
+"rerun": [
+"notes",
+"train",
+"block",
+"expense",
+"host",
+"notify"
+],
+"wrong": [
+"train",
+"block",
+"expense",
+"notify"
+],
+"calls": 18,
+"pt": 13362,
+"ct": 1115,
+"s": 134.818,
+"deduped": 0,
+"residue": 1,
+"feedback": {
+"train": "The cheapest train arriving by 10:00 is TR635 (07:15 depart, 09:05 arrive, $315). TR290 arrives at 10:20, exceeding arrive_by. Result is incorrect."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1617,
+"ct": 189,
+"s": 27.085
+}
+}
+},
+"client_visit-906|natural": {
+"both": {
+"ok": false,
+"missing": 2,
+"extra": 2,
+"rerun": [
+"intake",
+"schedule",
+"driver",
+"pickup",
+"room",
+"confirm"
+],
+"wrong": [
+"schedule",
+"confirm"
+],
+"calls": 15,
+"pt": 7733,
+"ct": 918,
+"s": 120.499,
+"deduped": 2,
+"residue": 0,
+"feedback": {
+"room": "The submitted result does not match the required output format. It should include the title field as per the tool's output, not a generic message."
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1587,
+"ct": 182,
+"s": 24.436
+}
+}
+},
+"bill_split-906|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7848,
+"ct": 844,
+"s": 104.326,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7848,
+"ct": 844,
+"s": 104.326,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 174,
+"s": 27.059
+}
+}
+},
+"interview_loop-907|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10333,
+"ct": 1044,
+"s": 164.437,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"intake",
+"technical",
+"culture",
+"interviewer",
+"brief",
+"prep",
+"confirm"
+],
+"wrong": [],
+"calls": 20,
+"pt": 10333,
+"ct": 1044,
+"s": 164.437,
+"deduped": 1,
+"residue": 1,
+"feedback": {
+"interviewer": "no handoff submitted"
+},
+"detect_cost": {
+"calls": 7,
+"pt": 1810,
+"ct": 233,
+"s": 46.168
+}
+}
+},
+"bill_split-905|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7849,
+"ct": 863,
+"s": 112.844,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7849,
+"ct": 863,
+"s": 112.844,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1268,
+"ct": 212,
+"s": 32.592
+}
+}
+},
+"train_commute-907|natural": {},
+"bill_split-907|natural": {
+"det": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7830,
+"ct": 832,
+"s": 106.705,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 0,
+"pt": 0,
+"ct": 0,
+"s": 0
+}
+},
+"both": {
+"ok": true,
+"missing": 0,
+"extra": 0,
+"rerun": [
+"bill",
+"members",
+"share",
+"requests",
+"ledger",
+"remind"
+],
+"wrong": [],
+"calls": 16,
+"pt": 7830,
+"ct": 832,
+"s": 106.705,
+"deduped": 0,
+"residue": 2,
+"feedback": {
+"members": "field emails is missing or empty"
+},
+"detect_cost": {
+"calls": 6,
+"pt": 1288,
+"ct": 172,
+"s": 28.715
+}
+}
+}
+}
