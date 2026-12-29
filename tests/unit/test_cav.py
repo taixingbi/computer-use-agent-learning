@@ -173,3 +173,25 @@ def test_a_perfect_run_scores_as_correct(fam, split):
         assert G.score(t, effs)["ok"], (t.id, G.score(t, effs))
         assert G.score(t, effs, single=True)["ok"], (t.id, G.score(t, effs, True))
         assert all(x["ok"] for x in G.label_run(t, recs).values())
+
+
+def test_coordinator_is_told_that_agents_are_not_tools():
+    from cav import engine as G
+    seen = []
+
+    class Fake:
+        def chat(self, msgs, *a, **k):
+            seen.append(msgs)
+            return {}
+    msgs = [{"role": "user", "content": '{"error": "unknown tool x"}'}, {"role": "tool", "content": '{"error": "unknown tool room"}'}, {"role": "tool", "content": "[]"}]
+    G._Hint(Fake()).chat(msgs)
+    assert "unknown tool room. Agents are not tools" in seen[0][1]["content"]
+    assert seen[0][0] == msgs[0] and seen[0][2] == msgs[2] and "Agents" not in msgs[1]["content"]
+
+
+def test_missing_delegation_is_structural():
+    from cav import engine as G, tasks as T
+    t = T.make("room_meeting", 100, "heldout")
+    recs = {a.id: {"inputs": {"message": "(no message)", "notes": {}}, "effects": [], "reads": []} for a in t.agents}
+    lab = G.label_run(t, recs)
+    assert len(lab) == 1 and list(lab.values())[0]["kind"] == "structural" and list(lab.values())[0]["root"] == "coordinator"

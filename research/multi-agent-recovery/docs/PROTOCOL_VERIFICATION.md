@@ -66,3 +66,12 @@ Order, one model loaded at a time: Qwen executor, Qwen verifier, Qwen online; Ge
 
 ## 9. Amendment, before any held-out result (2026-12-29, 09:21 EST)
 Another project was found to be using the same model server since 08:16. The held-out run was stopped after less than a minute, before any task finished. The runner now takes turns of at most 20 minutes with that project (`cav/turns.py`). This changes when calls are made, not their content. Because development calls overlapped with the other project, latencies from development are not reported.
+
+## 10. Amendment after the first executor runs, before any verifier result (2026-12-29, 11:42 EST)
+**Harness defect.** In 10 of 48 held-out runs (5 `room_meeting`, 5 `stale_date`) the coordinator called the other agents as if they were tools. The harness answered only "unknown tool room", the model repeated the call until the turn limit, and the specialists started without any message. This never happened in development. It was found by reading executor traces. The verifier had been started but had written no result, and it was stopped.
+
+- Fix: the reply to an unknown tool call by the coordinator now adds that agents are not tools and that delegation goes through submit. Coordinators that never made such a call see identical prompts, so their runs are unchanged (replayed from the cache).
+- Label: a run in which the first specialist received no message is `structural`, root `coordinator`, and is excluded from the semantic metrics.
+- The first file is kept in `results/cav/invalidated_v1/`. The affected results are not used.
+
+**Order, because the shared server leaves about 100 minutes of model time before 15:00.** The full plan needs about 4 hours. New order: (1) executor rerun, (2) Qwen verifies all Qwen runs, all modes, (3) Gemma verifies the same runs with G, GS, CLG, CL and the formal checks, (4) Qwen online with contract, F, FS, CLG, in the order of the run file, until 15:00; only tasks finished in all arms count. Gemma as executor is dropped unless time remains. Consequence: the "both executors" condition of section 8 cannot be met, so **GO is not reachable in this session**; the best possible verdict is CONDITIONAL GO.

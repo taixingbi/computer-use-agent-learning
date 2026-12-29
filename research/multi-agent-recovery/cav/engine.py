@@ -29,10 +29,23 @@ def agent_prompt(message, notes, feedback=None, request=None):
     return u + (f"\n\nA verifier rejected your previous attempt, and it was undone. Reason: {feedback}\nDo the step again and fix this." if feedback else "")
 
 
+class _Hint:
+    """Models call the agents as if they were tools. The shared loop answers only "unknown tool"; this tells them what to do instead."""
+    def __init__(self, llm):
+        self.llm = llm
+
+    def chat(self, msgs, *a, **k):
+        def fix(m):
+            if m["role"] == "tool" and m["content"].startswith('{"error": "unknown tool'):
+                return {**m, "content": json.dumps({"error": json.loads(m["content"])["error"] + ". Agents are not tools. To delegate, call submit once with one message per agent."})}
+            return m
+        return self.llm.chat([fix(m) for m in msgs], *a, **k)
+
+
 def run_coordinator(llm, task):
     w = World(task.state)
     out = {a.id: f"message to the {a.role}" for a in task.agents}
-    r = E.agent_loop(llm, w, COORD, SYS_C, coord_prompt(task), task.coord_tools, out, E.Injector(None))
+    r = E.agent_loop(_Hint(llm), w, COORD, SYS_C, coord_prompt(task), task.coord_tools, out, E.Injector(None))
     r["inputs"] = {}
     return r
 
@@ -89,6 +102,8 @@ def label_step(task, recs, k):
     """Truth after specialist k. ok / kind (structural, visible, lost, lookahead) / blamed constraints / root step."""
     ids = [a.id for a in task.agents]
     a = ids[k]
+    if recs[a]["inputs"].get("message") == "(no message)":       # nothing was delegated: missing output, not a semantic failure
+        return {"ok": False, "kind": "structural", "cons": ["message"], "root": COORD}
     effs = [e for i in ids[:k + 1] for e in recs[i]["effects"]]
     b, stray, vals = filled(task, effs)
     own = [s.name for s in task.slots if s.owner == a]
