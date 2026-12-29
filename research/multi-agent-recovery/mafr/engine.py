@@ -29,6 +29,14 @@ def submit_schema(out):
             "parameters": {"type": "object", "properties": {k: typ(d) for k, d in out.items()}, "required": list(out)}}}
 
 
+def with_thought(sch):
+    """Room to reason before acting: a first argument that is never executed, recorded as data or handed over."""
+    p = sch["function"]["parameters"]
+    p["properties"] = {"thought": {"type": "string", "description": "first work out the values step by step, at most 80 words"}, **p["properties"]}
+    p["required"] = ["thought"] + list(p.get("required", []))
+    return sch
+
+
 # ---- value kinds and perturbation (fault injection) ------------------------------------------------------------------
 def kind(v):
     if isinstance(v, bool) or v is None or isinstance(v, (list, dict)):
@@ -102,7 +110,7 @@ def agent_loop(llm, world, node_id, system, user, tools, out, inj, temperature=0
     rec = {"node": node_id, "reads": [], "writes": [], "handoff": None, "calls": 0, "pt": 0, "ct": 0, "s": 0.0, "status": "turn_limit",
            "deduped": 0, "superseded": 0}
     n0 = len(world.log)
-    schema = [tool_schema(t) for t in tools] + [submit_schema(out)]
+    schema = [with_thought(copy.deepcopy(tool_schema(t))) if t in WRITES else tool_schema(t) for t in tools] + [with_thought(submit_schema(out))]
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     for turn in range(max_turns):
         r = llm.chat(msgs, schema, temperature, seed)
@@ -117,6 +125,7 @@ def agent_loop(llm, world, node_id, system, user, tools, out, inj, temperature=0
         for i, c in enumerate(r["calls"]):
             try:
                 a = json.loads(c["args"] or "{}")
+                a.pop("thought", None)
                 if c["name"] == "submit":
                     rec["handoff"], rec["status"], done, res = a, "ok", True, {"ok": True}
                 elif c["name"] not in tools:

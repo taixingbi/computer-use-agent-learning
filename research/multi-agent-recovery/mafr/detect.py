@@ -64,6 +64,7 @@ def _derivable(v, nums, lists, rec):
 
 SEM_SYS = ("You verify one step of a multi-agent workflow. Check that the submitted result and the performed actions follow the instruction exactly, "
            "given the inputs and the tool results. Recompute selections, comparisons and sums yourself. "
+           "The submitted result only needs the listed result fields; everything else the instruction asks for is done through the tool calls. "
            'Answer with JSON only: {"analysis": "<at most 60 words>", "ok": true or false}')
 FINAL_SYS = ("You verify the final result of an office workflow. Given the user's request, the workflow steps and everything the workflow changed in the applications, "
              'decide whether the result is complete and consistent. Answer with JSON only: {"analysis": "<at most 80 words>", "ok": true or false}')
@@ -88,7 +89,7 @@ def _ask(llm, system, user, max_tokens=300):
 
 
 def sem_node(llm, node, rec):
-    return _ask(llm, SEM_SYS, f"Instruction: {node.instruction}\nInputs: {json.dumps(rec['inputs'])}\nTool calls and results:\n{_log(rec)}\nSubmitted result: {json.dumps(rec['handoff'])}")
+    return _ask(llm, SEM_SYS, f"Instruction: {node.instruction}\nInputs: {json.dumps(rec['inputs'])}\nTool calls and results:\n{_log(rec)}\nResult fields: {', '.join(node.out)}\nSubmitted result: {json.dumps(rec['handoff'])}")
 
 
 def final_judge(llm, task, world):

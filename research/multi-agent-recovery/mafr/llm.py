@@ -26,7 +26,7 @@ class LLM:
         self.db.execute("PRAGMA journal_mode=WAL")
         self.db.execute("CREATE TABLE IF NOT EXISTS c(k TEXT PRIMARY KEY, v TEXT)")
 
-    def chat(self, messages, tools=None, temperature=0.0, seed=0, max_tokens=500, tool_choice=None):
+    def chat(self, messages, tools=None, temperature=0.0, seed=0, max_tokens=700, tool_choice=None):
         body = {"model": self.model, "messages": messages, "temperature": temperature, "seed": seed, "max_tokens": max_tokens}
         if tools:
             body["tools"] = tools

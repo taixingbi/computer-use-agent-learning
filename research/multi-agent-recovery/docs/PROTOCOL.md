@@ -49,6 +49,19 @@ Costs are model calls, tokens and model seconds measured when a reply was first 
 - **Unnecessary steps** are re-executed steps whose outcome already matched the gold.
 
 ## 7. Decision rule (fixed before held-out runs)
-- **GO:** on natural held-out failures, a selective arm with a *real* diagnosis has success no lower than `full`, costs at least 20% fewer tokens including detection, **and** is not matched by an online check-and-retry arm on both.
+- **GO:** on natural held-out failures, a selective arm with a *real* diagnosis has success no lower than `full`, costs at least 20% fewer tokens including detection, repairs at least 20% of the failed runs, **and** is not matched by an online check-and-retry arm on both.
 - **CONDITIONAL GO:** that fails, but Q1 shows a large interaction between scope and diagnosis error (a success gap of at least 20 points between two standard scopes) that also appears with real diagnoses.
 - **NO-GO:** neither.
+
+The "repairs at least 20%" clause was added after the development pilot, before any held-out run: the pilot's natural failures were repeated on every re-execution, and matching a restart that repairs nothing is not a success.
+
+## 8. Development pilot and freeze (2026-12-28, 20:50 EST)
+Changes made on development templates only (seeds 100-103):
+- **Room to reason.** Agents called a tool immediately, with no visible reasoning. Write tools and `submit` now take a short `thought` argument first; it is never executed or handed over. A longer, more explicit wording made the agent stop calling tools and was dropped. Earlier outputs are kept in `results/mafr/pilot_no_thought/`.
+- **Verifier prompt.** `sem` was not told which result fields a step must return and rejected correct steps as incomplete. It now sees the field list.
+- No detector rule, recovery arm or metric was changed.
+
+Held-out plan, sized from the measured rate of about 30 model calls per minute:
+- **Natural:** 8 held-out templates x seeds 900-907 = 64 tasks, with single-agent runs, all detectors and all recovery arms, one re-execution draw.
+- **Injected:** the same tasks, 7 fault kinds, only where the clean run is correct; processed in seed order until a fixed deadline of 00:50 EST. Units not started by then are reported as not run.
+- Nothing in `mafr/` that affects results changes after this point. Any harness defect found later is documented with its effect.

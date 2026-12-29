@@ -60,3 +60,7 @@ results/p4d0/**/work_*/
 
 # P4-D1: transient state files (deleted at run end) 
 results/p4d1/**/work*/
+
+# Multi-agent recovery: local response caches (regenerable)
+results/mafr/**/*.sqlite*
+results/mafr/*.sqlite*
