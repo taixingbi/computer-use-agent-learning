@@ -195,3 +195,14 @@ def test_missing_delegation_is_structural():
     recs = {a.id: {"inputs": {"message": "(no message)", "notes": {}}, "effects": [], "reads": []} for a in t.agents}
     lab = G.label_run(t, recs)
     assert len(lab) == 1 and list(lab.values())[0]["kind"] == "structural" and list(lab.values())[0]["root"] == "coordinator"
+
+
+def test_only_gemma_requests_switch_reasoning_off(tmp_path):
+    from mafr.llm import LLM
+    for model, want in (("google/gemma-4-e4b", "none"), ("qwen/qwen3-vl-8b", None)):
+        got = []
+        def post(body):
+            got.append(body)
+            return {"choices": [{"message": {"content": "x"}}]}
+        LLM(str(tmp_path / f"{len(model)}.sqlite"), model=model, transport=post).chat([{"role": "user", "content": "hi"}])
+        assert got[0].get("reasoning_effort") == want

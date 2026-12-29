@@ -1,4 +1,53 @@
 {
+ "joint": {
+  "joint_only": {
+   "n": 11,
+   "L": 2,
+   "G": 2,
+   "GS": 5,
+   "GSDC": 6,
+   "CLG": 3,
+   "CL": 6,
+   "F": 3,
+   "FS": 5
+  },
+  "single_step": {
+   "n": 27,
+   "L": 7,
+   "G": 11,
+   "GS": 11,
+   "GSDC": 14,
+   "CLG": 12,
+   "CL": 14,
+   "F": 21,
+   "FS": 21
+  },
+  "F_own_step_constraints": {
+   "recall": [
+    22,
+    38
+   ],
+   "fpr": [
+    2,
+    46
+   ]
+  },
+  "only_cross_agent_llm_caught": [
+   "event_budget-103",
+   "room_meeting-103",
+   "room_meeting-105"
+  ],
+  "missed_by_all": [
+   "stale_date-101 lost",
+   "event_budget-102 lookahead",
+   "portland-102 lookahead",
+   "portland-103 lookahead",
+   "event_budget-105 lookahead",
+   "stale_date-103 lost",
+   "stale_date-104 lost",
+   "stale_date-105 lost"
+  ]
+ },
  "frozen": {
   "failures": 38,
   "correct": 46,

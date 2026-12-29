@@ -6,9 +6,11 @@ is the gap between two paired runs of the other program. During a turn an open s
 """
 from __future__ import annotations
 
+import json
 import os
 import socket
 import subprocess
+import tempfile
 import threading
 import time
 
@@ -16,6 +18,16 @@ import psutil
 
 PORT, TURN, REST, CLEAR = 1234, 1080, 1200, 7
 OTHER = ("benchmarks.phase5a.run", "benchmarks.phase5a.webarena_run")   # the only programs of the other project that use the model
+
+
+STATE = os.path.join(tempfile.gettempdir(), "cav_turns.json")       # start and end of the last turn, so that a new process does not begin a fresh turn
+
+
+def last():
+    try:
+        return json.load(open(STATE))
+    except (OSError, ValueError):
+        return {"start": 0, "end": 0}
 
 
 def foreign():
@@ -67,7 +79,10 @@ class Turns:
             self.cv.notify_all()
 
     def _take(self):
-        t, clear = time.time(), 0
+        t, clear, p = time.time(), 0, last()
+        self.began = p["start"] if p["end"] - p["start"] < TURN and t - p["end"] < 30 else None      # continue an unfinished turn
+        while not self.stop and self.began is None and other_alive() and time.time() - p["end"] < REST:
+            time.sleep(1)
         while clear < CLEAR:
             clear = 0 if foreign() else clear + 1
             time.sleep(1)
@@ -79,6 +94,7 @@ class Turns:
                 print(f"stopping: {e}", flush=True)
                 self.on_yield()
                 os._exit(3)
+        self.began = self.began or time.time()
         self.waited += time.time() - t
         print(f"{time.strftime('%H:%M:%S')} turn taken", flush=True)
         with self.cv:
@@ -94,12 +110,13 @@ class Turns:
         if self.sock:
             self.sock.close()
             self.sock = None
+        json.dump({"start": self.began, "end": time.time()}, open(STATE, "w"))
         print(f"{time.strftime('%H:%M:%S')} turn given up", flush=True)
 
     def _loop(self):
         while not self.stop:
             self._take()
-            t = time.time()
+            t = self.began
             while not self.stop and not (time.time() - t > TURN and other_alive()):
                 time.sleep(3)
                 try:                                                   # an idle socket may be closed by the server

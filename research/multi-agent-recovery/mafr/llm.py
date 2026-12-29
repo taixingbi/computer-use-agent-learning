@@ -16,6 +16,7 @@ import urllib.request
 
 URL = os.environ.get("MAFR_URL", "http://127.0.0.1:1234/v1/chat/completions")
 MODEL = os.environ.get("MAFR_MODEL", "qwen/qwen3-vl-8b")
+NO_THINKING = ("google/gemma-4-e4b",)      # thinks before every reply by default and would spend the whole token budget on it
 
 
 class LLM:
@@ -28,6 +29,8 @@ class LLM:
 
     def chat(self, messages, tools=None, temperature=0.0, seed=0, max_tokens=700, tool_choice=None):
         body = {"model": self.model, "messages": messages, "temperature": temperature, "seed": seed, "max_tokens": max_tokens}
+        if self.model in NO_THINKING:
+            body["reasoning_effort"] = "none"
         if tools:
             body["tools"] = tools
             if tool_choice:
