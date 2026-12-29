@@ -1,0 +1,124 @@
+"""Delegated-task harness: solver labels, information-loss labels, formal checks, prompts that leak nothing. No model."""
+import json
+import os
+import sys
+
+import pytest
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../../research/multi-agent-recovery"))
+from cav import engine as G, tasks as T, verify as V  # noqa: E402
+
+ALL = [(f, "dev") for f in T.DEV] + [(f, "heldout") for f in T.HELDOUT]
+
+
+def rec(node, effects=(), message="", notes=None, note="done", reads=()):
+    return {"inputs": {"message": message, "notes": notes or {}}, "reads": list(reads), "writes": [], "handoff": {"note": note}, "effects": list(effects), "status": "ok"}
+
+
+def eff(node, coll, after):
+    return {"node": node, "coll": coll, "id": f"{coll}-{node}", "after": after}
+
+
+def book(t, slot, i):
+    return eff(t.slot(slot).owner, "bookings", {"option_id": i})
+
+
+def find(t, kind, **kw):
+    return next(k for k, v in t.state["travel"].items() if v["kind"] == kind and all(v[a] == b for a, b in kw.items()))
+
+
+@pytest.mark.parametrize("fam,split", ALL)
+def test_every_task_is_solvable_and_split_is_disjoint(fam, split):
+    assert not set(T.DEV) & set(T.HELDOUT)
+    for s in range(12):
+        t = T.make(fam, s, split)
+        assert T.reachable(t, {})
+        v = T.solve(t)
+        assert all(T.holds(t, c, v) is not False for c in t.cons)
+        if s % 2 and any(x.coll == "bookings" for x in t.slots):       # hard tasks: some first choice is a dead end
+            x = next(x for x in t.slots if x.coll == "bookings")
+            assert not all(T.reachable(t, {x.name: o}) for o in T.domain(t, x))
+
+
+def test_labels_visible_lost_and_lookahead():
+    t = T.make("event_budget", 1, "heldout")
+    cap = max(o["capacity"] for o in t.state["travel"].values() if o["kind"] == "venue")
+    dear = find(t, "venue", capacity=cap)                               # suitable, but leaves too little for the others
+    r = {"coordinator": rec("coordinator"), "venue": rec("venue", [book(t, "venue", dear)], "Reserve a step-free venue")}
+    lab = G.label_step(t, r, 0)
+    assert (lab["ok"], lab["kind"], lab["cons"]) == (False, "lookahead", ["total"])
+    steps = find(t, "venue", step_free="no")
+    r["venue"] = rec("venue", [book(t, "venue", steps)], "Reserve a step-free venue")
+    assert G.label_step(t, r, 0)["kind"] == "visible"
+    r["venue"] = rec("venue", [book(t, "venue", steps)], "Reserve a venue")
+    lab = G.label_step(t, r, 0)
+    assert (lab["kind"], lab["root"]) == ("lost", "coordinator")
+    r["venue"] = rec("venue", [], "Reserve a venue")
+    assert G.label_step(t, r, 0)["kind"] == "structural"
+
+
+def test_value_missing_from_an_upstream_note_is_blamed_on_that_agent():
+    t = T.make("desk_setup", 1, "dev")
+    v = T.solve(t)
+    bad = next(k for k, o in t.state["travel"].items() if o["kind"] == "monitor" and o["input"] != v["laptop"]["ports"])
+    mk = lambda note: {"coordinator": rec("coordinator"), "laptop": rec("laptop", [book(t, "laptop", v["laptop"]["id"])]), "monitor": rec("monitor", [book(t, "monitor", bad)], "same connection type as the laptop", {"laptop": note})}
+    a, b = G.label_step(t, mk("Ordered the laptop."), 1), G.label_step(t, mk(f"Ordered it, port {v['laptop']['ports']}."), 1)
+    assert (a["kind"], a["root"]) == ("lost", "laptop") and b["kind"] == "visible"
+
+
+def test_formal_checks_and_solver():
+    t = T.make("event_budget", 1, "heldout")
+    B = next(c for c in t.cons if c.id == "total").text.split("$")[1].rstrip(".")
+    cl = [{"text": "step-free", "slots": ["venue"], "check": {"left": ["venue.step_free"], "op": "==", "right": "yes"}},
+          {"text": "total", "slots": ["venue", "catering", "equipment"], "check": {"left": ["venue.price", "catering.price", "equipment.price"], "op": "<=", "right": float(B)}},
+          {"text": "nonsense", "slots": ["venue"], "check": {"left": ["venue.price"], "op": "<", "right": 0}}]
+    ft = V.formal_task(t, cl)
+    assert [c.id for c in ft.cons] == ["x0", "x1"]                      # the unsatisfiable check is dropped
+    r = {"coordinator": rec("coordinator"), "venue": rec("venue", [book(t, "venue", find(t, "venue", step_free="no"))])}
+    assert "step-free" in V.formal_step(ft, t, r, 0)["F"]
+    cl[1]["check"]["right"] = float(B)
+    for c in T.domain(t, t.slot("venue")):
+        c["price"]
+    dear = max((o for o in T.domain(t, t.slot("venue")) if o["step_free"] == "yes"), key=lambda o: o["price"])
+    cheap_rest = sum(min(o["price"] for o in T.domain(t, t.slot(s))) for s in ("catering", "equipment"))
+    r["venue"] = rec("venue", [book(t, "venue", dear["id"])])
+    f = V.formal_step(ft, t, r, 0)
+    assert f["F"] is None and bool(f["FS"]) == (dear["price"] + cheap_rest > float(B))
+
+
+def test_formal_times_durations_contacts_overlap():
+    t = T.make("two_interviews", 1, "heldout")
+    d = t.slots[0].dates[0]
+    ev = lambda a, b: {"title": "x", "date": d, "start": a, "end": b}
+    c = lambda left, op, right=None, **k: V._fn({"left": left, "op": op, "right": right, **k}, lambda: [], "technical")
+    assert c(["technical.duration"], "==", 60)({"technical": ev("13:00", "14:00")}, t)
+    assert c(["culture.start"], ">=", "technical.end", plus_minutes=30)({"technical": ev("10:30", "11:30"), "culture": ev("13:00", "13:45")}, t)
+    assert not c(["culture.start"], ">=", "technical.end", plus_minutes=30)({"technical": ev("10:30", "11:30"), "culture": ev("11:45", "12:30")}, t)
+    assert not c(["technical"], "no_overlap")({"technical": ev("12:30", "13:30")}, t)
+    s = T.make("same_name", 1, "heldout")
+    good = next(x for x in s.cons if x.id == "who1")
+    team = good.text.split(" of ")[1].rstrip(".")
+    name = good.text.split(" to ")[1].split(" of ")[0]
+    ok = [p["email"] for p in s.state["contacts"].values() if V._fn({"left": ["todo.assignee"], "op": "is_contact", "right": f"{name}, {team}"}, lambda: [], "todo")({"todo": {"assignee": p["email"]}}, s)]
+    assert len(ok) == 1 and good.fn({"todo": {"assignee": ok[0]}}, s)
+
+
+@pytest.mark.parametrize("fam,split", ALL)
+def test_prompts_do_not_leak_truth(fam, split):
+    t = T.make(fam, 1, split)
+    r = {"coordinator": {**rec("coordinator"), "handoff": {a.id: "do it" for a in t.agents}}, t.agents[0].id: rec(t.agents[0].id, message="do it")}
+    texts = {m: "\n".join(V.prompt(t, r, 0, m, [{"text": "c", "slots": ["s"]}])) for m in V.STEP}
+    for m, x in texts.items():
+        low = x.replace(t.request, "").lower()
+        assert t.id not in x and fam not in low and "lookahead" not in low and "decoy" not in low and "held" not in low
+        assert (t.request in x) == (m != "L")
+    assert "SHARED STATE" not in texts["G"] and "SHARED STATE" in texts["GS"] and "TEAM" not in texts["GS"] and "TEAM" in texts["GSD"]
+
+
+def test_parse_verdicts():
+    p = lambda x: V.parse({"text": x, "pt": 1, "ct": 1, "s": 1}, ["coordinator", "room"])
+    assert p('{"analysis": "a \\"ok\\": b", "ok": false, "cause": "coordinator"}')["cause"] == "coordinator"
+    c = p('{"checks": [{"n": 1, "evidence": "5 vs 4", "status": "met"}, {"n": 2, "evidence": "90 vs 80", "status": "violated"}], "ok": true}')
+    assert c["ok"] is False and "90 vs 80" in c["why"]
+    assert p('{"checks": [{"n": 1, "evidence": "x", "status": "later"}], "ok": false}')["ok"] is True
+    assert p("no idea")["ok"] is None

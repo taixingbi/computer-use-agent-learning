@@ -1,0 +1,200 @@
+[
+ {
+  "task": "train_commute-900",
+  "step": "train",
+  "why": "field code: 'TR672' != 'TR572'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-901",
+  "step": "schedule",
+  "why": "field end: '15:00' != '13:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "gift_purchase-901",
+  "step": "buy",
+  "why": "field price: 51 != 37",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-900",
+  "step": "schedule",
+  "why": "field end: '15:00' != '14:00'",
+  "visible_locally": true,
+  "root_flagged_by": [
+   "det"
+  ],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "interview_loop-902",
+  "step": "technical",
+  "why": "field start: '13:00' != '10:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": false,
+  "online_fixed": false
+ },
+ {
+  "task": "gift_purchase-902",
+  "step": "buy",
+  "why": "field price: 57 != 34",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": true,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-902",
+  "step": "schedule",
+  "why": "field end: '14:00' != '11:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "interview_loop-903",
+  "step": "technical",
+  "why": "field start: '13:00' != '11:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": false,
+  "online_fixed": false
+ },
+ {
+  "task": "gift_purchase-903",
+  "step": "buy",
+  "why": "field price: 49 != 32",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": true,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "interview_loop-904",
+  "step": "technical",
+  "why": "field start: '12:00' != '11:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": false,
+  "online_fixed": false
+ },
+ {
+  "task": "gift_purchase-904",
+  "step": "buy",
+  "why": "field price: 42 != 33",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-903",
+  "step": "schedule",
+  "why": "field end: '15:00' != '14:00'",
+  "visible_locally": true,
+  "root_flagged_by": [
+   "det"
+  ],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-905",
+  "step": "schedule",
+  "why": "field end: '17:00' != '15:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "interview_loop-905",
+  "step": "technical",
+  "why": "field start: '11:00' != '10:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": false,
+  "online_fixed": false
+ },
+ {
+  "task": "train_commute-905",
+  "step": "train",
+  "why": "field code: 'TR308' != 'TR232'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-904",
+  "step": "schedule",
+  "why": "field end: '17:00' != '16:00'",
+  "visible_locally": true,
+  "root_flagged_by": [
+   "det"
+  ],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": true
+ },
+ {
+  "task": "train_commute-906",
+  "step": "train",
+  "why": "field code: 'TR290' != 'TR635'",
+  "visible_locally": true,
+  "root_flagged_by": [
+   "sem"
+  ],
+  "oracle_locate_and_say_wrong": true,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "client_visit-906",
+  "step": "schedule",
+  "why": "field end: '17:00' != '16:00'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ },
+ {
+  "task": "train_commute-907",
+  "step": "train",
+  "why": "field code: 'TR777' != 'TR425'",
+  "visible_locally": true,
+  "root_flagged_by": [],
+  "oracle_locate_and_say_wrong": false,
+  "oracle_output": true,
+  "online_fixed": false
+ }
+]
