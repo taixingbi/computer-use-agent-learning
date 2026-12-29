@@ -1,0 +1,65 @@
+# Protocol: cross-agent semantic failure detection
+
+Follows D38. Harness: `cav/`. These are MyPCBench-inspired local simulations, not MyPCBench results.
+
+## 1. Question
+On natural failures of a delegated multi-agent workflow, does giving a step verifier cross-agent state, provenance, responsibilities and dependencies detect more semantic failures, before they reach the next agent, than (a) the same verifier with only the user's request and (b) deterministic checks compiled from the request?
+
+Published already, so not claimed (`LITERATURE_VERIFICATION.md`): global context helps a verifier; executable constraints after each step; dependency graphs for root causes; constraint loss at handoffs.
+
+## 2. Why new tasks
+All 19 plausible wrong choices of D38 were visible in the failing agent's own inputs and tool results (`results/cav/audit_d38_wrong_choices.json`). This follows from that design: every step had a complete instruction. Those tasks cannot test cross-agent verification.
+
+## 3. Tasks
+- A **coordinator** sees the user's request, may look things up, and writes one message to each specialist. **Specialists** (3 per task) see only their message, notes of earlier specialists, and their own tools. We remove or alter no constraint: information is lost only when an agent leaves it out.
+- **Development families (3):** team_lunch, desk_setup, workshop_kit. **Held-out families (8):** day_trip (temporal, joint budget), event_budget (budget over three agents), room_meeting (cross-application), same_name (identity), preferences (user preferences in a file), stale_date (outdated shared state), two_interviews (conflicting agents), portland (valid-looking results with another city or price unit).
+- Even seeds are easier (one decoy per option kind). Held-out: seeds 100-105, 48 tasks.
+- **All failures are natural.** No fault is injected in this study.
+- The same tasks are also run by a **single agent** with all tools, and with **broadcast**: no verifier, but every specialist also reads the user's request.
+
+## 4. Ground truth
+Constraints are executable predicates written with the task. A step is **wrong** when, after it, no completion of the remaining slots satisfies all constraints (exhaustive solver). Only steps up to and including the first wrong one are judged. Kinds:
+- **visible:** a violated constraint was fully stated in the agent's message or notes;
+- **lost:** everything it violated had been left out by the coordinator or an earlier agent (text match on the required values); the root cause is the agent that left it out;
+- **lookahead:** nothing is violated yet, but no later choice can work;
+- **structural:** a missing or duplicate result. Excluded from semantic metrics, because a free completeness check finds it.
+
+Verifiers never see labels, constraint predicates, families or task ids (unit-tested).
+
+## 5. Verifiers (executor outputs fixed)
+| Name | Input | Decision |
+|---|---|---|
+| L (B1) | the step: message, notes, tool log, note | one LLM verdict |
+| G (B5) | L + user request | one LLM verdict |
+| G3 | as G | majority of 3 samples (budget control) |
+| GS | G + shared state: coordinator lookups and messages, earlier agents' records | one LLM verdict |
+| GSDC | GS + responsibilities, dependencies, remaining steps, constraint list | one LLM verdict |
+| CLG | G + constraint list | one verdict per constraint |
+| CL | as GSDC | one verdict per constraint |
+| F (B4) | constraints formalised by the LLM, once per task | code, on the constraints that apply now |
+| FS | as F | code + solver: also flags dead ends |
+| FINAL (B2), TRACE (B3) | request + final state / whole trace | one LLM verdict at the end |
+
+CLG vs CL and G vs GS change the information only. G vs CLG and GSDC vs CL mainly change the procedure. B0 is no verifier.
+F and FS read typed fields (price, start time) of the simulated applications and are given the field names. Real screens may not offer that.
+
+## 6. Models
+`qwen3-vl-8b` and `gemma-4-e4b`, each as executor and as verifier. One is loaded at a time. Gemma gets a short development check first; only harness defects may be fixed then, not prompts.
+
+## 7. Metrics
+Primary: recall at the first wrong step (for step verifiers this is pre-propagation detection) and false-positive rate on correct steps. Also precision, root-cause accuracy (share of all semantic failures flagged with the right step), end-to-end success with one retry per flagged step, tokens, retries, results per family and model. Wilson intervals; paired differences with a bootstrap over tasks; exact McNemar.
+
+## 8. Development results and frozen comparisons (2026-12-29, 09:25 EST)
+Qwen on 18 development tasks: 17 wrong first steps (8 visible, 6 lost, 3 lookahead), 18 correct steps. Recall: L 2, G 3, GS 6 (2 false alarms), GSDC 6, CLG 7, CL 7, F 11, FS 14; no other false alarms. Changes made on development tasks only: longer reasoning and a warning that mistakes look plausible (all LLM verifiers alike), totals and "cheapest" in the formal language, dropping of formal checks that cannot be meant literally. Earlier versions are in `results/cav/dev_v1/`. The formal checks received more engineering than the LLM prompts.
+
+Two hypotheses with separate verdicts:
+- **H1, information.** Cross-agent context helps an LLM verifier beyond the user's request. Comparisons: CL - CLG and GS - G.
+- **H2, method.** Using dependencies through a solver beats the strongest baseline. Comparison: FS - F. F is the strongest baseline on development tasks.
+
+A hypothesis **holds** if recall rises by at least 10 points with a 95% interval above 0, the false-positive rate rises by at most 5 points, and the gain appears with both executors and in at least 3 of 8 families. For H1 one of the two comparisons must hold with both verifier models.
+
+- **GO:** H1 or H2 holds, end-to-end success with one retry also beats the matching baseline (at least 10 points, p < 0.05), and the literature leaves the claim open.
+- **CONDITIONAL GO:** H1 or H2 reaches 10 points pooled without raising false alarms, but fails on interval, model or family coverage, or on end-to-end success.
+- **NO-GO:** neither reaches 10 points pooled; or the gain is already matched by CLG or F.
+
+Order, one model loaded at a time: Qwen executor, Qwen verifier, Qwen online; Gemma development check, Gemma executor, verifier, online; then each model verifies the other's runs with G, GS, CLG, CL and the formal checks. G3 runs only if time remains. Online arms: contract (completeness only), G, CLG, CL, F, FS. New model runs stop at 15:00 EST. After this point nothing in `cav/` that affects results changes; a critical defect invalidates the affected runs and is documented.

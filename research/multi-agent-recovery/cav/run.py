@@ -88,7 +88,7 @@ def main():
     p.add_argument("--families", default="")
     p.add_argument("--runs")
     p.add_argument("--out", required=True)
-    p.add_argument("--modes", default="L,G,GS,GSD,GSDC,CL,G3")
+    p.add_argument("--modes", default="L,G,GS,GSDC,CLG,CL,G3")
     p.add_argument("--no-whole", action="store_true")
     p.add_argument("--methods", default="contract,L,G,GS,F,FS")
     p.add_argument("--workers", type=int, default=4)

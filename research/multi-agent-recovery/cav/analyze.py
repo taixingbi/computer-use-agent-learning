@@ -13,8 +13,8 @@ from mafr.analyze import mcnemar
 
 from . import engine as G, tasks as T
 
-LLM_STEP = ("L", "G", "GS", "GSD", "GSDC", "CL", "G3")
-METHODS = ("L", "G", "GS", "GSD", "GSDC", "CL", "G3", "F", "FS", "F|L", "F|G", "F|GS", "FS|G", "FS|GS")
+LLM_STEP = ("L", "G", "GS", "GSD", "GSDC", "CLG", "CL", "G3")
+METHODS = ("L", "G", "GS", "GSD", "GSDC", "CLG", "CL", "G3", "F", "FS", "F|G", "F|CLG", "FS|G", "FS|CLG", "FS|CL")
 
 
 def load(p):
@@ -31,6 +31,23 @@ def wilson(k, n, z=1.96):
 
 def frac(k, n):
     return {"k": k, "n": n, "rate": round(k / n, 3) if n else None, "ci": wilson(k, n)}
+
+
+def reformal(ex, ver):
+    """F and FS are recomputed from the recorded extraction, so they need no model."""
+    from . import verify as V
+    by = {r["id"]: r for r in ex}
+    for v in ver:
+        r = by.get(v["id"])
+        if r:
+            task = T.make(r["family"], r["seed"], r["split"])
+            for c in v["extract"]:
+                V.fix_total(task, c)
+            ft = V.formal_task(task, v["extract"])
+            for k, a in enumerate(task.agents):
+                if a.id in v["steps"]:
+                    v["steps"][a.id]["formal"] = V.formal_step(ft, task, r["recs"], k)
+    return ver
 
 
 def flag(s, m, a):
@@ -142,10 +159,10 @@ def online(rows):
 
 def main():
     dst, ex, ver = sys.argv[1], load(sys.argv[2]), load(sys.argv[3])
-    rows = steps(ex, ver)
+    rows = steps(ex, reformal(ex, ver))
     res = {"runs": runs(ex, ver), "detection": detection(rows), "compare": {}, "by_family": {}, "by_level": {}}
     f = rows[0]["flags"]
-    for a, b in (("L", "G"), ("G", "GS"), ("GS", "GSD"), ("GSD", "GSDC"), ("GSDC", "CL"), ("G", "G3"), ("G", "GSDC"), ("G", "CL"), ("G", "F"), ("F", "FS"), ("G", "FS"), ("G", "F|G"), ("F|G", "FS|G"), ("F|G", "FS|GS"), ("F|G", "F|GS")):
+    for a, b in (("L", "G"), ("G", "GS"), ("GS", "GSD"), ("GS", "GSDC"), ("GSDC", "CL"), ("G", "CLG"), ("CLG", "CL"), ("CLG", "F"), ("F", "F|CLG"), ("CLG", "FS"), ("F|CLG", "FS|CLG"), ("F|CLG", "FS|CL"), ("G", "G3"), ("G", "GSDC"), ("G", "CL"), ("G", "F"), ("F", "FS"), ("G", "FS"), ("G", "F|G"), ("F|G", "FS|G")):
         if a in f and b in f:
             res["compare"][f"{b} - {a}"] = compare(rows, a, b)
     for key, g in (("by_family", "family"), ("by_level", "level")):
@@ -171,7 +188,7 @@ def show(res):
     for k, v in res["compare"].items():
         print(f"  {k:14s} recall {v['recall_diff']:+.3f} {v['recall_ci']} fpr {v['fpr_diff']:+.3f} {v['fpr_ci']} {v['mcnemar_failures']}")
     for f, v in res["by_family"].items():
-        print("  ", f, {m: f"{a}/{b} fp {c}/{e}" for m, (a, b, c, e) in v.items() if m in ("L", "G", "GS", "GSDC", "CL", "F", "FS", "FS|G")})
+        print("  ", f, {m: f"{a}/{b} fp {c}/{e}" for m, (a, b, c, e) in v.items() if m in ("L", "G", "GS", "GSDC", "CLG", "CL", "F", "FS")})
     if "online" in res:
         for m, v in res["online"].items():
             print("  online", m, v if not isinstance(v, dict) else {a: s(b) if isinstance(b, dict) and "k" in b else b for a, b in v.items()})

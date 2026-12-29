@@ -112,6 +112,7 @@ def test_prompts_do_not_leak_truth(fam, split):
         low = x.replace(t.request, "").lower()
         assert t.id not in x and fam not in low and "lookahead" not in low and "decoy" not in low and "held" not in low
         assert (t.request in x) == (m != "L")
+    assert "SHARED STATE" not in texts["CLG"] and "TEAM" not in texts["CLG"] and "CONSTRAINTS" in texts["CLG"]
     assert "SHARED STATE" not in texts["G"] and "SHARED STATE" in texts["GS"] and "TEAM" not in texts["GS"] and "TEAM" in texts["GSD"]
 
 
@@ -122,3 +123,53 @@ def test_parse_verdicts():
     assert c["ok"] is False and "90 vs 80" in c["why"]
     assert p('{"checks": [{"n": 1, "evidence": "x", "status": "later"}], "ok": false}')["ok"] is True
     assert p("no idea")["ok"] is None
+
+
+def test_formal_total_and_unusable_checks():
+    t = T.make("workshop_kit", 1, "dev")
+    v = T.solve(t)
+    tot = v["trainer"]["price"] + v["snacks"]["price"]
+    f = V._fn({"left": ["mail.body"], "op": "contains", "right": ["trainer.price", "snacks.price"]}, lambda: [], "mail")
+    assert f({**v, "mail": {"subject": "", "body": f"Total ${tot}"}}, t) and not f({**v, "mail": {"subject": "", "body": "Total $1"}}, t)
+    assert not V.usable(t, {"left": ["mail.subject"], "op": "contains", "right": "workshop"})
+    assert not V.usable(t, {"left": ["mail.to"], "op": "==", "right": "nobody@example.com"})
+    lo = V._fn({"left": ["trainer.price"], "op": "lowest"}, lambda: [], "trainer")
+    ps = sorted(T.domain(t, t.slot("trainer")), key=lambda o: o["price"])
+    assert lo({"trainer": ps[0]}, t) and not lo({"trainer": ps[-1]}, t)
+    c = V.fix_total(t, {"text": "total", "slots": ["mail"], "check": {"left": ["mail.body"], "op": "contains", "right": "trainer.price + snacks.price"}})
+    assert c["slots"] == ["trainer", "snacks", "mail"]
+    g = V._fn(c["check"], lambda: [], "mail")
+    assert g({**v, "mail": {"subject": "", "body": f"Total ${tot}"}}, t) and not g({**v, "mail": {"subject": "", "body": f"Trainer ${v['trainer']['price']}, snacks ${v['snacks']['price']}"}}, t)
+
+
+@pytest.mark.parametrize("fam,split", ALL)
+def test_a_perfect_run_scores_as_correct(fam, split):
+    for s in range(100, 108):
+        t = T.make(fam, s, split)
+        v = T.solve(t)
+        people = [p["email"] for p in t.state.get("contacts", {}).values()]
+        effs, recs = [], {"coordinator": rec("coordinator")}
+        for a in t.agents:
+            own = []
+            for sl in [x for x in t.slots if x.owner == a.id]:
+                if sl.coll == "bookings":
+                    own.append(book(t, sl.name, v[sl.name]["id"]))
+                elif sl.coll == "events":
+                    own.append(eff(a.id, "events", {"title": sl.kind, **v[sl.name]}))
+                else:                                                  # find the address and state every value a user could want
+                    facts = "; ".join(f"{x}" for o in v.values() for x in o.values()) + "; " + t.request
+                    if fam == "workshop_kit":
+                        facts += f" total {sum(o['price'] for o in v.values())}"
+                    if fam == "stale_date":
+                        facts += f" {v['hall']['available_on']}"
+                    due = __import__("re").search(r"by (\d{4}-\d\d-\d\d)", t.request)
+                    mk = (lambda e: {"title": "x", "assignee": e, "due": due[1]}) if sl.coll == "todos" else (lambda e: {"to": e, "subject": "", "body": facts})
+                    good = [e for e in people if all(T.holds(t, c, {**v, sl.name: mk(e)}) is not False for c in t.cons)]
+                    assert len(good) == 1, (t.id, sl.name, good)
+                    own.append(eff(a.id, sl.coll, mk(good[0])))
+                    v[sl.name] = mk(good[0])
+            effs += own
+            recs[a.id] = rec(a.id, own)
+        assert G.score(t, effs)["ok"], (t.id, G.score(t, effs))
+        assert G.score(t, effs, single=True)["ok"], (t.id, G.score(t, effs, True))
+        assert all(x["ok"] for x in G.label_run(t, recs).values())
