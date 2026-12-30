@@ -19,3 +19,5 @@ Machine: arm64 macOS, 24 GB, no paid APIs, no cloud. **No official benchmark was
 **To run iOSWorld later (needs the user):** install the iOS Simulator runtime from Xcode's settings, then replace its judge with checks on application state where possible.
 
 **Checked again 2026-12-30:** unchanged. MyPCBench at `937ec498` still needs Linux with `/dev/kvm`; the `docker` command now exists here, but that does not provide KVM on this machine. Its default judge is still a paid model. `simctl` still fails, so iOSWorld cannot run. The task list was read to choose types of request for the follow-up study; no official task was run.
+
+**Corrected 2026-12-30 (D43): MyPCBench does run on this Mac.** The two entries above are wrong about KVM: it makes the virtual machine fast but is not required. The official image runs with QEMU's software emulation. The paid default judge is still a limit. Details: `OFFICIAL_MYPCBENCH.md`.

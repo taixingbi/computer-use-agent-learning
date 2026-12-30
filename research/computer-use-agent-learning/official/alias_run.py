@@ -74,7 +74,8 @@ if __name__ == "__main__":
     sys.path.insert(0, os.environ["HARNESS"])
     from agents import qwen_cua
     inner = qwen_cua._Qwen35VLPatched.call_llm
-    qwen_cua._Qwen35VLPatched.call_llm = lambda self, payload, model: fix(inner(self, payload, model))
+    if os.environ.get("TOOLFMT") != "json":      # JSON mode applies fix() itself
+        qwen_cua._Qwen35VLPatched.call_llm = lambda self, payload, model: fix(inner(self, payload, model))
     A = qwen_cua.Qwen35VLAgent
     if os.environ.get("TOOLFMT") == "json": use_json(A)
     paste = A._build_clipboard_paste_command

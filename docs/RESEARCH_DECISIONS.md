@@ -1423,3 +1423,17 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Incomplete.** Original agent, acting with facts, and feedback in both models; simple prompting and programs for Gemma; part of the samples. G2 and G3 are untested or partial, not passed. None of this can change G1.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`; nothing in it is approved.
+
+## D43 (2026-12-30): Official MyPCBench on local hardware: CONDITIONAL GO for a small evaluation
+
+**Decision.** The official MyPCBench virtual machine, tasks, runner and judge code run on the 24 GB Mac without KVM. A small official evaluation is feasible under two conditions: an approved budget for the paper judge (or a local judge checked against human labels), and a model that fits the official agent. This is a decision about infrastructure. D41 and D42 are unchanged and no training is proposed.
+
+**Correction.** The earlier finding "cannot run here, needs `/dev/kvm`" was wrong. KVM affects speed only.
+
+**Evidence** (`research/computer-use-agent-learning/docs/OFFICIAL_MYPCBENCH.md`, trajectories in `results/official/`): the official no-model check passes; 7 agent runs on 4 official tasks were completed and recorded, none did the task. One repeated task gave the same outcome. No official score exists.
+
+**Findings about the setup.** (1) Under emulation the service that moves the seeded dates is killed after 120 s and the machine still looks healthy; longer limits fix it. (2) The official grader counts judge errors as failed items. (3) A crashed agent is still marked complete. (4) Qwen3-VL-8B does not fit the official XML tool format; with JSON calls it does.
+
+**Limits.** One model, 25-30 steps, three tasks with a working format: no success rate and no claim about capability. Leads only: two of those three ended in repeated actions, one reported success after doing something else.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.

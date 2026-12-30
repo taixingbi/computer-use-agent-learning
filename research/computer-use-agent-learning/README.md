@@ -6,12 +6,14 @@ Does a small local model, used as a single computer-use agent, have a capability
 
 - `docs/PROTOCOL.md`: questions, tasks, arms, decision rule (frozen before held-out runs)
 - `docs/LITERATURE_BENCHMARKS.md`, `docs/LITERATURE_LEARNING.md`: benchmarks and prior art
-- `docs/BENCHMARK_COMPATIBILITY.md`: why no official benchmark was run
+- `docs/BENCHMARK_COMPATIBILITY.md`: what can run on this machine (corrected by D43)
 - `docs/PHASE0_ASSET_AUDIT.md`: what was reused, with source commits
 - `cual/`: `env` (applications and grading), `tasks` (13 families), `agent` (agent and arms), `attribute` (failure labels), `learn` (demonstrations and lessons), `run`, `analyze`, `mixed` (learning signal), `gui` (same tasks in a real browser)
 - `docs/DECISION_PROTOCOL.md` and `dm/`: the follow-up. `families` (six families with solver), `run`, `sandbox` (runs model-written programs), `analyze`, `reward`, `lenient`, `lenient_code`, `pick`
 
-None of these tasks is an official benchmark task.
+- `docs/OFFICIAL_MYPCBENCH.md` and `official/`: the official MyPCBench on this Mac without KVM (D43). `boot.sh` (virtual machine), `run.sh`, `batch.sh` (official runner), `alias_run.py` (labelled adapters), `judge_local.sh`, `statediff.py`, `pick.py`, `save.py`, `stub.py`. Trajectories: `results/official/`
+
+The tasks in `cual/` and `dm/` are not official benchmark tasks. The runs in `results/official/` use official tasks, but their results are not official scores.
 
 ## Reproduce
 ```bash
