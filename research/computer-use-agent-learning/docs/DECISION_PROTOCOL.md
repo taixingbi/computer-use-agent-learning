@@ -40,7 +40,7 @@ Failures are separated as follows. **Information:** `B0` fails, `O1` succeeds. *
 Gemma is run with its reasoning mode on in all main arms; the earlier study had it off. The comparison on and off uses the earlier study's tasks (arm `DEC`, seeds 0-1, and `O1` if time allows). Qwen3-VL-8B-Instruct has no such mode; it is asked to think step by step. Replies cut off by the length limit are counted as failures and reported.
 
 ## 5. Learning signal
-Arm `F`, 8 samples per task at temperature 0.7, on tasks that failed at temperature 0 plus others of the same families as time allows. A group is **mixed** if some samples are right and some wrong. Second attempts: `FB` (told which checks failed) against `AG` (only told to check again), because a second attempt alone may help. The reward is tested by carrying out decisions in the environment, by shortcut answers, and by reading a sample of correct replies for wrong reasoning.
+Arm `F`, 4 samples per task at temperature 0.7 (8 if time allows; the gate always uses the first 4), on one task per family: the lowest seed that failed at temperature 0, or seed 0 if none failed. A group is **mixed** if some samples are right and some wrong. Second attempts: `FB` (told which checks failed) against `AG` (only told to check again), because a second attempt alone may help. The reward is tested by carrying out decisions in the environment, by shortcut answers, and by reading a sample of correct replies for wrong reasoning.
 
 ## 6. Decision rule
 Fixed before any run on the new families.
@@ -53,6 +53,8 @@ Fixed before any run on the new families.
 | G4 gap | The literature leaves a plausible open question |
 
 **GO:** all four. **CONDITIONAL GO:** G1 and G2 hold, but G3 or G4 is incomplete or only partly met. **NO-GO:** G1 or G2 fails, which includes a deficiency found in only one model, one that disappears with reasoning on, and one that simple prompting or model-written code solves in either model.
+
+**Sizes, set from the speed measured in the format check, before the freeze** (Gemma needs about 2,100 tokens or 45 seconds of server time per decision). In order of priority, the same for both models: `F` on seeds 0-2 (18 tasks); `P` and `C` on seeds 0-1 (12 tasks); samples (24 runs); `R`, `O2`, `O1`, `B0` on seeds 0-1; then seed 2 of `P` and `C`. Blocks for this study: until 09:16, 09:56-10:31 and 11:11-11:46. What does not fit is reported as not run. "At least half of the tasks" of a family means 2 of 3. G2 compares only tasks that both arms completed.
 
 ## 7. Limits accepted in advance
 One temperature-0 run per task and arm, structured tools instead of screens, four seeds per family at most, 4-bit models. The server is shared with another project in blocks of 40 and 35 minutes, so the number of seeds is set by speed and reported. If an arm is incomplete, the comparison uses only tasks completed by both arms.
