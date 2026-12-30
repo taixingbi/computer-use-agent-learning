@@ -70,4 +70,4 @@ Paired by task against B0. Intervals resample families, then tasks (4,000 draws)
 The first Gemma development runs dropped that reasoning field, so Gemma never saw its own reasoning and long replies were counted as "no tool call". They were discarded before any held-out run and are kept in `results/cual/invalidated/`. Qwen returns no such field, so its development runs stand; they used a reply limit of 700 tokens instead of 1,500.
 
 ## 9. Amendments
-None yet.
+**A1 (20:03, after the freeze, before any held-out result was read): control arm THINK, Gemma only.** In its development baseline Gemma wrote reasoning in 13 of 129 turns although asked to do so before every call. Its difficulty while acting could therefore be missing reasoning, which a setting might fix. THINK is B0 with Gemma's own reasoning mode on and up to 2,500 new tokens per reply. It is reported separately and is not one of the arms in the frozen rule, but if it closes the gap for Gemma, the decision has to say so. Qwen3-VL-8B has no such mode.

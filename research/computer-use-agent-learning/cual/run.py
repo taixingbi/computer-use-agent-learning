@@ -9,7 +9,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 from . import agent, tasks
-from .client import LLM, MODEL
+from .client import LLM, MODEL, THINK
 
 
 def share(llm, other, turn=40, rest=35):
@@ -86,9 +86,10 @@ START = time.time()
 
 def main():
     a = parser().parse_args()
+    assert THINK == (a.arms == "THINK"), "arm THINK needs CUAL_THINK=1, and only that arm"
     todo = [parser().parse_args(x.split()) for x in json.load(open(a.plan))] if a.plan else [a]
     cache = os.path.join(os.path.dirname(os.path.abspath(todo[-1].out)), "cache"); os.makedirs(cache, exist_ok=True)
-    llm = LLM(os.path.join(cache, MODEL.replace("/", "_") + ".db"))
+    llm = LLM(os.path.join(cache, MODEL.replace("/", "_") + ("_think" if THINK else "") + ".db"))
     gate = share(llm, a.share_with) if a.share_with else None
     try:
         for x in todo:

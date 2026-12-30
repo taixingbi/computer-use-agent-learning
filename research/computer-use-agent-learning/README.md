@@ -1,0 +1,30 @@
+# Single-agent computer use: failure analysis and post-training opportunities
+
+Does a small local model, used as a single computer-use agent, have a capability gap that training could fix? This track measures where two local models fail on simulated multi-application tasks, what is missing when they fail, and whether cheap changes already close the gap. No model is trained.
+
+- `docs/PROTOCOL.md`: questions, tasks, arms, decision rule (frozen before held-out runs)
+- `docs/LITERATURE_BENCHMARKS.md`, `docs/LITERATURE_LEARNING.md`: benchmarks and prior art
+- `docs/BENCHMARK_COMPATIBILITY.md`: why no official benchmark was run
+- `docs/PHASE0_ASSET_AUDIT.md`: what was reused, with source commits
+- `cual/`: `env` (applications and grading), `tasks` (13 families), `agent` (agent and arms), `attribute` (failure labels), `learn` (demonstrations and lessons), `run`, `analyze`, `mixed` (learning signal), `gui` (same tasks in a real browser)
+
+None of these tasks is an official benchmark task.
+
+## Reproduce
+```bash
+.venv/bin/python -m pytest -q tests/unit/test_cual.py          # from the repository root; no model
+cd research/computer-use-agent-learning
+R=../../results/cual; P=../../.venv/bin/python; mkdir -p $R/rerun
+
+# Analysis from the committed runs; no model
+$P -m cual.analyze $R/heldout.jsonl $R/rerun/summary.json
+$P -m cual.mixed $R/samples.jsonl $R/heldout.jsonl $R/retry.jsonl $R/rerun/signal.json
+
+# New runs: LM Studio on localhost:1234, one model loaded, context 8192, parallel 4
+./swap.sh qwen/qwen3-vl-8b                                     # or google/gemma-4-e4b; unloads the other one
+export MAFR_MODEL=qwen/qwen3-vl-8b
+$P -m cual.run --split dev --seeds 0:4 --arms B0,DEC,O1,O2 --out $R/rerun/dev.jsonl
+$P -m cual.run --learn $R/rerun/dev.jsonl --extra $R/rerun/experience.json --out $R/rerun/dev.jsonl
+$P -m cual.run --split heldout --seeds 0:3 --arms B0,O1,O2,DEC,B1,B2,B3,B4,B5,B6 --extra $R/rerun/experience.json --out $R/rerun/heldout.jsonl
+```
+Expect 3-4 tasks a minute. Finished runs in an output file are skipped. The response cache is not committed.
