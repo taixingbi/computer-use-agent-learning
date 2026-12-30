@@ -125,7 +125,7 @@ def run(llm, task, arm="B0", extra=None, temperature=0.0, seed=0, feedback=None)
     env, cost, trace = Env(task), [], []
     if arm.startswith("DEC"):
         return decide(llm, task, temperature, seed)
-    tools = schemas() + ([SQL] if "B6" in arm else []) + [FINISH]
+    tools = schemas(task.tags.get("tools")) + ([SQL] if "B6" in arm else []) + [FINISH]
     user = f"Today is {task.today}. {task.request}" + (O1.format(facts="\n".join(facts(task))) if "O1" in arm else "") + (O2.format(gold="\n".join(f"- {n} {json.dumps(a)}" for n, a in gold_writes(task))) if "O2" in arm else "")
     if feedback:
         user += "\n\n" + feedback

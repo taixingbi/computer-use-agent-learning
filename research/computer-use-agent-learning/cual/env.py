@@ -11,7 +11,7 @@ from dataclasses import dataclass, field
 
 from mafr.world import _num, norm, toks
 
-COLLS = ("contacts", "mail", "files", "events", "ledger", "products", "options", "todos", "sent", "orders", "bookings", "payments")
+COLLS = ("contacts", "mail", "files", "events", "ledger", "products", "options", "todos", "sent", "orders", "bookings", "payments", "accounts")
 S, N, I = "string", "number", "integer"
 
 
@@ -75,9 +75,11 @@ class Env:
         return {"ok": True, "id": rid}
 
     def call(self, name, args):
-        if name not in TOOLS:
+        allowed = self.task.tags.get("tools")
+        tool = (TOOLS.get(name) or EXTRA.get(name)) if allowed and name in allowed else None if allowed else TOOLS.get(name)
+        if tool is None:
             return self._err(name, f"unknown tool {name}")
-        desc, params, opt, fn = TOOLS[name]
+        desc, params, opt, fn = tool
         args = {k: v for k, v in (args or {}).items() if v not in (None, "")}
         miss = [k for k in params if k not in args and k not in opt]
         if miss:
@@ -164,12 +166,21 @@ TOOLS = {
     "ledger_add": ("Add an expense ledger entry.", {"vendor": S, "amount": N, "category": S}, ("category",), lambda e, a: e._add("ledger", {**a, "amount": _num(a["amount"])})),
     "payment_send": ("Pay a vendor.", {"vendor": S, "amount": N, "reference": S}, ("reference",), lambda e, a: e._add("payments", {**a, "amount": _num(a["amount"])})),
 }
-WRITES = {"mail_send", "calendar_create", "calendar_update", "todo_add", "todo_update", "shop_order", "booking_make", "ledger_add", "payment_send"}
+WRITES = {"mail_send", "calendar_create", "calendar_update", "todo_add", "todo_update", "shop_order", "booking_make", "ledger_add", "payment_send", "booking_cancel"}
+
+
+# offered only to tasks that name their tools (dm/families.py); the earlier study's prompts are unchanged
+EXTRA = {
+    "bookings_list": ("List all current bookings.", {}, (), lambda e, a: e.show("bookings", rows(e, "bookings"))),
+    "booking_cancel": ("Cancel a booking by its id.", {"booking_id": S}, (), lambda e, a: e._edit("bookings", a["booking_id"], None)),
+    "options_search": ("List bookable options of one kind: ride or delivery.", {"kind": S}, (), TOOLS["booking_search"][3]),
+    "accounts_list": ("List bank accounts with balances, and expected income.", {}, (), lambda e, a: e.show("accounts", rows(e, "accounts"))),
+}
 
 
 def schemas(names=None):
     return [{"type": "function", "function": {"name": n, "description": d, "parameters": {"type": "object", "properties": {k: {"type": t} for k, t in p.items()},
-             "required": [k for k in p if k not in o]}}} for n, (d, p, o, _) in TOOLS.items() if names is None or n in names]
+             "required": [k for k in p if k not in o]}}} for n, (d, p, o, _) in {**TOOLS, **(EXTRA if names else {})}.items() if names is None or n in names]
 
 
 def grade(env):
