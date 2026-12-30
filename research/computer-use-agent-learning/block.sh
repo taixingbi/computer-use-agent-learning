@@ -5,7 +5,7 @@ M=$1; E=$2; U=$(echo $3 | sed 's/../&:/'); O=../../results/dm; P=../../.venv/bin
 [ "$E" = default ] && EF="" || EF="--effort $E"
 ./swap.sh "$M" | tail -1
 export MAFR_MODEL=$M
-R="$P -u -m dm.run $EF --cap 4500 --until $U"
+R="$P -u -m dm.run $EF --cap ${CAP:-4500} --until $U"
 (
 $R --arms F --seeds 0:3 --out $O/runs.jsonl
 $R --arms P,C --seeds 0:2 --out $O/runs.jsonl
