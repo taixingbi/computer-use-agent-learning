@@ -71,3 +71,14 @@ The first Gemma development runs dropped that reasoning field, so Gemma never sa
 
 ## 9. Amendments
 **A1 (20:03, after the freeze, before any held-out result was read): control arm THINK, Gemma only.** In its development baseline Gemma wrote reasoning in 13 of 129 turns although asked to do so before every call. Its difficulty while acting could therefore be missing reasoning, which a setting might fix. THINK is B0 with Gemma's own reasoning mode on and up to 2,500 new tokens per reply. It is reported separately and is not one of the arms in the frozen rule, but if it closes the gap for Gemma, the decision has to say so. Qwen3-VL-8B has no such mode.
+
+## 10. Deviation D1: order of the remaining runs (2026-12-29 23:50, before any held-out Qwen run)
+
+Gemma's ten main arms finished at 23:48, later than planned, because the server is shared and Gemma's long replies are slow. About 75 minutes of server time were left. The remaining Gemma blocks (repeated samples, RETRY, THINK) needed more than that alone, and would have left Qwen without held-out runs. The order was therefore changed, on time estimates only:
+
+1. Qwen: arm trial on development tasks, then held-out seeds 0-1 in all ten main arms.
+2. Qwen: repeated samples for G3 on development tasks.
+3. Qwen: held-out seed 2, then RETRY.
+4. Gemma: samples, RETRY and THINK only if time is left.
+
+Consequences, fixed now: the reported set stays "the largest one that every main arm of both models has completed" (seeds 0-1 if Qwen's seed 2 is incomplete; Gemma's seed 2 is then shown separately and decides nothing). G3 needs both models, so without Gemma's samples it cannot be passed; it is reported as "not tested" for Gemma, never as met.
