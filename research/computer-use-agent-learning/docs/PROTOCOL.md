@@ -1,6 +1,6 @@
 # Protocol: single-agent computer-use failure analysis
 
-Frozen before any held-out run. Changes after that go in section 9, with the reason. **None of these tasks is a MyPCBench task and no number here is a MyPCBench result.**
+**Frozen 2026-12-29 20:02, before any held-out run**, by the commit that adds this line. Changes after that go in section 9, with the reason. **None of these tasks is a MyPCBench task and no number here is a MyPCBench result.**
 
 ## 1. Questions
 1. How often do two local models fail realistic multi-application tasks, and where?
@@ -32,6 +32,8 @@ Frozen before any held-out run. Changes after that go in section 9, with the rea
 | DEC | Decision only: all facts given, no environment, one reply that lists the actions |
 | RETRY | B0's failed held-out tasks again, told which conditions failed (repeat of the same task, not transfer) |
 | GUI | B0's tasks through web pages in a real browser, subset |
+
+B1-B6 are requests to the model, not enforced. How often it complied (state block written, SQL tool used) is reported, because in the trial Gemma rarely did.
 
 Every arm was tried on two development tasks with Gemma before the freeze. Qwen's trial runs at the start of its own block, before its held-out runs. If it exposes a harness defect, the fix applies to both models and the affected arms are rerun.
 
