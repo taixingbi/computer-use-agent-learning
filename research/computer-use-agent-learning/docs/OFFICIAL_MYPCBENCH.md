@@ -35,10 +35,30 @@ The Docker route is still closed: the runner always passes `--device /dev/kvm`, 
 | Judge, full trajectory | Works, unmodified, with any OpenAI-compatible model | Run against a stub model endpoint |
 | Image download | Works | Hash verified |
 | VM definition (UEFI, disk, network) | Accepted by QEMU 11.2 | Built paused, no guest code run |
-| Full VM boot | See section 4 | |
+| **Full VM boot** | **Works, without KVM.** All 17 applications, the desktop and the control API; needs longer service time limits (section 4) | Run |
+| Official no-model sanity check (`dummy`) | Passes in 42 s on a booted VM | Run: login and data check of all 17 applications, screenshot, grading bundle |
 | Runner starting the VM itself | Not usable as is: ports 5000 and 3001 are taken on this Mac, `-cpu qemu64` is minimal. `official/boot.sh` starts the VM and the runner attaches in its own reuse mode | Code read |
 | Docker backend | Does not work (no `/dev/kvm`) | Code read |
 | Paper judge | Blocked: paid API | Code read |
+
+## 4. Running the official VM without KVM
+
+`official/boot.sh` starts the unmodified image with QEMU's software emulation (4 virtual CPUs, 8 GB).
+
+| Step | Time measured here |
+|---|---|
+| Desktop visible | about 2.5 minutes |
+| Seeded dates shifted to today (3,228,925 rows, 42 databases) | about 6 minutes |
+| All applications and the control API ready | about 10 minutes after start |
+| Snapshot of the ready VM | 3 s |
+| Return to the clean snapshot before each task | seconds, instead of a 10-minute boot |
+| One application page, server response | about 0.7 s |
+
+**A trap that a health check does not catch.** The service that moves all seeded dates to today has a limit of 120 s. Under emulation it needs about 6 minutes, so systemd kills it, the other services start anyway, and the VM looks healthy with partly shifted data. Date-dependent tasks would then be graded against wrong data. `boot.sh prepare` adds a layer over the image that only raises the time limits of the 28 benchmark services; `run.sh` refuses to start if any benchmark service failed.
+
+**Differences from the official setup,** all on the host side: software emulation instead of KVM, QEMU's `max` CPU instead of the host CPU, longer service limits, browser tabs reloaded once before the snapshot (they had opened before the applications were up), return to a snapshot instead of a reboot between tasks, and 10 s instead of 1 s between an action and its screenshot, because pages load more slowly. Tasks, applications, data, runner and judge code are unmodified.
+
+After a return to the snapshot the VM's clock is behind real time by the age of the snapshot. Take a new snapshot every day.
 
 ## 5. Local models and the official interface
 

@@ -1,14 +1,23 @@
-"""Official runner with one adaptation: action names a model uses by mistake are mapped to the official ones.
+"""Official runner with small adaptations.
+1. Action names a model uses by mistake are mapped to the official ones.
+2. Typing returns at once. The official agent pastes through xclip, which keeps the control API's output
+   pipe open, so every typed text blocks for 120 s although it arrives. Same text, same key press.
 
-Without it the official parser drops e.g. `click` without telling the model, which then repeats it.
+3. Only with TOOLFMT=json: tool calls are written as JSON, the format Qwen3-VL was trained on, and translated
+   to the official XML before the official parser reads them. With XML, Qwen3-VL-8B leaves out `text` and `keys`.
+
+Without 1 the official parser drops e.g. `click` without telling the model, which then repeats it.
 Runs made this way are NOT the official agent configuration and are reported separately. The number of
 rewritten replies is printed at the end. usage: same arguments as run_mypcbench.py; HARNESS=agent-harness dir
 """
-import atexit, os, re, sys
+import atexit, json, os, re, sys
 
 ALIAS = {"click": "left_click", "press": "key", "hotkey": "key", "type_text": "type", "drag": "left_click_drag",
          "move": "mouse_move", "done": "terminate", "finish": "terminate"}
 count = [0, 0]
+
+
+DETACH = "import os; _n = os.open(os.devnull, os.O_WRONLY); os.dup2(_n, 1); os.dup2(_n, 2)\n"
 
 
 def fix(text):
@@ -18,11 +27,58 @@ def fix(text):
     return new
 
 
+JSON_CALL = """<tool_call>
+{"name": "computer_use", "arguments": {"action": "example_action", "example_parameter": "value"}}
+</tool_call>
+
+"""
+JSON_BASH = """<tool_call>
+{"name": "bash", "arguments": {"command": "your shell command here"}}
+</tool_call>"""
+
+
+def to_json_prompt(text):
+    """The official system prompt with its XML examples replaced by JSON ones; nothing else changes."""
+    text = re.sub(r"<tool_call>\n<function=example_function_name>.*?</tool_call>\n\n", lambda m: JSON_CALL, text, flags=re.S)
+    text = re.sub(r"<tool_call>\n<function=bash>.*?</tool_call>", lambda m: JSON_BASH, text, flags=re.S)
+    text = text.replace("Invoke it via the same XML format", "Invoke it via the same JSON format")
+    return text.replace("an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags",
+                        "a JSON object with name and arguments must be nested within <tool_call></tool_call> XML tags")
+
+
+def to_xml(text):
+    """JSON tool calls to the official XML. A call that is not valid JSON stays as it is."""
+    def sub(m):
+        try:
+            c = json.loads(m.group(1)); name, args = c["name"], c["arguments"]
+            pars = "".join(f"<parameter={k}>\n{v if isinstance(v, str) else json.dumps(v)}\n</parameter>\n" for k, v in args.items())
+        except (ValueError, KeyError, TypeError, AttributeError): return m.group(0)
+        return f"<tool_call>\n<function={name}>\n{pars}</function>\n</tool_call>"
+    return re.sub(r"<tool_call>\s*(\{.*?\})\s*</tool_call>", sub, text or "", flags=re.S)
+
+
+def use_json(agent_class):
+    inner, said = agent_class.call_llm, {}
+    def call(self, payload, model):
+        for m in payload["messages"]:
+            for part in m["content"] if isinstance(m["content"], list) else []:
+                if m["role"] == "system" and part["type"] == "text": part["text"] = to_json_prompt(part["text"])
+                if m["role"] == "assistant" and part["type"] == "text": part["text"] = said.get(part["text"], part["text"])
+            if m["role"] == "assistant" and isinstance(m["content"], str): m["content"] = said.get(m["content"], m["content"])
+        raw = inner(self, payload, model); new = fix(to_xml(raw)); said[new] = raw
+        return new
+    agent_class.call_llm = call
+
+
 if __name__ == "__main__":
     sys.path.insert(0, os.environ["HARNESS"])
     from agents import qwen_cua
     inner = qwen_cua._Qwen35VLPatched.call_llm
     qwen_cua._Qwen35VLPatched.call_llm = lambda self, payload, model: fix(inner(self, payload, model))
+    A = qwen_cua.Qwen35VLAgent
+    if os.environ.get("TOOLFMT") == "json": use_json(A)
+    paste = A._build_clipboard_paste_command
+    A._build_clipboard_paste_command = staticmethod(lambda text: DETACH + paste(text))
     atexit.register(lambda: print(f"ALIAS: {count[1]} of {count[0]} replies rewritten"))
     import run_mypcbench
     run_mypcbench.main()
