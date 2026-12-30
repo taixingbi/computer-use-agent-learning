@@ -1,4 +1,4 @@
-# adaptive-memory
+# computer-use-agent-learning
 
 A reproducible research platform, originally built for **resource-aware adaptive memory management** in on-device personal LLMs. It targets an Apple M5 with 24 GB of memory, running models through LM Studio. The adaptive-controller hypothesis was tested and closed (D21, D23). The repository now supports two separate papers:
 
@@ -210,4 +210,3 @@ experiments/p4d6/run_chain_d.sh OFF512             # Phase D (seeds 114-116; Ame
 ## Notes
 - `reasoning_effort: "none"` is required. LM Studio enables Gemma 4 thinking by default, and thinking would otherwise consume output tokens.
 - No paid APIs, no cloud services, and no personal data are used. The integration data is entirely synthetic.
-# computer-use-agent-learning
