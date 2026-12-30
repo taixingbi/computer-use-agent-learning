@@ -117,6 +117,8 @@ def test_no_hidden_information_in_ordinary_arms():
 def test_text_calls_and_nudges():
     t = tasks.make("h_hotel", 0)
     assert run(t, ['done\n\nfinish\n{"summary": "x"}'])[0]["end"] == "finish"
+    assert run(t, ["All done.\n\nfinish"])[0]["end"] == "finish"
+    assert agent.parse("I will finish the order now") == []
     assert run(t, ["hm", "hm", "hm"])[0]["end"] == "no_tool_call"
     assert agent.parse('<tool_call>{"name": "files_list", "arguments": {}}</tool_call>')[0]["name"] == "files_list"
 
@@ -173,3 +175,9 @@ def test_retry_note_hides_the_answer():
         for c, a in tasks.gold_writes(t):
             for k in ("product_id", "option_id", "start", "to"):
                 assert str(a.get(k, "@@")) not in n or str(a[k]) in t.request
+
+
+def test_client_keeps_reasoning_text(tmp_path, monkeypatch):
+    from cual.client import Base, LLM
+    monkeypatch.setattr(Base, "_post", lambda self, b: {"choices": [{"message": {"content": "", "reasoning_content": "\nthink", "tool_calls": []}}]})
+    assert LLM(str(tmp_path / "c.db"), model="m").chat([{"role": "user", "content": "x"}])["text"] == "think"

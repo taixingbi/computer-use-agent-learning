@@ -14,6 +14,8 @@ for m in sorted({r["model"] for r in R}):
         print(f"{f or 'all':16}" + "".join(f"{sum(x)}/{len(x)}".rjust(9) for x in c))
     for a in arms:
         x = [r for r in R if r["model"] == m and r["arm"] == a]
+        if not x:
+            continue
         print(a, "turns %.1f prompt %.0f completion %.0f model-s %.0f" % tuple(sum(r[k] for r in x) / len(x) for k in ("turns", "pt", "ct", "s")), dict(collections.Counter(label(r) for r in x if not r["ok"])))
 if "-v" in sys.argv:
     for r in R:

@@ -17,7 +17,7 @@ import urllib.parse as up
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from . import tasks
-from .agent import CTX, FINISH, estimate, parse, result
+from .agent import CTX, FINISH, REPLY, estimate, parse, result
 from .env import Env, TOOLS
 
 APPS = {"mail": "Mail", "contacts": "Contacts", "calendar": "Calendar", "files": "Files", "todos": "To-dos", "shop": "Shop", "bookings": "Bookings", "ledger": "Expense ledger", "payments": "Payments"}
@@ -130,9 +130,9 @@ async def episode(llm, task, max_steps=60):
         snap = await br.snapshot()
         msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": f"Today is {task.today}. {task.request}\n\n{render(snap, site.base)}"}]
         while n < max_steps:
-            if estimate(msgs, TOOLS_GUI) > CTX - 700:
+            if estimate(msgs, TOOLS_GUI) > CTX - REPLY:
                 end = "context_full"; break
-            r = await asyncio.to_thread(llm.chat, msgs, TOOLS_GUI, 0.0, 0, 500)
+            r = await asyncio.to_thread(llm.chat, msgs, TOOLS_GUI, 0.0, 0, REPLY)
             cost.append(r)
             calls = r["calls"] or parse(r["text"])
             trace.append({"say": r["text"], "calls": []})
@@ -183,24 +183,32 @@ async def episode(llm, task, max_steps=60):
 
 
 async def amain():
-    from mafr.llm import LLM, MODEL
+    from .client import LLM, MODEL
     p = argparse.ArgumentParser()
-    p.add_argument("--seeds", default="0:2"); p.add_argument("--split", default="heldout"); p.add_argument("--out", required=True); p.add_argument("--workers", type=int, default=3); p.add_argument("--families")
+    p.add_argument("--seeds", default="0:2"); p.add_argument("--split", default="heldout"); p.add_argument("--out", required=True); p.add_argument("--workers", type=int, default=3); p.add_argument("--families"); p.add_argument("--share-with"); p.add_argument("--until")
     a = p.parse_args()
     lo, hi = map(int, a.seeds.split(":"))
     have = {(r["task"], r["model"]) for r in map(json.loads, open(a.out))} if os.path.exists(a.out) else set()
     ts = [t for t in tasks.suite(a.split, range(lo, hi)) if (t.id, MODEL) not in have and (not a.families or t.family in a.families.split(","))]
     llm = LLM(os.path.join(os.path.dirname(os.path.abspath(a.out)), "cache", MODEL.replace("/", "_") + ".db"))
+    from .run import late, share
+    gate = share(llm, a.share_with) if a.share_with else None
     sem, t0 = asyncio.Semaphore(a.workers), time.time()
 
     async def one(t):
         async with sem:
+            if late(a.until, t0):
+                return
             r = await episode(llm, t)
             r.update(sample=0, model=MODEL)
             with open(a.out, "a") as f:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
             print(t.id, r["ok"], r["end"], r["turns"], f"{time.time() - t0:.0f}s", flush=True)
-    await asyncio.gather(*map(one, ts))
+    try:
+        await asyncio.gather(*map(one, ts))
+    finally:
+        if gate:
+            await asyncio.to_thread(gate.close)
 
 
 if __name__ == "__main__":

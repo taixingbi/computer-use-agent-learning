@@ -1,6 +1,6 @@
 # Protocol: single-agent computer-use failure analysis
 
-Frozen before any held-out run. Changes after that go in section 8, with the reason. **None of these tasks is a MyPCBench task and no number here is a MyPCBench result.**
+Frozen before any held-out run. Changes after that go in section 9, with the reason. **None of these tasks is a MyPCBench task and no number here is a MyPCBench result.**
 
 ## 1. Questions
 1. How often do two local models fail realistic multi-application tasks, and where?
@@ -9,7 +9,7 @@ Frozen before any held-out run. Changes after that go in section 8, with the rea
 4. If a gap remains, is there a reward signal that training could use?
 
 ## 2. Setup
-- **Models:** `qwen/qwen3-vl-8b` and `google/gemma-4-e4b` (reasoning off), 4-bit, LM Studio, context 8192, temperature 0. One is loaded at a time. The model server is shared with another project in turns (40 minutes here, 35 there), which changes when calls run, not what they contain. Latency is therefore not reported.
+- **Models:** `qwen/qwen3-vl-8b` and `google/gemma-4-e4b` (reasoning effort "none"), 4-bit, LM Studio, context 8192, temperature 0, at most 1,500 new tokens per reply. Gemma returns its reasoning in a separate field even when reasoning is switched off; it is treated as the text of the reply, like Qwen's. One is loaded at a time. The model server is shared with another project in turns (40 minutes here, 35 there), which changes when calls run, not what they contain. Latency is therefore not reported.
 - **Applications:** mail, calendar, contacts, files, to-dos, shop, bookings, ledger, payments. Simulated, no real accounts. 19 typed tools.
 - **Tasks:** 13 generated families, each with one correct outcome and a scripted reference run that must pass. Wrong alternatives are tested to fail.
   - Development (5): `d_headphones`, `d_client_visit`, `d_receipts`, `d_chairs`, `d_workload`; seeds 0-3, 20 tasks.
@@ -32,6 +32,8 @@ Frozen before any held-out run. Changes after that go in section 8, with the rea
 | DEC | Decision only: all facts given, no environment, one reply that lists the actions |
 | RETRY | B0's failed held-out tasks again, told which conditions failed (repeat of the same task, not transfer) |
 | GUI | B0's tasks through web pages in a real browser, subset |
+
+Every arm was tried on two development tasks with Gemma before the freeze. Qwen's trial runs at the start of its own block, before its held-out runs. If it exposes a harness defect, the fix applies to both models and the affected arms are rerun.
 
 ## 4. Failure attribution
 Rules in `cual/attribute.py`, no model involved. Every failed B0 run gets one **label** (what went wrong first) and one **cause** from the oracle arms:
@@ -62,5 +64,8 @@ Paired by task against B0. Intervals resample families, then tasks (4,000 draws)
 
 **GO:** all five, and support from an official benchmark. **CONDITIONAL GO:** G1-G4 hold, but coverage, model diversity or G5 is only partly met. **NO-GO:** G1, G2 or G3 fails. No official benchmark can run here, so GO is out of reach in this study.
 
-## 8. Amendments
+## 8. Before the freeze: one invalid development run
+The first Gemma development runs dropped that reasoning field, so Gemma never saw its own reasoning and long replies were counted as "no tool call". They were discarded before any held-out run and are kept in `results/cual/invalidated/`. Qwen returns no such field, so its development runs stand; they used a reply limit of 700 tokens instead of 1,500.
+
+## 9. Amendments
 None yet.

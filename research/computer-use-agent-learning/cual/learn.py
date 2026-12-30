@@ -5,7 +5,7 @@ import json
 import os
 import sys
 
-from mafr.llm import LLM, MODEL
+from .client import LLM, MODEL
 
 from .attribute import task_of
 

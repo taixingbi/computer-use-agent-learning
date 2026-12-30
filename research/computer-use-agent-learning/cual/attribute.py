@@ -43,7 +43,8 @@ def label(r):
         return "no_progress"
     decision = bad & {"select", "temporal", "budget", "state"}
     people = t.family in ("d_workload", "h_handover")                   # the only families where the decision itself depends on contacts
-    unseen = [u for u in r["unseen"] if people or not u.startswith("contacts/")]
+    given = r["arm"] in ("O1", "O2", "DEC")                              # every record was in the prompt
+    unseen = [u for u in r["unseen"] if not given and (people or not u.startswith("contacts/"))]
     if unseen and (decision or "done" in bad):
         return "missing_info"
     if t.gone and any("rejected" in m for _, m in r["errors"]) and "done" in bad:
@@ -56,7 +57,7 @@ def label(r):
         return "constraint"
     if "done" in bad:
         return "premature"
-    if "to" in fails and r["unseen"]:
+    if "to" in fails and r["unseen"] and not given:
         return "missing_info"                                           # recipient address guessed, never looked up
     return "parameter" if "param" in bad else "extra_action"
 

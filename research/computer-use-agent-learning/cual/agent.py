@@ -9,6 +9,7 @@ from .env import Env, TOOLS, WRITES, grade, schemas
 from .tasks import facts, gold_writes
 
 MAX_STEPS = 28
+REPLY = 1500                                                            # longest reply; Gemma reasons at length
 CTX = 7900                                                              # server context 8192
 FINISH = {"type": "function", "function": {"name": "finish", "description": "End the task. Call it only when nothing is left to do.",
           "parameters": {"type": "object", "properties": {"summary": {"type": "string"}}, "required": ["summary"]}}}
@@ -72,6 +73,8 @@ def parse(text):
                 out.append({"name": m[1], "args": json.dumps(json.loads(m[2]))})
             except ValueError:
                 pass
+        elif re.search(r"(?:^|\n)\W*finish\W*$", text):
+            out.append({"name": "finish", "args": "{}"})
     return out
 
 
@@ -129,10 +132,10 @@ def run(llm, task, arm="B0", extra=None, temperature=0.0, seed=0, feedback=None)
     msgs = [{"role": "system", "content": system(arm, task, llm, extra, cost)}, {"role": "user", "content": user}]
     end, nudges = "step_limit", 0
     for step in range(MAX_STEPS):
-        if estimate(msgs, tools) > CTX - 700:
+        if estimate(msgs, tools) > CTX - REPLY:
             end = "context_full"
             break
-        r = llm.chat(msgs, tools=tools, temperature=temperature, seed=seed, max_tokens=900 if "B3" in arm else 700)
+        r = llm.chat(msgs, tools=tools, temperature=temperature, seed=seed, max_tokens=REPLY)
         cost.append(r)
         calls = r["calls"] or parse(r["text"])
         text = r["text"].split("<tool_call>")[0].strip()
@@ -179,7 +182,7 @@ def result(task, arm, env, cost, trace, end):
             "s": round(sum(r["s"] for r in cost), 1), "unseen": sorted(f"{c}/{k}" for c, k in set(task.needs) - env.seen), "errors": env.errors, "writes": env.writes, "trace": trace}
 
 
-def decide(llm, task, temperature=0.0, seed=0, max_tokens=1500):
+def decide(llm, task, temperature=0.0, seed=0, max_tokens=2500):
     """No environment: all records are given and the model lists the changes. Graded by executing them in a fresh environment."""
     sigs = "\n".join(f"- {n}({', '.join(k + ('?' if k in o else '') for k in p)}): {d}" for n, (d, p, o, _) in TOOLS.items() if n in WRITES)
     r = llm.chat([{"role": "system", "content": DEC.format(sigs=sigs)}, {"role": "user", "content": f"Today is {task.today}. Request: {task.request}\n\nRecords:\n" + "\n".join(facts(task))}], temperature=temperature, seed=seed, max_tokens=max_tokens)
