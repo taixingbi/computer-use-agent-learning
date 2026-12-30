@@ -19,3 +19,14 @@ def test_boot_script_is_valid_and_loopback_only():
     subprocess.run(["bash", "-n", str(D / "boot.sh")], check=True)
     text = (D / "boot.sh").read_text()
     assert "hostfwd=tcp::" not in text and "-vnc" not in text
+
+
+def test_alias_changes_only_wrong_action_names():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("alias_run", D / "alias_run.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    call = "Click it\n<parameter=action>\n%s\n</parameter>\n<parameter=text>\nclick\n</parameter>"
+    assert m.fix(call % "click") == call % "left_click"
+    for ok in ("left_click", "type", "terminate", "right_click"):
+        assert m.fix(call % ok) == call % ok
+    assert m.count == [5, 1]
