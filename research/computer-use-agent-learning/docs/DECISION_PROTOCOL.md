@@ -1,8 +1,8 @@
 # Protocol: decision-making with complete information
 
-Follow-up to D41, which stays as it is. **Status: DRAFT until the line "Frozen" below carries a time.** No task here is a MyPCBench task and no number is a MyPCBench result.
+Follow-up to D41, which stays as it is. No task here is a MyPCBench task and no number is a MyPCBench result.
 
-Frozen: not yet
+Frozen: 2026-12-30 09:06, by the commit that adds this line, before any run on seeds 0-3 of the new families. Before that, 7 replies on seed 900 were read to check formats only; they exposed two defects in arm `C` (records without `id`, unclear file access), both fixed.
 
 ## 1. Question
 When a computer-use agent has all the information it needs, does it pick the correct action? If not, is this a gap that training could plausibly close?

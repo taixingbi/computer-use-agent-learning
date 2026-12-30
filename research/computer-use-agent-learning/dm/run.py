@@ -22,7 +22,7 @@ from mafr.llm import LLM as Base, MODEL
 from . import families, sandbox
 
 ASK = "You decide which action fulfils the user's request. All relevant records are given. Think step by step, then end with one line:\nDECISION: {shape}"
-CODE = ("You decide which action fulfils the user's request by writing a program. All relevant records are given. In Python they are records[collection][id][field], with the values shown (files have the field 'text'; read rules in texts yourself and write their values into the code). "
+CODE = ("You decide which action fulfils the user's request by writing a program. All relevant records are given. In Python they are nested dictionaries, records[collection][id][field], for example records['files']['notes.txt']['text']. Read rules in texts yourself and write their values into the code. "
         "Think briefly, then write one ```python block that defines solve(records) and returns {shape}. Standard library only (itertools, datetime, math, re, collections). Search all candidates; do not hard-code the answer.")
 CHECK = "\nBefore deciding, write down every condition with its value. Then go through ALL candidates one by one, compute the values explicitly and mark each condition as met or not met. Compare only the candidates that meet everything, and check the winner once more."
 
@@ -92,7 +92,7 @@ def decide(llm, d, arm, temperature, seed, cap):
     r = llm.chat(msgs, temperature=temperature, seed=seed, max_tokens=cap)
     err = None
     if arm == "C":
-        v, err = sandbox.run(r["text"], d.state)
+        v, err = sandbox.run(r["text"], {c: {k: {"id": k, **x} for k, x in xs.items()} for c, xs in d.state.items()})
     else:
         v = parse(r["text"], d.shape)
     if arm in ("FB", "AG"):
