@@ -1,11 +1,13 @@
 # Roadmap: single-agent computer use
 
-**State: NO-GO for training (D41, 2026-12-30).** See `REPORT.md`. Nothing below is approved or started.
+**State: NO-GO for training (D41, D42; 2026-12-30).** See `REPORT.md` and `DECISION_REPORT.md`. Nothing below is approved or started.
 
-1. **Finish the missing runs** (no new design; the server must be free for about 4 hours): Qwen B0 (`h_reschedule`) and B2-B6, seed 2, repeated samples in both models, RETRY, and Gemma with reasoning on. Finished runs are skipped. This completes the evidence; it cannot reverse G1.
-2. **Test the new hypothesis on new families:** "still wrong with every fact supplied" as one pre-registered cause, at least 8 new families, 3 seeds, two models, and Gemma with reasoning on. The present held-out families are used up for this question.
-3. **Remove what needs no training first:** argument checks, constrained decoding, a stop on repeated rejected calls, and a code tool the models actually use.
-4. **Official benchmark:** iOSWorld after installing the iOS Simulator, or MyPCBench on an x86-64 KVM machine with an approved judge budget.
-5. **Only if 2 passes, the gap survives 3, and at least 30% of task groups give mixed results:** compare decision-only training with full-episode training at equal budget on unseen families, then repeat the oracle ladder. Expect a negative result.
+**Settled by D42:** the hypothesis left open by D41, "still wrong with every fact supplied", was tested on six new families. It holds strongly for Qwen, weakly for Gemma with reasoning on, and not in the same families.
 
-**Stop the track** if step 2 fails or step 3 closes half of the gap.
+1. **Do not train** on decision-making as a general gap of small models. There is no evidence for it.
+2. **Cheap fixes first, no training:** sampling instead of greedy decoding for Qwen (7 of its 14 failures are repetition loops); reasoning on for Gemma; a ready-made calculator and constraint checker as a tool, instead of asking the model to write a program.
+3. **Only if a new question needs it:** complete the missing runs (`B0`, `O1` and feedback in both models; `P` and `C` for Gemma), about 2 hours of server time. They cannot reverse D42.
+4. **Before any reward is used for training:** at least 10 candidates per task that meet all constraints, and checks of intermediate values, because answers were sometimes right for wrong reasons.
+5. **Official benchmark:** MyPCBench on a Linux KVM machine with an approved judge budget, or iOSWorld after installing the iOS Simulator. More useful than another simulated study.
+
+**Reopen training only if** a deficiency appears in at least two models with suitable reasoning settings, in the same families, on an official benchmark, and survives step 2.

@@ -1413,3 +1413,13 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Incomplete.** Qwen's B3-B6 and most of B2, the learning-signal samples (G3), retries, Gemma with reasoning on, and the browser version did not run. G2 and G3 are untested, not passed.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`; nothing in it is approved.
+
+## D42 (2026-12-30): Decision-making with complete information: NO-GO for post-training
+
+**Decision.** No training. D41 left one hypothesis open: small models still decide wrongly when every fact is supplied. It was tested on six new task families with a frozen rule. The shared-deficiency gate (G1) failed: both models fail most tasks in only one family (airport rides); three were needed. D41 is unchanged.
+
+**Evidence.** Simulated tasks, graded by code, not an official benchmark. All facts given: Gemma with reasoning on 13/18, Qwen 4/18. Correct actions given: 6/6 each. Simple prompting did not help Qwen (1/12 against 4/12). Turning Gemma's reasoning on raised 16 earlier tasks from 9 to 13 correct (lenient reading, p = 0.29). Seven of Qwen's 14 failures are repetition loops under greedy decoding, and two more ran out of length.
+
+**Incomplete.** Original agent, acting with facts, and feedback in both models; simple prompting and programs for Gemma; part of the samples. G2 and G3 are untested or partial, not passed. None of this can change G1.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`; nothing in it is approved.

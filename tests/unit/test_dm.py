@@ -93,3 +93,27 @@ def test_sandbox_blocks(tmp_path):
     assert "allowed" in sandbox.run(w("def solve(records):\n    return open('/etc/hosts').read()"), {})[1]
     assert sandbox.run(w("def solve(records):\n    while True: pass"), {})[1] == "timeout"
     assert sandbox.run(w("def solve(records):\n    return {k for k in records['a']}"), {"a": {"x": 1}}) == (["x"], None)
+
+
+from dm import lenient, lenient_code, pick  # noqa: E402,F401
+
+
+def test_lenient_plan_reader():
+    a = {"name": "booking_make", "args": {"option_id": "r5"}}
+    for t in (json.dumps({"calls": [a]}), json.dumps([a]), json.dumps([{"calls": [a]}]), "text\n```json\n" + json.dumps([a]) + "\n```"):
+        assert lenient.calls(t) == [("booking_make", {"option_id": "r5"})]
+    assert lenient.calls("no plan") == []
+
+
+def test_second_reading_of_programs_only_changes_iteration():
+    d = F.make("q_ride", 0)
+    g = sorted(d.solve())[0]
+    text = f"```python\ndef solve(records):\n    return [o['id'] for o in records['options'] if o['id'] == '{g}']\n```"
+    assert not R.decide(Fake(text), d, "C", 0, 0, 10)["ok"]
+    assert lenient_code.second({"task": "q_ride:0", "text": text}) == (True, None)
+
+
+def test_pick():
+    r = lambda t, ok, arm="F": {"task": t, "arm": arm, "model": "m", "ok": ok}
+    one, bad = pick.pick([r("q_ride:2", False), r("q_ride:1", False), r("q_bills:1", True), r("q_gifts:0", False, "P")], "m")
+    assert one[0] == "q_ride:1" and "q_bills:0" in one and bad == ["q_ride:1", "q_ride:2"]

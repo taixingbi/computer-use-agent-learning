@@ -1,0 +1,303 @@
+{
+ "main": {
+  "google/gemma-4-e4b on": {
+   "arms": {
+    "O2": {
+     "correct": "6/6",
+     "constraints_met_%": 100,
+     "all_constraints_but_not_best": 0,
+     "cut_off": 0,
+     "no_answer": 0,
+     "tokens": 477,
+     "seconds": 38
+    },
+    "F": {
+     "correct": "13/18",
+     "constraints_met_%": 94,
+     "all_constraints_but_not_best": 2,
+     "cut_off": 0,
+     "no_answer": 0,
+     "tokens": 2175,
+     "seconds": 147,
+     "wrong_equals_shortcut": {}
+    },
+    "R": {
+     "correct": "5/6",
+     "constraints_met_%": 83,
+     "all_constraints_but_not_best": 0,
+     "cut_off": 1,
+     "no_answer": 1,
+     "tokens": 2250,
+     "seconds": 146,
+     "wrong_equals_shortcut": {}
+    }
+   },
+   "families": {
+    "q_ride": {
+     "O2": "1/1",
+     "F": "1/3",
+     "R": "1/1"
+    },
+    "q_cancel": {
+     "O2": "1/1",
+     "F": "3/3",
+     "R": "1/1"
+    },
+    "q_grocery": {
+     "O2": "1/1",
+     "F": "3/3",
+     "R": "1/1"
+    },
+    "q_plan": {
+     "O2": "1/1",
+     "F": "3/3",
+     "R": "1/1"
+    },
+    "q_gifts": {
+     "O2": "1/1",
+     "F": "1/3",
+     "R": "0/1"
+    },
+    "q_bills": {
+     "O2": "1/1",
+     "F": "2/3",
+     "R": "1/1"
+    }
+   },
+   "paired_with_F": {
+    "O2": {
+     "tasks": 6,
+     "F": 4,
+     "O2": 6,
+     "gained": 2,
+     "lost": 0,
+     "diff_points": 33,
+     "ci95": [
+      0,
+      67
+     ],
+     "gap_closed": 1.0
+    },
+    "R": {
+     "tasks": 6,
+     "F": 4,
+     "R": 5,
+     "gained": 1,
+     "lost": 0,
+     "diff_points": 17,
+     "ci95": [
+      0,
+      50
+     ],
+     "gap_closed": 0.5
+    }
+   },
+   "where": {}
+  },
+  "qwen/qwen3-vl-8b": {
+   "arms": {
+    "O2": {
+     "correct": "6/6",
+     "constraints_met_%": 100,
+     "all_constraints_but_not_best": 0,
+     "cut_off": 0,
+     "no_answer": 0,
+     "tokens": 211,
+     "seconds": 25
+    },
+    "F": {
+     "correct": "4/18",
+     "constraints_met_%": 35,
+     "all_constraints_but_not_best": 1,
+     "cut_off": 9,
+     "no_answer": 9,
+     "tokens": 2745,
+     "seconds": 235,
+     "wrong_equals_shortcut": {
+      "first": 1,
+      "ignore_absence": 1
+     }
+    },
+    "P": {
+     "correct": "1/12",
+     "constraints_met_%": 28,
+     "all_constraints_but_not_best": 0,
+     "cut_off": 7,
+     "no_answer": 7,
+     "tokens": 2231,
+     "seconds": 198,
+     "wrong_equals_shortcut": {
+      "all_due": 1
+     }
+    },
+    "R": {
+     "correct": "2/4",
+     "constraints_met_%": 83,
+     "all_constraints_but_not_best": 1,
+     "cut_off": 0,
+     "no_answer": 0,
+     "tokens": 666,
+     "seconds": 53,
+     "wrong_equals_shortcut": {
+      "first": 1
+     }
+    },
+    "C": {
+     "correct": "1/5",
+     "constraints_met_%": 27,
+     "all_constraints_but_not_best": 0,
+     "cut_off": 0,
+     "no_answer": 3,
+     "tokens": 653,
+     "seconds": 62
+    }
+   },
+   "families": {
+    "q_ride": {
+     "O2": "1/1",
+     "F": "0/3",
+     "P": "0/2",
+     "R": "1/1",
+     "C": "0/1"
+    },
+    "q_cancel": {
+     "O2": "1/1",
+     "F": "1/3",
+     "P": "1/2",
+     "R": "1/1",
+     "C": "0/1"
+    },
+    "q_grocery": {
+     "O2": "1/1",
+     "F": "1/3",
+     "P": "0/2",
+     "R": "0/1",
+     "C": "0/1"
+    },
+    "q_plan": {
+     "O2": "1/1",
+     "F": "0/3",
+     "P": "0/2",
+     "R": "0/1",
+     "C": "0/1"
+    },
+    "q_gifts": {
+     "O2": "1/1",
+     "F": "2/3",
+     "P": "0/2",
+     "C": "1/1"
+    },
+    "q_bills": {
+     "O2": "1/1",
+     "F": "0/3",
+     "P": "0/2"
+    }
+   },
+   "paired_with_F": {
+    "O2": {
+     "tasks": 6,
+     "F": 2,
+     "O2": 6,
+     "gained": 4,
+     "lost": 0,
+     "diff_points": 67,
+     "ci95": [
+      33,
+      100
+     ],
+     "gap_closed": 1.0
+    },
+    "P": {
+     "tasks": 12,
+     "F": 4,
+     "P": 1,
+     "gained": 1,
+     "lost": 4,
+     "diff_points": -25,
+     "ci95": [
+      -67,
+      17
+     ],
+     "gap_closed": -0.38
+    },
+    "R": {
+     "tasks": 4,
+     "F": 1,
+     "R": 2,
+     "gained": 1,
+     "lost": 0,
+     "diff_points": 25,
+     "ci95": [
+      0,
+      75
+     ],
+     "gap_closed": 0.33
+    },
+    "C": {
+     "tasks": 5,
+     "F": 2,
+     "C": 1,
+     "gained": 0,
+     "lost": 1,
+     "diff_points": -20,
+     "ci95": [
+      -60,
+      0
+     ],
+     "gap_closed": -0.33
+    }
+   },
+   "where": {}
+  }
+ },
+ "signal": {
+  "google/gemma-4-e4b on": {
+   "groups": 3,
+   "mixed": 2,
+   "never": 1,
+   "always": 0,
+   "correct_samples": "4/9",
+   "partial_score_varies": 2,
+   "by_task": {
+    "q_bills:2": "2/3",
+    "q_gifts:0": "2/3",
+    "q_ride:0": "0/3"
+   }
+  },
+  "qwen/qwen3-vl-8b": {
+   "groups": 6,
+   "mixed": 4,
+   "never": 1,
+   "always": 1,
+   "correct_samples": "10/24",
+   "partial_score_varies": 4,
+   "by_task": {
+    "q_bills:0": "1/4",
+    "q_cancel:1": "4/4",
+    "q_gifts:2": "2/4",
+    "q_grocery:0": "1/4",
+    "q_plan:0": "2/4",
+    "q_ride:0": "0/4"
+   }
+  }
+ },
+ "reasoning": {
+  "google/gemma-4-e4b on DEC": {
+   "correct": "10/16",
+   "tasks": [
+    "h_conference:0",
+    "h_conference:1",
+    "h_handover:0",
+    "h_hotel:0",
+    "h_hotel:1",
+    "h_invoices:0",
+    "h_invoices:1",
+    "h_reschedule:0",
+    "h_todo_cleanup:0",
+    "h_todo_cleanup:1"
+   ],
+   "cut_off": 2,
+   "tokens": 1334
+  }
+ }
+}

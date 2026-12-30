@@ -4,7 +4,13 @@ import sys
 
 from .families import FAMILIES
 
-bad = {r["task"] for r in map(json.loads, open(sys.argv[1])) if r["arm"] == "F" and r["model"] == sys.argv[2] and not r["ok"]}
-for f in FAMILIES:
-    print(min((t for t in bad if t.startswith(f + ":")), default=f"{f}:0"))
-print(*sorted(bad), sep="\n", file=sys.stderr)
+
+def pick(runs, model):
+    bad = {r["task"] for r in runs if r["arm"] == "F" and r["model"] == model and not r["ok"]}
+    return [min((t for t in bad if t.startswith(f + ":")), default=f"{f}:0") for f in FAMILIES], sorted(bad)
+
+
+if __name__ == "__main__":
+    one, bad = pick(map(json.loads, open(sys.argv[1])), sys.argv[2])
+    print(*one, sep="\n")
+    print(*bad, sep="\n", file=sys.stderr)

@@ -17,3 +17,5 @@ Machine: arm64 macOS, 24 GB, no paid APIs, no cloud. **No official benchmark was
 **What differs:** typed tools instead of screenshots in the main experiment, 2-15 calls instead of up to 100 turns, and grading by code instead of a judge. The results therefore speak about finding, deciding and acting on information. They say nothing about reading screenshots, and little about very long tasks.
 
 **To run iOSWorld later (needs the user):** install the iOS Simulator runtime from Xcode's settings, then replace its judge with checks on application state where possible.
+
+**Checked again 2026-12-30:** unchanged. MyPCBench at `937ec498` still needs Linux with `/dev/kvm`; the `docker` command now exists here, but that does not provide KVM on this machine. Its default judge is still a paid model. `simctl` still fails, so iOSWorld cannot run. The task list was read to choose types of request for the follow-up study; no official task was run.
