@@ -210,4 +210,4 @@ experiments/p4d6/run_chain_d.sh OFF512             # Phase D (seeds 114-116; Ame
 ## Notes
 - `reasoning_effort: "none"` is required. LM Studio enables Gemma 4 thinking by default, and thinking would otherwise consume output tokens.
 - No paid APIs, no cloud services, and no personal data are used. The integration data is entirely synthetic.
-# multi-agent-failure-recovery
+# computer-use-agent-learning
