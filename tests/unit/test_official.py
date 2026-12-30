@@ -1,0 +1,21 @@
+"""The official MyPCBench setup must never pass a real provider key to the VM, agent or judge."""
+import os
+import subprocess
+from pathlib import Path
+
+D = Path(__file__).resolve().parents[2] / "research/computer-use-agent-learning/official"
+
+
+def test_env_drops_real_keys_and_stays_local():
+    env = dict(os.environ, OPENAI_API_KEY="real", GEMINI_API_KEY="real", GOOGLE_API_KEY="real",
+               ANTHROPIC_API_KEY="real", OPENAI_BASE_URL="https://api.openai.com/v1")
+    out = subprocess.run(["bash", "-c", f"source '{D}/env.sh'; env"], env=env, text=True,
+                         capture_output=True, check=True).stdout
+    assert "real" not in [line.split("=", 1)[-1] for line in out.splitlines()]
+    assert "OPENAI_BASE_URL=http://127.0.0.1:" in out
+
+
+def test_boot_script_is_valid_and_loopback_only():
+    subprocess.run(["bash", "-n", str(D / "boot.sh")], check=True)
+    text = (D / "boot.sh").read_text()
+    assert "hostfwd=tcp::" not in text and "-vnc" not in text
