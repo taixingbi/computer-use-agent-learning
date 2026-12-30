@@ -1403,3 +1403,13 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Decision.** The multi-agent track (`research/multi-agent-recovery/`) is archived as NO-GO after D38 and D39. Its code, data, reports, negative results and reproduction steps stay unchanged. No completed recovery or cross-agent verification experiment is repeated.
 
 **Opened.** `research/computer-use-agent-learning/`: does a small local model used as a single computer-use agent have a measurable, trainable capability gap? Eight-hour study, no model training. It shares no claims with earlier tracks.
+
+## D41 (2026-12-30): Single-agent computer-use study: NO-GO for post-training now
+
+**Decision.** No training. The frozen gap gate (G1) failed: Gemma's failures split over four causes, none in more than 3 of 8 task families, while Qwen's are mostly wrong decisions (5 of 10 failures, 5 families). No shared cause was established.
+
+**Evidence.** Simulated held-out tasks, graded by code, not an official benchmark. Baseline: Gemma 4/24, Qwen 5/15. Correct actions given: 20/24 and 14/16. Best cheap fix for Gemma: conditions listed first, 9/24.
+
+**Incomplete.** Qwen's B3-B6 and most of B2, the learning-signal samples (G3), retries, Gemma with reasoning on, and the browser version did not run. G2 and G3 are untested, not passed.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`; nothing in it is approved.

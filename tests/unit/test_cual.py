@@ -181,3 +181,20 @@ def test_client_keeps_reasoning_text(tmp_path, monkeypatch):
     from cual.client import Base, LLM
     monkeypatch.setattr(Base, "_post", lambda self, b: {"choices": [{"message": {"content": "", "reasoning_content": "\nthink", "tool_calls": []}}]})
     assert LLM(str(tmp_path / "c.db"), model="m").chat([{"role": "user", "content": "x"}])["text"] == "think"
+
+
+def test_sensitivity_reads_plans_with_the_tool_name_as_key():
+    from cual import sensitivity
+    good = tasks.make("h_todo_cleanup", 0)
+    from cual.tasks import gold_writes
+    text = "```json\n" + json.dumps({"calls": [{n: a} for n, a in gold_writes(good)]}, indent=2) + "\n```"
+    r = {"task": good.id, "family": good.family, "trace": [{"say": text, "calls": []}]}
+    assert sensitivity.regrade(r)[0]
+    assert sensitivity.tolerant('{"calls": [{"todo_update": {"todo_id": "<|"|>}}]}') == []
+    assert sensitivity.tolerant("no plan") == []
+
+
+def test_sensitivity_counts_repeated_rejected_calls():
+    from cual import sensitivity
+    c = {"name": "calendar_create", "args": {"end": "x"}, "res": {"ok": False, "error": "end must be HH:MM"}}
+    assert sensitivity.stuck({"trace": [{"calls": [c]}] * 3}) and not sensitivity.stuck({"trace": [{"calls": [c]}] * 2})

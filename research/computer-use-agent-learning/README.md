@@ -2,6 +2,8 @@
 
 Does a small local model, used as a single computer-use agent, have a capability gap that training could fix? This track measures where two local models fail on simulated multi-application tasks, what is missing when they fail, and whether cheap changes already close the gap. No model is trained.
 
+**Result: NO-GO for post-training now, with incomplete runs (D41).** See `docs/REPORT.md` and `docs/ROADMAP.md`.
+
 - `docs/PROTOCOL.md`: questions, tasks, arms, decision rule (frozen before held-out runs)
 - `docs/LITERATURE_BENCHMARKS.md`, `docs/LITERATURE_LEARNING.md`: benchmarks and prior art
 - `docs/BENCHMARK_COMPATIBILITY.md`: why no official benchmark was run
@@ -17,7 +19,9 @@ cd research/computer-use-agent-learning
 R=../../results/cual; P=../../.venv/bin/python; mkdir -p $R/rerun
 
 # Analysis from the committed runs; no model
-$P -m cual.analyze $R/heldout.jsonl $R/rerun/summary.json
+$P -m cual.analyze $R/heldout.jsonl $R/rerun/summary_all.json    # ignore its pooled values: the models ran different tasks
+$P -m cual.sensitivity $R/heldout.jsonl $R/rerun/sensitivity.json
+# samples.jsonl and retry.jsonl do not exist yet: those blocks did not run, so only arm compliance is reported
 $P -m cual.mixed $R/samples.jsonl $R/heldout.jsonl $R/retry.jsonl $R/rerun/signal.json
 
 # New runs: LM Studio on localhost:1234, one model loaded, context 8192, parallel 4
@@ -27,4 +31,4 @@ $P -m cual.run --split dev --seeds 0:4 --arms B0,DEC,O1,O2 --out $R/rerun/dev.js
 $P -m cual.run --learn $R/rerun/dev.jsonl --extra $R/rerun/experience.json --out $R/rerun/dev.jsonl
 $P -m cual.run --split heldout --seeds 0:3 --arms B0,O1,O2,DEC,B1,B2,B3,B4,B5,B6 --extra $R/rerun/experience.json --out $R/rerun/heldout.jsonl
 ```
-Expect 3-4 tasks a minute. Finished runs in an output file are skipped. The response cache is not committed.
+Expect 1-3 tasks a minute. Finished runs in an output file are skipped. The response cache is not committed.

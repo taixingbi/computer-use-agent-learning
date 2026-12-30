@@ -1,0 +1,1161 @@
+{
+ "arms": {
+  "google/gemma-4-e4b": {
+   "B0": {
+    "n": 16,
+    "ok": 3,
+    "constraints_met": 69.8,
+    "by_kind": {
+     "done": "24/26",
+     "select": "17/18",
+     "budget": "3/6",
+     "extra": "16/18",
+     "temporal": "3/8",
+     "param": "9/20",
+     "state": "2/10"
+    },
+    "call_errors": "43/148",
+    "turns": 9.0,
+    "calls": 9.2,
+    "prompt_tokens": 19500,
+    "completion_tokens": 833,
+    "claimed_done_but_wrong": 11,
+    "labels": {
+     "missing_info": 3,
+     "state_tracking": 4,
+     "constraint": 4,
+     "no_progress": 2
+    }
+   },
+   "O1": {
+    "n": 16,
+    "ok": 7,
+    "constraints_met": 80.2,
+    "by_kind": {
+     "done": "24/26",
+     "state": "6/10",
+     "select": "15/18",
+     "extra": "16/18",
+     "temporal": "6/8",
+     "budget": "4/6",
+     "param": "14/20"
+    },
+    "call_errors": "42/134",
+    "turns": 7.4,
+    "calls": 8.4,
+    "prompt_tokens": 19446,
+    "completion_tokens": 1067,
+    "claimed_done_but_wrong": 7,
+    "labels": {
+     "constraint": 5,
+     "state_tracking": 2,
+     "no_progress": 2
+    }
+   },
+   "O2": {
+    "n": 16,
+    "ok": 13,
+    "constraints_met": 93.4,
+    "by_kind": {
+     "done": "24/26",
+     "select": "18/18",
+     "budget": "6/6",
+     "extra": "18/18",
+     "state": "9/10",
+     "param": "18/20",
+     "temporal": "6/8"
+    },
+    "call_errors": "2/62",
+    "turns": 2.0,
+    "calls": 3.9,
+    "prompt_tokens": 2795,
+    "completion_tokens": 132,
+    "claimed_done_but_wrong": 3,
+    "labels": {
+     "state_tracking": 1,
+     "constraint": 2
+    }
+   },
+   "DEC": {
+    "n": 16,
+    "ok": 9,
+    "constraints_met": 88.7,
+    "by_kind": {
+     "done": "24/26",
+     "state": "6/10",
+     "select": "16/18",
+     "extra": "17/18",
+     "budget": "5/6",
+     "param": "20/20",
+     "temporal": "6/8"
+    },
+    "call_errors": "0/39",
+    "turns": 1.0,
+    "calls": 2.4,
+    "prompt_tokens": 837,
+    "completion_tokens": 1116,
+    "claimed_done_but_wrong": 5,
+    "labels": {
+     "no_progress": 2,
+     "constraint": 4,
+     "extra_action": 1
+    }
+   },
+   "B1": {
+    "n": 16,
+    "ok": 4,
+    "constraints_met": 71.7,
+    "by_kind": {
+     "done": "22/26",
+     "temporal": "4/8",
+     "select": "16/18",
+     "budget": "3/6",
+     "param": "8/20",
+     "extra": "16/18",
+     "state": "7/10"
+    },
+    "call_errors": "67/173",
+    "turns": 11.1,
+    "calls": 10.8,
+    "prompt_tokens": 27208,
+    "completion_tokens": 2120,
+    "claimed_done_but_wrong": 9,
+    "labels": {
+     "missing_info": 3,
+     "state_tracking": 2,
+     "constraint": 4,
+     "no_progress": 3
+    }
+   },
+   "B2": {
+    "n": 16,
+    "ok": 7,
+    "constraints_met": 79.2,
+    "by_kind": {
+     "done": "25/26",
+     "state": "6/10",
+     "select": "17/18",
+     "extra": "16/18",
+     "budget": "5/6",
+     "param": "10/20",
+     "temporal": "5/8"
+    },
+    "call_errors": "9/125",
+    "turns": 8.0,
+    "calls": 7.8,
+    "prompt_tokens": 16692,
+    "completion_tokens": 1925,
+    "claimed_done_but_wrong": 9,
+    "labels": {
+     "state_tracking": 3,
+     "constraint": 5,
+     "missing_info": 1
+    }
+   },
+   "B3": {
+    "n": 16,
+    "ok": 3,
+    "constraints_met": 70.8,
+    "by_kind": {
+     "done": "22/26",
+     "select": "16/18",
+     "budget": "3/6",
+     "extra": "16/18",
+     "state": "6/10",
+     "param": "9/20",
+     "temporal": "3/8"
+    },
+    "call_errors": "56/166",
+    "turns": 10.5,
+    "calls": 10.4,
+    "prompt_tokens": 23051,
+    "completion_tokens": 2513,
+    "claimed_done_but_wrong": 10,
+    "labels": {
+     "state_tracking": 2,
+     "missing_info": 4,
+     "constraint": 4,
+     "no_progress": 3
+    }
+   },
+   "B4": {
+    "n": 16,
+    "ok": 4,
+    "constraints_met": 68.9,
+    "by_kind": {
+     "done": "22/26",
+     "select": "16/18",
+     "budget": "5/6",
+     "extra": "16/18",
+     "state": "4/10",
+     "temporal": "3/8",
+     "param": "7/20"
+    },
+    "call_errors": "70/174",
+    "turns": 11.0,
+    "calls": 10.9,
+    "prompt_tokens": 36834,
+    "completion_tokens": 1389,
+    "claimed_done_but_wrong": 9,
+    "labels": {
+     "state_tracking": 4,
+     "missing_info": 3,
+     "no_progress": 3,
+     "constraint": 2
+    }
+   },
+   "B5": {
+    "n": 16,
+    "ok": 4,
+    "constraints_met": 71.7,
+    "by_kind": {
+     "done": "24/26",
+     "state": "4/10",
+     "select": "13/18",
+     "extra": "16/18",
+     "budget": "5/6",
+     "param": "10/20",
+     "temporal": "4/8"
+    },
+    "call_errors": "42/148",
+    "turns": 9.1,
+    "calls": 9.2,
+    "prompt_tokens": 20913,
+    "completion_tokens": 1323,
+    "claimed_done_but_wrong": 10,
+    "labels": {
+     "state_tracking": 4,
+     "constraint": 2,
+     "no_progress": 2,
+     "missing_info": 4
+    }
+   },
+   "B6": {
+    "n": 16,
+    "ok": 3,
+    "constraints_met": 68.9,
+    "by_kind": {
+     "done": "24/26",
+     "select": "14/18",
+     "budget": "3/6",
+     "extra": "16/18",
+     "state": "3/10",
+     "temporal": "4/8",
+     "param": "9/20"
+    },
+    "call_errors": "36/148",
+    "turns": 8.9,
+    "calls": 9.2,
+    "prompt_tokens": 20048,
+    "completion_tokens": 1390,
+    "claimed_done_but_wrong": 11,
+    "labels": {
+     "state_tracking": 4,
+     "constraint": 3,
+     "missing_info": 4,
+     "no_progress": 2
+    }
+   }
+  },
+  "qwen/qwen3-vl-8b": {
+   "B0": {
+    "n": 15,
+    "ok": 5,
+    "constraints_met": 75.3,
+    "by_kind": {
+     "done": "23/24",
+     "select": "16/18",
+     "budget": "3/6",
+     "extra": "14/16",
+     "state": "2/10",
+     "param": "9/17",
+     "temporal": "6/6"
+    },
+    "call_errors": "24/134",
+    "turns": 9.1,
+    "calls": 8.9,
+    "prompt_tokens": 25126,
+    "completion_tokens": 1230,
+    "claimed_done_but_wrong": 9,
+    "labels": {
+     "state_tracking": 2,
+     "missing_info": 6,
+     "constraint": 1,
+     "no_progress": 1
+    }
+   },
+   "O1": {
+    "n": 16,
+    "ok": 7,
+    "constraints_met": 77.4,
+    "by_kind": {
+     "done": "23/26",
+     "select": "15/18",
+     "budget": "4/6",
+     "extra": "16/18",
+     "state": "5/10",
+     "param": "15/20",
+     "temporal": "4/8"
+    },
+    "call_errors": "4/72",
+    "turns": 4.3,
+    "calls": 4.5,
+    "prompt_tokens": 11568,
+    "completion_tokens": 974,
+    "claimed_done_but_wrong": 8,
+    "labels": {
+     "state_tracking": 4,
+     "constraint": 3,
+     "extra_action": 1,
+     "no_progress": 1
+    }
+   },
+   "O2": {
+    "n": 16,
+    "ok": 14,
+    "constraints_met": 94.3,
+    "by_kind": {
+     "done": "24/26",
+     "select": "16/18",
+     "budget": "4/6",
+     "extra": "18/18",
+     "state": "10/10",
+     "param": "20/20",
+     "temporal": "8/8"
+    },
+    "call_errors": "0/53",
+    "turns": 2.9,
+    "calls": 3.3,
+    "prompt_tokens": 5082,
+    "completion_tokens": 152,
+    "claimed_done_but_wrong": 2,
+    "labels": {
+     "premature": 2
+    }
+   },
+   "DEC": {
+    "n": 16,
+    "ok": 5,
+    "constraints_met": 77.4,
+    "by_kind": {
+     "done": "25/26",
+     "select": "14/18",
+     "budget": "2/6",
+     "extra": "16/18",
+     "state": "5/10",
+     "param": "16/20",
+     "temporal": "4/8"
+    },
+    "call_errors": "0/45",
+    "turns": 1.0,
+    "calls": 2.8,
+    "prompt_tokens": 791,
+    "completion_tokens": 545,
+    "claimed_done_but_wrong": 10,
+    "labels": {
+     "no_progress": 1,
+     "state_tracking": 4,
+     "constraint": 6
+    }
+   },
+   "B1": {
+    "n": 16,
+    "ok": 6,
+    "constraints_met": 74.5,
+    "by_kind": {
+     "done": "22/26",
+     "select": "17/18",
+     "budget": "5/6",
+     "extra": "16/18",
+     "state": "4/10",
+     "param": "10/20",
+     "temporal": "5/8"
+    },
+    "call_errors": "0/110",
+    "turns": 7.3,
+    "calls": 6.9,
+    "prompt_tokens": 20041,
+    "completion_tokens": 1496,
+    "claimed_done_but_wrong": 8,
+    "labels": {
+     "state_tracking": 3,
+     "missing_info": 2,
+     "constraint": 3,
+     "no_progress": 2
+    }
+   },
+   "B2": {
+    "n": 6,
+    "ok": 3,
+    "constraints_met": 82.1,
+    "by_kind": {
+     "done": "9/10",
+     "select": "7/8",
+     "budget": "2/2",
+     "extra": "6/6",
+     "state": "2/5",
+     "param": "5/6",
+     "temporal": "1/2"
+    },
+    "call_errors": "0/44",
+    "turns": 7.3,
+    "calls": 7.3,
+    "prompt_tokens": 20970,
+    "completion_tokens": 1423,
+    "claimed_done_but_wrong": 3,
+    "labels": {
+     "state_tracking": 1,
+     "missing_info": 1,
+     "constraint": 1
+    }
+   }
+  }
+ },
+ "families": {
+  "google/gemma-4-e4b": {
+   "h_conference": {
+    "B0": 0,
+    "O1": 0,
+    "O2": 2,
+    "DEC": 0,
+    "B1": 0,
+    "B2": 1,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+   },
+   "h_dinner": {
+    "B0": 0,
+    "O1": 0,
+    "O2": 2,
+    "DEC": 2,
+    "B1": 0,
+    "B2": 2,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+   },
+   "h_handover": {
+    "B0": 1,
+    "O1": 1,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 1,
+    "B2": 2,
+    "B3": 1,
+    "B4": 2,
+    "B5": 2,
+    "B6": 1
+   },
+   "h_hotel": {
+    "B0": 2,
+    "O1": 2,
+    "O2": 2,
+    "DEC": 2,
+    "B1": 2,
+    "B2": 2,
+    "B3": 2,
+    "B4": 2,
+    "B5": 2,
+    "B6": 2
+   },
+   "h_invoices": {
+    "B0": 0,
+    "O1": 0,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+   },
+   "h_repair": {
+    "B0": 0,
+    "O1": 2,
+    "O2": 2,
+    "DEC": 2,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+   },
+   "h_reschedule": {
+    "B0": 0,
+    "O1": 2,
+    "O2": 0,
+    "DEC": 1,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+   },
+   "h_todo_cleanup": {
+    "B0": 0,
+    "O1": 0,
+    "O2": 1,
+    "DEC": 0,
+    "B1": 1,
+    "B2": 0,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0
+   }
+  },
+  "qwen/qwen3-vl-8b": {
+   "h_conference": {
+    "B0": 1,
+    "O1": 0,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 0,
+    "B2": 1
+   },
+   "h_dinner": {
+    "B0": 0,
+    "O1": 1,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 0,
+    "B2": 0
+   },
+   "h_handover": {
+    "B0": 0,
+    "O1": 1,
+    "O2": 0,
+    "DEC": 0,
+    "B1": 2,
+    "B2": 0
+   },
+   "h_hotel": {
+    "B0": 2,
+    "O1": 2,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 2,
+    "B2": 1
+   },
+   "h_invoices": {
+    "B0": 0,
+    "O1": 1,
+    "O2": 2,
+    "DEC": 0,
+    "B1": 0,
+    "B2": 1
+   },
+   "h_repair": {
+    "B0": 2,
+    "O1": 1,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 1,
+    "B2": 0
+   },
+   "h_reschedule": {
+    "B0": 0,
+    "O1": 1,
+    "O2": 2,
+    "DEC": 0,
+    "B1": 0,
+    "B2": 0
+   },
+   "h_todo_cleanup": {
+    "B0": 0,
+    "O1": 0,
+    "O2": 2,
+    "DEC": 1,
+    "B1": 1,
+    "B2": 0
+   }
+  }
+ },
+ "vs_B0": {
+  "google/gemma-4-e4b": {
+   "O1": {
+    "n": 16,
+    "wins": 5,
+    "losses": 1,
+    "diff": 25.0,
+    "ci": [
+     -12.5,
+     62.5
+    ],
+    "sign_p": 0.2188
+   },
+   "O2": {
+    "n": 16,
+    "wins": 10,
+    "losses": 0,
+    "diff": 62.5,
+    "ci": [
+     31.2,
+     93.8
+    ],
+    "sign_p": 0.002
+   },
+   "DEC": {
+    "n": 16,
+    "wins": 6,
+    "losses": 0,
+    "diff": 37.5,
+    "ci": [
+     6.2,
+     68.8
+    ],
+    "sign_p": 0.0312
+   },
+   "B1": {
+    "n": 16,
+    "wins": 2,
+    "losses": 1,
+    "diff": 6.2,
+    "ci": [
+     -12.5,
+     31.2
+    ],
+    "sign_p": 1.0
+   },
+   "B2": {
+    "n": 16,
+    "wins": 4,
+    "losses": 0,
+    "diff": 25.0,
+    "ci": [
+     0.0,
+     56.2
+    ],
+    "sign_p": 0.125
+   },
+   "B3": {
+    "n": 16,
+    "wins": 1,
+    "losses": 1,
+    "diff": 0.0,
+    "ci": [
+     -12.5,
+     12.5
+    ],
+    "sign_p": 1.0
+   },
+   "B4": {
+    "n": 16,
+    "wins": 1,
+    "losses": 0,
+    "diff": 6.2,
+    "ci": [
+     0.0,
+     25.0
+    ],
+    "sign_p": 1.0
+   },
+   "B5": {
+    "n": 16,
+    "wins": 1,
+    "losses": 0,
+    "diff": 6.2,
+    "ci": [
+     0.0,
+     25.0
+    ],
+    "sign_p": 1.0
+   },
+   "B6": {
+    "n": 16,
+    "wins": 1,
+    "losses": 1,
+    "diff": 0.0,
+    "ci": [
+     -12.5,
+     12.5
+    ],
+    "sign_p": 1.0
+   }
+  },
+  "qwen/qwen3-vl-8b": {
+   "O1": {
+    "n": 15,
+    "wins": 3,
+    "losses": 2,
+    "diff": 6.7,
+    "ci": [
+     -28.6,
+     40.0
+    ],
+    "sign_p": 1.0
+   },
+   "O2": {
+    "n": 15,
+    "wins": 8,
+    "losses": 0,
+    "diff": 53.3,
+    "ci": [
+     20.0,
+     86.7
+    ],
+    "sign_p": 0.0078
+   },
+   "DEC": {
+    "n": 15,
+    "wins": 2,
+    "losses": 2,
+    "diff": 0.0,
+    "ci": [
+     -33.3,
+     31.2
+    ],
+    "sign_p": 1.0
+   },
+   "B1": {
+    "n": 15,
+    "wins": 3,
+    "losses": 2,
+    "diff": 6.7,
+    "ci": [
+     -30.8,
+     46.7
+    ],
+    "sign_p": 1.0
+   },
+   "B2": {
+    "n": 6,
+    "wins": 2,
+    "losses": 1,
+    "diff": 16.7,
+    "ci": [
+     -33.3,
+     66.7
+    ],
+    "sign_p": 1.0
+   },
+   "B3": null,
+   "B4": null,
+   "B5": null,
+   "B6": null
+  }
+ },
+ "causes": {
+  "google/gemma-4-e4b": {
+   "all": {
+    "execution": 3,
+    "information": 3,
+    "acting": 3,
+    "decision": 4
+   },
+   "by_label": {
+    "no_progress": {
+     "execution": 0,
+     "information": 0,
+     "acting": 2,
+     "decision": 0
+    },
+    "missing_info": {
+     "execution": 1,
+     "information": 0,
+     "acting": 0,
+     "decision": 2
+    },
+    "state_tracking": {
+     "execution": 1,
+     "information": 0,
+     "acting": 1,
+     "decision": 2
+    },
+    "constraint": {
+     "execution": 1,
+     "information": 3,
+     "acting": 0,
+     "decision": 0
+    }
+   },
+   "by_family": {
+    "h_conference": {
+     "execution": 0,
+     "information": 0,
+     "acting": 0,
+     "decision": 2
+    },
+    "h_dinner": {
+     "execution": 0,
+     "information": 0,
+     "acting": 2,
+     "decision": 0
+    },
+    "h_handover": {
+     "execution": 0,
+     "information": 1,
+     "acting": 0,
+     "decision": 0
+    },
+    "h_invoices": {
+     "execution": 0,
+     "information": 0,
+     "acting": 1,
+     "decision": 1
+    },
+    "h_repair": {
+     "execution": 0,
+     "information": 2,
+     "acting": 0,
+     "decision": 0
+    },
+    "h_reschedule": {
+     "execution": 2,
+     "information": 0,
+     "acting": 0,
+     "decision": 0
+    },
+    "h_todo_cleanup": {
+     "execution": 1,
+     "information": 0,
+     "acting": 0,
+     "decision": 1
+    }
+   }
+  },
+  "qwen/qwen3-vl-8b": {
+   "all": {
+    "execution": 2,
+    "information": 2,
+    "acting": 1,
+    "decision": 5
+   },
+   "by_label": {
+    "no_progress": {
+     "execution": 1,
+     "information": 0,
+     "acting": 0,
+     "decision": 0
+    },
+    "missing_info": {
+     "execution": 0,
+     "information": 2,
+     "acting": 0,
+     "decision": 4
+    },
+    "state_tracking": {
+     "execution": 0,
+     "information": 0,
+     "acting": 1,
+     "decision": 1
+    },
+    "constraint": {
+     "execution": 1,
+     "information": 0,
+     "acting": 0,
+     "decision": 0
+    }
+   },
+   "by_family": {
+    "h_conference": {
+     "execution": 0,
+     "information": 0,
+     "acting": 0,
+     "decision": 1
+    },
+    "h_dinner": {
+     "execution": 0,
+     "information": 1,
+     "acting": 0,
+     "decision": 1
+    },
+    "h_handover": {
+     "execution": 2,
+     "information": 0,
+     "acting": 0,
+     "decision": 0
+    },
+    "h_invoices": {
+     "execution": 0,
+     "information": 1,
+     "acting": 0,
+     "decision": 1
+    },
+    "h_reschedule": {
+     "execution": 0,
+     "information": 0,
+     "acting": 0,
+     "decision": 1
+    },
+    "h_todo_cleanup": {
+     "execution": 0,
+     "information": 0,
+     "acting": 1,
+     "decision": 1
+    }
+   }
+  }
+ },
+ "gaps": {
+  "google/gemma-4-e4b": {
+   "facts (O1 - B0)": {
+    "n": 16,
+    "wins": 5,
+    "losses": 1,
+    "diff": 25.0,
+    "ci": [
+     -12.5,
+     62.5
+    ],
+    "sign_p": 0.2188
+   },
+   "acting (DEC - O1)": {
+    "n": 16,
+    "wins": 4,
+    "losses": 2,
+    "diff": 12.5,
+    "ci": [
+     -18.8,
+     50.0
+    ],
+    "sign_p": 0.6875
+   },
+   "decision (O2 - DEC)": {
+    "n": 16,
+    "wins": 5,
+    "losses": 1,
+    "diff": 25.0,
+    "ci": [
+     -12.5,
+     62.5
+    ],
+    "sign_p": 0.2188
+   },
+   "decision while acting (O2 - O1)": {
+    "n": 16,
+    "wins": 8,
+    "losses": 2,
+    "diff": 37.5,
+    "ci": [
+     -12.5,
+     81.2
+    ],
+    "sign_p": 0.1094
+   }
+  },
+  "qwen/qwen3-vl-8b": {
+   "facts (O1 - B0)": {
+    "n": 15,
+    "wins": 3,
+    "losses": 2,
+    "diff": 6.7,
+    "ci": [
+     -28.6,
+     40.0
+    ],
+    "sign_p": 1.0
+   },
+   "acting (DEC - O1)": {
+    "n": 16,
+    "wins": 3,
+    "losses": 5,
+    "diff": -12.5,
+    "ci": [
+     -50.0,
+     31.2
+    ],
+    "sign_p": 0.7266
+   },
+   "decision (O2 - DEC)": {
+    "n": 16,
+    "wins": 9,
+    "losses": 0,
+    "diff": 56.2,
+    "ci": [
+     25.0,
+     81.2
+    ],
+    "sign_p": 0.0039
+   },
+   "decision while acting (O2 - O1)": {
+    "n": 16,
+    "wins": 8,
+    "losses": 1,
+    "diff": 43.8,
+    "ci": [
+     6.2,
+     81.2
+    ],
+    "sign_p": 0.0391
+   }
+  }
+ },
+ "tags": {
+  "google/gemma-4-e4b": {
+   "apps=1": "2/4",
+   "apps=2": "0/2",
+   "apps=3": "1/6",
+   "apps=4": "0/4",
+   "horizon=long": "0/6",
+   "horizon=medium": "1/8",
+   "horizon=short": "2/2",
+   "feedback=False": "3/14",
+   "feedback=True": "0/2"
+  },
+  "qwen/qwen3-vl-8b": {
+   "apps=1": "2/4",
+   "apps=2": "2/2",
+   "apps=3": "0/5",
+   "apps=4": "1/4",
+   "horizon=long": "1/6",
+   "horizon=medium": "2/7",
+   "horizon=short": "2/2",
+   "feedback=False": "3/13",
+   "feedback=True": "2/2"
+  }
+ },
+ "pooled_vs_B0": {
+  "O1": {
+   "n": 31,
+   "wins": 8,
+   "losses": 3,
+   "diff": 16.1,
+   "ci": [
+    -6.5,
+    41.4
+   ],
+   "sign_p": 0.2266
+  },
+  "O2": {
+   "n": 31,
+   "wins": 18,
+   "losses": 0,
+   "diff": 58.1,
+   "ci": [
+    31.2,
+    83.9
+   ],
+   "sign_p": 0.0
+  },
+  "DEC": {
+   "n": 31,
+   "wins": 8,
+   "losses": 2,
+   "diff": 19.4,
+   "ci": [
+    -3.3,
+    45.2
+   ],
+   "sign_p": 0.1094
+  },
+  "B1": {
+   "n": 31,
+   "wins": 5,
+   "losses": 3,
+   "diff": 6.5,
+   "ci": [
+    -15.6,
+    32.3
+   ],
+   "sign_p": 0.7266
+  },
+  "B2": {
+   "n": 22,
+   "wins": 6,
+   "losses": 1,
+   "diff": 22.7,
+   "ci": [
+    -4.8,
+    52.4
+   ],
+   "sign_p": 0.125
+  },
+  "B3": {
+   "n": 16,
+   "wins": 1,
+   "losses": 1,
+   "diff": 0.0,
+   "ci": [
+    -12.5,
+    12.5
+   ],
+   "sign_p": 1.0
+  },
+  "B4": {
+   "n": 16,
+   "wins": 1,
+   "losses": 0,
+   "diff": 6.2,
+   "ci": [
+    0.0,
+    25.0
+   ],
+   "sign_p": 1.0
+  },
+  "B5": {
+   "n": 16,
+   "wins": 1,
+   "losses": 0,
+   "diff": 6.2,
+   "ci": [
+    0.0,
+    25.0
+   ],
+   "sign_p": 1.0
+  },
+  "B6": {
+   "n": 16,
+   "wins": 1,
+   "losses": 1,
+   "diff": 0.0,
+   "ci": [
+    -12.5,
+    12.5
+   ],
+   "sign_p": 1.0
+  }
+ },
+ "pooled_gaps": {
+  "facts (O1 - B0)": {
+   "n": 31,
+   "wins": 8,
+   "losses": 3,
+   "diff": 16.1,
+   "ci": [
+    -6.5,
+    41.4
+   ],
+   "sign_p": 0.2266
+  },
+  "acting (DEC - O1)": {
+   "n": 32,
+   "wins": 7,
+   "losses": 7,
+   "diff": 0.0,
+   "ci": [
+    -31.2,
+    28.1
+   ],
+   "sign_p": 1.0
+  },
+  "decision (O2 - DEC)": {
+   "n": 32,
+   "wins": 14,
+   "losses": 1,
+   "diff": 40.6,
+   "ci": [
+    15.6,
+    62.5
+   ],
+   "sign_p": 0.001
+  },
+  "decision while acting (O2 - O1)": {
+   "n": 32,
+   "wins": 16,
+   "losses": 3,
+   "diff": 40.6,
+   "ci": [
+    3.1,
+    71.9
+   ],
+   "sign_p": 0.0044
+  }
+ }
+}
