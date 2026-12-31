@@ -1437,3 +1437,17 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** One model, 25-30 steps, three tasks with a working format: no success rate and no claim about capability. Leads only: two of those three ended in repeated actions, one reported success after doing something else.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
+
+## D44 (2026-12-31): First official MyPCBench tasks with a local model: CONDITIONAL GO for one test of action feedback
+
+**Decision.** One next experiment is supported: detect replies whose text and action differ, and tell the model when nothing happened. It is proposed as D45 and not approved. No training. D41, D42 and D43 are unchanged.
+
+**Evidence** (`reports/D44_official_baseline.md`, data in `results/official/d44/`). Qwen 3.5 9B works with the official agent unchanged. 7 of 30 frozen tasks were run at 25 steps: none completed, 1 of 43 rubric items met by reference verdicts. In 29 of 29 cases an announced scroll, drag or triple-click was not sent, in 5 runs of 4 categories, counted without a model judge. An added sentence in the prompt did not help (0 of 12 against 0 of 12). **These are not official scores.**
+
+**Local judge.** Qwen3-VL-8B gave the same verdict twice for 42 of 43 items, but 6 of its 7 passed items (7 of 8 in the second pass) are wrong by the reference, which is Claude's and not human. It must not be used for scores. Validation against people is **PENDING**: 72 items are ready to label, none is labelled.
+
+**Findings about the setup.** (1) The official agent cannot type into the VM's terminal, because it pastes with Ctrl+V; this decided 2 of 7 runs. (2) A background service of the VM changes seeded data in the first minutes after the snapshot.
+
+**Limits.** 7 of 30 tasks, one try each, one 4-bit model on one server, 25 instead of 100 steps. Why the actions are dropped is not established: model, quantization, server and the one-action rule of the prompt are all possible.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
