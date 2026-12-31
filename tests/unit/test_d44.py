@@ -53,3 +53,11 @@ def test_announced_scroll_without_a_scroll_action():
     assert t.says_only("Action: move and scroll down\n" + call % "mouse_move")
     assert not t.says_only("Action: scroll down\n" + call % "scroll") and not t.says_only("Action: move\n" + call % "mouse_move")
     assert t.scrolls(["pyautogui.moveTo(1, 1)", "pyautogui.scroll(-5)"]) and not t.scrolls(["pyautogui.moveTo(1, 1)"])
+
+
+def test_mismatch_counts_only_clear_announcements():
+    import mismatch as m
+    call = "\n<tool_call>\n<function=computer_use>\n<parameter=action>\n%s\n</parameter>\n</function>\n</tool_call>"
+    assert m.check("Action: Drag from A to B" + call % "mouse_move") == [("drag", ["mouse_move"], False)]
+    assert m.check("Action: Drag from A to B" + call % "left_click_drag")[0][2] and m.check("Action: Triple-click it" + call % "double_click")[0][2] is False
+    assert m.check("Action: Click the scroll bar" + call % "left_click") == [] == m.check("Action: Click it" + call % "left_click")
