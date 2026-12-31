@@ -1,8 +1,8 @@
 """Blinded labelling page for people: does the run meet each rubric item? One local folder, works offline.
 The local judge's verdicts are never read here. Screenshots are benchmark assets: keep the folder out of the repository.
-usage: annotate.py OUT_DIR BASE.tgz RUNDIR...      then open OUT_DIR/index.html, label, press "Save labels"
+usage: annotate.py OUT_DIR BASE.tgz RUNDIR... [-- BASE2.tgz RUNDIR...]      each group with its own clean state; then open OUT_DIR/index.html, label, press "Save labels"
        annotate.py --agree LABELS.json KEY=JUDGE_DIR...   compare saved labels with judge passes"""
-import contextlib, hashlib, html, io, json, random, re, shutil, sys
+import hashlib, html, json, random, re, shutil, sys
 from pathlib import Path
 
 PAGE = """<!DOCTYPE html><meta charset=utf-8><title>Rubric labels</title><style>
@@ -33,19 +33,29 @@ def item(i, criterion):
             + '</p><textarea data-f=evidence rows=2 placeholder="Evidence: which step or which application data?"></textarea></div>')
 
 
-def build(out, base, runs):
+def title(row):
+    """What was sent, in words, then what the agent said about it. The two can differ."""
+    r = row.get("response") or ""; par = {k: " ".join(v.split()) for k, v in re.findall(r"<parameter=(\w+)>\s*(.*?)\s*</parameter>", r, re.S)}
+    name = par.pop("action", "nothing" if "<function=" not in r else "shell command"); at = re.search(r"\((\d+), (\d+)\)", str(row["action"]))
+    if "coordinate" in par and at: par["coordinate"] = f"at {at[1]}, {at[2]}"
+    said = " ".join(r.split("<tool_call>")[0].split())
+    return f"{name} {' '.join(par.values())}"[:170] + (f' \u2014 said: "{said[:200]}"' if said else "")
+
+
+def build(out, groups):
     from statediff import diff, lines, rows, unpack, without_background
-    out = Path(out); (out / "img").mkdir(parents=True, exist_ok=True); start = rows(unpack(base))
-    key, parts = {}, []; runs = list(map(Path, runs)); random.Random(44).shuffle(runs)
-    has = [r for r in runs if (r / "changed.tgz").is_file()]
-    state = dict(zip(has, without_background([diff(start, rows(unpack(base, r / "changed.tgz"))) for r in has])))
+    out = Path(out); (out / "img").mkdir(parents=True, exist_ok=True); key, parts, runs, state = {}, [], [], {}
+    for base, *dirs in groups:
+        start = rows(unpack(base)); dirs = list(map(Path, dirs)); has = [r for r in dirs if (r / "changed.tgz").is_file()]
+        state.update(zip(has, without_background([diff(start, rows(unpack(base, r / "changed.tgz"))) for r in has]))); runs += dirs
+    random.Random(44).shuffle(runs)
     for run in runs:
         B = json.loads((run / "rubric_bundle.json").read_text()); b = B["task"]; R = [json.loads(x) for x in (run / "traj.jsonl").read_text().splitlines()]
         r = hashlib.sha256(f"{run.parent.name}/{run.name}".encode()).hexdigest()[:6]; steps = []
         for k, s in enumerate(R, 1):
             src = run / (s.get("screenshot_file") or "-"); img = ""
             if src.is_file(): shutil.copy(src, out / "img" / f"{r}_{k}.png"); img = f'<img loading=lazy src="img/{r}_{k}.png">'
-            steps.append(f"<details><summary>Step {k}: {html.escape(str(s['action'])[-160:])}</summary><pre>{html.escape(s.get('response') or '')}</pre>{img}</details>")
+            steps.append(f"<details><summary>Step {k}: {html.escape(title(s))}</summary><pre>{html.escape(s.get('response') or '')}</pre>{img}</details>")
         shown = "\n".join(lines(state[run], n=8, width=900)) or "none found" if run in state else "(not recorded)"
         crit = B["grading_manifest"]["rubrics"]; its = []
         for j, c in enumerate(crit, 1): i = f"{r}-{j}"; key[i] = [run.parent.name, run.name, f"R{j}"]; its.append(item(i, c.get("criterion") or c.get("requirement") or c["description"]))
@@ -80,4 +90,7 @@ if __name__ == "__main__":
             for f in Path(d).glob("*/osworld_full_traj_result.json"):
                 for r in json.loads(f.read_text())["rubric_results"]: judge[batch, f.parent.name, r["rubric_id"]] = bool(r["success"])
         print(json.dumps(agree(json.loads(lab.read_text()), key, judge), indent=1))
-    else: build(*sys.argv[1:3], sys.argv[3:])
+    else:
+        groups = [[]]
+        for a in sys.argv[2:]: groups.append([]) if a == "--" else groups[-1].append(a)
+        build(sys.argv[1], groups)
