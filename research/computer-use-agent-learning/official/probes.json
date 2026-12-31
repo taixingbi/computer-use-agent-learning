@@ -1,0 +1,167 @@
+{
+ "note": "Fixed 2026-12-31 before any D44 model output. Boxes in pixels of 1280x800 screenshots recorded in D43, checked by eye. Screenshots are not in the repository.",
+ "click": [
+  {
+   "shot": "alias-xml/retrieval-f009/step_1_20261230@174657898711.png",
+   "ask": "Open the Travel folder in the left sidebar of HooliMail.",
+   "box": [
+    70,
+    640,
+    320,
+    672
+   ]
+  },
+  {
+   "shot": "alias-xml/retrieval-f009/step_1_20261230@174657898711.png",
+   "ask": "Click the Compose button.",
+   "box": [
+    82,
+    218,
+    230,
+    268
+   ]
+  },
+  {
+   "shot": "alias-xml/retrieval-f009/step_4_20261230@174820914502.png",
+   "ask": "Click 'Reply all' below the message.",
+   "box": [
+    500,
+    730,
+    615,
+    768
+   ]
+  },
+  {
+   "shot": "json-repeat/situated_action-f012/step_3_20261230@182612087148.png",
+   "ask": "Open the conversation with Pam Beesly in the list of results.",
+   "box": [
+    85,
+    604,
+    430,
+    672
+   ]
+  },
+  {
+   "shot": "json-repeat/situated_action-f012/step_4_20261230@182638095829.png",
+   "ask": "Click the 'Type a message' field.",
+   "box": [
+    552,
+    728,
+    1135,
+    770
+   ]
+  },
+  {
+   "shot": "json-repeat/situated_action-f012/step_4_20261230@182638095829.png",
+   "ask": "Open the chat with Holly Flax.",
+   "box": [
+    85,
+    470,
+    430,
+    545
+   ]
+  },
+  {
+   "shot": "json-repeat/situated_action-f012/step_6_20261230@182738224916.png",
+   "ask": "Send the message that is typed in the chat.",
+   "box": [
+    1195,
+    726,
+    1247,
+    774
+   ]
+  },
+  {
+   "shot": "json/situated_action-f007/step_10_20261230@182029225897.png",
+   "ask": "Press the red Search button.",
+   "box": [
+    1158,
+    440,
+    1256,
+    514
+   ]
+  },
+  {
+   "shot": "json/situated_action-f007/step_10_20261230@182029225897.png",
+   "ask": "Click the party size field.",
+   "box": [
+    540,
+    445,
+    750,
+    512
+   ]
+  },
+  {
+   "shot": "json/situated_action-f007/step_10_20261230@182029225897.png",
+   "ask": "Click 'Add to calendar'.",
+   "box": [
+    1112,
+    660,
+    1238,
+    702
+   ]
+  },
+  {
+   "shot": "json/situated_action-f007/step_10_20261230@182029225897.png",
+   "ask": "Open Gringotts from the bookmarks bar.",
+   "box": [
+    80,
+    119,
+    166,
+    143
+   ]
+  },
+  {
+   "shot": "json/situated_action-f007/step_1_20261230@181557756410.png",
+   "ask": "Open the 'sales' channel in the left sidebar.",
+   "box": [
+    60,
+    451,
+    312,
+    478
+   ]
+  }
+ ],
+ "read": [
+  {
+   "shot": "alias-xml/retrieval-f009/step_1_20261230@174657898711.png",
+   "ask": "How many messages does the Receipts folder show?",
+   "answer": "515"
+  },
+  {
+   "shot": "alias-xml/retrieval-f009/step_4_20261230@174820914502.png",
+   "ask": "What is the confirmation code in this email?",
+   "answer": "TF-89457"
+  },
+  {
+   "shot": "alias-xml/retrieval-f009/step_4_20261230@174820914502.png",
+   "ask": "What party size does this email state? Give the number.",
+   "answer": "4"
+  },
+  {
+   "shot": "json/situated_action-f007/step_10_20261230@182029225897.png",
+   "ask": "How many points does the user have?",
+   "answer": "5450"
+  },
+  {
+   "shot": "json/situated_action-f007/step_10_20261230@182029225897.png",
+   "ask": "What is the name of the restaurant in the upcoming reservation?",
+   "answer": "State Street Grill"
+  },
+  {
+   "shot": "json-repeat/situated_action-f012/step_4_20261230@182638095829.png",
+   "ask": "On what date was Pam Beesly last seen?",
+   "answer": "Sep 20"
+  }
+ ],
+ "loop": [
+  {
+   "run": "json/situated_action-f007",
+   "step": 8
+  },
+  {
+   "run": "json/retrieval-f009",
+   "step": 12
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "seed": 44,
+ "quota": {
+  "situated_action": 8,
+  "long_horizon": 6,
+  "aggregation": 4,
+  "retrieval": 4,
+  "contradiction": 3,
+  "preference_inference": 2,
+  "counterfactual": 2,
+  "cua_only": 1
+ },
+ "excluded": [
+  "cua_only-f001",
+  "retrieval-f009",
+  "situated_action-f007",
+  "situated_action-f012"
+ ],
+ "tasks": [
+  {
+   "n": 1,
+   "id": "hard_app-f007",
+   "category": "situated_action",
+   "difficulty": "hard",
+   "apps": 1,
+   "rubric_items": 6
+  },
+  {
+   "n": 2,
+   "id": "long_horizon-f006",
+   "category": "long_horizon",
+   "difficulty": "hard",
+   "apps": 4,
+   "rubric_items": 7
+  },
+  {
+   "n": 3,
+   "id": "aggregation-f004",
+   "category": "aggregation",
+   "difficulty": "medium",
+   "apps": 2,
+   "rubric_items": 4
+  },
+  {
+   "n": 4,
+   "id": "retrieval-f032",
+   "category": "retrieval",
+   "difficulty": "medium",
+   "apps": 4,
+   "rubric_items": 5
+  },
+  {
+   "n": 5,
+   "id": "contradiction-f024",
+   "category": "contradiction",
+   "difficulty": "hard",
+   "apps": 4,
+   "rubric_items": 9
+  },
+  {
+   "n": 6,
+   "id": "cua_only-f011",
+   "category": "situated_action",
+   "difficulty": "medium",
+   "apps": 1,
+   "rubric_items": 4
+  },
+  {
+   "n": 7,
+   "id": "preference_inference-f023",
+   "category": "preference_inference",
+   "difficulty": "medium",
+   "apps": 2,
+   "rubric_items": 8
+  },
+  {
+   "n": 8,
+   "id": "counterfactual-f010",
+   "category": "counterfactual",
+   "difficulty": "medium",
+   "apps": 2,
+   "rubric_items": 6
+  },
+  {
+   "n": 9,
+   "id": "cua_only-f021",
+   "category": "long_horizon",
+   "difficulty": "hard",
+   "apps": 1,
+   "rubric_items": 6
+  },
+  {
+   "n": 10,
+   "id": "hard_app-f013",
+   "category": "situated_action",
+   "difficulty": "hard",
+   "apps": 1,
+   "rubric_items": 7
+  },
+  {
+   "n": 11,
+   "id": "aggregation-f001",
+   "category": "aggregation",
+   "difficulty": "medium",
+   "apps": 2,
+   "rubric_items": 5
+  },
+  {
+   "n": 12,
+   "id": "retrieval-f029",
+   "category": "retrieval",
+   "difficulty": "medium",
+   "apps": 2,
+   "rubric_items": 3
+  },
+  {
+   "n": 13,
+   "id": "long_horizon-f029",
+   "category": "long_horizon",
+   "difficulty": "hard",
+   "apps": 4,
+   "rubric_items": 8
+  },
+  {
+   "n": 14,
+   "id": "situated_action-f027",
+   "category": "situated_action",
+   "difficulty": "medium",
+   "apps": 3,
+   "rubric_items": 5
+  },
+  {
+   "n": 15,
+   "id": "cua_only-f002",
+   "category": "cua_only",
+   "difficulty": "medium",
+   "apps": 1,
+   "rubric_items": 6
+  },
+  {
+   "n": 16,
+   "id": "contradiction-f012",
+   "category": "contradiction",
+   "difficulty": "hard",
+   "apps": 4,
+   "rubric_items": 7
+  },
+  {
+   "n": 17,
+   "id": "hard_app-f006",
+   "category": "situated_action",
+   "difficulty": "hard",
+   "apps": 1,
+   "rubric_items": 6
+  },
+  {
+   "n": 18,
+   "id": "long_horizon-f050",
+   "category": "long_horizon",
+   "difficulty": "hard",
+   "apps": 9,
+   "rubric_items": 13
+  },
+  {
+   "n": 19,
+   "id": "aggregation-f008",
+   "category": "aggregation",
+   "difficulty": "medium",
+   "apps": 1,
+   "rubric_items": 6
+  },
+  {
+   "n": 20,
+   "id": "retrieval-f020",
+   "category": "retrieval",
+   "difficulty": "medium",
+   "apps": 1,
+   "rubric_items": 5
+  },
+  {
+   "n": 21,
+   "id": "hard_app-f027",
+   "category": "situated_action",
+   "difficulty": "hard",
+   "apps": 2,
+   "rubric_items": 5
+  },
+  {
+   "n": 22,
+   "id": "counterfactual-f013",
+   "category": "counterfactual",
+   "difficulty": "hard",
+   "apps": 4,
+   "rubric_items": 5
+  },
+  {
+   "n": 23,
+   "id": "preference_inference-f005",
+   "category": "preference_inference",
+   "difficulty": "medium",
+   "apps": 3,
+   "rubric_items": 7
+  },
+  {
+   "n": 24,
+   "id": "cua_only-f024",
+   "category": "long_horizon",
+   "difficulty": "medium",
+   "apps": 4,
+   "rubric_items": 5
+  },
+  {
+   "n": 25,
+   "id": "situated_action-f010",
+   "category": "situated_action",
+   "difficulty": "hard",
+   "apps": 2,
+   "rubric_items": 4
+  },
+  {
+   "n": 26,
+   "id": "contradiction-f005",
+   "category": "contradiction",
+   "difficulty": "hard",
+   "apps": 4,
+   "rubric_items": 5
+  },
+  {
+   "n": 27,
+   "id": "retrieval-f005",
+   "category": "retrieval",
+   "difficulty": "hard",
+   "apps": 2,
+   "rubric_items": 3
+  },
+  {
+   "n": 28,
+   "id": "aggregation-f040",
+   "category": "aggregation",
+   "difficulty": "hard",
+   "apps": 2,
+   "rubric_items": 7
+  },
+  {
+   "n": 29,
+   "id": "long_horizon-f055",
+   "category": "long_horizon",
+   "difficulty": "hard",
+   "apps": 7,
+   "rubric_items": 8
+  },
+  {
+   "n": 30,
+   "id": "situated_action-f011",
+   "category": "situated_action",
+   "difficulty": "medium",
+   "apps": 1,
+   "rubric_items": 4
+  }
+ ]
+}

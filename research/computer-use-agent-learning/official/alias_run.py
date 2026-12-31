@@ -70,8 +70,26 @@ def use_json(agent_class):
     agent_class.call_llm = call
 
 
+def log_usage(path):
+    """Record tokens and time of every model call; appends to a file if a path is given. Changes nothing in the call."""
+    import time
+    from openai.resources.chat.completions import Completions
+    rows, inner = [], Completions.create
+    def create(self, *a, **k):
+        t = time.time(); r = inner(self, *a, **k); u = getattr(r, "usage", None)
+        d = getattr(u, "completion_tokens_details", None)
+        rows.append({"prompt_tokens": getattr(u, "prompt_tokens", None), "completion_tokens": getattr(u, "completion_tokens", None),
+                     "reasoning_tokens": getattr(d, "reasoning_tokens", None), "finish": r.choices[0].finish_reason, "s": round(time.time() - t, 1)})
+        if path:
+            with open(path, "a") as f: f.write(json.dumps(rows[-1]) + "\n")
+        return r
+    Completions.create = create
+    return rows
+
+
 if __name__ == "__main__":
     sys.path.insert(0, os.environ["HARNESS"])
+    if os.environ.get("USAGE"): log_usage(os.environ["USAGE"])
     from agents import qwen_cua
     inner = qwen_cua._Qwen35VLPatched.call_llm
     if os.environ.get("TOOLFMT") != "json":      # JSON mode applies fix() itself
