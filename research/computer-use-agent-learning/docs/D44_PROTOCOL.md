@@ -40,3 +40,10 @@ Training is not a possible outcome of this study.
 - **Pilot outcome:** Qwen 3.5 9B with the unmodified official format, by the rule in section 1. The switch for reasoning has no effect in LM Studio: both settings gave the same number of reasoning tokens.
 - The machine is given back from 12:00 to 15:30; judging moves to 15:30-16:30.
 - Between tasks the VM is paused for at most 60 s to cool; a run stops at heat level 3 or critical memory pressure.
+
+## 7. Added after task 3: announced scrolls
+In the first three runs Qwen 3.5 9B wrote "scroll" 22 times and sent only `mouse_move` each time. The server log shows that nothing was cut off. This test was designed after seeing that, so it is exploratory:
+- States: every such step in the finished runs, at most 12, spread evenly. History and screens as recorded.
+- Two variants, greedy: official prompt, and the same prompt plus one sentence (`HINT` in `official/scrolltest.py`), fixed before the first call.
+- Measure: does the reply contain a scroll action? It does not show whether tasks would then succeed.
+- The main run is not changed.

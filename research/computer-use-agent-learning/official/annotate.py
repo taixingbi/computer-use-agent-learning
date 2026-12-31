@@ -34,9 +34,11 @@ def item(i, criterion):
 
 
 def build(out, base, runs):
-    from statediff import rows, unpack
+    from statediff import diff, lines, rows, unpack, without_background
     out = Path(out); (out / "img").mkdir(parents=True, exist_ok=True); start = rows(unpack(base))
     key, parts = {}, []; runs = list(map(Path, runs)); random.Random(44).shuffle(runs)
+    has = [r for r in runs if (r / "changed.tgz").is_file()]
+    state = dict(zip(has, without_background([diff(start, rows(unpack(base, r / "changed.tgz"))) for r in has])))
     for run in runs:
         B = json.loads((run / "rubric_bundle.json").read_text()); b = B["task"]; R = [json.loads(x) for x in (run / "traj.jsonl").read_text().splitlines()]
         r = hashlib.sha256(f"{run.parent.name}/{run.name}".encode()).hexdigest()[:6]; steps = []
@@ -44,16 +46,12 @@ def build(out, base, runs):
             src = run / (s.get("screenshot_file") or "-"); img = ""
             if src.is_file(): shutil.copy(src, out / "img" / f"{r}_{k}.png"); img = f'<img loading=lazy src="img/{r}_{k}.png">'
             steps.append(f"<details><summary>Step {k}: {html.escape(str(s['action'])[-160:])}</summary><pre>{html.escape(s.get('response') or '')}</pre>{img}</details>")
-        diff = []
-        if (run / "changed.tgz").is_file():
-            for t, v in rows(unpack(base, run / "changed.tgz")).items():
-                new, gone = v - start.get(t, set()), start.get(t, set()) - v
-                if new or gone: diff.append(f"{t[0]}.{t[1]}: {len(new)} new or changed rows, {len(gone)} old rows gone\n  " + "\n  ".join(x[:700] for x in sorted(new)[:6]))
+        shown = "\n".join(lines(state[run], n=8, width=900)) or "none found" if run in state else "(not recorded)"
         crit = B["grading_manifest"]["rubrics"]; its = []
         for j, c in enumerate(crit, 1): i = f"{r}-{j}"; key[i] = [run.parent.name, run.name, f"R{j}"]; its.append(item(i, c.get("criterion") or c.get("requirement") or c["description"]))
         last = f'<p>Last screenshot:</p><img src="img/{r}_{len(R)}.png">' if (out / "img" / f"{r}_{len(R)}.png").exists() else ""
         parts.append(f"<section><h2>Run {r}</h2><p><b>Request:</b> {html.escape(b['instruction'])}</p>{''.join(steps)}{last}<h3>Changes in the applications</h3>"
-                     f"<pre>{html.escape(chr(10).join(diff) or 'none found')}</pre><h3>Requirements</h3>{''.join(its)}</section>")
+                     f"<pre>{html.escape(shown)}</pre><h3>Requirements</h3>{''.join(its)}</section>")
     (out / "index.html").write_text(PAGE.replace("BODY", "".join(parts))); (out / "key.json").write_text(json.dumps(key, indent=1))
     print(len(runs), "runs,", len(key), "items")
 

@@ -35,3 +35,21 @@ def test_agreement_counts_errors_in_both_directions():
 def test_labelling_page_never_reads_the_judge():
     src = (OFF / "annotate.py").read_text(); build = src[src.index("def build"):src.index("def kappa")]
     assert "osworld_full_traj_result" not in build and "rubric_judge_result" not in build
+
+
+def test_state_comparison_separates_agent_and_background():
+    import statediff as s
+    old = {("a", "t"): {i: {"id": i, "v": i, "seen": "x"} for i in range(6)}}
+    bg = {i: {"id": i, "v": i, "seen": "y"} for i in range(6)}                       # every row restamped
+    one = {("a", "t"): {**bg, 9: {"id": 9, "v": "timer"}}}
+    two = {("a", "t"): {**bg, 9: {"id": 9, "v": "timer"}, 10: {"id": 10, "v": "agent"}, 1: {"id": 1, "v": 77, "seen": "y"}}}
+    a, b = s.without_background([s.diff(old, one), s.diff(old, two)])
+    assert a == {} and [r["v"] for r in b["a", "t"]["added"]] == ["agent"] and b["a", "t"]["changed"] == {1: {"v": (1, 77)}}
+
+
+def test_announced_scroll_without_a_scroll_action():
+    import scrolltest as t
+    call = "<tool_call>\n<function=computer_use>\n<parameter=action>\n%s\n</parameter>\n</function>\n</tool_call>"
+    assert t.says_only("Action: move and scroll down\n" + call % "mouse_move")
+    assert not t.says_only("Action: scroll down\n" + call % "scroll") and not t.says_only("Action: move\n" + call % "mouse_move")
+    assert t.scrolls(["pyautogui.moveTo(1, 1)", "pyautogui.scroll(-5)"]) and not t.scrolls(["pyautogui.moveTo(1, 1)"])
