@@ -5,6 +5,9 @@
 
 3. Only with TOOLFMT=json: tool calls are written as JSON, the format Qwen3-VL was trained on, and translated
    to the official XML before the official parser reads them. With XML, Qwen3-VL-8B leaves out `text` and `keys`.
+4. D45, only with the variable set: TERMFIX=1 pastes with Ctrl+Shift+V when a terminal has the focus (the official
+   Ctrl+V does nothing there); FEEDBACK=0|1 logs steps without effect, 1 also tells the model (feedback.py);
+   PIN_DATE=YYYY-MM-DD keeps the date in the prompt equal to the date in the VM.
 TOOLFMT=official switches 1 and 3 off: the model's replies reach the official parser unchanged, only typing is detached.
 
 Without 1 the official parser drops e.g. `click` without telling the model, which then repeats it.
@@ -19,6 +22,33 @@ count = [0, 0]
 
 
 DETACH = "import os; _n = os.open(os.devnull, os.O_WRONLY); os.dup2(_n, 1); os.dup2(_n, 2)\n"
+
+
+TERMINAL = """
+def _terminal():
+    try:
+        from Xlib import display, X
+        d = display.Display(); w = d.screen().root.get_full_property(d.intern_atom('_NET_ACTIVE_WINDOW'), X.AnyPropertyType).value[0]
+        return 'terminal' in ' '.join(d.create_resource_object('window', w).get_wm_class() or ()).lower()
+    except Exception: return False
+"""
+
+
+def paste_in_terminal(code):
+    """The official paste command, with Shift added if a terminal window has the focus."""
+    new = code.replace("pyautogui.hotkey('ctrl', 'v')", "pyautogui.hotkey(*(('ctrl', 'shift', 'v') if _terminal() else ('ctrl', 'v')))")
+    assert new != code
+    return TERMINAL + new
+
+
+def pin_date(day):
+    """The prompt takes the date from this computer; the VM stays at the day of its snapshot."""
+    import datetime as m
+    y = [int(x) for x in day.split("-")]
+    class Pinned(m.datetime):
+        @classmethod
+        def today(cls): return cls(*y)
+    m.datetime = Pinned
 
 
 def fix(text):
@@ -91,6 +121,7 @@ def log_usage(path):
 if __name__ == "__main__":
     sys.path.insert(0, os.environ["HARNESS"])
     if os.environ.get("USAGE"): log_usage(os.environ["USAGE"])
+    if os.environ.get("PIN_DATE"): pin_date(os.environ["PIN_DATE"])
     from agents import qwen_cua
     inner = qwen_cua._Qwen35VLPatched.call_llm
     if os.environ.get("TOOLFMT") not in ("json", "official"):   # JSON mode applies fix() itself; official: replies untouched
@@ -98,7 +129,11 @@ if __name__ == "__main__":
     A = qwen_cua.Qwen35VLAgent
     if os.environ.get("TOOLFMT") == "json": use_json(A)
     paste = A._build_clipboard_paste_command
-    A._build_clipboard_paste_command = staticmethod(lambda text: DETACH + paste(text))
+    term = paste_in_terminal if os.environ.get("TERMFIX") == "1" else (lambda code: code)
+    A._build_clipboard_paste_command = staticmethod(lambda text: DETACH + term(paste(text)))
+    if os.environ.get("FEEDBACK"):
+        import feedback
+        feedback.install(qwen_cua._Qwen35VLPatched, os.environ["USAGE"].replace(".usage", ".effect"), os.environ["FEEDBACK"] == "1")
     atexit.register(lambda: print(f"ALIAS: {count[1]} of {count[0]} replies rewritten"))
     import run_mypcbench
     run_mypcbench.main()
