@@ -51,8 +51,9 @@ class Agent:
 
 @pytest.mark.parametrize("show", [True, False])
 def test_note_sits_with_the_right_screen_and_stays(tmp_path, show):
-    A = type("A", (Agent,), {}); log = tmp_path / "t.effect"; f.install(A, log, show); a = A()
-    for s in (shot(), shot(), shot((10, 40, 90, 90))): a.predict("x", {"screenshot": s})
+    A = type("A", (Agent,), {}); log = tmp_path / "t.effect"; S = [shot(), shot(), shot((10, 40, 90, 90))]
+    f.install(A, log, show, grab=lambda: S.pop(0)); a = A()      # the agent's own screenshot, with the pointer, is not compared
+    for i in range(3): a.predict("x", {"screenshot": shot((20 * i, 60, 20 * i + 12, 80))})
     text = [[p["text"] for p in m["content"]] for m in a.seen[-1] if m["role"] == "user"]
     assert len(text[0]) == 3 and [any("Note:" in p for p in t) for t in text] == [False, show, show]
     if show: assert "Note:" in text[1][2] and text[1][-1] == "\n</tool_response>" and "did not change" in text[1][2] and "did not change" not in text[2][2]

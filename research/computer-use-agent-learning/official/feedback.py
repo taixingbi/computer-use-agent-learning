@@ -1,7 +1,7 @@
 """D45: tell the model when its last action did not do what it announced, or changed nothing on the screen.
 Both arms log the same checks; only FEEDBACK=1 shows them to the model, as one line next to the new screenshot.
 usage: feedback.py RUNS_DIR...   counts steps without effect from the logs (RUNS_DIR/TASK.effect). No model, no judge."""
-import io, json, re, sys
+import io, json, re, subprocess, sys, tempfile
 from pathlib import Path
 from mismatch import check
 
@@ -48,17 +48,24 @@ def add_notes(messages, notes):
     return messages
 
 
-def install(inner_class, log, show):
-    """Wrap the agent: check every step, log it, and add the notes if show is true."""
+def without_pointer():
+    """The screen as QEMU draws it. The agent's own screenshots contain the mouse pointer, so a click that did nothing would look like a change."""
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d, "s.png"); subprocess.run([Path(__file__).with_name("boot.sh"), "shot", f], check=True, capture_output=True, timeout=30)
+        return f.read_bytes()
+
+
+def install(inner_class, log, show, grab=without_pointer):
+    """Wrap the agent: check every step, log it, and add the notes if show is true. The model still sees the agent's own screenshot."""
     predict, call = inner_class.predict, inner_class.call_llm
 
     def new_predict(self, instruction, obs):
-        n = len(self.responses)
+        n = len(self.responses); screen = grab()
         if n == 0: self._notes, self._screen = {}, None
         elif self._screen:
-            a = assess(self.responses[-1], self._screen, obs["screenshot"]); self._notes[n] = line(a) if show else ""
+            a = assess(self.responses[-1], self._screen, screen); self._notes[n] = line(a) if show else ""
             with open(log, "a") as f: f.write(json.dumps({"step": n, **a, "shown": self._notes[n]}) + "\n")
-        self._screen = obs["screenshot"]
+        self._screen = screen
         return predict(self, instruction, obs)
 
     def new_call(self, payload, model):

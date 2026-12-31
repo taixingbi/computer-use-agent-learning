@@ -43,4 +43,7 @@ One run per task and arm; greedy output still varies with screen timing. One mod
 Exclusive from 18:45 to about 00:15 by agreement with the other session. Stops at heat level 3 or critical memory pressure as in D44; VM paused up to 60 s between runs to cool.
 
 ## 8. Changes after the start
-None yet.
+All made before any of the 14 runs.
+- **Screen comparison (18:55).** Section 4 was set with the agent's own screenshots, on the wrong assumption that they do not contain the mouse pointer. They do, so a click without effect looked like a change. Both arms now compare QEMU's own picture, which has no pointer; the model still sees the agent's screenshot. Checked in the VM with seven known actions. The D44 count of 61 of 168 was made the old way and is therefore too low; it cannot be corrected from the recorded screenshots. Highlighting under the pointer still counts as a change.
+- **Snapshot (18:48).** The data never settles by itself. The image's 5-minute service adds the boot-time date shift (12 days today) to 52 paycheck mails again on every run. `official/settle.sh` takes the extra shifts back and sets the script's own shift value to 0. After that a full service run only replaces two mails by identical ones with new ids. The timer stays on. Instead of 5 quiet minutes, one full service run was compared before and after.
+- The first trial was stopped after about a minute because of the pointer; nothing of it is used.
