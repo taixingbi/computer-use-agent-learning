@@ -1,0 +1,273 @@
+[
+ {
+  "kind": "click",
+  "ask": "Open the Travel folder in the left sidebar of HooliMail.",
+  "at": [
+   139.0,
+   627.0
+  ],
+  "hit": false,
+  "reply": "\n\nAction: Click on the \"Travel\" folder in the left sidebar of HooliMail to open it.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[109, 784]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(139, 627)"
+  ],
+  "s": 18.9,
+  "usage": [
+   {
+    "prompt_tokens": 2107,
+    "completion_tokens": 122,
+    "reasoning_tokens": 61,
+    "finish": "stop",
+    "s": 18.2
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Click the Compose button.",
+  "at": [
+   155.0,
+   241.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click the \"Compose\" button in the left sidebar of the HooliMail email client.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[121, 302]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(155, 241)"
+  ],
+  "s": 8.7,
+  "usage": [
+   {
+    "prompt_tokens": 2099,
+    "completion_tokens": 126,
+    "reasoning_tokens": 66,
+    "finish": "stop",
+    "s": 8.6
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Click 'Reply all' below the message.",
+  "at": [
+   561.0,
+   754.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click the 'Reply all' button located below the email message content.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[438, 942]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(561, 754)"
+  ],
+  "s": 11.6,
+  "usage": [
+   {
+    "prompt_tokens": 2102,
+    "completion_tokens": 123,
+    "reasoning_tokens": 68,
+    "finish": "stop",
+    "s": 11.5
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Open the conversation with Pam Beesly in the list of results.",
+  "at": null,
+  "hit": false,
+  "reply": "\n\nAction: Click on the \"Pam Beesly\" conversation entry in the conversations list to open the chat with her.\n\n<tool_call>\n{\"name\": \"computer_use\", \"arguments\": {\"action\": \"left_click\", \"coordinate\": [147, 786]]}}\n</tool_call>",
+  "actions": [],
+  "s": 13.8,
+  "usage": [
+   {
+    "prompt_tokens": 2107,
+    "completion_tokens": 156,
+    "reasoning_tokens": 92,
+    "finish": "stop",
+    "s": 13.7
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Click the 'Type a message' field.",
+  "at": [
+   846.0,
+   754.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click on the 'Type a message' input field at the bottom of the chat window to focus it for typing.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[661, 942]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(846, 754)"
+  ],
+  "s": 15.9,
+  "usage": [
+   {
+    "prompt_tokens": 2102,
+    "completion_tokens": 189,
+    "reasoning_tokens": 125,
+    "finish": "stop",
+    "s": 15.8
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Open the chat with Holly Flax.",
+  "at": [
+   261.0,
+   510.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click on the Holly Flax contact entry in the left sidebar contact list to open the chat with her.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[204, 638]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(261, 510)"
+  ],
+  "s": 12.8,
+  "usage": [
+   {
+    "prompt_tokens": 2101,
+    "completion_tokens": 190,
+    "reasoning_tokens": 128,
+    "finish": "stop",
+    "s": 12.8
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Send the message that is typed in the chat.",
+  "at": [
+   1224.0,
+   747.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click the circular send button with the arrow icon located to the right of the message input field at the bottom of the chat window.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[956, 933]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(1224, 747)"
+  ],
+  "s": 14.0,
+  "usage": [
+   {
+    "prompt_tokens": 2103,
+    "completion_tokens": 159,
+    "reasoning_tokens": 92,
+    "finish": "stop",
+    "s": 13.8
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Press the red Search button.",
+  "at": [
+   1204.0,
+   476.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click the red Search button on the right side of the search form.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[940, 595]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(1204, 476)"
+  ],
+  "s": 14.8,
+  "usage": [
+   {
+    "prompt_tokens": 2099,
+    "completion_tokens": 173,
+    "reasoning_tokens": 118,
+    "finish": "stop",
+    "s": 14.7
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Click the party size field.",
+  "at": [
+   581.0,
+   484.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click on the party size field showing \"2 people\" in the search form.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[454, 605]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(581, 484)"
+  ],
+  "s": 10.0,
+  "usage": [
+   {
+    "prompt_tokens": 2099,
+    "completion_tokens": 147,
+    "reasoning_tokens": 90,
+    "finish": "stop",
+    "s": 9.9
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Click 'Add to calendar'.",
+  "at": [
+   1178.0,
+   681.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click the 'Add to calendar' button located on the right side of the upcoming reservation card for State Street Grill.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[920, 851]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(1178, 681)"
+  ],
+  "s": 10.0,
+  "usage": [
+   {
+    "prompt_tokens": 2099,
+    "completion_tokens": 150,
+    "reasoning_tokens": 86,
+    "finish": "stop",
+    "s": 9.9
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Open Gringotts from the bookmarks bar.",
+  "at": [
+   135.0,
+   135.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click on the Gringotts bookmark icon in the bookmarks bar at the top of the browser window.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[106, 169]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(135, 135)"
+  ],
+  "s": 13.3,
+  "usage": [
+   {
+    "prompt_tokens": 2102,
+    "completion_tokens": 199,
+    "reasoning_tokens": 138,
+    "finish": "stop",
+    "s": 13.2
+   }
+  ]
+ },
+ {
+  "kind": "click",
+  "ask": "Open the 'sales' channel in the left sidebar.",
+  "at": [
+   133.0,
+   461.0
+  ],
+  "hit": true,
+  "reply": "\n\nAction: Click on the '#sales' channel in the left sidebar under the 'Channels' section.\n\n<tool_call>\n<function=computer_use>\n<parameter=action>\nleft_click\n</parameter>\n<parameter=coordinate>\n[104, 576]\n</parameter>\n</function>\n</tool_call>",
+  "actions": [
+   "pyautogui.click(133, 461)"
+  ],
+  "s": 15.3,
+  "usage": [
+   {
+    "prompt_tokens": 2104,
+    "completion_tokens": 180,
+    "reasoning_tokens": 121,
+    "finish": "stop",
+    "s": 15.2
+   }
+  ]
+ }
+]

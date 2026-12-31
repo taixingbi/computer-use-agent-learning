@@ -5,7 +5,7 @@
 # First use: boot.sh prepare. It makes slowhost.qcow2, a layer over the official image whose only
 #   change is longer systemd time limits. Without it the boot-time date shift is killed after
 #   120 s, the VM still looks healthy, and the seeded data is stale.
-# Usage: boot.sh prepare|start|check|save|load|shot FILE|ssh CMD|stop     (VMDIR holds mypcbench.qcow2 and OVMF_*.fd)
+# Usage: boot.sh prepare|start|check|save|load|pause|cont|shot FILE|ssh CMD|stop     (VMDIR holds mypcbench.qcow2 and OVMF_*.fd)
 set -euo pipefail
 VMDIR=${VMDIR:-$HOME/.cache/mypcbench-vm}; NAME=${NAME:-tcg}; MEM=${MEM:-8G}; SMP=${SMP:-4}
 P=/tmp/mypcbench-$NAME; PIDF=$P.pid
@@ -72,6 +72,8 @@ start|check)
 save|load) # reset between tasks: the same clean booted state, instead of an 8 minute reboot
   qmp "{\"execute\":\"human-monitor-command\",\"arguments\":{\"command-line\":\"${1}vm clean\"}}" 240 | tail -1 ;;
 shot) qmp "{\"execute\":\"screendump\",\"arguments\":{\"filename\":\"$2\",\"format\":\"png\"}}" ;;
+pause) qmp '{"execute":"stop"}' ;;
+cont) qmp '{"execute":"cont"}' ;;
 stop) kill "$(cat "$PIDF")"; rm -f "$PIDF" "$P-overlay.qcow2" "$P-vars.qcow2" "$P.qmp"; echo stopped ;;
-*) echo "prepare|start|check|save|load|shot FILE|ssh CMD|stop"; exit 2 ;;
+*) echo "prepare|start|check|save|load|pause|cont|shot FILE|ssh CMD|stop"; exit 2 ;;
 esac

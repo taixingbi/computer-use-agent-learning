@@ -34,3 +34,9 @@ One main class per run, decided from actions, replies, screenshots and databases
 - **CONDITIONAL GO**: such a pattern exists but in fewer runs, or its cause is not separated from the setup.
 - **NO-GO**: no such pattern. **BLOCKED**: fewer than 5 valid runs.
 Training is not a possible outcome of this study.
+
+## 6. Changes after the start
+- **09:18, before any task had finished:** time limit per task 1,800 s instead of 1,200 s. Calls take 30-60 s on real tasks, so the old limit would have stopped runs near step 20 and mixed up time and step limits. Reason: call times only, no result had been seen. The first task, stopped after its first call, starts again.
+- **Pilot outcome:** Qwen 3.5 9B with the unmodified official format, by the rule in section 1. The switch for reasoning has no effect in LM Studio: both settings gave the same number of reasoning tokens.
+- The machine is given back from 12:00 to 15:30; judging moves to 15:30-16:30.
+- Between tasks the VM is paused for at most 60 s to cool; a run stops at heat level 3 or critical memory pressure.

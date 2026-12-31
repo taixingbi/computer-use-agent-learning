@@ -5,6 +5,7 @@
 
 3. Only with TOOLFMT=json: tool calls are written as JSON, the format Qwen3-VL was trained on, and translated
    to the official XML before the official parser reads them. With XML, Qwen3-VL-8B leaves out `text` and `keys`.
+TOOLFMT=official switches 1 and 3 off: the model's replies reach the official parser unchanged, only typing is detached.
 
 Without 1 the official parser drops e.g. `click` without telling the model, which then repeats it.
 Runs made this way are NOT the official agent configuration and are reported separately. The number of
@@ -92,7 +93,7 @@ if __name__ == "__main__":
     if os.environ.get("USAGE"): log_usage(os.environ["USAGE"])
     from agents import qwen_cua
     inner = qwen_cua._Qwen35VLPatched.call_llm
-    if os.environ.get("TOOLFMT") != "json":      # JSON mode applies fix() itself
+    if os.environ.get("TOOLFMT") not in ("json", "official"):   # JSON mode applies fix() itself; official: replies untouched
         qwen_cua._Qwen35VLPatched.call_llm = lambda self, payload, model: fix(inner(self, payload, model))
     A = qwen_cua.Qwen35VLAgent
     if os.environ.get("TOOLFMT") == "json": use_json(A)

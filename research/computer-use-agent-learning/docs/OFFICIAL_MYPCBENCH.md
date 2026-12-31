@@ -170,7 +170,7 @@ $PY statediff.py BASE.tgz out/json/situated_action-f012                 # what c
 ./boot.sh stop
 ```
 
-`BASE.tgz` is `/data` of the clean snapshot: `./boot.sh ssh 'tar czf - -C / data --exclude=data/worlds --exclude=data/vms' > BASE.tgz`. The stub test without a VM is in `stub.py`.
+`BASE.tgz` is `/data` of the clean snapshot: `./boot.sh ssh 'tar czf - --exclude=data/worlds --exclude=data/vms -C / data' > BASE.tgz`. The stub test without a VM is in `stub.py`.
 
 ## 11. Deviations and incomplete work
 
