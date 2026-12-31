@@ -1430,7 +1430,7 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 
 **Correction.** The earlier finding "cannot run here, needs `/dev/kvm`" was wrong. KVM affects speed only.
 
-**Evidence** (`research/computer-use-agent-learning/docs/OFFICIAL_MYPCBENCH.md`, trajectories in `results/official/`): the official no-model check passes; 7 agent runs on 4 official tasks were completed and recorded, none did the task. One repeated task gave the same outcome. No official score exists.
+**Evidence** (`research/computer-use-agent-learning/docs/OFFICIAL_MYPCBENCH.md`, trajectories in `results/official/`): the official no-model check passes; 7 agent runs on 4 official tasks were completed and recorded, none did the task. One repeated task gave the same outcome. No official score exists. **Local judge, not official** (completed after the study, same evening): Qwen3-VL-8B graded all seven runs twice; the 29 verdicts were identical, 44% for the two chat-message runs and 0% for the other five. Two of its four passed items are wrong in both passes, so it is stable here but not validated, and the first condition stands.
 
 **Findings about the setup.** (1) Under emulation the service that moves the seeded dates is killed after 120 s and the machine still looks healthy; longer limits fix it. (2) The official grader counts judge errors as failed items. (3) A crashed agent is still marked complete. (4) Qwen3-VL-8B does not fit the official XML tool format; with JSON calls it does.
 

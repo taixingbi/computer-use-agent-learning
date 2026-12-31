@@ -105,7 +105,16 @@ Outcomes were read from the screenshots, the action log and the application data
 
 **What this shows:** official tasks run from reset to a gradable result on this Mac, and the outcome of the one repeated task was the same twice. **What it does not show:** a success rate. Three tasks, one model, short runs and a changed tool format are far too few. As leads only: two of three runs with a working format ended in repeated actions, as in D42, and one stopped after doing a different thing than asked.
 
-**Local judge (not official):** the official judge code with Qwen3-VL-8B, the last 8 screenshots, one pass over the three JSON runs, no judge errors, about 2.5 minutes per task. Score 0, 0 and 44%. The verdicts are mostly sensible, but one of its two passes in `situated_action-f012` is wrong: it accepted the chat message as the memo of a transfer that never happened. The judge was also the agent's own model. Use it for debugging only. A second pass was stopped for lack of time, so its stability is unknown.
+**Local judge (not official):** the official judge code with Qwen3-VL-8B and the last 8 screenshots graded all seven runs twice (29 rubric items per pass, no judge errors, about 1-3 minutes per run).
+
+| Runs | Pass 1 | Pass 2 |
+|---|---|---|
+| `situated_action-f012`, JSON, both runs | 44%, 44% | 44%, 44% |
+| The other five | 0% | 0% |
+
+- **Stability:** none of the 29 verdicts changed between the passes. This is a weak test: 25 of the 29 items are plain failures.
+- **Correctness:** checked by Claude against the outcomes recorded above, not by a human. The 25 failed items agree with them. Of the 4 passed items, 2 are wrong: in both runs the judge accepted the chat message as the memo of a transfer that never happened, and it repeated this in the second pass. The other 2 are debatable: Pam was found in the contacts, but no transfer followed. So the 44% should be 22% at most.
+- **Use:** debugging only. The judge is also the agent's own model, there was no successful run to test it on, and a stable error is still an error. Verdicts: `results/official/local_judge/pass1` and `pass2`.
 
 **Gemma 4 E4B** did not run on tasks. It was asked for the next step in five recorded states. Format: 4 of 5 usable; the first reply in XML used wrong tags and would be dropped. The only click it gave missed the target by one row and would have opened another chat; Qwen's click in the same state was right. Too few to judge, but clicking must be checked before Gemma is used.
 
@@ -168,4 +177,5 @@ $PY statediff.py BASE.tgz out/json/situated_action-f012                 # what c
 - The stop was moved from 17:33 to 19:00 with the user's approval, so that another project's timing measurements were not disturbed.
 - QEMU and the 5.1 GB image were installed with the user's approval. Homebrew also upgraded shared libraries; it finished later than announced to the other project (after 14:00).
 - Three batches were stopped and restarted after a fault in this setup or the interface was found: 3 s settle time (pages still loading), 120 s typing delay, XML format. Their finished tasks are in the table. The 3 s batch was stopped after 2 steps and has no entry. In the third, `situated_action-f012` was started but not finished.
-- Not run: two of the five fixed tasks (`contradiction-f011`, `aggregation-f004`), the paper judge, Gemma on official tasks, a second local judging pass, the official 100-step cap, any repeat with sampling.
+- The second local judging pass was stopped at 18:37 for lack of time and done after the study, 20:15-20:34 the same evening, together with two passes over the four runs not judged before.
+- Not run: two of the five fixed tasks (`contradiction-f011`, `aggregation-f004`), the paper judge, Gemma on official tasks, the official 100-step cap, any repeat with sampling.
