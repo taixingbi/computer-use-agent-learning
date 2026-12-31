@@ -61,3 +61,11 @@ def test_mismatch_counts_only_clear_announcements():
     assert m.check("Action: Drag from A to B" + call % "mouse_move") == [("drag", ["mouse_move"], False)]
     assert m.check("Action: Drag from A to B" + call % "left_click_drag")[0][2] and m.check("Action: Triple-click it" + call % "double_click")[0][2] is False
     assert m.check("Action: Click the scroll bar" + call % "left_click") == [] == m.check("Action: Click it" + call % "left_click")
+
+
+def test_judge_check_separates_wrong_passes_from_wrong_fails():
+    import judge_check as j
+    ref = {"t": {"R1": [0, "state"], "R2": [1, "record"], "R3": [0, "record", "unsure"]}}
+    r = j.against(ref, {("t", "R1"): True, ("t", "R2"): False, ("t", "R3"): True})
+    assert r["all"] == {"items": 3, "agree": 0, "wrongly_passed": 2, "wrongly_failed": 1, "passed_by_judge": 2}
+    assert r["state_only"]["wrongly_passed"] == 1 == r["without_unsure"]["wrongly_passed"]
