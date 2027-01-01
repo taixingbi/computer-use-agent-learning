@@ -19,7 +19,7 @@ EDITS = {"A": [],
 
 
 def edit(text, arm):
-    for old, new in EDITS[arm]:
+    for old, new in EDITS.get(arm, []):
         assert text.count(old) == 1; text = text.replace(old, new)
     return text
 
@@ -64,7 +64,8 @@ def safe():
     return h < 3 and m < 4, h, m
 
 
-def replay(runs, out, passes, stop):
+def replay(runs, out, passes, stop, arms="ABC", history=lambda reply, arm: reply):
+    """history: what an earlier reply looks like in the request (D47)."""
     from alias_run import log_usage, pin_date
     sys.path.insert(0, os.environ["HARNESS"]); usage = log_usage(None); pin_date("2026-12-31")
     from agents import qwen_cua as q
@@ -79,20 +80,20 @@ def replay(runs, out, passes, stop):
             d = Path(runs, task); R = {}
             for r in map(json.loads, (d / "traj.jsonl").read_text().splitlines()): R[r["step_num"]] = r       # several actions in one step: the last screenshot counts
             old = json.loads(Path(runs, f"{task}.usage").read_text().splitlines()[step - 1])
-            for arm in "ABC":
+            for arm in arms:
                 if (p, task, step, arm) in have: continue
                 ok, h, m = safe()
                 if not ok or time.strftime("%H%M") >= stop: print("STOP", "heat", h, "mem", m, time.strftime("%T"), flush=True); return
                 I.reset(); thought = []; shot = lambda k: (d / R[k]["screenshot_file"]).read_bytes()
                 for k in range(1, step):                                                                    # the state before this step
                     I.screenshots.append(q_image(q, shot(k - 1) if k > 1 else shot(1), I)); I._update_folding_state(len(I.screenshots))
-                    I.responses.append(R[k]["response"]); I.actions.append(I.parse_response(R[k]["response"], 1280, 800, 1280, 800)[0]); I.reasonings.append("")
+                    I.responses.append(history(R[k]["response"], arm)); I.actions.append(I.parse_response(R[k]["response"], 1280, 800, 1280, 800)[0]); I.reasonings.append("")
                 reply, code = I.predict(json.loads((d / "rubric_bundle.json").read_text())["task"]["instruction"], {"screenshot": shot(step - 1)}); u = usage[-1]
                 assert I.folded_prefix_k >= 1      # the unsaved first screen was not in the request
                 row = {"pass": p, "task": task, "step": step, "arm": arm, **classify(reply, code, u["finish"]), "code": code, "reply": reply, "reasoning": thought[0], "usage": u,
                        "recorded_prompt_tokens": old["prompt_tokens"], "same_as_recorded": reply == R[step]["response"], "heat": h, "mem": m}
                 with open(out, "a") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")
-                print(time.strftime("%T"), p, task, step, arm, row["label"], row["sent"], row["amounts"], u["s"], "s prompt", u["prompt_tokens"], old["prompt_tokens"], row["same_as_recorded"] if arm == "A" else "", flush=True)
+                print(time.strftime("%T"), p, task, step, arm, row["label"], row["sent"], row["amounts"], u["s"], "s prompt", u["prompt_tokens"], old["prompt_tokens"], row["same_as_recorded"] if arm == arms[0] else "", flush=True)
     print("DONE", flush=True)
 
 
@@ -113,10 +114,10 @@ def parser_check(files):
     return n
 
 
-def table(rows):
+def table(rows, arms="ABC"):
     L = ("scroll", "mouse_move_only", "other_action", "invalid_scroll", "dropped_by_parser", "invalid", "cut_off"); out = []
     for p in sorted({r["pass"] for r in rows}):
-        for a in "ABC":
+        for a in arms:
             x = [r for r in rows if r["pass"] == p and r["arm"] == a]
             out.append({"pass": p, "arm": a, "n": len(x), **{k: sum(r["label"] == k for r in x) for k in L}, "announced": sum(r["announced_scroll"] for r in x),
                         "valid_scroll_calls": sum(r["scroll_valid"] for r in x), "parsed": sum(r["scroll_parsed"] for r in x), "wrong_direction": sum(r["direction_ok"] is False for r in x),
