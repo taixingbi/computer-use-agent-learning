@@ -1,0 +1,19 @@
+15:59:32 settled
+prewarmed ['vaultbank.sqlite']
+== settled -> bank
+2 tables changed
+vaultbank.accounts: 0 added, 0 removed, 1 changed
+   changed 1: {'balance': (58523.05000000003, 55348.05000000003)}
+vaultbank.transactions: 2 added, 0 removed, 0 changed
+   added {'id': 1968, 'account_id': 1, 'date': '2026-09-19', 'description': 'Cheskepdia - Gothic Quarter Flat in Barcelona (Barcelona, Spain) [CHK-BC0420]', 'amount': -2257.0, 'category': 'travel', 'status': 'posted', 'running_balance': 49
+   added {'id': 1969, 'account_id': 1, 'date': '2025-11-21', 'description': 'Cheskepdia - Art Deco Studio in Portland (Portland, OR) [CHK-PD1108]', 'amount': -918.0, 'category': 'travel', 'status': 'posted', 'running_balance': 57574.59, 's
+prewarmed all
+== bank -> all
+0 tables changed
+
+16:00:00
+prewarmed all
+== all -> again
+0 tables changed
+
+16:00:24 SNAPDATA

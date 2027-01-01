@@ -46,3 +46,24 @@ def test_live_record_stays_complete_and_newest_screen_is_shown(tmp_path):
 
 def test_regression_states_are_new():
     new = set(g.UP + g.DOWN + g.PLAIN); assert len(new) == 25 and not new & set(c.FIRST + c.LATER + c.DEV + c.CONTROL + c.WORKS + a.SCROLL + a.DRAG) and not any(s[0] == "b" for s in new)
+
+
+def test_regression_rule():
+    row = lambda s, arm="N", **k: {"set": s, "arm": arm, "label": "scroll", "direction_ok": True, "reply": BOTH, "sent": ["scroll"], "recorded_sent": ["scroll"], **k}
+    R = lambda bad, wrong: [row("up")] * (17 - bad - wrong) + [row("down", label="other_action")] * bad + [row("up", direction_ok=False)] * wrong + [row("plain")] * 8
+    assert g.decide(R(5, 0))["deploy"] is True and g.decide(R(6, 0))["deploy"] is False and g.decide(R(0, 2))["deploy"] is False and g.decide(R(0, 0)[:20])["deploy"] == "INCOMPLETE"
+
+
+def test_pair_measures_and_decision(tmp_path):
+    import paired as p
+    def run(c, t, replies):
+        d = tmp_path / c / t; d.mkdir(parents=True); w = lambda f, rows: f.write_text("".join(json.dumps(r) + "\n" for r in rows))
+        w(d / "traj.jsonl", [{"step_num": i + 1, "response": v} for i, v in enumerate(replies)]); (d / "result.txt").write_text("0")
+        w(d.with_suffix(".context"), [{"reply": v, "parsed": ["pyautogui.scroll(-3)"] if v == BOTH else ["x"], "request": i, "left_out": []} for i, v in enumerate(replies)])
+        w(d.with_suffix(".effect"), [{"no_effect": v == MOVE, "same_screen": False} for v in replies]); w(d.with_suffix(".usage"), [{"finish": "stop", "prompt_tokens": 1, "completion_tokens": 1, "s": 1}] * len(replies)); return p.measure(d)
+    M = {c: {t: run(c, t, v) for t in "abc"} for c, v in (("original", [MOVE] * 4 + [CLICK]), ("clean", [MOVE, BOTH, BOTH, CLICK, CLICK]))}
+    a, b = M["original"]["a"], M["clean"]["a"]
+    assert (a["announced_not_sent"], a["valid_actions"], a["failure_after_failure"], a["longest_same_call"]) == (4, 1, [3, 4], 4) and (b["scrolls_sent"], b["valid_actions"]) == (2, 4)
+    V = lambda n, false=False: {c: {t: {"items": [[c == "clean" and i < n, ""] for i in range(2)], "false_claim": false and c == "clean", "unintended": []} for t in "abc"} for c in M}
+    assert [p.decide(M, V(n))["verdict"] for n in (0, 1, 2)] == ["ENGINEERING FIX ONLY", "CONDITIONAL GO", "GO"] and p.decide(M, V(0, True))["verdict"] == "NO-GO"
+    assert p.decide({"original": M["clean"], "clean": M["original"]}, V(1))["verdict"] == "BLOCKED" and p.sign_flip([-3, -2, -1, -1, -4]) == 2 / 32

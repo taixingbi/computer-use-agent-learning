@@ -24,3 +24,54 @@ So the model guesses the sign, and any example can tip the guess.
 The 17 come from 8 runs, and many within a run are almost the same situation.
 
 **Rule.** The intervention goes into the VM only if (a) at least 70% of the 17 new scroll states give a scroll not against the announced direction, (b) at most 1 scroll in all N replies goes the wrong way, and (c) at most 1 of the 8 ordinary steps is harmed (unusable reply, announced and not sent, wrong direction). Otherwise no VM runs with it. At most 30 minutes.
+
+**Noted at 16:03, while part 1 was running; nothing changed.** VM checks done: scroll up and down, typing and Enter arrive. Bank: one first call to the bank application creates two travel bookings (-2,257 and -918), which is exactly the jump seen in D44 and D45; a second round of calls to all applications changes nothing. The snapshot was taken after these calls.
+
+## Part 2: whole tasks in the VM
+
+Fixed before any D50 run. Takes place only if part 1 allows it.
+
+**Question.** Does leaving failed steps out of the history, plus the example, improve whole tasks compared with the original agent?
+
+**Conditions.** Same model, prompt builder, parser, action format and settings; only `CONTEXT` differs.
+- **A** (`CONTEXT=original`): the agent as in D45 without feedback, with the terminal repair.
+- **B** (`CONTEXT=clean`): A plus the frozen intervention of part 1.
+- C (example only) is not planned: whole pairs come first. The feedback line of D45 is not repeated. The oracle correction of D47 is never used.
+
+**Settings as in D45:** Qwen 3.5 9B (4-bit), `qwen_cuabash`, greedy, 25 steps, at most 1,800 s, 8 s before each screenshot, 8 screenshots, 2,048 output tokens, context 16,384, date in the prompt fixed to the VM's date. Every run starts from the same snapshot.
+
+**Snapshot.** As in D45 (`settle.sh`), and the official runner's first calls to every application are made once *before* the snapshot (`prewarm.py`), so that the bookings they start are no longer mistaken for the agent's work. Checked by comparing databases; if the bank still changes by itself, balances are not used for any verdict. Scrolling, typing and key presses are checked first with calls built by the official parser (`actions.py`).
+
+**Tasks, in this order.** Chosen from the frozen D44 list by type, before any D50 run; each has state or facts that can be checked without a model.
+
+| | Task | Why | Order |
+|---|---|---|---|
+| 1 | `aggregation-f004` trip cost | failed in D44 and D45, many unsent scrolls | A, B |
+| 2 | `situated_action-f011` pay $500 to the card | never run, control without need to scroll, fully checkable in the bank | B, A |
+| 3 | `cua_only-f002` walk through the tax return | never run, long forms | A, B |
+| 4 | `long_horizon-f006` project board | failed in D44 and D45 | B, A |
+| 5 | `retrieval-f029` W-2 figures | never run | A, B |
+
+Only complete pairs count. No run starts after 18:30, no pair after 18:10. A run hit by a technical fault may be repeated once; both are reported.
+
+**Primary measures**
+1. Verified success: every rubric item met, by databases, files and the recorded final answer. Verdicts are Claude's, not blind and not human labels; the evidence is listed per item.
+2. Valid action rate: steps whose reply reached the parser as a complete action *and* sent what it announced.
+3. Ineffective action rate: as in D45 (announced and not sent, or the screen did not change; waiting exempt), steps 1-24.
+4. Application data changed by the run, compared with the snapshot.
+
+**Secondary:** the same failure directly after a failure; longest run of one identical call; claims of success that are false; steps, tokens and time; unintended changes; the two tasks without need to scroll; steps left out of requests; scrolls against the announced direction.
+
+**Decision.** *Action level passes* if over the complete pairs B has at most half of A's announced-and-not-sent steps, with at least 10 in A, and not a higher ineffective rate. *Harm*: a task solved by A and not by B, more false claims of success in B, or an unintended change of data in B only.
+
+| Verdict | Condition |
+|---|---|
+| GO | action level passes, B solves at least 2 tasks more than A, no harm |
+| CONDITIONAL GO | action level passes, B solves at least 1 task more or meets at least 3 rubric items more, no harm |
+| ENGINEERING FIX ONLY | action level passes without that gain |
+| NO-GO | action level fails, or harm outweighs the gain |
+| BLOCKED | fewer than 3 complete pairs, or fewer than 10 such steps in A |
+
+With 3 to 5 pairs no statistical claim about tasks is possible: with 5 pairs, even five wins in a row give p = 0.06 (two-sided sign test). Per-pair results are shown, steps are never treated as independent.
+
+**These are not official MyPCBench scores.** Stops: heat level 3, critical memory pressure. Everything ends by 19:25.
