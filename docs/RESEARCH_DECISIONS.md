@@ -1489,3 +1489,17 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** One pass, four source runs, one 4-bit model. It shows that the model follows an example, not that a task gets solved. The first scroll of a run and the effect in an application were not tested.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
+
+## D48 (2027-01-01): A worked example in the prompt: INCONCLUSIVE, helps only before the first failure
+
+**Decision.** No repair of the prompt is adopted. By the rule fixed in advance the result is INCONCLUSIVE: 5 of 13 new states (70% needed), 3 of 13 check states worse (2 allowed). D41-D47 are unchanged. No training.
+
+**Evidence** (`reports/D48_prompt_example.md`, data in `results/official/d48/`). Recorded states, no VM, Qwen 3.5 9B. At the first announced scroll of a run the example gives a good scroll in 5 of 6 states, against 0 of 6 with the official prompt. After earlier unsent scrolls it gives 0 of 7, and 0 of 10 on the development states; the corrected history gives 7 of 7. An example that does not scroll works as well as one that does.
+
+**Side effect.** With an example that scrolls down, all three scrolls announced as "up" went down.
+
+**Limits.** Same four tasks as before, one model, next reply only. Variability was not measured (3 of 18 replies).
+
+**Also.** The change of the bank data after the snapshot most likely comes from the official runner's own start, before the agent acts.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5.
