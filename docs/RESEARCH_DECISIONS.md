@@ -1503,3 +1503,13 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Also.** The change of the bank data after the snapshot most likely comes from the official runner's own start, before the agent acts.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5.
+
+## D49 (2027-01-01): Faulty history beyond scrolls: SUPPORTED; one deployable repair is a FIX CANDIDATE
+
+**Decision.** Wrong calls in the history keep an error going in two models and for two kinds of failure. Leaving failed steps out of the history together with a worked example in the prompt is a candidate for a repair; it may be tested in whole runs, which is not approved here. D41-D48 are unchanged. No training.
+
+**Evidence** (`reports/D49_history_and_errors.md`, data in `results/official/d49/`). Recorded states, no VM. Qwen 3.5 9B, scroll not sent, 10 new states: repair 7, as recorded 0, control with the failed steps kept 0. Qwen3-VL-8B, text or key missing, 11 states: completed history 11, repair 11, as recorded 0, control 0. A line that says the step failed: 0 of 21 (as in D45).
+
+**Limits.** The 11 states are two runs, and for the repair only two different requests. Qwen 3.5 reaches the threshold exactly. The example changes 3 of 13 check states for the worse by the rule (2 allowed), one of them a scroll in the wrong direction. Next reply only. Both models are of one family. The thresholds are ours, because the plan reached us cut off.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5.

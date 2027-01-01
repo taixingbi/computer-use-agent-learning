@@ -1,0 +1,30 @@
+qwen35 scroll O {"fail": 10}
+qwen35 scroll F {"other": 5, "fail": 5}
+qwen35 scroll P {"fail": 7, "good": 2, "other": 1}
+qwen35 scroll PX {"good": 7, "other": 3}
+qwen35 scroll L {"other": 7, "fail": 3}
+qwen35 check X {"other": 10, "wrong_direction": 2, "good": 1}
+qwen35 drag O {"fail": 3}
+qwen35 drag S {"other": 3}
+qwen35 drag PX {"other": 1, "good": 2}
+qwen3vl args_first O {"fail": 2}
+qwen3vl args_first X {"good": 2}
+qwen3vl args O {"fail": 11}
+qwen3vl args X {"good": 1, "fail": 10}
+qwen3vl args S {"good": 11}
+qwen3vl args F {"fail": 11}
+qwen3vl args P {"fail": 11}
+qwen3vl args PX {"good": 11}
+qwen3vl args L {"fail": 11}
+qwen3vl cross_first O {"good": 1, "other": 2}
+qwen3vl cross O {"fail": 1, "other": 2}
+qwen3vl cross S {"other": 3}
+{
+ "history effect beyond scrolls": "SUPPORTED",
+ "qwen35 scroll F": "NO-GO",
+ "qwen35 scroll P": "NO-GO",
+ "qwen35 scroll PX": "FIX CANDIDATE",
+ "qwen3vl args F": "NO-GO",
+ "qwen3vl args P": "NO-GO",
+ "qwen3vl args PX": "FIX CANDIDATE"
+}
