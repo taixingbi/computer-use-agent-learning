@@ -76,7 +76,7 @@ With 3 to 5 pairs no statistical claim about tasks is possible: with 5 pairs, ev
 
 **These are not official MyPCBench scores.** Stops: heat level 3, critical memory pressure. Everything ends by 19:25.
 
-## Result of part 1, and part 3: diagnosis instead (fixed January 1, 2027, 16:30, before any reply of part 3)
+## Result of part 1, and part 3: diagnosis instead (fixed January 1, 2027, 16:23, before any reply of part 3)
 
 **Part 1 failed, so condition B does not go into the VM.** (a) 9 of 17 good, 12 needed: **missed**. (b) 1 wrong direction in 10 scrolls: met. (c) 0 of 8 ordinary steps harmed: met. In the other 8 of the 17 the model chose another valid action; the old failure came back in none. Rule (a) counts such replies as not good, and that is not changed afterwards. Part 2 does not take place.
 
@@ -85,3 +85,5 @@ With 3 to 5 pairs no statistical claim about tasks is possible: with 5 pairs, ev
 **Pre-check, 7 replies:** the first announced scrolls of D48 (used before, so this is a safety check and no evidence), history as recorded. C goes into the VM only if at least 4 scroll properly and none goes the wrong way.
 
 **Runs.** Everything from part 2 stays: settings, snapshot, tasks, measures, decision table with C in place of B, stop times except these: no pair starts after 18:15, no run after 18:35. Order: C takes the place of B (A C, C A, A C, C A, A C). The verdict is named "C: ..." and is a diagnosis; the overall decision is made in the final report.
+
+**Pre-check, 16:26:** 6 of 7 proper, none in the wrong direction (`results/official/d50/first.jsonl`). C is released; runs start at 16:26.

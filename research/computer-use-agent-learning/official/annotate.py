@@ -1,8 +1,9 @@
 """Blinded labelling page for people: does the run meet each rubric item? One local folder, works offline.
 The local judge's verdicts are never read here. Screenshots are benchmark assets: keep the folder out of the repository.
+LABELS=name keeps the labels of a second page apart from the first. "Load labels" continues from a saved file; a label already given on the page wins.
 usage: annotate.py OUT_DIR BASE.tgz RUNDIR... [-- BASE2.tgz RUNDIR...]      each group with its own clean state; then open OUT_DIR/index.html, label, press "Save labels"
        annotate.py --agree LABELS.json KEY=JUDGE_DIR...   compare saved labels with judge passes"""
-import hashlib, html, json, random, re, shutil, sys
+import hashlib, html, json, os, random, re, shutil, sys
 from pathlib import Path
 
 PAGE = """<!DOCTYPE html><meta charset=utf-8><title>Rubric labels</title><style>
@@ -10,17 +11,19 @@ body{font:15px/1.45 system-ui;margin:0 auto;max-width:1100px;padding:16px;color:
 section{border-top:3px solid #333;margin-top:36px;padding-top:8px}.it{border:1px solid #999;border-radius:6px;padding:10px;margin:10px 0}
 .it.done{border-color:#2a7d2a;background:#f3faf3}img{width:100%;border:1px solid #bbb}pre{white-space:pre-wrap;background:#f4f4f4;padding:8px;font-size:12px}
 label{margin-right:14px}textarea{width:100%;box-sizing:border-box}#bar{position:sticky;top:0;background:#fff;padding:8px 0;border-bottom:1px solid #999;z-index:1}
-</style><div id=bar><b id=n></b> <input id=who placeholder="Your initials" size=12> <button id=save>Save labels</button></div>
+</style><div id=bar><b id=n></b> <input id=who placeholder="Your initials" size=12> <button id=save>Save labels</button> <label>Load labels <input type=file id=load accept=".json"></label></div>
 <h1>Does the run meet each requirement?</h1>
 <p>Judge only what the run shows: the steps, the screenshots and the final state of the applications. Choose <b>Met</b> only if there is evidence for the
 whole requirement. An attempt, or a similar action in another application, does not count. Choose <b>Cannot tell</b> if the material does not show it.
 Labels are stored in this browser as you go. At the end, press "Save labels".</p>
 BODY<script>
-const K='d44labels',S=JSON.parse(localStorage.getItem(K)||'{}'),I=[...document.querySelectorAll('.it')];
+const K='KEYNAME',S=JSON.parse(localStorage.getItem(K)||'{}'),I=[...document.querySelectorAll('.it')];
 function upd(){let d=0;I.forEach(e=>{const s=S[e.id]||{};e.classList.toggle('done',!!s.verdict);d+=!!s.verdict});n.textContent=d+' of '+I.length+' labelled';localStorage.setItem(K,JSON.stringify(S))}
 I.forEach(e=>{const s=S[e.id]||{};e.querySelectorAll('[data-f]').forEach(x=>{const f=x.dataset.f;if(x.type=='radio')x.checked=s[f]==x.value;else x.value=s[f]||'';
 x.oninput=()=>{(S[e.id]??={})[f]=x.value;upd()}})});who.value=S._who||'';who.oninput=()=>{S._who=who.value;upd()};
-save.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'}));a.download='labels.json';a.click()};upd()</script>"""
+save.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'}));a.download='labels.json';a.click()};
+load.onchange=async()=>{const x=JSON.parse(await load.files[0].text()),own=new Set(I.map(e=>e.id).concat('_who'));for(const k in x)if(own.has(k)&&!(S[k]&&S[k].verdict))S[k]=x[k];
+localStorage.setItem(K,JSON.stringify(S));location.reload()};upd()</script>"""
 
 
 def radios(i, field, values):
@@ -42,7 +45,7 @@ def title(row):
     return f"{name} {' '.join(par.values())}"[:170] + (f' \u2014 said: "{said[:200]}"' if said else "")
 
 
-def build(out, groups):
+def build(out, groups, store="d44labels"):
     from statediff import diff, lines, rows, unpack, without_background
     out = Path(out); (out / "img").mkdir(parents=True, exist_ok=True); key, parts, runs, state = {}, [], [], {}
     for base, *dirs in groups:
@@ -62,7 +65,7 @@ def build(out, groups):
         last = f'<p>Last screenshot:</p><img src="img/{r}_{len(R)}.png">' if (out / "img" / f"{r}_{len(R)}.png").exists() else ""
         parts.append(f"<section><h2>Run {r}</h2><p><b>Request:</b> {html.escape(b['instruction'])}</p>{''.join(steps)}{last}<h3>Changes in the applications</h3>"
                      f"<pre>{html.escape(shown)}</pre><h3>Requirements</h3>{''.join(its)}</section>")
-    (out / "index.html").write_text(PAGE.replace("BODY", "".join(parts))); (out / "key.json").write_text(json.dumps(key, indent=1))
+    (out / "index.html").write_text(PAGE.replace("KEYNAME", store).replace("BODY", "".join(parts))); (out / "key.json").write_text(json.dumps(key, indent=1))
     print(len(runs), "runs,", len(key), "items")
 
 
@@ -93,4 +96,4 @@ if __name__ == "__main__":
     else:
         groups = [[]]
         for a in sys.argv[2:]: groups.append([]) if a == "--" else groups[-1].append(a)
-        build(sys.argv[1], groups)
+        build(sys.argv[1], groups, os.environ.get("LABELS", "d44labels"))
