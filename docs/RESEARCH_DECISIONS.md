@@ -1477,3 +1477,15 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Annotation.** The 72 rubric items are ready for a person; none is labelled, validation stays **PENDING**.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
+
+## D47 (2027-01-01): Replay with a corrected history: a correct example makes the model scroll
+
+**Decision.** The history explanation is supported in one form: Qwen 3.5 9B sends the scroll it announces when earlier replies in the request hold the scroll call (9 of 10 states, against 0 of 10 as recorded). Only removing the false claim does not help (0 of 10). A repair of the agent may be proposed; none is approved. No training. D41-D46 are unchanged.
+
+**Evidence** (`reports/D47_corrected_history.md`, data in `results/official/d47/`). The ten D46 states, official prompt, without the VM. All nine scrolls are valid and go in the announced direction.
+
+**Correction to D46.** The repair proposed there, to refuse the reply and ask again, is not supported.
+
+**Limits.** One pass, four source runs, one 4-bit model. It shows that the model follows an example, not that a task gets solved. The first scroll of a run and the effect in an application were not tested.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
