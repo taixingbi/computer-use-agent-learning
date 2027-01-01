@@ -1,10 +1,11 @@
 """D49 addendum: does the revised intervention still send scrolls, and in the right direction? Recorded states, Qwen 3.5 9B, no VM.
   N revised: clean_history.py (narrower removal, example E, one sentence on the sign)     PX as in D49 (no such sentence)
-usage: HARNESS=...: regress.py CACHE START.png OUT.jsonl STOP_HHMM       regress.py --count OUT.jsonl"""
+  first (D50 part 3): first announced scrolls of a run, used before in D48, with the text of N and the history as recorded
+usage: HARNESS=...: regress.py CACHE START.png OUT.jsonl STOP_HHMM [first]       regress.py --count OUT.jsonl"""
 import json, os, sys, time
 from pathlib import Path
 from clean_history import TEXT, removable
-from context_replay import ADD, Replay, WORKS, good
+from context_replay import ADD, FIRST, Replay, WORKS, good
 from format_replay import safe
 
 UP = [("c", "pref", 13), ("c", "pref", 20), ("c", "pref", 25), ("f", "pref", 11), ("f", "pref", 18), ("f", "pref", 22), ("c", "retr", 7)]
@@ -12,22 +13,23 @@ DOWN = [("c", "aggr", 20), ("c", "hard", 8), ("c", "long", 6), ("c", "long", 8),
 PLAIN = [("c", "cont", 5), ("c", "cont", 20), ("c", "retr", 3), ("c", "retr", 20), ("c", "cua", 3), ("c", "cua", 10), ("c", "hard", 10), ("c", "hard", 20)]
 
 
-def plan():
+def plan(first=False):
+    if first: yield from (("first", s, "T") for s in FIRST); return
     for n, S in (("up", UP), ("down", DOWN), ("used", WORKS), ("plain", PLAIN)):
         for s in S:
             yield n, s, "N"
             if n == "up": yield n, s, "PX"
 
 
-def main(cache, start, out, stop):
+def main(cache, start, out, stop, *first):
     R, out = Replay(cache, start), Path(out).resolve(); os.chdir(out.parent)
     rows = [json.loads(x) for x in out.read_text().splitlines()] if out.exists() else []; have = {(r["set"], (r["run"], r["task"], r["step"]), r["arm"]) for r in rows}
-    for where, s, arm in plan():
+    for where, s, arm in plan(bool(first)):
         if (where, s, arm) in have: continue
         ok, h, m = safe()
         if h == 2: time.sleep(15); ok, h, m = safe()
         if not ok or time.strftime("%H%M") >= stop: print("STOP heat", h, "mem", m, time.strftime("%T"), flush=True); return
-        row = {"set": where, "arm": arm, "heat": h, "mem": m, **R.ask(*s, add=TEXT if arm == "N" else ADD["E"], drop=removable, show_notes=False)}
+        row = {"set": where, "arm": arm, "heat": h, "mem": m, **R.ask(*s, add=ADD["E"] if arm == "PX" else TEXT, drop=(lambda R: ()) if arm == "T" else removable, show_notes=False)}
         with open(out, "a") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")
         print(time.strftime("%T"), where, *s, arm, row["label"], row["sent"], row["amounts"], row["direction_ok"], "recorded", row["recorded_sent"], "left out", len(row["dropped_steps"]), row["usage"]["s"], "s |", " ".join(row["reply"].split("<tool_call>")[0].split())[-110:], flush=True)
     print("DONE", flush=True)

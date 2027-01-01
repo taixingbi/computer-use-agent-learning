@@ -17,7 +17,7 @@ def test_prompt_names_both_directions_and_gives_no_scroll_to_copy():
     assert "positive pixels scroll up and negative pixels scroll down" in h.TEXT and "scroll\n</parameter>" not in h.TEXT
 
 
-def agent(clean, log):
+def agent(mode, log):
     class Inner:
         image_max, fold_size = 2, 1
         def __init__(self): self.responses, self.reasonings, self.actions, self.screenshots, self.folded_prefix_k = [], [], [], [], 0
@@ -30,17 +30,17 @@ def agent(clean, log):
                 M.append({"role": "user", "content": [{"type": "text", "text": s if i >= self.folded_prefix_k else "old"}]})
                 if i < len(self.responses): M.append({"role": "assistant", "content": [{"type": "text", "text": self.responses[i]}]})
             r = self.call_llm({"messages": M}, "m"); self.responses.append(r); self.reasonings.append(""); self.actions.append("x"); return r, ["code"]
-    h.install(Inner, log, clean); return Inner()
+    h.install(Inner, log, mode); return Inner()
 
 
 def test_live_record_stays_complete_and_newest_screen_is_shown(tmp_path):
-    for clean in (False, True):
-        I = agent(clean, tmp_path / f"{clean}.jsonl"); I.queue = [CLICK, MOVE, MOVE, BOTH]
+    for mode in ("original", "example", "clean"):
+        clean = mode == "clean"; I = agent(mode, tmp_path / f"{mode}.jsonl"); I.queue = [CLICK, MOVE, MOVE, BOTH]
         for s in ("s0", "s1", "s2", "s3"): I.predict("t", s)
         assert I.responses == [CLICK, MOVE, MOVE, BOTH] and I.screenshots == ["s0", "s1", "s2", "s3"] and I.folded_prefix_k == 2
         said = [m["content"][0]["text"] for m in I.seen]; assert said[-1] == "s3"
-        assert said[1:] == (["s0", CLICK, "s3"] if clean else ["old", CLICK, "old", MOVE, "s2", MOVE, "s3"]) and (h.TEXT in said[0]) == clean
-        L = [json.loads(x) for x in (tmp_path / f"{clean}.jsonl").read_text().splitlines()]
+        assert said[1:] == (["s0", CLICK, "s3"] if clean else ["old", CLICK, "old", MOVE, "s2", MOVE, "s3"]) and (h.TEXT in said[0]) == (mode != "original")
+        L = [json.loads(x) for x in (tmp_path / f"{mode}.jsonl").read_text().splitlines()]
         assert [r["reply"] for r in L] == I.responses and L[-1]["failed_steps"] == [2, 3] and L[-1]["left_out"] == ([2, 3] if clean else [])
 
 

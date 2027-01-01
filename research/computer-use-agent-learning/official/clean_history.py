@@ -1,4 +1,5 @@
-"""D50 condition B: failed action history removal plus a worked example. Both conditions are logged the same way; only CONTEXT=clean changes the request.
+"""D50 condition B: failed action history removal plus a worked example. Every condition is logged the same way. CONTEXT=clean changes the request as below;
+CONTEXT=example adds only the text, CONTEXT=original nothing.
 A step is left out of the request, with the screen before it, if its reply announced a scroll, drag or multi-click that it did not send AND nothing but a
 pointer movement was sent. A step that did run something else (a click, a key) stays. Nothing is added to the history and nothing is rewritten.
 The agent's own record, the runner's traj.jsonl and the log of this module keep every step. The newest screen is always in the request.
@@ -23,8 +24,9 @@ def short(messages):
     return [{"role": m["role"], "content": [part(p) for p in m["content"]] if isinstance(m["content"], list) else m["content"]} for m in messages]
 
 
-def install(inner_class, log, clean):
-    predict, call = inner_class.predict, inner_class.call_llm
+def install(inner_class, log, mode):
+    """mode: original | example (text only) | clean (text and removal)"""
+    clean = mode == "clean"; predict, call = inner_class.predict, inner_class.call_llm
     LISTS = ("responses", "reasonings", "actions", "screenshots")
 
     def new_predict(self, instruction, obs):
@@ -38,11 +40,11 @@ def install(inner_class, log, clean):
         if use:
             for name in LISTS: setattr(self, name, full[name] + getattr(self, name)[-1:])
             self.folded_prefix_k = fold; self._update_folding_state(len(self.screenshots))
-        row = {"step": n + 1, "condition": "clean" if clean else "original", "failed_steps": drop, "left_out": use, "request": self._sent, "reply": out[0], "parsed": out[1], "reasoning": self.reasonings[-1]}
+        row = {"step": n + 1, "condition": mode, "failed_steps": drop, "left_out": use, "request": self._sent, "reply": out[0], "parsed": out[1], "reasoning": self.reasonings[-1]}
         with open(log, "a") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")
         return out
 
     def new_call(self, payload, model):
-        if clean: payload["messages"][0]["content"][0]["text"] += TEXT
+        if mode != "original": payload["messages"][0]["content"][0]["text"] += TEXT
         self._sent = short(payload["messages"]); return call(self, payload, model)
     inner_class.predict, inner_class.call_llm = new_predict, new_call

@@ -7,7 +7,7 @@
    to the official XML before the official parser reads them. With XML, Qwen3-VL-8B leaves out `text` and `keys`.
 4. D45, only with the variable set: TERMFIX=1 pastes with Ctrl+Shift+V when a terminal has the focus (the official
    Ctrl+V does nothing there); FEEDBACK=0|1 logs steps without effect, 1 also tells the model (feedback.py);
-   CONTEXT=original|clean logs every request, clean also leaves failed steps out of it (D50, clean_history.py);
+   CONTEXT=original|example|clean logs every request; example adds a prompt text, clean also leaves failed steps out (D50, clean_history.py);
    PIN_DATE=YYYY-MM-DD keeps the date in the prompt equal to the date in the VM.
 TOOLFMT=official switches 1 and 3 off: the model's replies reach the official parser unchanged, only typing is detached.
 
@@ -132,9 +132,9 @@ if __name__ == "__main__":
     paste = A._build_clipboard_paste_command
     term = paste_in_terminal if os.environ.get("TERMFIX") == "1" else (lambda code: code)
     A._build_clipboard_paste_command = staticmethod(lambda text: DETACH + term(paste(text)))
-    if os.environ.get("CONTEXT"):        # D50: original | clean; before feedback, which looks at the full record
+    if os.environ.get("CONTEXT"):        # D50: original | example | clean; before feedback, which looks at the full record
         import clean_history
-        clean_history.install(qwen_cua._Qwen35VLPatched, os.environ["USAGE"].replace(".usage", ".context"), os.environ["CONTEXT"] == "clean")
+        clean_history.install(qwen_cua._Qwen35VLPatched, os.environ["USAGE"].replace(".usage", ".context"), os.environ["CONTEXT"])
     if os.environ.get("FEEDBACK"):
         import feedback
         feedback.install(qwen_cua._Qwen35VLPatched, os.environ["USAGE"].replace(".usage", ".effect"), os.environ["FEEDBACK"] == "1")
