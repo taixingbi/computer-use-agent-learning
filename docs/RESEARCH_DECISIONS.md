@@ -1530,6 +1530,6 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 
 ## D51 (2027-01-01): Validation of the local judge: PENDING
 
-**Decision.** No validity is claimed for the local judge; it must not be used for scores. There are no human labels. 72 items from D44 and D45 and 42 new ones from D50 are ready (`reports/D51_judge_validation.md`).
+**Decision.** No validity is claimed for the local judge; it must not be used for scores. There are no human labels. Against Claude's verdicts it wrongly passes 6 of the 7 items it passes in D50, as in D44. 72 items from D44 and D45 and 42 new ones from D50 are ready (`reports/D51_judge_validation.md`).
 
 **D48-D51 together** (`reports/D48_D51_SUMMARY.md`): **ENGINEERING FIX ONLY.** That failed calls in the history do harm, and that removing them helps, is published work since 2026; what may be new is small: actions announced and silently not sent in a computer-use agent.
