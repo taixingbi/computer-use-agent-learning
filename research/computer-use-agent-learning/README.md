@@ -2,7 +2,7 @@
 
 Does a small local model, used as a single computer-use agent, have a capability gap that training could fix? This track measures where two local models fail on simulated multi-application tasks, what is missing when they fail, and whether cheap changes already close the gap. No model is trained.
 
-**Result: NO-GO for post-training.** First study (D41): the two models fail for different reasons; `docs/REPORT.md`. Follow-up (D42): with every fact supplied, Gemma decides 13 of 18 new tasks correctly and Qwen 4 of 18, but they do not fail in the same families; `docs/DECISION_REPORT.md`. Both have incomplete runs. On official tasks (D44), Qwen 3.5 9B completed none of 7 and never carried out the scrolls and drags it announced; `reports/D44_official_baseline.md` in the root folder. Telling it so did not help (D45, NO-GO); `reports/D45_action_feedback.md`. Next steps: `docs/ROADMAP.md`.
+**Result: NO-GO for post-training.** First study (D41): the two models fail for different reasons; `docs/REPORT.md`. Follow-up (D42): with every fact supplied, Gemma decides 13 of 18 new tasks correctly and Qwen 4 of 18, but they do not fail in the same families; `docs/DECISION_REPORT.md`. Both have incomplete runs. On official tasks (D44), Qwen 3.5 9B completed none of 7 and never carried out the scrolls and drags it announced; `reports/D44_official_baseline.md` in the root folder. Telling it so did not help (D45, NO-GO); `reports/D45_action_feedback.md`. Nor did another format rule in the prompt (D46, NO-GO); `reports/D46_action_format_diagnostic.md`. Next steps: `docs/ROADMAP.md`.
 
 - `docs/PROTOCOL.md`: questions, tasks, arms, decision rule (frozen before held-out runs)
 - `docs/LITERATURE_BENCHMARKS.md`, `docs/LITERATURE_LEARNING.md`: benchmarks and prior art
@@ -14,6 +14,7 @@ Does a small local model, used as a single computer-use agent, have a capability
 - `docs/OFFICIAL_MYPCBENCH.md` and `official/`: the official MyPCBench on this Mac without KVM (D43). `boot.sh` (virtual machine), `run.sh`, `batch.sh` (official runner), `alias_run.py` (labelled adapters), `judge_local.sh`, `statediff.py`, `pick.py`, `save.py`, `stub.py`. Trajectories: `results/official/`
 - D44, first tasks of a frozen sample: `docs/D44_PROTOCOL.md`; in `official/`: `sample.py` (frozen list), `probe.py` (model check), `mismatch.py` (announced, but not sent), `scrolltest.py`, `judge_check.py`, `annotate.py` (labelling page for people). Data: `results/official/d44/`
 - D45, feedback on actions without effect: `docs/D45_PROTOCOL.md`; in `official/`: `feedback.py` (check and feedback line), `reaction.py` (what follows such a step), `settle.sh` (stops the date drift of the VM image). Data: `results/official/d45/`
+- D46, format rule in the prompt: `docs/D46_PROTOCOL.md`; in `official/`: `format_replay.py` (replay of recorded states, parser check), `history.py` (does the first scroll decide the later ones). Data: `results/official/d46/`
 
 The tasks in `cual/` and `dm/` are not official benchmark tasks. The runs in `results/official/` use official tasks, but their results are not official scores.
 

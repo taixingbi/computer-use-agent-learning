@@ -73,20 +73,22 @@ def replay(runs, out, passes, stop):
         part = payload["messages"][0]["content"][0]; part["text"] = edit(part["text"], arm)
         reply = inner(payload, model); thought.append(I._last_reasoning); return reply
     I.call_llm = call; out = Path(out).resolve(); os.chdir(out.parent)
+    have = {(r["pass"], r["task"], r["step"], r["arm"]) for r in map(json.loads, out.read_text().splitlines())} if out.exists() else set()     # resume
     for p in range(1, passes + 1):
         for task, step in STATES:
             d = Path(runs, task); R = {}
             for r in map(json.loads, (d / "traj.jsonl").read_text().splitlines()): R[r["step_num"]] = r       # several actions in one step: the last screenshot counts
             old = json.loads(Path(runs, f"{task}.usage").read_text().splitlines()[step - 1])
             for arm in "ABC":
+                if (p, task, step, arm) in have: continue
                 ok, h, m = safe()
                 if not ok or time.strftime("%H%M") >= stop: print("STOP", "heat", h, "mem", m, time.strftime("%T"), flush=True); return
                 I.reset(); thought = []; shot = lambda k: (d / R[k]["screenshot_file"]).read_bytes()
                 for k in range(1, step):                                                                    # the state before this step
                     I.screenshots.append(q_image(q, shot(k - 1) if k > 1 else shot(1), I)); I._update_folding_state(len(I.screenshots))
                     I.responses.append(R[k]["response"]); I.actions.append(I.parse_response(R[k]["response"], 1280, 800, 1280, 800)[0]); I.reasonings.append("")
-                assert I.folded_prefix_k >= 1 or step < 9
                 reply, code = I.predict(json.loads((d / "rubric_bundle.json").read_text())["task"]["instruction"], {"screenshot": shot(step - 1)}); u = usage[-1]
+                assert I.folded_prefix_k >= 1      # the unsaved first screen was not in the request
                 row = {"pass": p, "task": task, "step": step, "arm": arm, **classify(reply, code, u["finish"]), "code": code, "reply": reply, "reasoning": thought[0], "usage": u,
                        "recorded_prompt_tokens": old["prompt_tokens"], "same_as_recorded": reply == R[step]["response"], "heat": h, "mem": m}
                 with open(out, "a") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")

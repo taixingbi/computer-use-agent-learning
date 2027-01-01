@@ -1463,3 +1463,17 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** One run per task and version, and chance is large: in one task the two runs differ by 10 to 0 although no feedback was ever shown. The study excludes the large effect asked for; it does not show harm.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
+
+## D46 (2027-01-01): Changing the action format in the prompt: NO-GO
+
+**Decision.** Neither allowing movement and scroll in one reply nor asking for a direct scroll makes Qwen 3.5 9B send the scroll it announces. No prompt repair, no further benchmark runs, no training. D41-D45 are unchanged. This is an engineering diagnostic, not a research result.
+
+**Evidence** (`reports/D46_action_format_diagnostic.md`, data in `results/official/d46/`). Ten recorded D45 states, asked again without the VM: 0 scroll calls in 10 replies for each of the three prompts. The parser is not the cause: in the recorded D45 runs, 5 of 5 written scroll calls were carried out.
+
+**Lead, found afterwards and not tested.** In D44 and D45, when the first announced scroll of a run was not sent, none of the 70 later ones was; when it was sent, both later ones were. The model may repeat its own earlier pattern.
+
+**Limits.** One pass of 30 replies, four source runs, one 4-bit model, one wording per version. All ten states already hold earlier unsent scrolls, so the first scroll of a run was not tested.
+
+**Annotation.** The 72 rubric items are ready for a person; none is labelled, validation stays **PENDING**.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.

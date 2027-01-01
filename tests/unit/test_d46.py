@@ -42,3 +42,9 @@ def test_decision():
     dropped = rows(A=0, B=0, C=0)
     for r in dropped[:3]: r["label"] = "dropped_by_parser"
     assert decide(dropped) == "PARSER ISSUE"
+
+
+def test_history_pattern():
+    from history import pattern, totals
+    r = [{"step_num": 1, "response": SAY + MOVE}, {"step_num": 2, "response": "Action: Click.\n" + MOVE}, {"step_num": 3, "response": SAY + MOVE + SCROLL}, {"step_num": 3, "response": SAY + MOVE + SCROLL}]
+    assert pattern(r) == "mS" and totals(["mS", "SS", ""])["later_after_first_sent"] == [1, 1]
