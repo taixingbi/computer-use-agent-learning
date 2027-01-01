@@ -9,8 +9,8 @@ from pathlib import Path
 from format_replay import STATES, classify, q_image, safe
 from history_replay import corrected
 
-RUNS = {"c": "mypcbench-d45/runs/control", "f": "mypcbench-d45/runs/feedback", "b": "mypcbench-d44/runs/base25"}
-T = {"aggr": "aggregation-f004", "hard": "hard_app-f007", "long": "long_horizon-f006", "pref": "preference_inference-f023", "retr": "retrieval-f032", "cont": "contradiction-f024", "cua": "cua_only-f011"}
+RUNS = {"c": "mypcbench-d45/runs/control", "f": "mypcbench-d45/runs/feedback", "b": "mypcbench-d44/runs/base25", "x": "mypcbench-d44/d43/alias-xml", "y": "mypcbench-d44/d43/alias-120s-typing"}
+T = {"aggr": "aggregation-f004", "hard": "hard_app-f007", "long": "long_horizon-f006", "pref": "preference_inference-f023", "retr": "retrieval-f032", "cont": "contradiction-f024", "cua": "cua_only-f011", "r009": "retrieval-f009", "s012": "situated_action-f012"}
 # never used in the prompt tests of D44, D46 or D47. First announced scroll of a run, nothing to imitate:
 FIRST = [("c", "aggr", 6), ("c", "hard", 2), ("c", "long", 4), ("c", "pref", 6), ("f", "aggr", 9), ("b", "aggr", 3), ("b", "pref", 15)]
 LATER = [("b", "aggr", 8), ("b", "aggr", 13), ("b", "aggr", 17), ("b", "hard", 18), ("b", "long", 18), ("f", "pref", 13), ("f", "hard", 12)]
@@ -35,30 +35,33 @@ def notes(run_dir):
 
 
 class Replay:
-    def __init__(self, cache, start, model="qwen/qwen3.5-9b"):
+    def __init__(self, cache, start, model="qwen/qwen3.5-9b", day="2026-12-31", repair=lambda reply: reply):
         from alias_run import log_usage, pin_date
-        sys.path.insert(0, os.environ["HARNESS"]); self.usage = log_usage(None); pin_date("2026-12-31")
+        sys.path.insert(0, os.environ["HARNESS"]); self.usage = log_usage(None); pin_date(day)
         from agents import qwen_cua as q
         from feedback import add_notes
         self.q, self.cache, self.start = q, Path(cache), Path(start).read_bytes()
         self.agent = q.QwenOSWorldAgent(model=model, enable_bash=True, env=object())._inner; inner = self.agent.call_llm
         def request(payload, m):
             part = payload["messages"][0]["content"][0]; part["text"] += self.add; add_notes(payload["messages"], self.notes)
-            payload["temperature"] = self.temperature; r = inner(payload, m); self.reasoning = self.agent._last_reasoning; return r
+            payload["temperature"] = self.temperature; r = repair(inner(payload, m)); self.reasoning = self.agent._last_reasoning; return r
         self.agent.call_llm = request
 
-    def ask(self, run, task, step, add="", history=lambda reply: reply, temperature=0.0, show_notes=True):
+    def ask(self, run, task, step, add="", history=lambda reply: reply, temperature=0.0, show_notes=True, drop=lambda replies: (), lines=lambda replies: {}):
+        """drop: earlier steps left out of the request together with their screen; lines: {step: line shown next to the screen after it}"""
         d = self.cache / RUNS[run] / T[task]; R, I = {}, self.agent
         for r in map(json.loads, (d / "traj.jsonl").read_text().splitlines()): R[r["step_num"]] = r
         shot = lambda k: (d / R[k]["screenshot_file"]).read_bytes() if k else self.start
         I.reset(); self.add, self.temperature = add, temperature; self.notes = notes(d) if run == "f" and show_notes else {}
-        for k in range(1, step):
+        before = {k: R[k]["response"] for k in range(1, step)}; out = set(drop(before)); new = lines(before)
+        kept = [k for k in before if k not in out]; self.notes = {**{kept.index(k) + 1: v for k, v in self.notes.items() if k in kept}, **{kept.index(k) + 1: v for k, v in new.items() if k in kept}}
+        for k in kept:
             I.screenshots.append(q_image(self.q, shot(k - 1), I)); I._update_folding_state(len(I.screenshots))
             I.responses.append(history(R[k]["response"])); I.actions.append(""); I.reasonings.append("")
         reply, code = I.predict(json.loads((d / "rubric_bundle.json").read_text())["task"]["instruction"], {"screenshot": shot(step - 1)}); u = self.usage[-1]
-        old = json.loads(d.with_suffix(".usage").read_text().splitlines()[step - 1])
+        f = d.with_suffix(".usage"); old = json.loads(f.read_text().splitlines()[step - 1]) if f.is_file() else {"prompt_tokens": None}
         return {"run": run, "task": task, "step": step, **classify(reply, code, u["finish"]), "code": code, "reply": reply, "reasoning": self.reasoning, "usage": u, "temperature": temperature,
-                "recorded_prompt_tokens": old["prompt_tokens"], "same_as_recorded": reply == R[step]["response"], "recorded_sent": re.findall(r"<parameter=action>\s*(\w+)", R[step]["response"])}
+                "dropped_steps": sorted(out), "recorded_prompt_tokens": old["prompt_tokens"], "same_as_recorded": reply == R[step]["response"], "recorded_sent": re.findall(r"<parameter=action>\s*(\w+)", R[step]["response"])}
 
 
 def plan(parts):
