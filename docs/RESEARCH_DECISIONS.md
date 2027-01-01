@@ -1513,3 +1513,23 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** The 11 states are two runs, and for the repair only two different requests. Qwen 3.5 reaches the threshold exactly. The example changes 3 of 13 check states for the worse by the rule (2 allowed), one of them a scroll in the wrong direction. Next reply only. Both models are of one family. The thresholds are ours, because the plan reached us cut off.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5.
+
+**Addendum (same day, `reports/D49_ADDENDUM_regression_check.md`).** The repair, corrected for scroll directions, was asked again in 17 new states: 9 proper scrolls, 12 needed; 1 wrong direction in 10 scrolls; 0 of 8 ordinary steps harmed. By the rule fixed in advance it is **not released for whole runs**. The figure of 7 in 10 is not confirmed; that the old failure does not return (0 of 17) is. Cause of the wrong directions: the official description of the amount does not explain the sign.
+
+## D50 (2027-01-01): A prompt example on whole tasks: ENGINEERING FIX ONLY
+
+**Decision.** The example text may become the default of the agent used here. Nothing more follows: no claim about finished tasks, no training, no research GO. The repair of D49 was not run, because it missed its entry test. D41-D49 are unchanged.
+
+**Evidence** (`reports/D50_end_to_end.md`, data in `results/official/d50/`). Four official tasks, each once with the original agent and once with the example, 25 steps, Qwen 3.5 9B. Announced and not sent: 25 against 0. Steps without effect: 36 of 81 against 8 of 96. Tasks completed: 0 against 0. Rubric items met: 1 against 0 of 21. False claims of success: 1 against 0.
+
+**Limits.** Four tasks, one run each; the smallest possible p value is 0.125. Verdicts are Claude's. Not official scores.
+
+**Also.** The change of the bank data is explained and confirmed: the official runner's first call to the bank application creates two bookings. It is now made before the snapshot.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
+
+## D51 (2027-01-01): Validation of the local judge: PENDING
+
+**Decision.** No validity is claimed for the local judge; it must not be used for scores. There are no human labels. 72 items from D44 and D45 and 42 new ones from D50 are ready (`reports/D51_judge_validation.md`).
+
+**D48-D51 together** (`reports/D48_D51_SUMMARY.md`): **ENGINEERING FIX ONLY.** That failed calls in the history do harm, and that removing them helps, is published work since 2026; what may be new is small: actions announced and silently not sent in a computer-use agent.
