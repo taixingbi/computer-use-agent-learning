@@ -1,0 +1,269 @@
+{
+ "measures": {
+  "original": {
+   "aggregation-f004": {
+    "steps": 25,
+    "valid_actions": 14,
+    "announced_not_sent": 11,
+    "pointer_only_failures": 11,
+    "checked_steps": 24,
+    "ineffective": 11,
+    "same_screen": 8,
+    "failure_after_failure": [
+     6,
+     11
+    ],
+    "scrolls_announced": 11,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "longest_same_call": 3,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 80600,
+    "output_tokens": 5332,
+    "model_s": 624
+   },
+   "cua_only-f002": {
+    "steps": 25,
+    "valid_actions": 19,
+    "announced_not_sent": 6,
+    "pointer_only_failures": 6,
+    "checked_steps": 24,
+    "ineffective": 15,
+    "same_screen": 15,
+    "failure_after_failure": [
+     4,
+     6
+    ],
+    "scrolls_announced": 6,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "longest_same_call": 3,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 81879,
+    "output_tokens": 6339,
+    "model_s": 587
+   },
+   "long_horizon-f006": {
+    "steps": 10,
+    "valid_actions": 9,
+    "announced_not_sent": 1,
+    "pointer_only_failures": 1,
+    "checked_steps": 9,
+    "ineffective": 1,
+    "same_screen": 0,
+    "failure_after_failure": [
+     0,
+     1
+    ],
+    "scrolls_announced": 1,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "longest_same_call": 1,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": true,
+    "cut_off": 0,
+    "prompt_tokens": 26482,
+    "output_tokens": 3004,
+    "model_s": 250
+   },
+   "situated_action-f011": {
+    "steps": 25,
+    "valid_actions": 18,
+    "announced_not_sent": 7,
+    "pointer_only_failures": 7,
+    "checked_steps": 24,
+    "ineffective": 9,
+    "same_screen": 9,
+    "failure_after_failure": [
+     2,
+     6
+    ],
+    "scrolls_announced": 7,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "longest_same_call": 3,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 80135,
+    "output_tokens": 6412,
+    "model_s": 582
+   }
+  },
+  "example": {
+   "aggregation-f004": {
+    "steps": 25,
+    "valid_actions": 25,
+    "announced_not_sent": 0,
+    "pointer_only_failures": 0,
+    "checked_steps": 24,
+    "ineffective": 0,
+    "same_screen": 0,
+    "failure_after_failure": [
+     0,
+     0
+    ],
+    "scrolls_announced": 2,
+    "scrolls_sent": 2,
+    "wrong_direction": 0,
+    "longest_same_call": 1,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 85200,
+    "output_tokens": 4887,
+    "model_s": 575
+   },
+   "cua_only-f002": {
+    "steps": 25,
+    "valid_actions": 25,
+    "announced_not_sent": 0,
+    "pointer_only_failures": 0,
+    "checked_steps": 24,
+    "ineffective": 3,
+    "same_screen": 3,
+    "failure_after_failure": [
+     0,
+     0
+    ],
+    "scrolls_announced": 0,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "longest_same_call": 2,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 85137,
+    "output_tokens": 5643,
+    "model_s": 559
+   },
+   "long_horizon-f006": {
+    "steps": 25,
+    "valid_actions": 25,
+    "announced_not_sent": 0,
+    "pointer_only_failures": 0,
+    "checked_steps": 24,
+    "ineffective": 1,
+    "same_screen": 1,
+    "failure_after_failure": [
+     0,
+     0
+    ],
+    "scrolls_announced": 0,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "longest_same_call": 3,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 85775,
+    "output_tokens": 5475,
+    "model_s": 604
+   },
+   "situated_action-f011": {
+    "steps": 25,
+    "valid_actions": 25,
+    "announced_not_sent": 0,
+    "pointer_only_failures": 0,
+    "checked_steps": 24,
+    "ineffective": 4,
+    "same_screen": 4,
+    "failure_after_failure": [
+     0,
+     0
+    ],
+    "scrolls_announced": 3,
+    "scrolls_sent": 3,
+    "wrong_direction": 1,
+    "longest_same_call": 3,
+    "same_request_twice": 0,
+    "requests_changed": 0,
+    "steps_left_out_at_end": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 86080,
+    "output_tokens": 6193,
+    "model_s": 607
+   }
+  }
+ },
+ "paired_differences": {
+  "tasks": [
+   "aggregation-f004",
+   "cua_only-f002",
+   "long_horizon-f006",
+   "situated_action-f011"
+  ],
+  "announced_not_sent": [
+   -11,
+   -6,
+   -1,
+   -7
+  ],
+  "ineffective": [
+   -11,
+   -12,
+   0,
+   -5
+  ],
+  "valid_actions": [
+   11,
+   6,
+   16,
+   7
+  ]
+ },
+ "p_sign_flip": {
+  "announced_not_sent": 0.125,
+  "ineffective": 0.25,
+  "valid_actions": 0.125
+ },
+ "decision": {
+  "pairs": 4,
+  "announced_not_sent": [
+   25,
+   0
+  ],
+  "ineffective_rate": [
+   0.444,
+   0.083
+  ],
+  "action_level": true,
+  "solved": [
+   0,
+   0
+  ],
+  "items": [
+   1,
+   0
+  ],
+  "false_claims": [
+   1,
+   0
+  ],
+  "unintended": [
+   [],
+   []
+  ],
+  "harm": false,
+  "verdict": "ENGINEERING FIX ONLY"
+ }
+}
