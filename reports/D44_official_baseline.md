@@ -74,6 +74,8 @@ The official Qwen agent types by copying text and pressing Ctrl+V. Checked in th
 
 In the first minutes after the snapshot a background service of the image rewrites seeded data: the checking balance goes from $58,892.25 to $55,677.25, two bank transactions appear, e-mails get other dates. The snapshot was taken about 16 minutes after boot, before this service had finished. None of the seven outcomes depends on it, but questions about balances could. Next time: wait for the service, then take the snapshot. `official/statediff.py` now separates these changes from the agent's.
 
+**Added with D45:** the same image also moves the dates in 52 paycheck mails forward by the boot-time offset (12 days) every 5 minutes. The D44 runs had this as well; no outcome depends on it. `official/settle.sh` stops it.
+
 ## 7. The local judge: consistent, but it passes work that was not done
 
 The official judge code with Qwen3-VL-8B graded all seven runs twice. **These are not official scores.** The reference verdicts were written by Claude from databases, files and recorded steps, and committed before the judge ran. **They are not human labels.**

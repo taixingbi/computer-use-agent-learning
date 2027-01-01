@@ -71,3 +71,16 @@ def test_recorded_d44_runs_give_the_known_announcements():
     for p in (ROOT / "results/official/d44/base25").glob("*/traj.jsonl"):
         for x in p.read_text().splitlines(): n += any(not ok for _, _, ok in f.check(json.loads(x)["response"]))
     assert n == 29
+
+
+def test_reaction_looks_at_the_step_after():
+    import reaction
+    e = lambda n, bad, sent, miss=(): {"step": n, "no_effect": bad, "sent": sent, "announced_not_sent": list(miss)}
+    r = reaction.react([e(1, True, ["mouse_move"], ["scroll"]), e(2, True, ["mouse_move"], ["scroll"]), e(3, False, ["scroll"]), e(4, True, ["left_click"])], {1: "a", 2: "a", 3: "b", 4: "c"})
+    assert r == {"no_effect": 2, "next_no_effect": 1, "next_same_call": 1, "scroll_not_sent": 2, "then_scroll_sent": 1, "then_announced_again": 1}
+
+
+def test_published_counts_match_the_logs():
+    D = ROOT / "results/official/d45"
+    n = {a: sum(f.totals(p)["no_effect"] for p in (D / a).glob("*.effect")) for a in ("control", "feedback")}
+    assert n == {"control": 42, "feedback": 47} and all(len(list((D / a).glob("*.effect"))) == 7 for a in n)

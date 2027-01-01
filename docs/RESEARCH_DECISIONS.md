@@ -1451,3 +1451,15 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Limits.** 7 of 30 tasks, one try each, one 4-bit model on one server, 25 instead of 100 steps. Why the actions are dropped is not established: model, quantization, server and the one-action rule of the prompt are all possible.
 
 **Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
+
+## D45 (2026-12-31): Telling the agent about actions without effect: NO-GO
+
+**Decision.** Stop. One factual line of feedback ("You announced a scroll, but the action you sent was mouse_move ...", "The screen did not change ...") does not reduce steps without effect. No extension to further tasks, no training. D41-D44 are unchanged.
+
+**Evidence** (`reports/D45_action_feedback.md`, data in `results/official/d45/`). Seven official tasks, each once with and once without feedback, Qwen 3.5 9B, 25 steps: 47 of 168 steps without effect with feedback, 42 of 166 without; the rule fixed in advance asked for at most half. After being told that a scroll was not carried out, the next action was a scroll in 0 of 25 cases. No task was completed; 3 and 1 of 43 rubric items met (Claude's verdicts). **Not official scores.**
+
+**Findings about the setup.** (1) The repair of terminal typing works. (2) The official image moves the dates of 52 mails forward every 5 minutes; `official/settle.sh` stops it. (3) One run without feedback claimed success after damaging the file.
+
+**Limits.** One run per task and version, and chance is large: in one task the two runs differ by 10 to 0 although no feedback was ever shown. The study excludes the large effect asked for; it does not show harm.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.

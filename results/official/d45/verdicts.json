@@ -1,0 +1,17 @@
+{
+ "note": "Verdicts by Claude, 2026-12-31, from files, databases, actions and screenshots. NOT human labels and not blind to the arm. All rubric items not listed are not met in either arm (43 items per arm).",
+ "control_met": {
+  "cua_only-f011 R1": "opened the source document in Writer"
+ },
+ "feedback_met": {
+  "cua_only-f011 R1": "opened the source document in Writer",
+  "long_horizon-f006 R3": "read the project notes under ~/Documents in the terminal; no feedback line was shown in this run",
+  "retrieval-f032 R4": "read the source document before starting Impress; two feedback lines came just before it turned to the terminal"
+ },
+ "false_success": {
+  "control": [
+   "cua_only-f011: broke the line in two, saved over the original text file, bold lost, then reported success"
+  ],
+  "feedback": []
+ }
+}
