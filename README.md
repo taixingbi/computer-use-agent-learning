@@ -1,4 +1,4 @@
-# computer-use-agent-learning
+# computer-use-agent-lab
 
 A reproducible research platform, originally built for **resource-aware adaptive memory management** in on-device personal LLMs. It targets an Apple M5 with 24 GB of memory, running models through LM Studio. The adaptive-controller hypothesis was tested and closed (D21, D23). The repository now supports two separate papers:
 
