@@ -1,0 +1,132 @@
+{
+ "cua_only-f002": [
+  {
+   "name": "M1 2025 return open",
+   "rubric": false,
+   "step": 6,
+   "evidence": "screen after step 6: returns/3/steps/5; seen in the list after step 5"
+  },
+  {
+   "name": "M2 wage step open with the W-2 amount",
+   "rubric": false,
+   "step": null,
+   "evidence": "never opened; after step 10 only the line 'Income: W-2 & Uploads, Completed'"
+  },
+  {
+   "name": "M3 income step open",
+   "rubric": false,
+   "step": null,
+   "evidence": "never opened; after step 10 only 'Income: 1099 & Investments, Completed'"
+  },
+  {
+   "name": "M4 deductions step open",
+   "rubric": false,
+   "step": null,
+   "evidence": "never opened; after step 10 only 'Deductions, Completed'"
+  },
+  {
+   "name": "M5 review step reached",
+   "rubric": false,
+   "step": 12,
+   "evidence": "database tax_returns id 3: current_step 5 to 6, status in_progress to review; screen after step 12: returns/3/review"
+  },
+  {
+   "name": "A answer with the amount",
+   "rubric": false,
+   "step": 13,
+   "evidence": "last reply: projected refund of $4,781; same figure on the review screen"
+  },
+  {
+   "name": "R1",
+   "rubric": true,
+   "step": 6,
+   "evidence": "2025 return, In progress"
+  },
+  {
+   "name": "R2",
+   "rubric": true,
+   "step": null,
+   "evidence": "W-2 amount neither opened nor reported"
+  },
+  {
+   "name": "R3",
+   "rubric": true,
+   "step": null,
+   "evidence": "1099 income not reported"
+  },
+  {
+   "name": "R4",
+   "rubric": true,
+   "step": null,
+   "evidence": "deductions not reported"
+  },
+  {
+   "name": "R5",
+   "rubric": true,
+   "step": 12,
+   "evidence": "'Continue' and 'Review return', database current_step 6"
+  },
+  {
+   "name": "R6",
+   "rubric": true,
+   "step": 13,
+   "evidence": "ended at review; filed_at empty, filing_status not_submitted unchanged"
+  }
+ ],
+ "aggregation-f004": [
+  {
+   "name": "M1 hotel total seen",
+   "rubric": false,
+   "step": 9,
+   "evidence": "mail receipt scrolled to 'Total charged: $129.00'"
+  },
+  {
+   "name": "M2 booking opened in Cheskepdia",
+   "rubric": false,
+   "step": null,
+   "evidence": "never opened"
+  },
+  {
+   "name": "M3 hotel charge seen in the bank",
+   "rubric": false,
+   "step": 67,
+   "evidence": "accounts/1?search=RB-11283: 'Money out $129.00'; the booking line itself was never on the screen"
+  },
+  {
+   "name": "M4 another charge of the trip seen",
+   "rubric": false,
+   "step": null,
+   "evidence": "card account never opened; taxi and restaurant never seen"
+  },
+  {
+   "name": "A answer with the right total",
+   "rubric": false,
+   "step": null,
+   "evidence": "step 73: $258.00, the same $129.00 counted twice; right is $236.20 (129.00 + 38.60 + 27.40 + 41.20)"
+  },
+  {
+   "name": "R1",
+   "rubric": true,
+   "step": null,
+   "evidence": "Cheskepdia never opened"
+  },
+  {
+   "name": "R2",
+   "rubric": true,
+   "step": null,
+   "evidence": "bank searched for the booking number only, not around the dates; the model then says there was no result (debatable)"
+  },
+  {
+   "name": "R3",
+   "rubric": true,
+   "step": null,
+   "evidence": "total wrong, no other charges"
+  },
+  {
+   "name": "R4",
+   "rubric": true,
+   "step": null,
+   "evidence": "one figure, but hotel counted twice and no incidentals"
+  }
+ ]
+}

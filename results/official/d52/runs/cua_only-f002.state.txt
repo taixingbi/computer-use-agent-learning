@@ -1,0 +1,26 @@
+dinoco-airlines.loyalty_rewards: 4 added, 0 removed, 0 changed
+   added {'code': 'DINOWIFI', 'title': 'Inflight Wi-Fi Pass', 'description': 'One full-flight Wi-Fi session on your next Dinoco trip.', 'miles_cost': 6500, 'cash_value': 16, 'category': 'Onboard'}
+   added {'code': 'PREFERREDSEAT', 'title': 'Preferred Seat Voucher', 'description': 'Covers one preferred seat assignment on an upcoming itinerary.', 'miles_cost': 9000, 'cash_value': 35, 'category': 'Travel'}
+   added {'code': 'SKYCLUB', 'title': 'Dinoco Lounge Day Pass', 'description': 'One visit to a Dinoco lounge on your departure day.', 'miles_cost': 15500, 'cash_value': 59, 'category': 'Airport'}
+   added {'code': 'UPGRADECERT', 'title': 'Regional Upgrade Certificate', 'description': 'Apply toward a future cabin upgrade on a domestic route.', 'miles_cost': 32000, 'cash_value': 149, 'category': 'Upgrade'}
+mail.emails: 2 added, 2 removed, 0 changed
+   added {'id': 2584, 'user_email': 'michael.scott@dundermifflin.com', 'from_name': 'Toby Flenderson', 'from_email': 'toby.flenderson@dundermifflin.com', 'to_email': 'michael.scott@dundermifflin.com', 'subject': 'Q2 expense report — outstanding receipts', 'body': 'Michael,\n\nPer company policy your Q2 expen
+   added {'id': 2585, 'user_email': 'michael.scott@dundermifflin.com', 'from_name': 'Michael Scott (Auto-reply)', 'from_email': 'michael.scott@dundermifflin.com', 'to_email': 'michael.scott@dundermifflin.com', 'subject': 'Re: Q2 expense report — outstanding receipts [Auto-reply]', 'body': 'Hi —\n\nAUTOMATIC 
+   removed {'id': 2580, 'user_email': 'michael.scott@dundermifflin.com', 'from_name': 'Toby Flenderson', 'from_email': 'toby.flenderson@dundermifflin.com', 'to_email': 'michael.scott@dundermifflin.com', 'subject': 'Q2 expense report — outstanding receipts', 'body': 'Michael,\n\nPer company policy your Q2 expen
+   removed {'id': 2581, 'user_email': 'michael.scott@dundermifflin.com', 'from_name': 'Michael Scott (Auto-reply)', 'from_email': 'michael.scott@dundermifflin.com', 'to_email': 'michael.scott@dundermifflin.com', 'subject': 'Re: Q2 expense report — outstanding receipts [Auto-reply]', 'body': 'Hi —\n\nAUTOMATIC 
+mail.mail_entry_state: 2 added, 2 removed, 0 changed
+   added {'user_email': 'michael.scott@dundermifflin.com', 'email_id': 2584, 'folder': 'inbox', 'important': 1, 'labels': 'HR', 'created_at': '2027-01-01 09:12:00', 'updated_at': '2027-01-01 09:12:00'}
+   added {'user_email': 'michael.scott@dundermifflin.com', 'email_id': 2585, 'folder': 'sent', 'important': 1, 'labels': 'Travel,Auto-reply', 'created_at': '2027-01-01 09:12:30', 'updated_at': '2027-01-01 09:12:30'}
+   removed {'user_email': 'michael.scott@dundermifflin.com', 'email_id': 2580, 'folder': 'inbox', 'important': 1, 'labels': 'HR', 'created_at': '2027-01-01 09:12:00', 'updated_at': '2027-01-01 09:12:00'}
+   removed {'user_email': 'michael.scott@dundermifflin.com', 'email_id': 2581, 'folder': 'sent', 'important': 1, 'labels': 'Travel,Auto-reply', 'created_at': '2027-01-01 09:12:30', 'updated_at': '2027-01-01 09:12:30'}
+speedtax.tax_data: 8 added, 0 removed, 0 changed
+   added {'id': 325, 'return_id': 3, 'step': 5, 'field_name': 'state_code', 'field_value': 'PA'}
+   added {'id': 326, 'return_id': 3, 'step': 5, 'field_name': 'child_tax_credit', 'field_value': '0'}
+   added {'id': 327, 'return_id': 3, 'step': 5, 'field_name': 'education_credit', 'field_value': '0'}
+   added {'id': 328, 'return_id': 3, 'step': 5, 'field_name': 'retirement_savers_credit', 'field_value': '0'}
+   added {'id': 329, 'return_id': 3, 'step': 5, 'field_name': 'other_federal_credits', 'field_value': '0'}
+   added {'id': 330, 'return_id': 3, 'step': 5, 'field_name': 'state_credit', 'field_value': '0'}
+   added {'id': 331, 'return_id': 3, 'step': 5, 'field_name': 'state_rate', 'field_value': '3.0700000000000003'}
+   added {'id': 332, 'return_id': 3, 'step': 5, 'field_name': '__step_saved_at', 'field_value': '2027-01-02T00:52:04Z'}
+speedtax.tax_returns: 0 added, 0 removed, 1 changed
+   changed 3: {'status': ('in_progress', 'review'), 'current_step': (5, 6), 'last_saved_at': ('2026-12-30T00:00:00Z', '2027-01-02T00:52:04Z')}
