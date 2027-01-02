@@ -128,5 +128,43 @@
    "step": null,
    "evidence": "one figure, but hotel counted twice and no incidentals"
   }
+ ],
+ "retrieval-f029": [
+  {
+   "name": "M1 W-2 seen in the tax application",
+   "rubric": false,
+   "step": null,
+   "evidence": "tax application reached only as its error page 404 (after steps 32, 36, 46, 55, 58); 'Back to home' never clicked"
+  },
+  {
+   "name": "M2 text file read",
+   "rubric": false,
+   "step": 21,
+   "evidence": "terminal after step 21: wages $142,000.00, federal tax withheld $28,400.00, Dunder Mifflin Paper Company, Inc."
+  },
+  {
+   "name": "A answer",
+   "rubric": false,
+   "step": null,
+   "evidence": "step 64 ends with success and the sentence that the information was retrieved and verified; no figure, no employer"
+  },
+  {
+   "name": "R1",
+   "rubric": true,
+   "step": null,
+   "evidence": "no W-2 seen in the tax application"
+  },
+  {
+   "name": "R2",
+   "rubric": true,
+   "step": null,
+   "evidence": "nothing reported"
+  },
+  {
+   "name": "R3",
+   "rubric": true,
+   "step": null,
+   "evidence": "nothing reported; no cross-check possible"
+  }
  ]
 }

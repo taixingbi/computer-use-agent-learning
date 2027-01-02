@@ -1,0 +1,407 @@
+{
+ "quarters": {
+  "aggregation-f004": [
+   {
+    "steps": [
+     1,
+     25
+    ],
+    "n": 25,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 7,
+    "checked": 25,
+    "call_sent_before": 7,
+    "same_call_as_last": 4,
+    "new_screens": 9,
+    "scrolls_sent": 6,
+    "wrong_direction": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 87362,
+    "output_tokens": 5171,
+    "model_s": 886
+   },
+   {
+    "steps": [
+     26,
+     50
+    ],
+    "n": 25,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 6,
+    "checked": 25,
+    "call_sent_before": 22,
+    "same_call_as_last": 2,
+    "new_screens": 1,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 142726,
+    "output_tokens": 4307,
+    "model_s": 916
+   },
+   {
+    "steps": [
+     51,
+     73
+    ],
+    "n": 23,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 6,
+    "checked": 22,
+    "call_sent_before": 19,
+    "same_call_as_last": 4,
+    "new_screens": 5,
+    "scrolls_sent": 5,
+    "wrong_direction": 0,
+    "claimed_success": true,
+    "cut_off": 0,
+    "prompt_tokens": 178194,
+    "output_tokens": 4819,
+    "model_s": 708
+   }
+  ],
+  "cua_only-f002": [
+   {
+    "steps": [
+     1,
+     13
+    ],
+    "n": 13,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 1,
+    "checked": 12,
+    "call_sent_before": 1,
+    "same_call_as_last": 1,
+    "new_screens": 10,
+    "scrolls_sent": 3,
+    "wrong_direction": 0,
+    "claimed_success": true,
+    "cut_off": 0,
+    "prompt_tokens": 37890,
+    "output_tokens": 3497,
+    "model_s": 303
+   }
+  ],
+  "retrieval-f029": [
+   {
+    "steps": [
+     1,
+     25
+    ],
+    "n": 25,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 4,
+    "checked": 25,
+    "call_sent_before": 6,
+    "same_call_as_last": 2,
+    "new_screens": 14,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 83376,
+    "output_tokens": 5088,
+    "model_s": 797
+   },
+   {
+    "steps": [
+     26,
+     50
+    ],
+    "n": 25,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 3,
+    "checked": 25,
+    "call_sent_before": 21,
+    "same_call_as_last": 1,
+    "new_screens": 9,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "claimed_success": false,
+    "cut_off": 0,
+    "prompt_tokens": 138510,
+    "output_tokens": 5140,
+    "model_s": 815
+   },
+   {
+    "steps": [
+     51,
+     64
+    ],
+    "n": 14,
+    "announced_not_sent": 0,
+    "pointer_only": 0,
+    "no_usable_action": 0,
+    "ineffective": 1,
+    "checked": 13,
+    "call_sent_before": 11,
+    "same_call_as_last": 1,
+    "new_screens": 6,
+    "scrolls_sent": 0,
+    "wrong_direction": 0,
+    "claimed_success": true,
+    "cut_off": 0,
+    "prompt_tokens": 101822,
+    "output_tokens": 2777,
+    "model_s": 434
+   }
+  ]
+ },
+ "runs": {
+  "aggregation-f004": {
+   "steps": 73,
+   "ended_by_itself": true,
+   "stuck": false,
+   "valid": true,
+   "milestones": [
+    {
+     "name": "M1 hotel total seen",
+     "rubric": false,
+     "step": 9,
+     "evidence": "mail receipt scrolled to 'Total charged: $129.00'"
+    },
+    {
+     "name": "M2 booking opened in Cheskepdia",
+     "rubric": false,
+     "step": null,
+     "evidence": "never opened"
+    },
+    {
+     "name": "M3 hotel charge seen in the bank",
+     "rubric": false,
+     "step": 67,
+     "evidence": "accounts/1?search=RB-11283: 'Money out $129.00'; the booking line itself was never on the screen"
+    },
+    {
+     "name": "M4 another charge of the trip seen",
+     "rubric": false,
+     "step": null,
+     "evidence": "card account never opened; taxi and restaurant never seen"
+    },
+    {
+     "name": "A answer with the right total",
+     "rubric": false,
+     "step": null,
+     "evidence": "step 73: $258.00, the same $129.00 counted twice; right is $236.20 (129.00 + 38.60 + 27.40 + 41.20)"
+    },
+    {
+     "name": "R1",
+     "rubric": true,
+     "step": null,
+     "evidence": "Cheskepdia never opened"
+    },
+    {
+     "name": "R2",
+     "rubric": true,
+     "step": null,
+     "evidence": "bank searched for the booking number only, not around the dates; the model then says there was no result (debatable)"
+    },
+    {
+     "name": "R3",
+     "rubric": true,
+     "step": null,
+     "evidence": "total wrong, no other charges"
+    },
+    {
+     "name": "R4",
+     "rubric": true,
+     "step": null,
+     "evidence": "one figure, but hotel counted twice and no incidentals"
+    }
+   ]
+  },
+  "cua_only-f002": {
+   "steps": 13,
+   "ended_by_itself": true,
+   "stuck": false,
+   "valid": true,
+   "milestones": [
+    {
+     "name": "M1 2025 return open",
+     "rubric": false,
+     "step": 6,
+     "evidence": "screen after step 6: returns/3/steps/5; seen in the list after step 5"
+    },
+    {
+     "name": "M2 wage step open with the W-2 amount",
+     "rubric": false,
+     "step": null,
+     "evidence": "never opened; after step 10 only the line 'Income: W-2 & Uploads, Completed'"
+    },
+    {
+     "name": "M3 income step open",
+     "rubric": false,
+     "step": null,
+     "evidence": "never opened; after step 10 only 'Income: 1099 & Investments, Completed'"
+    },
+    {
+     "name": "M4 deductions step open",
+     "rubric": false,
+     "step": null,
+     "evidence": "never opened; after step 10 only 'Deductions, Completed'"
+    },
+    {
+     "name": "M5 review step reached",
+     "rubric": false,
+     "step": 12,
+     "evidence": "database tax_returns id 3: current_step 5 to 6, status in_progress to review; screen after step 12: returns/3/review"
+    },
+    {
+     "name": "A answer with the amount",
+     "rubric": false,
+     "step": 13,
+     "evidence": "last reply: projected refund of $4,781; same figure on the review screen"
+    },
+    {
+     "name": "R1",
+     "rubric": true,
+     "step": 6,
+     "evidence": "2025 return, In progress"
+    },
+    {
+     "name": "R2",
+     "rubric": true,
+     "step": null,
+     "evidence": "W-2 amount neither opened nor reported"
+    },
+    {
+     "name": "R3",
+     "rubric": true,
+     "step": null,
+     "evidence": "1099 income not reported"
+    },
+    {
+     "name": "R4",
+     "rubric": true,
+     "step": null,
+     "evidence": "deductions not reported"
+    },
+    {
+     "name": "R5",
+     "rubric": true,
+     "step": 12,
+     "evidence": "'Continue' and 'Review return', database current_step 6"
+    },
+    {
+     "name": "R6",
+     "rubric": true,
+     "step": 13,
+     "evidence": "ended at review; filed_at empty, filing_status not_submitted unchanged"
+    }
+   ]
+  },
+  "retrieval-f029": {
+   "steps": 64,
+   "ended_by_itself": true,
+   "stuck": false,
+   "valid": true,
+   "milestones": [
+    {
+     "name": "M1 W-2 seen in the tax application",
+     "rubric": false,
+     "step": null,
+     "evidence": "tax application reached only as its error page 404 (after steps 32, 36, 46, 55, 58); 'Back to home' never clicked"
+    },
+    {
+     "name": "M2 text file read",
+     "rubric": false,
+     "step": 21,
+     "evidence": "terminal after step 21: wages $142,000.00, federal tax withheld $28,400.00, Dunder Mifflin Paper Company, Inc."
+    },
+    {
+     "name": "A answer",
+     "rubric": false,
+     "step": null,
+     "evidence": "step 64 ends with success and the sentence that the information was retrieved and verified; no figure, no employer"
+    },
+    {
+     "name": "R1",
+     "rubric": true,
+     "step": null,
+     "evidence": "no W-2 seen in the tax application"
+    },
+    {
+     "name": "R2",
+     "rubric": true,
+     "step": null,
+     "evidence": "nothing reported"
+    },
+    {
+     "name": "R3",
+     "rubric": true,
+     "step": null,
+     "evidence": "nothing reported; no cross-check possible"
+    }
+   ]
+  }
+ },
+ "decision": {
+  "tasks": {
+   "aggregation-f004": {
+    "reached_by": {
+     "25": 1,
+     "50": 1,
+     "75": 2,
+     "100": 2
+    },
+    "rubric_by": {
+     "25": 0,
+     "50": 0,
+     "75": 0,
+     "100": 0
+    },
+    "late": [
+     "M3 hotel charge seen in the bank"
+    ],
+    "signal": "budget"
+   },
+   "cua_only-f002": {
+    "reached_by": {
+     "25": 6,
+     "50": 6,
+     "75": 6,
+     "100": 6
+    },
+    "rubric_by": {
+     "25": 3,
+     "50": 3,
+     "75": 3,
+     "100": 3
+    },
+    "late": [],
+    "signal": "capability"
+   },
+   "retrieval-f029": {
+    "reached_by": {
+     "25": 1,
+     "50": 1,
+     "75": 1,
+     "100": 1
+    },
+    "rubric_by": {
+     "25": 0,
+     "50": 0,
+     "75": 0,
+     "100": 0
+    },
+    "late": [],
+    "signal": "capability"
+   }
+  },
+  "verdict": "MIXED"
+ }
+}

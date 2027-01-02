@@ -1533,3 +1533,13 @@ No gate was changed. Results: `8402817`, `4829f7a`, `dfa4504`. Final report: `re
 **Decision.** No validity is claimed for the local judge; it must not be used for scores. There are no human labels. Against Claude's verdicts it wrongly passes 6 of the 7 items it passes in D50, as in D44. 72 items from D44 and D45 and 42 new ones from D50 are ready (`reports/D51_judge_validation.md`).
 
 **D48-D51 together** (`reports/D48_D51_SUMMARY.md`): **ENGINEERING FIX ONLY.** That failed calls in the history do harm, and that removing them helps, is published work since 2026; what may be new is small: actions announced and silently not sent in a computer-use agent.
+
+## D52 (2027-01-01): More steps for the repaired agent: MIXED, no task completed
+
+**Decision.** More steps are not pursued for this model. By the rule fixed in advance the result is MIXED: one of three tasks reached a milestone after step 25, two did not. D41-D51 are unchanged, including ENGINEERING FIX ONLY. No training.
+
+**Evidence** (`reports/D52_long_horizon_capability.md`, data in `results/official/d52/`). Three official tasks, one run each, up to 100 steps, Qwen 3.5 9B. The runs ended at steps 13, 73 and 64, each with a wrong or only partly true report of success; none reached the limit. Tasks completed: 0. Rubric items: 3 of 13, all before step 25. After step 25: 87 steps, one milestone, 73 calls that had been sent before. Announced and not sent: 0 of 150.
+
+**Limits.** One run per task; single runs differ a lot (the tax task went wrong from the start in D50). The one late milestone mostly makes up for a detour; without it the result would be CAPABILITY BOTTLENECK. Verdicts are Claude's. Not official scores.
+
+**Next.** `research/computer-use-agent-learning/docs/ROADMAP.md`, item 5; nothing in it is approved.
