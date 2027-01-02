@@ -16,7 +16,8 @@ for t in "$@"; do
   cool; "$D/boot.sh" load >/dev/null || exit 1; sleep 3; mkdir -p "$out/$id"; export USAGE="$(cd "$out" && pwd)/$id.usage"; s=$(date +%s)
   "$D/boot.sh" ssh 'touch /tmp/t0'
   "$D/run.sh" "${AGENT:-qwen_cuabash}" "$model" "$t" "${STEPS:-30}" "$out" "${LIMIT:-900}" > "$out/$id.log" 2>&1 &
-  p=$!; guard $p "$out/$id.guard"; wait $p
+  p=$!; [ -n "${WATCH:-}" ] && { python3 "$D/watch.py" "$out/$id.context" "$out/$id.points" $p > "$out/$id.watch" 2>&1 & }   # D52: states at fixed steps
+  guard $p "$out/$id.guard"; wait $p
   [ -e "$out/$id.guard.stopped" ] && { echo "$id stopped for safety; batch ends"; exit 1; }
   "$D/boot.sh" ssh 'cd /; find data home/user/Desktop home/user/Documents home/user/Downloads home/user/Maildir -newer /tmp/t0 -type f 2>/dev/null | grep -v -e data/worlds -e data/vms | tar czf - -T -' > "$out/$id/changed.tgz"
   echo "$id $(cat "$out/$id/result.txt" 2>/dev/null) steps=$(wc -l < "$out/$id/traj.jsonl") $(( $(date +%s)-s ))s"
