@@ -8,7 +8,7 @@ Fixed January 1, 2027, before any D52 run. The decision for D48 to D51, ENGINEER
 
 - The repaired agent of D50, unchanged: Qwen 3.5 9B (4-bit), `qwen_cuabash`, greedy, `CONTEXT=example` (static example and the sentence on the scroll sign). Failed steps are **not** removed from the history: that version missed its entry test (D49 addendum). No feedback line.
 - 100 steps, the official limit. 8 s before each screenshot, 8 screenshots, 2,048 output tokens, terminal repair, prompt date = date in the VM.
-- **One setting differs from D50: context 24,576 instead of 16,384.** Measured before the protocol with a request of 100 recorded steps: about 17,200 tokens with pictures, which LM Studio accepted at 16,384 without an error. Its token count leaves the pictures out. The runs of D44 to D50 (25 steps) are far below the limit and not affected.
+- **One setting differs from D50: context 24,576 instead of 16,384.** Measured before the protocol with a request of 100 recorded steps: about 17,200 tokens with pictures, which LM Studio accepted at 16,384 without an error. The reply was the same at both settings, so a loss was not seen; the larger setting is a precaution. Its token count leaves the pictures out. The runs of D44 to D50 (25 steps) are far below the limit and not affected.
 - Snapshot as in D50: `settle.sh`, then `prewarm.py`, then saved. The change of the bank data is thereby solved (D50), and is checked again.
 
 ## Tasks
